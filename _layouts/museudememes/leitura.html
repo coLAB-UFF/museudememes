@@ -1,0 +1,184 @@
+---
+layout: default
+custom_color: museudememes
+---
+<div class="content-wrapper">
+
+  <!-- NAVBAR -->
+  <header class="wrapper bg-white">
+    {% include components/navbar/navbar.html
+        classList="center-nav navbar-light"
+        centerNav=true
+        otherClassList="w-100 d-flex ms-auto"
+        otherBtn=true
+        otherBtnClassList="btn btn-sm btn-primary rounded"
+        otherBtnText="Área Restrita"
+        otherBtnLink="/museudememes/admin"
+    %}
+  </header>
+
+  <!-- HEADER -->
+  <section style="background-color:#ede7f6;" class="pt-10 pb-12 pt-md-14 pb-md-14">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-9 mx-auto text-center">
+          <div class="post-category text-line mb-4">
+            <a href="{{ '/museudememes/clube/' | relative_url }}" style="color:#7e57c2;">Clube de Leitura</a>
+          </div>
+          <h1 class="display-1 mb-3" style="color:#311b92;">{{ page.title }}</h1>
+          <p class="lead mb-2" style="color:#4527a0;">{{ page.autor }}
+            <span class="mx-2" style="opacity:.4;">·</span>
+            <span style="font-weight:400;">{{ page.ano }}</span>
+            <span class="mx-2" style="opacity:.4;">·</span>
+            <span style="font-weight:400;">{{ page.editora }}</span>
+          </p>
+          {% if page.status == "em-andamento" %}
+          <span class="badge rounded-pill" style="background:#7e57c2; color:#fff; font-size:.75rem; padding:.4em 1em;">Em Andamento</span>
+          {% elsif page.status == "anterior" %}
+          <span class="badge rounded-pill" style="background:#bbb; color:#fff; font-size:.75rem; padding:.4em 1em;">Leitura Anterior</span>
+          {% elsif page.status == "proxima" %}
+          <span class="badge rounded-pill" style="background:#90caf9; color:#1a237e; font-size:.75rem; padding:.4em 1em;">Próxima Leitura</span>
+          {% endif %}
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTEÚDO -->
+  <section class="wrapper bg-white">
+    <div class="container py-14 py-md-16">
+      <div class="row gx-lg-10 gx-xl-14">
+
+        <!-- CAPA -->
+        <div class="col-lg-3 mb-8 mb-lg-0">
+          {% if page.featured_image %}
+          <div style="width:100%; max-width:220px; aspect-ratio:4/5; overflow:hidden; border-radius:3px 6px 6px 3px; box-shadow:6px 6px 18px rgba(0,0,0,0.22), -2px 0 6px rgba(0,0,0,0.12); margin:0 auto;">
+            <img src="{{ page.featured_image | relative_url }}"
+                 alt="Capa: {{ page.title }}"
+                 style="width:100%; height:100%; object-fit:cover; display:block;">
+          </div>
+          {% endif %}
+
+          <!-- BARRA DE PROGRESSO (em andamento) -->
+          {% if page.status == "em-andamento" and page.progresso %}
+          <div class="mt-5">
+            <div class="d-flex justify-content-between mb-1">
+              <span style="font-size:.72rem; color:#7e57c2; font-weight:600; letter-spacing:.04em;">Progresso</span>
+              <span style="font-size:.72rem; color:#7e57c2; font-weight:700;">{{ page.progresso }}%</span>
+            </div>
+            <div class="leitura-progress-track">
+              <div class="leitura-progress-bar" style="width:{{ page.progresso }}%;"></div>
+            </div>
+            {% if page.previsao %}
+            <p class="mt-2 mb-0" style="font-size:.72rem; color:#aaa;">Previsão: {{ page.previsao | date: "%d/%m/%Y" }}</p>
+            {% endif %}
+          </div>
+          {% endif %}
+
+          <!-- DATAS DE REUNIÃO -->
+          {% if page.datas_reuniao and page.datas_reuniao.size > 0 %}
+          <div class="mt-5">
+            <p class="mb-2" style="font-size:.72rem; letter-spacing:.1em; text-transform:uppercase; color:#aaa; font-weight:600;">Reuniões</p>
+            {% for d in page.datas_reuniao %}
+            <div class="mb-1 d-flex align-items-center gap-2">
+              <i class="uil uil-calendar-alt" style="color:#7e57c2; font-size:1rem;"></i>
+              <span style="font-size:.82rem; color:#555;">{{ d | date: "%d/%m/%Y" }}</span>
+            </div>
+            {% endfor %}
+          </div>
+          {% endif %}
+        </div>
+
+        <!-- TEXTO -->
+        <div class="col-lg-9">
+          <p class="lead mb-6" style="color:#555; border-left:3px solid #7e57c2; padding-left:1.2rem; font-style:italic;">{{ page.sinopse }}</p>
+          <div class="post-content">
+            {{ content }}
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FÓRUM DE COMENTÁRIOS -->
+  <section class="wrapper" style="background-color:#f8f5ff;">
+    <div class="container py-12 py-md-14">
+      <div class="row">
+        <div class="col-lg-9 mx-auto">
+          <h3 class="mb-6" style="color:#311b92;">Debate do Clube</h3>
+
+          {% if page.status == "em-andamento" %}
+            {% if site.disqus_shortname and site.disqus_shortname != "" %}
+            <div id="disqus_thread"></div>
+            <script>
+            var disqus_config = function () {
+              this.page.url  = '{{ page.url | absolute_url }}';
+              this.page.identifier = '{{ page.url }}';
+              this.page.title = '{{ page.title | escape }} — Clube de Leitura';
+            };
+            (function() {
+              var d = document, s = d.createElement('script');
+              s.src = 'https://{{ site.disqus_shortname }}.disqus.com/embed.js';
+              s.setAttribute('data-timestamp', +new Date());
+              (d.head || d.body).appendChild(s);
+            })();
+            </script>
+            <noscript>Por favor, habilite JavaScript para ver os comentários.</noscript>
+            {% else %}
+            <div class="alert" style="background:#ede7f6; border:none; border-left:4px solid #7e57c2; border-radius:0 .5rem .5rem 0; color:#4527a0;">
+              <strong>Configuração pendente:</strong> Adicione <code>disqus_shortname: seu-shortname</code> ao <code>_config.yml</code> para ativar os comentários.
+            </div>
+            {% endif %}
+
+          {% elsif page.status == "anterior" %}
+          <div class="card border-0" style="background:#eee;">
+            <div class="card-body py-8 text-center">
+              <i class="uil uil-lock" style="font-size:2.5rem; color:#bbb; display:block; margin-bottom:.8rem;"></i>
+              <p class="mb-0" style="color:#888; font-size:.9rem;">Os comentários desta leitura estão encerrados.<br>
+              Você ainda pode ler o debate que aconteceu durante as sessões do Clube.</p>
+            </div>
+          </div>
+          {% if site.disqus_shortname and site.disqus_shortname != "" %}
+          <div id="disqus_thread" style="pointer-events:none; opacity:.6; margin-top:2rem;"></div>
+          <script>
+          var disqus_config = function () {
+            this.page.url  = '{{ page.url | absolute_url }}';
+            this.page.identifier = '{{ page.url }}';
+            this.page.title = '{{ page.title | escape }} — Clube de Leitura';
+          };
+          (function() {
+            var d = document, s = d.createElement('script');
+            s.src = 'https://{{ site.disqus_shortname }}.disqus.com/embed.js';
+            s.setAttribute('data-timestamp', +new Date());
+            (d.head || d.body).appendChild(s);
+          })();
+          </script>
+          {% endif %}
+
+          {% else %}
+          <div class="card border-0" style="background:#eee;">
+            <div class="card-body py-8 text-center">
+              <i class="uil uil-clock" style="font-size:2.5rem; color:#bbb; display:block; margin-bottom:.8rem;"></i>
+              <p class="mb-0" style="color:#888; font-size:.9rem;">O debate desta leitura ainda não começou.<br>
+              Volte após a primeira reunião do Clube.</p>
+            </div>
+          </div>
+          {% endif %}
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  {% include components/footer/footer.html
+      style="default"
+      bg_color="bg-primary"
+      text_color="text-inverse"
+      widget_title_class="text-white"
+      container_padding="pt-14 pb-13 pt-md-16 pb-md-15"
+      cta=false
+  %}
+
+</div>

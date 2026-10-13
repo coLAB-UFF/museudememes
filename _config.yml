@@ -63,6 +63,9 @@ pagination:
       permalink: '/museudememes/acervo/page:num/'
       title: ':title - Página :num'
 
+# Disqus
+disqus_shortname: museudememes
+
 # Collections
 collections:
   blog:
@@ -77,6 +80,9 @@ collections:
   authors:
     output: true
     permalink: /authors/:path/
+  leituras:
+    output: true
+    permalink: /museudememes/clube/:title/
 
 # Defaults
 defaults:
@@ -108,6 +114,13 @@ defaults:
     values:
       layout: "museudememes/exposicao"
       custom_color: museudememes
+  - scope:
+      path: ""
+      type: "leituras"
+    values:
+      layout: "museudememes/leitura"
+      custom_color: museudememes
+      custom_font: space
       
 
 # Exclude from processing and watching

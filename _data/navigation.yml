@@ -45,14 +45,16 @@ main:
   - title: "Ensaios e Artigos"
     url: /museudememes/blog/
 
-  - title: "Referências"
+  - title: "Leituras"
     type: dropdown
     url: /museudememes/referencias/
     items:
-      - title: "Referências"
+      - title: "Consulta de Referências"
         url: /museudememes/referencias/
       - title: "Nossas Produções"
         url: /museudememes/producoes/
+      - title: "Clube de Leitura"
+        url: /museudememes/clube/
 
 # One-page navigation configuration
 onepage:
