@@ -2,7 +2,7 @@
   <h4 class="widget-title mb-3">Tema</h4>
   {% assign tema_values = "" | split: "" %}
   {% for post in site.memes %}
-    {% if post.tema %}
+    {% if post.tema and post.tema != "" %}
       {% unless tema_values contains post.tema %}
         {% assign tema_values = tema_values | push: post.tema %}
       {% endunless %}

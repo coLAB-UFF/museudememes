@@ -25,7 +25,7 @@ export function Login() {
       <aside className="relative hidden overflow-hidden bg-brand-600 p-14 text-white lg:flex lg:flex-col lg:justify-between">
         <div className="absolute -right-24 -top-24 size-96 rounded-full border-[44px] border-white/5" />
         <div className="absolute -bottom-32 -left-20 size-[28rem] rounded-full bg-sun/25" />
-        <img src="/museudememes/assets/img/logo-light.webp" alt="#MUSEUdeMEMES" className="relative h-10 w-auto self-start" />
+        <img src="/museudememes/images_static/logo_footer.png" alt="#MUSEUdeMEMES" className="relative h-32 w-auto self-start" />
         <div className="relative max-w-md">
           <p className="mb-4 text-sm font-semibold uppercase tracking-[0.18em] text-sun">Área restrita</p>
           <h1 className="text-5xl font-bold leading-[1.05] tracking-tight">Cuidar da memória da internet também dá trabalho.</h1>
@@ -36,7 +36,7 @@ export function Login() {
 
       <main className="flex items-center justify-center px-6 py-12">
         <form onSubmit={submit} className="animate-rise w-full max-w-sm">
-          <img src="/museudememes/assets/img/logo-purple.webp" alt="#MUSEUdeMEMES" className="mb-8 h-9 w-auto lg:hidden" />
+          <img src="/museudememes/images_static/logo_short.png" alt="#MUSEUdeMEMES" className="mb-8 h-12 w-auto lg:hidden" />
           <h2 className="text-2xl font-bold tracking-tight text-brand-700">Entrar</h2>
           <p className="mb-8 mt-1 text-sm text-brand-400">Use seu e-mail autorizado e um token de acesso do GitHub.</p>
 

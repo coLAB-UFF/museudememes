@@ -61,7 +61,7 @@ custom_color: museudememes
                 </figure>
                 {% endif %}
                 <div class="card-body p-5">
-                  {% if meme.categoria %}
+                  {% if meme.categoria and meme.categoria != "" %}
                   <div class="post-category text-line mb-2">
                     <a href="/museudememes/acervo/categoria/{{ meme.categoria | slugify }}/" class="hover">{{ meme.categoria }}</a>
                   </div>

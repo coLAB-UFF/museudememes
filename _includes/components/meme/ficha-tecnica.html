@@ -4,7 +4,7 @@
 
   <ul class="list-unstyled mb-0">
 
-    {% if page.criador %}
+    {% if page.criador and page.criador != "" %}
     <li class="mb-4">
       <h6 class="fs-14 text-uppercase text-muted mb-1">Criador</h6>
       {% if page.criador.first %}
@@ -17,14 +17,14 @@
     </li>
     {% endif %}
 
-    {% if page.ano_origem %}
+    {% if page.ano_origem and page.ano_origem != "" %}
     <li class="mb-4">
       <h6 class="fs-14 text-uppercase text-muted mb-1">Ano de Origem</h6>
       <a href="/museudememes/acervo/ano-origem/{{ page.ano_origem | slugify }}/" class="hover fs-sm">{{ page.ano_origem }}</a>
     </li>
     {% endif %}
 
-    {% if page.plataforma %}
+    {% if page.plataforma and page.plataforma != "" %}
     <li class="mb-4">
       <h6 class="fs-14 text-uppercase text-muted mb-1">Plataforma</h6>
       {% if page.plataforma.first %}
@@ -37,33 +37,33 @@
     </li>
     {% endif %}
 
-    {% if page.formato %}
+    {% if page.formato and page.formato != "" %}
     <li class="mb-4">
       <h6 class="fs-14 text-uppercase text-muted mb-1">Formato</h6>
       <a href="/museudememes/acervo/formato/{{ page.formato | slugify }}/" class="hover fs-sm">{{ page.formato }}</a>
     </li>
     {% endif %}
 
-    {% if page.categoria %}
+    {% if page.categoria and page.categoria != "" %}
     <li class="mb-4">
       <h6 class="fs-14 text-uppercase text-muted mb-1">Categoria</h6>
       <a href="/museudememes/acervo/categoria/{{ page.categoria | slugify }}/" class="hover fs-sm">{{ page.categoria }}</a>
     </li>
     {% endif %}
 
-    {% if page.tema %}
+    {% if page.tema and page.tema != "" %}
     <li class="mb-4">
       <h6 class="fs-14 text-uppercase text-muted mb-1">Tema</h6>
       <a href="/museudememes/acervo/tema/{{ page.tema | slugify }}/" class="hover fs-sm">{{ page.tema }}</a>
     </li>
     {% endif %}
 
-    {% if page.palavras_chaves %}
+    {% if page.palavras_chaves and page.palavras_chaves != "" %}
     <li class="mb-0">
       <h6 class="fs-14 text-uppercase text-muted mb-2">Palavras-Chave</h6>
       <div class="d-flex flex-wrap gap-1">
-        {% for tag in page.palavras_chaves %}
-        <a href="/museudememes/acervo/palavras-chaves/{{ tag | slugify }}/" class="badge bg-pale-primary text-primary fw-normal text-decoration-none">{{ tag }}</a>
+        {% for tag in page.palavras_chaves %}{% if tag and tag != "" %}
+        <a href="/museudememes/acervo/palavras-chaves/{{ tag | slugify }}/" class="badge bg-pale-primary text-primary fw-normal text-decoration-none">{{ tag }}</a>{% endif %}
         {% endfor %}
       </div>
     </li>

@@ -25,7 +25,7 @@ layout: default
         <!-- TÍTULO (esquerda) -->
         <div class="col-lg-7">
           <div class="post-header">
-            {% if page.categoria %}
+            {% if page.categoria and page.categoria != "" %}
             <div class="post-category text-line">
               <a href="{{ site.baseurl }}/museudememes/acervo/categoria/{{ page.categoria | slugify }}/" class="hover">{{ page.categoria }}</a>
             </div>
