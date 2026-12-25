@@ -34,9 +34,6 @@ theme:
     accent: "#433f62"
     neutral: "#6b617f"
     background: "#f4f1fa"
-  fonts:
-    body: "Space Grotesk"
-    heading: "Space Grotesk"
   border_radius: 10
 
 # ──────────────────────────────────────────────────────────────────────────────
