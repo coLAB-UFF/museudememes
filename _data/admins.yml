@@ -1,0 +1,6 @@
+# E-mails autorizados no dashboard /museudememes/admin/, guardados como SHA-256 (hex, minúsculas).
+# A lista começa vazia de propósito: o repositório é público e um hash de e-mail conhecido pode ser
+# confirmado por quem o adivinhar. Adicione os hashes de quem deve entrar e faça commit:
+#   printf '%s' "email@exemplo.com" | shasum -a 256
+# Enquanto a lista estiver vazia, ninguém consegue entrar no dashboard.
+emails_sha256: []

@@ -14,3 +14,10 @@ sandbox htm/
 # Prevent large files
 *.zip
 sandbox\ htm/sandbox340/dev/*.zip
+
+# Dashboard admin e Worker
+admin-app/dist
+worker/.wrangler
+worker/.dev.vars
+_deploy
+admin-app/*.tsbuildinfo

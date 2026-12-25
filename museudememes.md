@@ -135,41 +135,10 @@ testimonials:
     number: 5000+
     text: Satisfied Customers
 
-# Livros Section
+# Livros Section — os cards vêm da coleção _leituras (editável em /museudememes/admin/)
 livros:
   title: "O que estamos lendo"
   subtitle: "Referências que nutrem a pesquisa e a curadoria do #MUSEUdeMEMES"
-  livros:
-    - titulo: "Genealogia do Lol"
-      etiqueta: "Leitura Anterior"
-      capa: "/assets/img/livros/genealogia-do-lol.svg"
-      autor: "Ana Claudia Ferreira"
-      ano: "2019 · Editora Midiática"
-      cor: "#6c5ce7"
-      sinopse: "Um mapeamento histórico das práticas de humor na internet brasileira — de correntes de e-mail aos primeiros fóruns —, rastreando como o riso coletivo forjou identidades e fronteiras na memesfera nacional."
-      button_text: "Leitura Anterior"
-      button_url: "#"
-      destaque: false
-    - titulo: "O Arquivo do Efêmero"
-      etiqueta: "Leitura em Andamento"
-      capa: "/assets/img/livros/arquivo-do-efemero.svg"
-      autor: "Pedro Henrique Moura"
-      ano: "2022 · Editora Vernáculo"
-      cor: "#044c50"
-      sinopse: "Como preservar objetos nascidos para desaparecer? Moura discute as tensões entre efemeridade e memória na curadoria de acervos nato-digitais, propondo metodologias de arquivamento para memes e outros conteúdos virais."
-      button_text: "Leitura em Andamento"
-      button_url: "#"
-      destaque: true
-    - titulo: "Virais, Variações e Vernáculos"
-      etiqueta: "Próxima Leitura"
-      capa: "/assets/img/livros/virais-variacoes-vernaculos.svg"
-      autor: "Juliana Santos · Rodrigo Melo"
-      ano: "2024 · Editora Plataforma"
-      cor: "#e17055"
-      sinopse: "Uma gramática dos memes: como templates se propagam, mutam e se adaptam a diferentes contextos culturais. A obra examina padrões de variação memética à luz da linguística, da semiótica e dos estudos de mídia."
-      button_text: "Próxima Leitura"
-      button_url: "#"
-      destaque: false
 
 # Ensaios e Artigos Section
 projects:

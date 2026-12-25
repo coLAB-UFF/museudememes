@@ -4,8 +4,22 @@
     {
       "name": "museudememes",
       "runtimeExecutable": "bash",
-      "runtimeArgs": ["-c", "PATH=/opt/homebrew/opt/ruby/bin:$PATH GEM_HOME=$HOME/.gem/ruby/3.2.0 bundle exec jekyll serve --port 4001 2>&1"],
+      "runtimeArgs": [
+        "-c",
+        "PATH=/opt/homebrew/opt/ruby/bin:$PATH GEM_HOME=$HOME/.gem/ruby/3.2.0 bundle exec jekyll serve --port 4001 2>&1"
+      ],
       "port": 4001
+    },
+    {
+      "name": "admin-app",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "--prefix",
+        "admin-app",
+        "run",
+        "dev"
+      ],
+      "port": 5173
     }
   ]
 }

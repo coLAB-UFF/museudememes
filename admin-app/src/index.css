@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --color-brand-50: #f4f1fa;
+  --color-brand-100: #ebe5f6;
+  --color-brand-200: #d9cfee;
+  --color-brand-400: #7e72b0;
+  --color-brand-500: #5a557f;
+  --color-brand-600: #433f62;
+  --color-brand-700: #34314d;
+  --color-brand-800: #272538;
+  --color-sun: #f6b73c;
+  --color-ok: #2e9e6b;
+  --color-warn: #e0a02b;
+  --color-bad: #d6455d;
+  --animate-rise: rise 0.45s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+
+@keyframes rise {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+html, body, #root { height: 100%; }
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  background: var(--color-brand-50);
+  color: #2b2840;
+  -webkit-font-smoothing: antialiased;
+}
+* { box-sizing: border-box; }
+
+/* Transição de saída ao abrir o editor em tela cheia: dá a impressão de app único */
+body.leaving { opacity: 0; transition: opacity 0.18s ease; }
+@media (prefers-reduced-motion: reduce) {
+  body.leaving { transition: none; }
+  .animate-rise { animation: none !important; }
+}

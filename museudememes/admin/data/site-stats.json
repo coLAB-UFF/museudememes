@@ -1,0 +1,15 @@
+---
+layout: null
+sitemap: false
+---
+{
+  "generated_at": "{{ site.time | date_to_xmlschema }}",
+  "counts": {
+    "verbetes": {{ site.memes | size }},
+    "ensaios": {{ site.posts | size }},
+    "exposicoes": {{ site.exhibitions | size }},
+    "equipe": {{ site.data.team_board.members | size | plus: site.data.team_members.members.size }},
+    "thesaurus": {{ site.data.thesaurus.entries | size }},
+    "leituras": {{ site.leituras | size }}
+  }
+}

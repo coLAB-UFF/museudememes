@@ -74,6 +74,23 @@ jobs:
           cp    _site/feed.xml       _deploy/ 2>/dev/null || true
           touch _deploy/.nojekyll
 
+      - name: Configurar Node (dashboard admin)
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: admin-app/package-lock.json
+
+      - name: Build do dashboard (admin-app → _deploy/admin)
+        # O Sveltia (admin/editor/) já foi copiado acima; o build do dashboard
+        # é mesclado na mesma pasta sem apagá-lo (emptyOutDir: false).
+        working-directory: admin-app
+        env:
+          OUT_DIR: ../_deploy/admin
+        run: |
+          npm ci
+          npm run build
+
       - name: Enviar artefato para Pages
         uses: actions/upload-pages-artifact@v3
         with:

@@ -66,6 +66,12 @@ pagination:
 # Disqus
 disqus_shortname: museudememes
 
+# Plausible (estatísticas) — instância própria; um único site "colab.meme" cobre também /museudememes
+plausible:
+  enable: true
+  domain: colab.meme
+  src: https://plausible.colab.meme/js/script.js
+
 # Collections
 collections:
   blog:
@@ -141,6 +147,9 @@ exclude:
   - .github
   - _lixeira
   - .vscode
+  - admin-app
+  - worker
+  - INSTRUCOES-INFRA.md
 
 # LiveReload settings
 livereload_max_delay: 5

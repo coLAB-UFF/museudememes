@@ -1,0 +1,3031 @@
+# ──────────────────────────────────────────────────────────────────────────────
+#  Sveltia CMS — #MUSEUdeMEMES
+#  Documentação: https://github.com/sveltia/sveltia-cms
+# ──────────────────────────────────────────────────────────────────────────────
+
+# ── Backend local (só ativo quando o servidor proxy local estiver rodando) ──
+local_backend: false
+
+# ── Backend produção ────────────────────────────────────────────────────────
+# Autenticação via Sveltia CMS Authenticator (Cloudflare Worker).
+# Worker: https://sveltia-cms-auth.viktor-8cd.workers.dev
+# OAuth App GitHub: MUSEUdeMEMES CMS Auth (github.com/settings/applications/3563822)
+backend:
+  name: github
+  repo: coLAB-UFF/museudememes
+  branch: master
+  base_url: https://sveltia-cms-auth.viktor-8cd.workers.dev
+
+# ── Mídia ──────────────────────────────────────────────────────────────────
+media_folder: "assets/img/uploads"
+public_folder: "/assets/img/uploads"
+
+# ── Interface ──────────────────────────────────────────────────────────────
+locale: pt
+site_url: "https://colab.meme/museudememes"
+
+# ── Identidade visual (alinhada ao dashboard em /museudememes/admin/) ───────
+app_title: "#MUSEUdeMEMES — Editor"
+logo:
+  src: /museudememes/assets/img/favicon-512.png
+  show_in_header: true
+theme:
+  colors:
+    accent: "#433f62"
+    neutral: "#6b617f"
+    background: "#f4f1fa"
+  fonts:
+    body: "Space Grotesk"
+    heading: "Space Grotesk"
+  border_radius: 10
+
+# ──────────────────────────────────────────────────────────────────────────────
+#  COLEÇÕES
+# ──────────────────────────────────────────────────────────────────────────────
+collections:
+
+  # ── 1. VERBETES — Acervo de Memes ────────────────────────────────────────
+  - name: "memes"
+    label: "Verbetes — Acervo"
+    label_singular: "Verbete"
+    folder: "_memes"
+    create: true
+    slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
+    preview_path: "/museudememes/colecoes/{{filename}}/"
+    fields:
+      - {label: "Título", name: "title", widget: "string"}
+      - {label: "Data de publicação", name: "date", widget: "datetime", date_format: "YYYY-MM-DD", time_format: false}
+      - {label: "Última modificação", name: "last_modified", widget: "datetime", date_format: "YYYY-MM-DD", time_format: false, required: false}
+      - {label: "Curador(a)", name: "author", widget: "string"}
+      - {label: "Excerto", name: "excerpt", widget: "text", required: false, hint: "Resumo curto exibido nos cards de listagem"}
+      - label: "Categoria"
+        name: "categoria"
+        widget: "select"
+        required: false
+        options: ["Meme Político", "Meme de Humor", "Meme Técnico", "Meme Estético", "Meme Cultural", "Meme Comportamental", "Meme de Subcultura", "Meme de Marca", "Meme de Nicho", "Meme Viral", "Outro"]
+      - {label: "Tema", name: "tema", widget: "string", required: false}
+      - {label: "Ano de Origem", name: "ano_origem", widget: "string", required: false, hint: "Ex: 2019"}
+      - label: "Formato"
+        name: "formato"
+        widget: "select"
+        required: false
+        options: ["Imagem", "GIF", "Vídeo", "Áudio", "Texto", "Sticker", "Misto", "Outro"]
+      - {label: "Criador / Origem", name: "criador", widget: "string", required: false}
+      - label: "Plataforma"
+        name: "plataforma"
+        widget: "select"
+        required: false
+        options: ["WhatsApp", "Twitter / X", "Twitter", "Facebook", "Instagram", "TikTok", "Reddit", "YouTube", "Telegram", "4chan", "Orkut", "Tumblr", "Pinterest", "LinkedIn", "Outro"]
+      - label: "Palavras-Chave"
+        name: "palavras_chaves"
+        widget: "list"
+        required: false
+      - label: "Tags"
+        name: "tags"
+        widget: "list"
+        required: false
+      - {label: "Imagem Destacada", name: "featured_image", widget: "image", required: false}
+      - {label: "Imagem Hero (banner)", name: "hero_image", widget: "image", required: false}
+      - label: "Galeria de Variações"
+        name: "gallery"
+        widget: "list"
+        required: false
+        summary: "{{fields.alt}}"
+        fields:
+          - {label: "Imagem", name: "url", widget: "image"}
+          - {label: "Legenda / Alt", name: "alt", widget: "string", required: false}
+      - {label: "Conteúdo do Verbete", name: "body", widget: "markdown", hint: "Seções: ## Descrição Geral / ## Origens / ## Disseminação / ## Estética e Linguagem / ## Impacto Social e Cultural"}
+      - {label: "Layout", name: "layout", widget: "hidden", default: "meme/verbete"}
+
+
+  # ── 2. ENSAIOS E ARTIGOS — Blog ──────────────────────────────────────────
+  - name: "posts"
+    label: "Ensaios e Artigos"
+    label_singular: "Artigo"
+    folder: "_posts"
+    create: true
+    slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
+    preview_path: "/museudememes/blog/{{slug}}/"
+    fields:
+      - {label: "Título", name: "title", widget: "string"}
+      - {label: "Data", name: "date", widget: "datetime", date_format: "YYYY-MM-DD", time_format: false}
+      - {label: "Última modificação", name: "last_modified", widget: "datetime", date_format: "YYYY-MM-DD", time_format: false, required: false}
+      - {label: "Linha de autoria (exibida no site)", name: "authors_line", widget: "string", hint: "Ex: Jane Smith e João Souza"}
+      - label: "Autores"
+        name: "authors"
+        widget: "list"
+        required: false
+      - label: "Categoria"
+        name: "categoria"
+        widget: "select"
+        required: false
+        options: ["Cultura Digital", "Memética", "Pesquisa", "Crítica", "Análise", "Evento", "Entrevista", "Opinião", "Meme Político", "Meme de Humor", "Meme Técnico", "Meme Estético", "Meme Cultural", "Meme de Marca", "Meme de Nicho", "Meme Viral", "Outro"]
+      - {label: "Excerto", name: "excerpt", widget: "text", required: false}
+      - {label: "Imagem Destacada", name: "featured_image", widget: "image", required: false}
+      - label: "Tags"
+        name: "tags"
+        widget: "list"
+        required: false
+      - label: "Galeria do Post"
+        name: "galeria_post"
+        widget: "list"
+        required: false
+        summary: "{{fields.alt}}"
+        hint: "Inserida no corpo do post com o include: components/blog/gallery.html (id: galeria_post)"
+        fields:
+          - {label: "Imagem", name: "url", widget: "image"}
+          - {label: "Legenda / Alt", name: "alt", widget: "string", required: false}
+      - {label: "Conteúdo", name: "body", widget: "markdown"}
+      - {label: "Layout", name: "layout", widget: "hidden", default: "museudememes/artigo"}
+
+
+  # ── 3. EXPOSIÇÕES ────────────────────────────────────────────────────────
+  - name: "exhibitions"
+    label: "Exposições"
+    label_singular: "Exposição"
+    folder: "_exhibitions"
+    create: true
+    slug: "{{slug}}"
+    preview_path: "/museudememes/exposicoes/{{slug}}/"
+    fields:
+      - {label: "Título", name: "title", widget: "string"}
+      - {label: "Descrição", name: "description", widget: "text"}
+      - {label: "Data", name: "date", widget: "datetime", date_format: "YYYY-MM-DD", time_format: false}
+      - {label: "Período de Realização", name: "data_realizacao", widget: "string", hint: "Ex: Outubro a Dezembro de 2024"}
+      - {label: "Local", name: "local", widget: "string"}
+      - label: "Equipe Curatorial"
+        name: "equipe_curatorial"
+        widget: "list"
+      - {label: "Imagem Portrait (single page)", name: "portrait_image", widget: "image", required: false}
+      - {label: "Thumbnail (listagem)", name: "thumbnail", widget: "image", required: false}
+      - label: "Catálogos — SlideShare"
+        name: "slideshare"
+        widget: "list"
+        required: false
+        summary: "{{fields.title}}"
+        fields:
+          - {label: "ID do SlideShare", name: "id", widget: "string", hint: "Ex: iNiTf2eM7sl9NO"}
+          - {label: "Título", name: "title", widget: "string", required: false}
+      - {label: "Trilha Sonora — ID da playlist Spotify", name: "spotify", widget: "string", required: false, hint: "Ex: 37i9dQZF1DXcBWIGoYBM5M"}
+      - label: "Galeria da Vernissage"
+        name: "galeria_vernissage"
+        widget: "list"
+        required: false
+        summary: "{{fields.alt}}"
+        fields:
+          - {label: "Imagem", name: "url", widget: "image"}
+          - {label: "Legenda / Alt", name: "alt", widget: "string", required: false}
+      - {label: "Conteúdo", name: "body", widget: "markdown"}
+      - {label: "Layout", name: "layout", widget: "hidden", default: "museudememes/exposicao"}
+
+
+  # ── 4. EQUIPE & AUTORES (_data/team_board.yml + _data/team_members.yml) ────
+  #  Edita diretamente os arquivos YAML que alimentam as páginas da equipe no site.
+  - name: "equipe"
+    label: "Equipe & Autores"
+    files:
+
+      # ── 4a. Conselho / Board ───────────────────────────────────────────────
+      - name: "board"
+        label: "Conselho / Board"
+        file: "_data/team_board.yml"
+        fields:
+          - name: "members"
+            label: "Membros do Conselho"
+            label_singular: "Membro"
+            widget: "list"
+            summary: "{{fields.name}} — {{fields.role}}"
+            fields:
+              - {label: "Nome", name: "name", widget: "string"}
+              - {label: "Cargo / Posição", name: "role", widget: "string", hint: "Ex: Diretora e Fundadora"}
+              - {label: "Ativo no site", name: "active", widget: "boolean", default: true}
+              - {label: "Bio", name: "bio", widget: "text", hint: "Texto exibido no card da equipe"}
+              - {label: "Avatar (1x)", name: "avatar_image", widget: "image", required: false, hint: "Ex: /assets/img/avatars/te1.webp"}
+              - {label: "Avatar (2x / Retina)", name: "avatar_image2x", widget: "image", required: false, hint: "Ex: /assets/img/avatars/te1@2x.webp"}
+              - name: "social"
+                label: "Redes Sociais"
+                widget: "list"
+                required: false
+                summary: "{{fields.icon}}"
+                fields:
+                  - {label: "URL", name: "url", widget: "string", hint: "Ex: https://instagram.com/usuario"}
+                  - label: "Ícone"
+                    name: "icon"
+                    widget: "select"
+                    hint: "Classe CSS do ícone (Unicons ou Font Awesome). Ex: uil uil-instagram"
+                    options:
+                      - {label: "Instagram", value: "uil uil-instagram"}
+                      - {label: "Twitter / X", value: "uil uil-twitter"}
+                      - {label: "LinkedIn", value: "uil uil-linkedin"}
+                      - {label: "Facebook", value: "uil uil-facebook-f"}
+                      - {label: "YouTube", value: "uil uil-youtube"}
+                      - {label: "GitHub", value: "uil uil-github"}
+                      - {label: "Bluesky", value: "fa-brands fa-bluesky"}
+                      - {label: "Mastodon", value: "fa-brands fa-mastodon"}
+                      - {label: "TikTok", value: "fa-brands fa-tiktok"}
+                      - {label: "ORCID", value: "fa-brands fa-orcid"}
+                      - {label: "ResearchGate", value: "fa-brands fa-researchgate"}
+                      - {label: "Academia.edu", value: "fa-solid fa-a"}
+                      - {label: "Google Scholar", value: "fa-brands fa-google-scholar"}
+                      - {label: "Lattes (CNPq)", value: "uil uil-graduation-cap"}
+                      - {label: "Site / Blog", value: "uil uil-globe"}
+                      - {label: "E-mail", value: "uil uil-envelope"}
+
+  # ── 5. THESAURUS (_data/thesaurus.yml) ──────────────────────────────────
+  - name: "thesaurus"
+    label: "Thesaurus"
+    files:
+      - name: "thesaurus"
+        label: "Verbetes do Thesaurus"
+        file: "_data/thesaurus.yml"
+        fields:
+          - label: "Verbetes"
+            name: "entries"
+            widget: "list"
+            summary: "{{fields.title}} — {{fields.category}}"
+            fields:
+              - {label: "ID (slug)", name: "id", widget: "string", hint: "Identificador único sem espaços nem acentos. Ex: meme-politico"}
+              - {label: "Título", name: "title", widget: "string"}
+              - {label: "Descrição", name: "description", widget: "text"}
+              - label: "Categoria"
+                name: "category"
+                widget: "select"
+                options: ["Memética", "Semiótica", "Cultura Digital", "Comunicação", "Humor Digital"]
+              - label: "Tags"
+                name: "tags"
+                widget: "list"
+                required: false
+              - {label: "Imagem Principal", name: "image", widget: "image", required: false}
+              - label: "Galeria"
+                name: "gallery"
+                widget: "list"
+                required: false
+                summary: "{{fields.alt}}"
+                fields:
+                  - {label: "Imagem", name: "url", widget: "image"}
+                  - {label: "Legenda / Alt", name: "alt", widget: "string", required: false}
+
+  # ── 6. LEITURAS — Clube de Leitura (_leituras) ─────────────────────────────
+  #  Alimenta /museudememes/clube/ e o módulo "O que estamos lendo" da home.
+  - name: "leituras"
+    label: "Leituras"
+    label_singular: "Leitura"
+    folder: "_leituras"
+    create: true
+    slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
+    preview_path: "/museudememes/clube/{{slug}}/"
+    summary: "{{title}} — {{autor}} ({{status}})"
+    media_folder: "assets/img/livros"
+    public_folder: "/assets/img/livros"
+    fields:
+      - {label: "Título do livro", name: "title", widget: "string"}
+      - {label: "Autor(es)", name: "autor", widget: "string"}
+      - {label: "Ano", name: "ano", widget: "string", hint: "Ano de publicação. Ex: 2022"}
+      - {label: "Editora", name: "editora", widget: "string"}
+      - label: "Status"
+        name: "status"
+        widget: "select"
+        hint: "Só deve haver uma leitura 'em andamento' e uma 'próxima' por vez. A listagem e a home usam estes valores."
+        options:
+          - {label: "Leitura anterior (comentários encerrados)", value: "anterior"}
+          - {label: "Leitura em andamento (comentários abertos)", value: "em-andamento"}
+          - {label: "Próxima leitura", value: "proxima"}
+      - {label: "Progresso (%)", name: "progresso", widget: "number", value_type: "int", min: 0, max: 100, required: false, hint: "Apenas para leitura em andamento"}
+      - {label: "Previsão de término", name: "previsao", widget: "datetime", date_format: "YYYY-MM-DD", time_format: false, required: false}
+      - label: "Datas das reuniões"
+        name: "datas_reuniao"
+        widget: "list"
+        required: false
+        hint: "Uma ou mais datas, no formato AAAA-MM-DD"
+        field: {label: "Data", name: "data", widget: "string"}
+      - {label: "Capa (mockup do livro)", name: "featured_image", widget: "image", hint: "Proporção 4:5 (recorte automático no site)"}
+      - {label: "Sinopse", name: "sinopse", widget: "text"}
+      - {label: "Nota do moderador (primeiro comentário)", name: "body", widget: "markdown"}
+
+  # >>> PAGES-AUTOGEN (gerado por scripts/gen_pages_config.py — não editar à mão)
+  - name: pages
+    label: Páginas Estáticas
+    files:
+    - name: clipping
+      label: 'O #MUSEU na Mídia'
+      file: pages/clipping.md
+      format: frontmatter
+      fields:
+      - label: Layout (técnico)
+        name: layout
+        hint: Campo técnico. Não altere sem necessidade.
+        widget: string
+        required: false
+      - label: Título
+        name: title
+        widget: string
+        required: false
+      - label: Endereço (permalink)
+        name: permalink
+        hint: Campo técnico. Não altere sem necessidade.
+        widget: string
+        required: false
+      - label: Redirecionamentos de URLs antigas (técnico)
+        name: redirect_from
+        hint: Campo técnico. Não altere sem necessidade.
+        widget: list
+        required: false
+        collapsed: true
+        field:
+          label: Item
+          name: item
+          widget: string
+      - label: Cor do tema (técnico)
+        name: custom_color
+        hint: Campo técnico. Não altere sem necessidade.
+        widget: string
+        required: false
+      - label: Fonte do tema (técnico)
+        name: custom_font
+        hint: Campo técnico. Não altere sem necessidade.
+        widget: string
+        required: false
+      - label: Botão voltar ao topo (técnico)
+        name: scroll_top_btn
+        hint: Campo técnico. Não altere sem necessidade.
+        widget: object
+        collapsed: true
+        fields:
+        - label: Enable
+          name: enable
+          widget: boolean
+          default: true
+      - label: Features18
+        name: features18
+        widget: object
+        collapsed: true
+        fields:
+        - label: Enable
+          name: enable
+          widget: boolean
+          default: true
+        - label: Services
+          name: services
+          widget: list
+          required: false
+          collapsed: true
+          fields:
+          - label: Image
+            name: image
+            widget: image
+            required: false
+          - label: Image 2x
+            name: image_2x
+            widget: image
+            required: false
+          - label: Alt
+            name: alt
+            widget: string
+            required: false
+          - label: Image right
+            name: image_right
+            widget: boolean
+            default: false
+          - label: Icon
+            name: icon
+            widget: image
+            required: false
+          - label: Icon bg
+            name: icon_bg
+            widget: string
+            required: false
+          - label: Icon color
+            name: icon_color
+            widget: string
+            required: false
+          - label: Título
+            name: title
+            widget: string
+            required: false
+          - label: Description
+            name: description
+            widget: text
+            required: false
+          - label: List items
+            name: list_items
+            widget: list
+            required: false
+            collapsed: true
+            field:
+              label: Item
+              name: item
+              widget: string
+          - label: Button
+            name: button
+            widget: object
+            collapsed: true
+            fields:
+            - label: Url
+              name: url
+              widget: string
+              required: false
+            - label: Text
+              name: text
+              widget: string
+              required: false
+            - label: Class
+              name: class
+              widget: string
+              required: false
+      - label: Corpo da página (HTML/Liquid — edite com cuidado)
+        name: body
+        widget: code
+        default_language: markdown
+        output_code_only: true
+        required: false
+    - name: clube
+      label: Clube de Leitura
+      file: pages/clube.md
+      format: frontmatter
+      fields:
+      - label: Layout (técnico)
+        name: layout
+        hint: Campo técnico. Não altere sem necessidade.
+        widget: string
+        required: false
+      - label: Título
+        name: title
+        widget: string
+        required: false
+      - label: Endereço (permalink)
+        name: permalink
+        hint: Campo técnico. Não altere sem necessidade.
+        widget: string
+        required: false
+      - label: Cor do tema (técnico)
+        name: custom_color
+        hint: Campo técnico. Não altere sem necessidade.
+        widget: string
+        required: false
+      - label: Fonte do tema (técnico)
+        name: custom_font
+        hint: Campo técnico. Não altere sem necessidade.
+        widget: string
+        required: false
+      - label: Hero
+        name: hero
+        widget: object
+        collapsed: true
+        fields:
+        - label: Título
+          name: title
+          widget: string
+          required: false
+        - label: Subtitle
+          name: subtitle
+          widget: text
+          required: false
+      - label: Corpo da página (HTML/Liquid — edite com cuidado)
+        name: body
+        widget: code
+        default_language: markdown
+        output_code_only: true
+        required: false
+    - name: enviar-doacao
+      label: Enviar Doação
+      file: pages/enviar-doacao.md
+      format: frontmatter
+      fields:
+      - label: Layout (técnico)
+        name: layout
+        hint: Campo técnico. Não altere sem necessidade.
+        widget: string
+        required: false
+      - label: Título
+        name: title
+        widget: string
+        required: false
+      - label: Endereço (permalink)
+        name: permalink
+        hint: Campo técnico. Não altere sem necessidade.
+        widget: string
+        required: false
+      - label: Redirecionamentos de URLs antigas (técnico)
+        name: redirect_from
+        hint: Campo técnico. Não altere sem necessidade.
+        widget: list
+        required: false
+        collapsed: true
+        field:
+          label: Item
+          name: item
+          widget: string
+      - label: Cor do tema (técnico)
+        name: custom_color
+        hint: Campo técnico. Não altere sem necessidade.
+        widget: string
+        required: false
+      - label: Fonte do tema (técnico)
+        name: custom_font
+        hint: Campo técnico. Não altere sem necessidade.
+        widget: string
+        required: false
+      - label: Botão voltar ao topo (técnico)
+        name: scroll_top_btn
+        hint: Campo técnico. Não altere sem necessidade.
+        widget: object
+        collapsed: true
+        fields:
+        - label: Enable
+          name: enable
+          widget: boolean
+          default: true
+      - label: Features18
+        name: features18
+        widget: object
+        collapsed: true
+        fields:
+        - label: Enable
+          name: enable
+          widget: boolean
+          default: true
+        - label: Services
+          name: services
+          widget: list
+          required: false
+          collapsed: true
+          fields:
+          - label: Image
+            name: image
+            widget: image
+            required: false
+          - label: Image 2x
+            name: image_2x
+            widget: image
+            required: false
+          - label: Alt
+            name: alt
+            widget: string
+            required: false
+          - label: Image right
+            name: image_right
+            widget: boolean
+            default: false
+          - label: Icon
+            name: icon
+            widget: image
+            required: false
+          - label: Icon bg
+            name: icon_bg
+            widget: string
+            required: false
+          - label: Icon color
+            name: icon_color
+            widget: string
+            required: false
+          - label: Título
+            name: title
+            widget: string
+            required: false
+          - label: Description
+            name: description
+            widget: text
+            required: false
+          - label: List items
+            name: list_items
+            widget: list
+            required: false
+            collapsed: true
+            field:
+              label: Item
+              name: item
+              widget: string
+          - label: Button
+            name: button
+            widget: object
+            collapsed: true
+            fields:
+            - label: Url
+              name: url
+              widget: string
+              required: false
+            - label: Text
+              name: text
+              widget: string
+              required: false
+            - label: Class
+              name: class
+              widget: string
+              required: false
+      - label: Corpo da página (HTML/Liquid — edite com cuidado)
+        name: body
+        widget: code
+        default_language: markdown
+        output_code_only: true
+        required: false
+    - name: escritorio-modelo
+      label: Escritório Modelo de Memes
+      file: pages/escritorio-modelo.md
+      format: frontmatter
+      fields:
+      - label: Layout (técnico)
+        name: layout
+        hint: Campo técnico. Não altere sem necessidade.
+        widget: string
+        required: false
+      - label: Título
+        name: title
+        widget: string
+        required: false
+      - label: Endereço (permalink)
+        name: permalink
+        hint: Campo técnico. Não altere sem necessidade.
+        widget: string
+        required: false
+      - label: Cor do tema (técnico)
+        name: custom_color
+        hint: Campo técnico. Não altere sem necessidade.
+        widget: string
+        required: false
+      - label: Fonte do tema (técnico)
+        name: custom_font
+        hint: Campo técnico. Não altere sem necessidade.
+        widget: string
+        required: false
+      - label: Facts7
+        name: facts7
+        widget: object
+        collapsed: true
+        fields:
+        - label: Subtitle
+          name: subtitle
+          widget: string
+          required: false
+        - label: Título
+          name: title
+          widget: string
+          required: false
+        - label: Highlight
+          name: highlight
+          widget: string
+          required: false
+        - label: Title end
+          name: title_end
+          widget: string
+          required: false
+        - label: Description
+          name: description
+          widget: list
+          required: false
+          collapsed: true
+          field:
+            label: Item
+            name: item
+            widget: string
+        - label: Items
+          name: items
+          widget: list
+          required: false
+          collapsed: true
+          fields:
+          - label: Value
+            name: value
+            widget: number
+            value_type: int
+          - label: Color
+            name: color
+            widget: string
+            required: false
+          - label: Título
+            name: title
+            widget: string
+            required: false
+      - label: Features5
+        name: features5
+        widget: object
+        collapsed: true
+        fields:
+        - label: Shape color
+          name: shape_color
+          widget: string
+          required: false
+        - label: Título
+          name: title
+          widget: string
+          required: false
+        - label: Description
+          name: description
+          widget: text
+          required: false
+        - label: List color
+          name: list_color
+          widget: string
+          required: false
+        - label: List icon
+          name: list_icon
+          widget: string
+          required: false
+        - label: Image columns
+          name: image_columns
+          widget: list
+          required: false
+          collapsed: true
+          fields:
+          - label: Images
+            name: images
+            widget: list
+            required: false
+            collapsed: true
+            fields:
+            - label: Src
+              name: src
+              widget: image
+              required: false
+            - label: Srcset
+              name: srcset
+              widget: string
+              required: false
+            - label: Alt
+              name: alt
+              widget: string
+              required: false
+            - label: Classes
+              name: classes
+              widget: string
+              required: false
+        - label: Lists
+          name: lists
+          widget: list
+          required: false
+          collapsed: true
+          fields:
+          - label: Items
+            name: items
+            widget: list
+            required: false
+            collapsed: true
+            field:
+              label: Item
+              name: item
+              widget: string
+      - label: Features6
+        name: features6
+        widget: object
+        collapsed: true
+        fields:
+        - label: Image
+          name: image
+          widget: object
+          collapsed: true
+          fields:
+          - label: Src
+            name: src
+            widget: image
+            required: false
+          - label: Srcset
+            name: srcset
+            widget: string
+            required: false
+          - label: Alt
+            name: alt
+            widget: string
+            required: false
+        - label: Título
+          name: title
+          widget: string
+          required: false
+        - label: Description
+          name: description
+          widget: text
+          required: false
+        - label: List color
+          name: list_color
+          widget: string
+          required: false
+        - label: List icon
+          name: list_icon
+          widget: string
+          required: false
+        - label: Lists
+          name: lists
+          widget: list
+          required: false
+          collapsed: true
+          fields:
+          - label: Items
+            name: items
+            widget: list
+            required: false
+            collapsed: true
+            field:
+              label: Item
+              name: item
+              widget: string
+      - label: Cta4
+        name: cta4
+        widget: object
+        collapsed: true
+        fields:
+        - label: Bg class
+          name: bg_class
+          widget: string
+          required: false
+        - label: Subtitle
+          name: subtitle
+          widget: string
+          required: false
+        - label: Título
+          name: title
+          widget: string
+          required: false
+        - label: Title highlight
+          name: title_highlight
+          widget: string
+          required: false
+        - label: Highlight style
+          name: highlight_style
+          widget: string
+          required: false
+        - label: Title end
+          name: title_end
+          widget: string
+          required: false
+        - label: Button
+          name: button
+          widget: object
+          collapsed: true
+          fields:
+          - label: Label
+            name: label
+            widget: string
+            required: false
+          - label: Url
+            name: url
+            widget: string
+            required: false
+          - label: Style
+            name: style
+            widget: string
+            required: false
+      - label: Escritorio final
+        name: escritorio_final
+        widget: object
+        collapsed: true
+        fields:
+        - label: Subtitle
+          name: subtitle
+          widget: string
+          required: false
+        - label: Título
+          name: title
+          widget: string
+          required: false
+        - label: Description
+          name: description
+          widget: text
+          required: false
+        - label: Button
+          name: button
+          widget: object
+          collapsed: true
+          fields:
+          - label: Label
+            name: label
+            widget: string
+            required: false
+          - label: Url
+            name: url
+            widget: string
+            required: false
+          - label: Class
+            name: class
+            widget: string
+            required: false
+        - label: Features
+          name: features
+          widget: list
+          required: false
+          collapsed: true
+          fields:
+          - label: Icon
+            name: icon
+            widget: image
+            required: false
+          - label: Label
+            name: label
+            widget: string
+            required: false
+      - label: Corpo da página (HTML/Liquid — edite com cuidado)
+        name: body
+        widget: code
+        default_language: markdown
+        output_code_only: true
+        required: false
+    - name: expediente
+      label: 'Quem Faz o #MUSEUdeMEMES'
+      file: pages/expediente.md
+      format: frontmatter
+      fields:
+      - label: Layout (técnico)
+        name: layout
+        hint: Campo técnico. Não altere sem necessidade.
+        widget: string
+        required: false
+      - label: Título
+        name: title
+        widget: string
+        required: false
+      - label: Endereço (permalink)
+        name: permalink
+        hint: Campo técnico. Não altere sem necessidade.
+        widget: string
+        required: false
+      - label: Redirecionamentos de URLs antigas (técnico)
+        name: redirect_from
+        hint: Campo técnico. Não altere sem necessidade.
+        widget: list
+        required: false
+        collapsed: true
+        field:
+          label: Item
+          name: item
+          widget: string
+      - label: Cor do tema (técnico)
+        name: custom_color
+        hint: Campo técnico. Não altere sem necessidade.
+        widget: string
+        required: false
+      - label: Fonte do tema (técnico)
+        name: custom_font
+        hint: Campo técnico. Não altere sem necessidade.
+        widget: string
+        required: false
+      - label: Features18
+        name: features18
+        widget: object
+        collapsed: true
+        fields:
+        - label: Enable
+          name: enable
+          widget: boolean
+          default: true
+        - label: Services
+          name: services
+          widget: list
+          required: false
+          collapsed: true
+          fields:
+          - label: Image
+            name: image
+            widget: image
+            required: false
+          - label: Image 2x
+            name: image_2x
+            widget: image
+            required: false
+          - label: Alt
+            name: alt
+            widget: string
+            required: false
+          - label: Image right
+            name: image_right
+            widget: boolean
+            default: false
+          - label: Icon
+            name: icon
+            widget: image
+            required: false
+          - label: Icon bg
+            name: icon_bg
+            widget: string
+            required: false
+          - label: Icon color
+            name: icon_color
+            widget: string
+            required: false
+          - label: Título
+            name: title
+            widget: string
+            required: false
+          - label: Description
+            name: description
+            widget: text
+            required: false
+          - label: List items
+            name: list_items
+            widget: list
+            required: false
+            collapsed: true
+            field:
+              label: Item
+              name: item
+              widget: string
+          - label: Button
+            name: button
+            widget: object
+            collapsed: true
+            fields:
+            - label: Text
+              name: text
+              widget: string
+              required: false
+            - label: Url
+              name: url
+              widget: string
+              required: false
+            - label: Class
+              name: class
+              widget: string
+              required: false
+      - label: Team3
+        name: team3
+        widget: object
+        collapsed: true
+        fields:
+        - label: Subtitle
+          name: subtitle
+          widget: string
+          required: false
+        - label: Título
+          name: title
+          widget: string
+          required: false
+        - label: Description
+          name: description
+          widget: text
+          required: false
+      - label: Team2
+        name: team2
+        widget: object
+        collapsed: true
+        fields:
+        - label: Subtitle
+          name: subtitle
+          widget: string
+          required: false
+        - label: Título
+          name: title
+          widget: string
+          required: false
+        - label: Description
+          name: description
+          widget: text
+          required: false
+        - label: Button
+          name: button
+          widget: object
+          collapsed: true
+          fields:
+          - label: Label
+            name: label
+            widget: string
+            required: false
+          - label: Url
+            name: url
+            widget: string
+            required: false
+      - label: Corpo da página (HTML/Liquid — edite com cuidado)
+        name: body
+        widget: code
+        default_language: markdown
+        output_code_only: true
+        required: false
+    - name: exposicoes
+      label: Nossas Exposições
+      file: pages/exposicoes.md
+      format: frontmatter
+      fields:
+      - label: Layout (técnico)
+        name: layout
+        hint: Campo técnico. Não altere sem necessidade.
+        widget: string
+        required: false
+      - label: Título
+        name: title
+        widget: string
+        required: false
+      - label: Endereço (permalink)
+        name: permalink
+        hint: Campo técnico. Não altere sem necessidade.
+        widget: string
+        required: false
+      - label: Redirecionamentos de URLs antigas (técnico)
+        name: redirect_from
+        hint: Campo técnico. Não altere sem necessidade.
+        widget: list
+        required: false
+        collapsed: true
+        field:
+          label: Item
+          name: item
+          widget: string
+      - label: Cor do tema (técnico)
+        name: custom_color
+        hint: Campo técnico. Não altere sem necessidade.
+        widget: string
+        required: false
+      - label: Fonte do tema (técnico)
+        name: custom_font
+        hint: Campo técnico. Não altere sem necessidade.
+        widget: string
+        required: false
+      - label: Hero34
+        name: hero34
+        widget: object
+        collapsed: true
+        fields:
+        - label: Background
+          name: background
+          widget: string
+          required: false
+        - label: Título
+          name: title
+          widget: string
+          required: false
+        - label: Typed text
+          name: typed_text
+          widget: list
+          required: false
+          collapsed: true
+          field:
+            label: Item
+            name: item
+            widget: string
+        - label: Subtitle
+          name: subtitle
+          widget: text
+          required: false
+        - label: Button
+          name: button
+          widget: object
+          collapsed: true
+          fields:
+          - label: Url
+            name: url
+            widget: string
+            required: false
+          - label: Class
+            name: class
+            widget: string
+            required: false
+          - label: Label
+            name: label
+            widget: string
+            required: false
+        - label: Images
+          name: images
+          widget: list
+          required: false
+          collapsed: true
+          fields:
+          - label: Image
+            name: image
+            widget: image
+            required: false
+          - label: Image2x
+            name: image2x
+            widget: image
+            required: false
+      - label: Counter
+        name: counter
+        widget: object
+        collapsed: true
+        fields:
+        - label: Number
+          name: number
+          widget: number
+          value_type: int
+        - label: Título
+          name: title
+          widget: string
+          required: false
+        - label: Subtitle
+          name: subtitle
+          widget: string
+          required: false
+      - label: Portfolio11
+        name: portfolio11
+        widget: object
+        collapsed: true
+        fields:
+        - label: Subtitle
+          name: subtitle
+          widget: string
+          required: false
+        - label: Título
+          name: title
+          widget: string
+          required: false
+      - label: Corpo da página (HTML/Liquid — edite com cuidado)
+        name: body
+        widget: code
+        default_language: markdown
+        output_code_only: true
+        required: false
+    - name: nossa-historia
+      label: Nossa História
+      file: pages/nossa-historia.md
+      format: frontmatter
+      fields:
+      - label: Layout (técnico)
+        name: layout
+        hint: Campo técnico. Não altere sem necessidade.
+        widget: string
+        required: false
+      - label: Título
+        name: title
+        widget: string
+        required: false
+      - label: Endereço (permalink)
+        name: permalink
+        hint: Campo técnico. Não altere sem necessidade.
+        widget: string
+        required: false
+      - label: Redirecionamentos de URLs antigas (técnico)
+        name: redirect_from
+        hint: Campo técnico. Não altere sem necessidade.
+        widget: list
+        required: false
+        collapsed: true
+        field:
+          label: Item
+          name: item
+          widget: string
+      - label: Cor do tema (técnico)
+        name: custom_color
+        hint: Campo técnico. Não altere sem necessidade.
+        widget: string
+        required: false
+      - label: Fonte do tema (técnico)
+        name: custom_font
+        hint: Campo técnico. Não altere sem necessidade.
+        widget: string
+        required: false
+      - label: Features18
+        name: features18
+        widget: object
+        collapsed: true
+        fields:
+        - label: Enable
+          name: enable
+          widget: boolean
+          default: true
+        - label: Services
+          name: services
+          widget: list
+          required: false
+          collapsed: true
+          fields:
+          - label: Título
+            name: title
+            widget: string
+            required: false
+          - label: Description
+            name: description
+            widget: text
+            required: false
+          - label: Image
+            name: image
+            widget: image
+            required: false
+          - label: Image 2x
+            name: image_2x
+            widget: image
+            required: false
+          - label: Alt
+            name: alt
+            widget: string
+            required: false
+          - label: Icon
+            name: icon
+            widget: image
+            required: false
+          - label: Icon bg
+            name: icon_bg
+            widget: string
+            required: false
+          - label: Icon color
+            name: icon_color
+            widget: string
+            required: false
+          - label: List color
+            name: list_color
+            widget: string
+            required: false
+          - label: Image right
+            name: image_right
+            widget: boolean
+            default: false
+          - label: List items
+            name: list_items
+            widget: list
+            required: false
+            collapsed: true
+            field:
+              label: Item
+              name: item
+              widget: string
+          - label: Button
+            name: button
+            widget: object
+            collapsed: true
+            fields:
+            - label: Url
+              name: url
+              widget: string
+              required: false
+            - label: Text
+              name: text
+              widget: string
+              required: false
+            - label: Class
+              name: class
+              widget: string
+              required: false
+          - label: Image 2
+            name: image_2
+            widget: image
+            required: false
+          - label: Image 2 2x
+            name: image_2_2x
+            widget: image
+            required: false
+          - label: Alt 2
+            name: alt_2
+            widget: string
+            required: false
+      - label: Features18b
+        name: features18b
+        widget: object
+        collapsed: true
+        fields:
+        - label: Enable
+          name: enable
+          widget: boolean
+          default: false
+        - label: Services
+          name: services
+          widget: list
+          required: false
+          collapsed: true
+          fields:
+          - label: Título
+            name: title
+            widget: string
+            required: false
+          - label: Description
+            name: description
+            widget: string
+            required: false
+          - label: Image
+            name: image
+            widget: image
+            required: false
+          - label: Image 2x
+            name: image_2x
+            widget: image
+            required: false
+          - label: Alt
+            name: alt
+            widget: string
+            required: false
+          - label: Icon
+            name: icon
+            widget: image
+            required: false
+          - label: Icon bg
+            name: icon_bg
+            widget: string
+            required: false
+          - label: Icon color
+            name: icon_color
+            widget: string
+            required: false
+          - label: List color
+            name: list_color
+            widget: string
+            required: false
+          - label: Image right
+            name: image_right
+            widget: boolean
+            default: false
+          - label: List items
+            name: list_items
+            widget: list
+            required: false
+            collapsed: true
+            field:
+              label: Item
+              name: item
+              widget: string
+          - label: Button
+            name: button
+            widget: object
+            collapsed: true
+            fields:
+            - label: Url
+              name: url
+              widget: string
+              required: false
+            - label: Text
+              name: text
+              widget: string
+              required: false
+            - label: Class
+              name: class
+              widget: string
+              required: false
+      - label: Process2
+        name: process2
+        widget: object
+        collapsed: true
+        fields:
+        - label: Título
+          name: title
+          widget: string
+          required: false
+        - label: Description
+          name: description
+          widget: text
+          required: false
+        - label: Steps
+          name: steps
+          widget: list
+          required: false
+          collapsed: true
+          fields:
+          - label: Number
+            name: number
+            widget: string
+            required: false
+          - label: Título
+            name: title
+            widget: string
+            required: false
+          - label: Text
+            name: text
+            widget: text
+            required: false
+      - label: About14
+        name: about14
+        widget: object
+        collapsed: true
+        fields:
+        - label: Image
+          name: image
+          widget: image
+          required: false
+        - label: Image2x
+          name: image2x
+          widget: image
+          required: false
+        - label: Image alt
+          name: image_alt
+          widget: string
+          required: false
+        - label: Título
+          name: title
+          widget: string
+          required: false
+        - label: Lead
+          name: lead
+          widget: text
+          required: false
+        - label: Paragraphs
+          name: paragraphs
+          widget: list
+          required: false
+          collapsed: true
+          field:
+            label: Item
+            name: item
+            widget: string
+        - label: Button
+          name: button
+          widget: object
+          collapsed: true
+          fields:
+          - label: Text
+            name: text
+            widget: string
+            required: false
+          - label: Url
+            name: url
+            widget: string
+            required: false
+        - label: Experience
+          name: experience
+          widget: object
+          collapsed: true
+          fields:
+          - label: Título
+            name: title
+            widget: string
+            required: false
+          - label: Lead
+            name: lead
+            widget: string
+            required: false
+          - label: Button
+            name: button
+            widget: object
+            collapsed: true
+            fields:
+            - label: Text
+              name: text
+              widget: string
+              required: false
+            - label: Url
+              name: url
+              widget: string
+              required: false
+        - label: Timeline
+          name: timeline
+          widget: list
+          required: false
+          collapsed: true
+          fields:
+          - label: Period
+            name: period
+            widget: string
+            required: false
+          - label: Título
+            name: title
+            widget: string
+            required: false
+          - label: Description
+            name: description
+            widget: string
+            required: false
+      - label: Process5
+        name: process5
+        widget: object
+        collapsed: true
+        fields:
+        - label: Icon
+          name: icon
+          widget: image
+          required: false
+        - label: Título
+          name: title
+          widget: string
+          required: false
+        - label: Steps
+          name: steps
+          widget: list
+          required: false
+          collapsed: true
+          fields:
+          - label: Number
+            name: number
+            widget: string
+            required: false
+          - label: Título
+            name: title
+            widget: string
+            required: false
+          - label: Text
+            name: text
+            widget: text
+            required: false
+        - label: Subtitle
+          name: subtitle
+          widget: string
+          required: false
+        - label: Description
+          name: description
+          widget: text
+          required: false
+        - label: Content1
+          name: content1
+          widget: text
+          required: false
+        - label: Content2
+          name: content2
+          widget: text
+          required: false
+        - label: Button
+          name: button
+          widget: object
+          collapsed: true
+          fields:
+          - label: Text
+            name: text
+            widget: string
+            required: false
+          - label: Url
+            name: url
+            widget: string
+            required: false
+      - label: Hero14
+        name: hero14
+        widget: object
+        collapsed: true
+        fields:
+        - label: Image
+          name: image
+          widget: image
+          required: false
+        - label: Image2x
+          name: image2x
+          widget: image
+          required: false
+        - label: Título
+          name: title
+          widget: string
+          required: false
+        - label: Subtitle
+          name: subtitle
+          widget: text
+          required: false
+        - label: Button
+          name: button
+          widget: object
+          collapsed: true
+          fields:
+          - label: Url
+            name: url
+            widget: string
+            required: false
+          - label: Class
+            name: class
+            widget: string
+            required: false
+          - label: Label
+            name: label
+            widget: string
+            required: false
+      - label: Corpo da página (HTML/Liquid — edite com cuidado)
+        name: body
+        widget: code
+        default_language: markdown
+        output_code_only: true
+        required: false
+    - name: o-que-sao-memes
+      label: O que são memes
+      file: pages/o-que-sao-memes.md
+      format: frontmatter
+      fields:
+      - label: Layout (técnico)
+        name: layout
+        hint: Campo técnico. Não altere sem necessidade.
+        widget: string
+        required: false
+      - label: Título
+        name: title
+        widget: string
+        required: false
+      - label: Endereço (permalink)
+        name: permalink
+        hint: Campo técnico. Não altere sem necessidade.
+        widget: string
+        required: false
+      - label: Redirecionamentos de URLs antigas (técnico)
+        name: redirect_from
+        hint: Campo técnico. Não altere sem necessidade.
+        widget: list
+        required: false
+        collapsed: true
+        field:
+          label: Item
+          name: item
+          widget: string
+      - label: Cor do tema (técnico)
+        name: custom_color
+        hint: Campo técnico. Não altere sem necessidade.
+        widget: string
+        required: false
+      - label: Fonte do tema (técnico)
+        name: custom_font
+        hint: Campo técnico. Não altere sem necessidade.
+        widget: string
+        required: false
+      - label: Features18
+        name: features18
+        widget: object
+        collapsed: true
+        fields:
+        - label: Enable
+          name: enable
+          widget: boolean
+          default: true
+        - label: Services
+          name: services
+          widget: list
+          required: false
+          collapsed: true
+          fields:
+          - label: Título
+            name: title
+            widget: string
+            required: false
+          - label: Description
+            name: description
+            widget: text
+            required: false
+          - label: Image
+            name: image
+            widget: image
+            required: false
+          - label: Image 2x
+            name: image_2x
+            widget: image
+            required: false
+          - label: Alt
+            name: alt
+            widget: string
+            required: false
+          - label: Icon
+            name: icon
+            widget: image
+            required: false
+          - label: Icon bg
+            name: icon_bg
+            widget: string
+            required: false
+          - label: Icon color
+            name: icon_color
+            widget: string
+            required: false
+          - label: List color
+            name: list_color
+            widget: string
+            required: false
+          - label: Image right
+            name: image_right
+            widget: boolean
+            default: false
+          - label: List items
+            name: list_items
+            widget: list
+            required: false
+            collapsed: true
+            field:
+              label: Item
+              name: item
+              widget: string
+          - label: Button
+            name: button
+            widget: object
+            collapsed: true
+            fields:
+            - label: Url
+              name: url
+              widget: string
+              required: false
+            - label: Text
+              name: text
+              widget: string
+              required: false
+            - label: Class
+              name: class
+              widget: string
+              required: false
+      - label: Corpo da página (HTML/Liquid — edite com cuidado)
+        name: body
+        widget: code
+        default_language: markdown
+        output_code_only: true
+        required: false
+    - name: outros-projetos
+      label: outros-projetos
+      file: pages/outros-projetos.md
+      format: frontmatter
+      fields:
+      - label: Layout (técnico)
+        name: layout
+        hint: Campo técnico. Não altere sem necessidade.
+        widget: string
+        required: false
+      - label: Endereço (permalink)
+        name: permalink
+        hint: Campo técnico. Não altere sem necessidade.
+        widget: string
+        required: false
+      - label: Cor do tema (técnico)
+        name: custom_color
+        hint: Campo técnico. Não altere sem necessidade.
+        widget: string
+        required: false
+      - label: Fonte do tema (técnico)
+        name: custom_font
+        hint: Campo técnico. Não altere sem necessidade.
+        widget: string
+        required: false
+      - label: Features18
+        name: features18
+        widget: object
+        collapsed: true
+        fields:
+        - label: Enable
+          name: enable
+          widget: boolean
+          default: true
+        - label: Services
+          name: services
+          widget: list
+          required: false
+          collapsed: true
+          fields:
+          - label: Image
+            name: image
+            widget: image
+            required: false
+          - label: Image 2x
+            name: image_2x
+            widget: image
+            required: false
+          - label: Image right
+            name: image_right
+            widget: boolean
+            default: false
+          - label: Icon
+            name: icon
+            widget: image
+            required: false
+          - label: Icon bg
+            name: icon_bg
+            widget: string
+            required: false
+          - label: Icon color
+            name: icon_color
+            widget: string
+            required: false
+          - label: Título
+            name: title
+            widget: string
+            required: false
+          - label: Description
+            name: description
+            widget: text
+            required: false
+          - label: List items
+            name: list_items
+            widget: list
+            required: false
+            collapsed: true
+            field:
+              label: Item
+              name: item
+              widget: string
+          - label: Button
+            name: button
+            widget: object
+            collapsed: true
+            fields:
+            - label: Url
+              name: url
+              widget: string
+              required: false
+            - label: Text
+              name: text
+              widget: string
+              required: false
+            - label: Class
+              name: class
+              widget: string
+              required: false
+      - label: Corpo da página (HTML/Liquid — edite com cuidado)
+        name: body
+        widget: code
+        default_language: markdown
+        output_code_only: true
+        required: false
+    - name: plano-museologico
+      label: Plano Museológico
+      file: pages/plano-museologico.md
+      format: frontmatter
+      fields:
+      - label: Layout (técnico)
+        name: layout
+        hint: Campo técnico. Não altere sem necessidade.
+        widget: string
+        required: false
+      - label: Título
+        name: title
+        widget: string
+        required: false
+      - label: Endereço (permalink)
+        name: permalink
+        hint: Campo técnico. Não altere sem necessidade.
+        widget: string
+        required: false
+      - label: Cor do tema (técnico)
+        name: custom_color
+        hint: Campo técnico. Não altere sem necessidade.
+        widget: string
+        required: false
+      - label: Fonte do tema (técnico)
+        name: custom_font
+        hint: Campo técnico. Não altere sem necessidade.
+        widget: string
+        required: false
+      - label: Botão voltar ao topo (técnico)
+        name: scroll_top_btn
+        hint: Campo técnico. Não altere sem necessidade.
+        widget: object
+        collapsed: true
+        fields:
+        - label: Enable
+          name: enable
+          widget: boolean
+          default: true
+      - label: Corpo da página (HTML/Liquid — edite com cuidado)
+        name: body
+        widget: code
+        default_language: markdown
+        output_code_only: true
+        required: false
+    - name: politica-de-licenciamento
+      label: Políticas de Licenciamento e Propriedade Intelectual
+      file: pages/politica-de-licenciamento.md
+      format: frontmatter
+      fields:
+      - label: Layout (técnico)
+        name: layout
+        hint: Campo técnico. Não altere sem necessidade.
+        widget: string
+        required: false
+      - label: Título
+        name: title
+        widget: string
+        required: false
+      - label: Endereço (permalink)
+        name: permalink
+        hint: Campo técnico. Não altere sem necessidade.
+        widget: string
+        required: false
+      - label: Redirecionamentos de URLs antigas (técnico)
+        name: redirect_from
+        hint: Campo técnico. Não altere sem necessidade.
+        widget: list
+        required: false
+        collapsed: true
+        field:
+          label: Item
+          name: item
+          widget: string
+      - label: Cor do tema (técnico)
+        name: custom_color
+        hint: Campo técnico. Não altere sem necessidade.
+        widget: string
+        required: false
+      - label: Fonte do tema (técnico)
+        name: custom_font
+        hint: Campo técnico. Não altere sem necessidade.
+        widget: string
+        required: false
+      - label: Botão voltar ao topo (técnico)
+        name: scroll_top_btn
+        hint: Campo técnico. Não altere sem necessidade.
+        widget: object
+        collapsed: true
+        fields:
+        - label: Enable
+          name: enable
+          widget: boolean
+          default: true
+      - label: Terms sections
+        name: terms_sections
+        widget: list
+        required: false
+        collapsed: true
+        fields:
+        - label: Id
+          name: id
+          widget: string
+          required: false
+        - label: Título
+          name: title
+          widget: string
+          required: false
+        - label: Content
+          name: content
+          widget: text
+          required: false
+        - label: List items
+          name: list_items
+          widget: list
+          required: false
+          collapsed: true
+          fields:
+          - label: Text
+            name: text
+            widget: text
+            required: false
+      - label: Sidebar nav
+        name: sidebar_nav
+        widget: list
+        required: false
+        collapsed: true
+        fields:
+        - label: Título
+          name: title
+          widget: string
+          required: false
+        - label: Url
+          name: url
+          widget: string
+          required: false
+        - label: Active
+          name: active
+          widget: boolean
+          default: true
+      - label: Corpo da página (HTML/Liquid — edite com cuidado)
+        name: body
+        widget: code
+        default_language: markdown
+        output_code_only: true
+        required: false
+    - name: politicas-de-gestao
+      label: Políticas de Gestão de Acervo
+      file: pages/politicas-de-gestao.md
+      format: frontmatter
+      fields:
+      - label: Layout (técnico)
+        name: layout
+        hint: Campo técnico. Não altere sem necessidade.
+        widget: string
+        required: false
+      - label: Título
+        name: title
+        widget: string
+        required: false
+      - label: Endereço (permalink)
+        name: permalink
+        hint: Campo técnico. Não altere sem necessidade.
+        widget: string
+        required: false
+      - label: Redirecionamentos de URLs antigas (técnico)
+        name: redirect_from
+        hint: Campo técnico. Não altere sem necessidade.
+        widget: list
+        required: false
+        collapsed: true
+        field:
+          label: Item
+          name: item
+          widget: string
+      - label: Cor do tema (técnico)
+        name: custom_color
+        hint: Campo técnico. Não altere sem necessidade.
+        widget: string
+        required: false
+      - label: Fonte do tema (técnico)
+        name: custom_font
+        hint: Campo técnico. Não altere sem necessidade.
+        widget: string
+        required: false
+      - label: Botão voltar ao topo (técnico)
+        name: scroll_top_btn
+        hint: Campo técnico. Não altere sem necessidade.
+        widget: object
+        collapsed: true
+        fields:
+        - label: Enable
+          name: enable
+          widget: boolean
+          default: true
+      - label: Terms sections
+        name: terms_sections
+        widget: list
+        required: false
+        collapsed: true
+        fields:
+        - label: Id
+          name: id
+          widget: string
+          required: false
+        - label: Título
+          name: title
+          widget: string
+          required: false
+        - label: Content
+          name: content
+          widget: text
+          required: false
+        - label: List items
+          name: list_items
+          widget: list
+          required: false
+          collapsed: true
+          fields:
+          - label: Text
+            name: text
+            widget: text
+            required: false
+      - label: Sidebar nav
+        name: sidebar_nav
+        widget: list
+        required: false
+        collapsed: true
+        fields:
+        - label: Título
+          name: title
+          widget: string
+          required: false
+        - label: Url
+          name: url
+          widget: string
+          required: false
+        - label: Active
+          name: active
+          widget: boolean
+          default: true
+      - label: Corpo da página (HTML/Liquid — edite com cuidado)
+        name: body
+        widget: code
+        default_language: markdown
+        output_code_only: true
+        required: false
+    - name: producao-cientifica
+      label: Nossa Produção Científica
+      file: pages/producao-cientifica.md
+      format: frontmatter
+      fields:
+      - label: Layout (técnico)
+        name: layout
+        hint: Campo técnico. Não altere sem necessidade.
+        widget: string
+        required: false
+      - label: Título
+        name: title
+        widget: string
+        required: false
+      - label: Endereço (permalink)
+        name: permalink
+        hint: Campo técnico. Não altere sem necessidade.
+        widget: string
+        required: false
+      - label: Redirecionamentos de URLs antigas (técnico)
+        name: redirect_from
+        hint: Campo técnico. Não altere sem necessidade.
+        widget: list
+        required: false
+        collapsed: true
+        field:
+          label: Item
+          name: item
+          widget: string
+      - label: Cor do tema (técnico)
+        name: custom_color
+        hint: Campo técnico. Não altere sem necessidade.
+        widget: string
+        required: false
+      - label: Fonte do tema (técnico)
+        name: custom_font
+        hint: Campo técnico. Não altere sem necessidade.
+        widget: string
+        required: false
+      - label: Botão voltar ao topo (técnico)
+        name: scroll_top_btn
+        hint: Campo técnico. Não altere sem necessidade.
+        widget: object
+        collapsed: true
+        fields:
+        - label: Enable
+          name: enable
+          widget: boolean
+          default: true
+      - label: Corpo da página (HTML/Liquid — edite com cuidado)
+        name: body
+        widget: code
+        default_language: markdown
+        output_code_only: true
+        required: false
+    - name: referencias
+      label: Referências
+      file: pages/referencias.md
+      format: frontmatter
+      fields:
+      - label: Layout (técnico)
+        name: layout
+        hint: Campo técnico. Não altere sem necessidade.
+        widget: string
+        required: false
+      - label: Título
+        name: title
+        widget: string
+        required: false
+      - label: Endereço (permalink)
+        name: permalink
+        hint: Campo técnico. Não altere sem necessidade.
+        widget: string
+        required: false
+      - label: Cor do tema (técnico)
+        name: custom_color
+        hint: Campo técnico. Não altere sem necessidade.
+        widget: string
+        required: false
+      - label: Fonte do tema (técnico)
+        name: custom_font
+        hint: Campo técnico. Não altere sem necessidade.
+        widget: string
+        required: false
+      - label: Hero
+        name: hero
+        widget: object
+        collapsed: true
+        fields:
+        - label: Título
+          name: title
+          widget: string
+          required: false
+        - label: Subtitle
+          name: subtitle
+          widget: string
+          required: false
+        - label: Buttons
+          name: buttons
+          widget: list
+          required: false
+          collapsed: true
+          fields:
+          - label: Label
+            name: label
+            widget: string
+            required: false
+          - label: Url
+            name: url
+            widget: string
+            required: false
+          - label: Class
+            name: class
+            widget: string
+            required: false
+        - label: Image
+          name: image
+          widget: image
+          required: false
+        - label: Image2x
+          name: image2x
+          widget: image
+          required: false
+      - label: Features17
+        name: features17
+        widget: object
+        collapsed: true
+        fields:
+        - label: Enable
+          name: enable
+          widget: boolean
+          default: true
+        - label: Subtitle
+          name: subtitle
+          widget: string
+          required: false
+        - label: Título
+          name: title
+          widget: object
+          collapsed: true
+          fields:
+          - label: Before
+            name: before
+            widget: string
+            required: false
+          - label: Highlight
+            name: highlight
+            widget: string
+            required: false
+          - label: After
+            name: after
+            widget: string
+            required: false
+        - label: Features
+          name: features
+          widget: list
+          required: false
+          collapsed: true
+          fields:
+          - label: Título
+            name: title
+            widget: string
+            required: false
+          - label: Icon
+            name: icon
+            widget: image
+            required: false
+          - label: Bg color
+            name: bg_color
+            widget: string
+            required: false
+          - label: Icon color
+            name: icon_color
+            widget: string
+            required: false
+          - label: Description
+            name: description
+            widget: string
+            required: false
+      - label: Referencias
+        name: referencias
+        widget: object
+        collapsed: true
+        fields:
+        - label: Título
+          name: title
+          widget: string
+          required: false
+        - label: Subtitle
+          name: subtitle
+          widget: string
+          required: false
+      - label: Corpo da página (HTML/Liquid — edite com cuidado)
+        name: body
+        widget: code
+        default_language: markdown
+        output_code_only: true
+        required: false
+    - name: reserva-tecnica
+      label: Reserva Técnica
+      file: pages/reserva-tecnica.md
+      format: frontmatter
+      fields:
+      - label: Layout (técnico)
+        name: layout
+        hint: Campo técnico. Não altere sem necessidade.
+        widget: string
+        required: false
+      - label: Título
+        name: title
+        widget: string
+        required: false
+      - label: Endereço (permalink)
+        name: permalink
+        hint: Campo técnico. Não altere sem necessidade.
+        widget: string
+        required: false
+      - label: Redirecionamentos de URLs antigas (técnico)
+        name: redirect_from
+        hint: Campo técnico. Não altere sem necessidade.
+        widget: list
+        required: false
+        collapsed: true
+        field:
+          label: Item
+          name: item
+          widget: string
+      - label: Cor do tema (técnico)
+        name: custom_color
+        hint: Campo técnico. Não altere sem necessidade.
+        widget: string
+        required: false
+      - label: Fonte do tema (técnico)
+        name: custom_font
+        hint: Campo técnico. Não altere sem necessidade.
+        widget: string
+        required: false
+      - label: Botão voltar ao topo (técnico)
+        name: scroll_top_btn
+        hint: Campo técnico. Não altere sem necessidade.
+        widget: object
+        collapsed: true
+        fields:
+        - label: Enable
+          name: enable
+          widget: boolean
+          default: true
+      - label: Features18
+        name: features18
+        widget: object
+        collapsed: true
+        fields:
+        - label: Enable
+          name: enable
+          widget: boolean
+          default: true
+        - label: Services
+          name: services
+          widget: list
+          required: false
+          collapsed: true
+          fields:
+          - label: Image
+            name: image
+            widget: image
+            required: false
+          - label: Image 2x
+            name: image_2x
+            widget: image
+            required: false
+          - label: Alt
+            name: alt
+            widget: string
+            required: false
+          - label: Image right
+            name: image_right
+            widget: boolean
+            default: true
+          - label: Icon
+            name: icon
+            widget: image
+            required: false
+          - label: Icon bg
+            name: icon_bg
+            widget: string
+            required: false
+          - label: Icon color
+            name: icon_color
+            widget: string
+            required: false
+          - label: List color
+            name: list_color
+            widget: string
+            required: false
+          - label: Título
+            name: title
+            widget: string
+            required: false
+          - label: Description
+            name: description
+            widget: text
+            required: false
+          - label: List items
+            name: list_items
+            widget: list
+            required: false
+            collapsed: true
+            field:
+              label: Item
+              name: item
+              widget: string
+          - label: Button
+            name: button
+            widget: object
+            collapsed: true
+            fields:
+            - label: Url
+              name: url
+              widget: string
+              required: false
+            - label: Text
+              name: text
+              widget: string
+              required: false
+            - label: Class
+              name: class
+              widget: string
+              required: false
+      - label: Corpo da página (HTML/Liquid — edite com cuidado)
+        name: body
+        widget: code
+        default_language: markdown
+        output_code_only: true
+        required: false
+    - name: sobre
+      label: 'Sobre o #MUSEUdeMEMES'
+      file: pages/sobre.md
+      format: frontmatter
+      fields:
+      - label: Layout (técnico)
+        name: layout
+        hint: Campo técnico. Não altere sem necessidade.
+        widget: string
+        required: false
+      - label: Título
+        name: title
+        widget: string
+        required: false
+      - label: Endereço (permalink)
+        name: permalink
+        hint: Campo técnico. Não altere sem necessidade.
+        widget: string
+        required: false
+      - label: Redirecionamentos de URLs antigas (técnico)
+        name: redirect_from
+        hint: Campo técnico. Não altere sem necessidade.
+        widget: list
+        required: false
+        collapsed: true
+        field:
+          label: Item
+          name: item
+          widget: string
+      - label: Cor do tema (técnico)
+        name: custom_color
+        hint: Campo técnico. Não altere sem necessidade.
+        widget: string
+        required: false
+      - label: Fonte do tema (técnico)
+        name: custom_font
+        hint: Campo técnico. Não altere sem necessidade.
+        widget: string
+        required: false
+      - label: About1
+        name: about1
+        widget: object
+        collapsed: true
+        fields:
+        - label: Image
+          name: image
+          widget: image
+          required: false
+        - label: Image2x
+          name: image2x
+          widget: image
+          required: false
+        - label: Image alt
+          name: image_alt
+          widget: string
+          required: false
+        - label: Título
+          name: title
+          widget: string
+          required: false
+        - label: Lead
+          name: lead
+          widget: text
+          required: false
+        - label: Text
+          name: text
+          widget: text
+          required: false
+        - label: Features
+          name: features
+          widget: list
+          required: false
+          collapsed: true
+          fields:
+          - label: Icon
+            name: icon
+            widget: string
+            required: false
+          - label: Título
+            name: title
+            widget: string
+            required: false
+          - label: Text
+            name: text
+            widget: string
+            required: false
+      - label: About2
+        name: about2
+        widget: object
+        collapsed: true
+        fields:
+        - label: Icon
+          name: icon
+          widget: string
+          required: false
+        - label: Image1
+          name: image1
+          widget: image
+          required: false
+        - label: Image1 2x
+          name: image1_2x
+          widget: image
+          required: false
+        - label: Image2
+          name: image2
+          widget: image
+          required: false
+        - label: Image2 2x
+          name: image2_2x
+          widget: image
+          required: false
+        - label: Image3
+          name: image3
+          widget: image
+          required: false
+        - label: Image3 2x
+          name: image3_2x
+          widget: image
+          required: false
+        - label: Years count
+          name: years_count
+          widget: string
+          required: false
+        - label: Years label
+          name: years_label
+          widget: string
+          required: false
+        - label: Título
+          name: title
+          widget: text
+          required: false
+        - label: Text
+          name: text
+          widget: text
+          required: false
+        - label: Stats
+          name: stats
+          widget: list
+          required: false
+          collapsed: true
+          fields:
+          - label: Count
+            name: count
+            widget: number
+            value_type: int
+          - label: Label
+            name: label
+            widget: string
+            required: false
+      - label: About11
+        name: about11
+        widget: object
+        collapsed: true
+        fields:
+        - label: Image
+          name: image
+          widget: image
+          required: false
+        - label: Image2x
+          name: image2x
+          widget: image
+          required: false
+        - label: Título
+          name: title
+          widget: string
+          required: false
+        - label: Lead
+          name: lead
+          widget: text
+          required: false
+        - label: Description
+          name: description
+          widget: list
+          required: false
+          collapsed: true
+          field:
+            label: Item
+            name: item
+            widget: string
+        - label: Button
+          name: button
+          widget: object
+          collapsed: true
+          fields:
+          - label: Text
+            name: text
+            widget: string
+            required: false
+          - label: Url
+            name: url
+            widget: string
+            required: false
+        - label: Process
+          name: process
+          widget: object
+          collapsed: true
+          fields:
+          - label: Título
+            name: title
+            widget: string
+            required: false
+          - label: Description
+            name: description
+            widget: text
+            required: false
+          - label: Steps
+            name: steps
+            widget: list
+            required: false
+            collapsed: true
+            fields:
+            - label: Título
+              name: title
+              widget: string
+              required: false
+            - label: Description
+              name: description
+              widget: text
+              required: false
+      - label: About8
+        name: about8
+        widget: object
+        collapsed: true
+        fields:
+        - label: Main image
+          name: main_image
+          widget: image
+          required: false
+        - label: Main image2x
+          name: main_image2x
+          widget: image
+          required: false
+        - label: Image2
+          name: image2
+          widget: image
+          required: false
+        - label: Image2 2x
+          name: image2_2x
+          widget: image
+          required: false
+        - label: Image3
+          name: image3
+          widget: image
+          required: false
+        - label: Image3 2x
+          name: image3_2x
+          widget: image
+          required: false
+        - label: Subtitle
+          name: subtitle
+          widget: string
+          required: false
+        - label: Title before
+          name: title_before
+          widget: string
+          required: false
+        - label: Title highlight
+          name: title_highlight
+          widget: string
+          required: false
+        - label: Title after
+          name: title_after
+          widget: string
+          required: false
+        - label: Features
+          name: features
+          widget: list
+          required: false
+          collapsed: true
+          fields:
+          - label: Título
+            name: title
+            widget: string
+            required: false
+          - label: Description
+            name: description
+            widget: text
+            required: false
+          - label: Icon
+            name: icon
+            widget: image
+            required: false
+          - label: Icon color
+            name: icon_color
+            widget: string
+            required: false
+      - label: Cta4
+        name: cta4
+        widget: object
+        collapsed: true
+        fields:
+        - label: Bg class
+          name: bg_class
+          widget: string
+          required: false
+        - label: Subtitle
+          name: subtitle
+          widget: string
+          required: false
+        - label: Título
+          name: title
+          widget: string
+          required: false
+        - label: Title highlight
+          name: title_highlight
+          widget: string
+          required: false
+        - label: Highlight style
+          name: highlight_style
+          widget: string
+          required: false
+        - label: Button
+          name: button
+          widget: object
+          collapsed: true
+          fields:
+          - label: Label
+            name: label
+            widget: string
+            required: false
+          - label: Url
+            name: url
+            widget: string
+            required: false
+          - label: Style
+            name: style
+            widget: string
+            required: false
+      - label: About12
+        name: about12
+        widget: object
+        collapsed: true
+        fields:
+        - label: Subtitle
+          name: subtitle
+          widget: string
+          required: false
+        - label: Título
+          name: title
+          widget: object
+          collapsed: true
+          fields:
+          - label: Before
+            name: before
+            widget: string
+            required: false
+          - label: Highlight
+            name: highlight
+            widget: string
+            required: false
+          - label: After
+            name: after
+            widget: string
+            required: false
+        - label: Doodles
+          name: doodles
+          widget: object
+          collapsed: true
+          fields:
+          - label: Top
+            name: top
+            widget: object
+            collapsed: true
+            fields:
+            - label: Image
+              name: image
+              widget: image
+              required: false
+            - label: Position
+              name: position
+              widget: object
+              collapsed: true
+              fields:
+              - label: Top
+                name: top
+                widget: string
+                required: false
+              - label: Right
+                name: right
+                widget: string
+                required: false
+          - label: Bottom
+            name: bottom
+            widget: object
+            collapsed: true
+            fields:
+            - label: Image
+              name: image
+              widget: image
+              required: false
+            - label: Position
+              name: position
+              widget: object
+              collapsed: true
+              fields:
+              - label: Bottom
+                name: bottom
+                widget: string
+                required: false
+              - label: Left
+                name: left
+                widget: string
+                required: false
+        - label: Main image
+          name: main_image
+          widget: image
+          required: false
+        - label: Main image2x
+          name: main_image2x
+          widget: image
+          required: false
+        - label: Features
+          name: features
+          widget: list
+          required: false
+          collapsed: true
+          fields:
+          - label: Título
+            name: title
+            widget: string
+            required: false
+          - label: Description
+            name: description
+            widget: text
+            required: false
+          - label: Icon
+            name: icon
+            widget: image
+            required: false
+          - label: Bg class
+            name: bg_class
+            widget: string
+            required: false
+      - label: Corpo da página (HTML/Liquid — edite com cuidado)
+        name: body
+        widget: code
+        default_language: markdown
+        output_code_only: true
+        required: false
+    - name: thesaurus
+      label: Thesaurus
+      file: pages/thesaurus.md
+      format: frontmatter
+      fields:
+      - label: Layout (técnico)
+        name: layout
+        hint: Campo técnico. Não altere sem necessidade.
+        widget: string
+        required: false
+      - label: Título
+        name: title
+        widget: string
+        required: false
+      - label: Endereço (permalink)
+        name: permalink
+        hint: Campo técnico. Não altere sem necessidade.
+        widget: string
+        required: false
+      - label: Cor do tema (técnico)
+        name: custom_color
+        hint: Campo técnico. Não altere sem necessidade.
+        widget: string
+        required: false
+      - label: Fonte do tema (técnico)
+        name: custom_font
+        hint: Campo técnico. Não altere sem necessidade.
+        widget: string
+        required: false
+      - label: Botão voltar ao topo (técnico)
+        name: scroll_top_btn
+        hint: Campo técnico. Não altere sem necessidade.
+        widget: object
+        collapsed: true
+        fields:
+        - label: Enable
+          name: enable
+          widget: boolean
+          default: true
+      - label: Features18
+        name: features18
+        widget: object
+        collapsed: true
+        fields:
+        - label: Enable
+          name: enable
+          widget: boolean
+          default: true
+        - label: Services
+          name: services
+          widget: list
+          required: false
+          collapsed: true
+          fields:
+          - label: Image
+            name: image
+            widget: image
+            required: false
+          - label: Image 2x
+            name: image_2x
+            widget: image
+            required: false
+          - label: Alt
+            name: alt
+            widget: string
+            required: false
+          - label: Image right
+            name: image_right
+            widget: boolean
+            default: false
+          - label: Icon
+            name: icon
+            widget: image
+            required: false
+          - label: Icon bg
+            name: icon_bg
+            widget: string
+            required: false
+          - label: Icon color
+            name: icon_color
+            widget: string
+            required: false
+          - label: Título
+            name: title
+            widget: string
+            required: false
+          - label: Description
+            name: description
+            widget: text
+            required: false
+          - label: List items
+            name: list_items
+            widget: list
+            required: false
+            collapsed: true
+            field:
+              label: Item
+              name: item
+              widget: string
+          - label: Button
+            name: button
+            widget: object
+            collapsed: true
+            fields:
+            - label: Url
+              name: url
+              widget: string
+              required: false
+            - label: Text
+              name: text
+              widget: string
+              required: false
+            - label: Class
+              name: class
+              widget: string
+              required: false
+      - label: Corpo da página (HTML/Liquid — edite com cuidado)
+        name: body
+        widget: code
+        default_language: markdown
+        output_code_only: true
+        required: false
+  # <<< PAGES-AUTOGEN

@@ -1,0 +1,33 @@
+name = "colab-dash-api"
+main = "src/index.ts"
+compatibility_date = "2025-01-01"
+workers_dev = true
+
+# Checagem de status a cada 3 min (480 gravações/dia: cabe nas 1.000/dia do KV gratuito)
+[triggers]
+crons = ["*/3 * * * *"]
+
+# Crie com:  npx wrangler kv namespace create STATUS   e cole o id abaixo
+[[kv_namespaces]]
+binding = "STATUS"
+id = "COLE_AQUI_O_ID_DO_KV"
+
+[vars]
+GITHUB_REPO = "coLAB-UFF/museudememes"
+ALLOWED_ORIGINS = "https://colab.meme,https://colab-uff.github.io,http://localhost:5173"
+ADMINS_URL = "https://colab.meme/museudememes/admin/data/admins.json"
+
+# Plausible (instância própria). Cada alvo vira um bloco no widget Estatísticas.
+PLAUSIBLE_BASE = "https://plausible.colab.meme"
+PLAUSIBLE_TARGETS = '[{"label":"colab.meme (todo o site)","site_id":"colab.meme"},{"label":"#MUSEUdeMEMES","site_id":"colab.meme","filters":"event:page==/museudememes/**"}]'
+
+# CKAN e planilhas
+CKAN_BASE = "https://ckan.colab.meme"
+SHEET_REFERENCIAS_ID = "1hBXejeFBPMGAhKx028zAgcgTje5ln35l75npiI7Mfjs"
+SHEET_CLIPPING_ID = "1qzCZkxj9AeJ8LKt5xJp_snYqXixoq93jK2trl3Xnj6Q"
+SHEET_MAILING_ID = "COLE_AQUI_O_ID_DA_PLANILHA_DO_MAILING"
+SHEET_MAILING_RANGE = "A:A"
+SHEET_MAILING_HEADER_ROWS = "1"
+
+# Segredos (NÃO ficam aqui): npx wrangler secret put PLAUSIBLE_API_KEY
+#                            npx wrangler secret put GOOGLE_SA_JSON

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Editor — #MUSEUdeMEMES</title>
+  <link rel="icon" href="/museudememes/assets/img/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="./config.yml" type="text/yaml" rel="cms-config-url" />
+  <style>
+    #mm-back {
+      position: fixed; right: 14px; bottom: 14px; z-index: 2147483000;
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 8px 14px; border-radius: 999px;
+      background: #433f62; color: #fff; text-decoration: none;
+      font: 600 13px/1 "Space Grotesk", system-ui, sans-serif;
+      box-shadow: 0 4px 14px rgba(67, 63, 98, .35);
+      transition: transform .15s ease, background .15s ease;
+    }
+    #mm-back:hover { background: #5a557f; transform: translateY(-1px); }
+  </style>
+  <script>
+    // Sessão única: o dashboard (/museudememes/admin/) grava o PAT em "museudememes_session".
+    // Sem sessão, volta ao login. Com sessão, entrega o mesmo PAT ao Sveltia CMS.
+    (function () {
+      var DASH = '/museudememes/admin/';
+      var session = null;
+      try { session = JSON.parse(localStorage.getItem('museudememes_session') || 'null'); } catch (e) {}
+      if (!session || !session.token) { location.replace(DASH); return; }
+      try {
+        var current = JSON.parse(localStorage.getItem('sveltia-cms.user') || 'null');
+        if (!current || current.token !== session.token) {
+          localStorage.setItem('sveltia-cms.user', JSON.stringify({
+            backendName: 'github',
+            token: session.token,
+            id: session.githubId,
+            login: session.login,
+            name: session.name || session.login,
+            email: session.email,
+            avatarURL: session.avatarUrl
+          }));
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <a id="mm-back" href="/museudememes/admin/">&larr; Dashboard</a>
+  <script src="https://unpkg.com/@sveltia/cms@5.23.0/dist/sveltia-cms.js"></script>
+</body>
+</html>
