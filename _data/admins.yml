@@ -3,4 +3,5 @@
 # confirmado por quem o adivinhar. Adicione os hashes de quem deve entrar e faça commit:
 #   printf '%s' "email@exemplo.com" | shasum -a 256
 # Enquanto a lista estiver vazia, ninguém consegue entrar no dashboard.
-emails_sha256: []
+emails_sha256:
+21f0d61da8fe3e238f84c9e1bd089343f6348b1cdb1e7c507da7ee085a5dfc3f
