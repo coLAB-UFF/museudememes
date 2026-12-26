@@ -31,7 +31,7 @@ const SERVICES: ServiceDef[] = [
   { id: "cloud", name: "cloud.colab.meme", url: "https://cloud.colab.meme/" },
   { id: "newsletter", name: "newsletter.colab.meme", url: "https://newsletter.colab.meme/" },
   { id: "todo", name: "todo.colab.meme", url: "https://todo.colab.meme/" },
-  { id: "data", name: "data.colab.meme", url: "https://data.colab.meme/" },
+  { id: "datasets", name: "datasets.colab.meme", url: "https://datasets.colab.meme/" },
   { id: "analise", name: "analise.colab.meme", url: "https://analise.colab.meme/" },
   { id: "tweetlab", name: "tweetlab.colab.meme", url: "https://tweetlab.colab.meme/", parent: "analise" },
   { id: "4cat", name: "servidor.colab.uff.br/4cat", url: "https://servidor.colab.uff.br/4cat/", parent: "analise" },

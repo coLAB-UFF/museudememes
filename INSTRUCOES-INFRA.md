@@ -17,7 +17,7 @@ No painel: **Cloudflare Zero Trust → Networks → Tunnels →** (túnel do NAS
 | `stats.colab.meme` | colab.meme | mesma origem de `plausible.colab.meme` |
 | `listmonk.colab.meme` | colab.meme | mesma origem de `listmonk.ombudsmanviktor.me` |
 | `newsletter.colab.meme` | colab.meme | mesma origem de `listmonk.ombudsmanviktor.me` |
-| `data.colab.meme` | colab.meme | mesma origem de `ckan.colab.meme` |
+| `datasets.colab.meme` | colab.meme | mesma origem de `ckan.colab.meme` |
 
 Ao salvar, o Cloudflare cria sozinho o CNAME proxied `<id-do-túnel>.cfargotunnel.com`. Isso funciona porque `colab.meme` e `ombudsmanviktor.me` estão na mesma conta.
 
@@ -27,7 +27,7 @@ Ao salvar, o Cloudflare cria sozinho o CNAME proxied `<id-do-túnel>.cfargotunne
 
 - **Plausible:** mantenha `BASE_URL=https://plausible.colab.meme`. O script de rastreio funciona nos dois nomes.
 - **Listmonk:** em *Settings → General → Root URL*, use um só endereço. Recomendo `https://newsletter.colab.meme`, que é a face pública e aparece nos e-mails e links de descadastro.
-- **CKAN:** em `ckan.ini`, `ckan.site_url = https://data.colab.meme`. Reinicie o container.
+- **CKAN:** em `ckan.ini`, `ckan.site_url = https://datasets.colab.meme`. Reinicie o container.
 
 **Verificação:** `curl -sI https://stats.colab.meme | head -1` e o equivalente para os outros três devem devolver `HTTP/2 200` (ou 302 para login).
 

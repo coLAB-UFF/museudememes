@@ -10,7 +10,7 @@ const SERVICES: [string, string, string | null, 'up' | 'down' | 'degraded', numb
   ['cloud', 'cloud.colab.meme', null, 'degraded', [], [85, 86, 87, 88, 89]],
   ['newsletter', 'newsletter.colab.meme', null, 'up', [20], []],
   ['todo', 'todo.colab.meme', null, 'up', [], []],
-  ['data', 'data.colab.meme', null, 'up', [], []],
+  ['datasets', 'datasets.colab.meme', null, 'up', [], []],
   ['analise', 'analise.colab.meme', null, 'up', [], []],
   ['tweetlab', 'tweetlab.colab.meme', 'analise', 'up', [], []],
   ['4cat', 'servidor.colab.uff.br/4cat', 'analise', 'up', [], []],

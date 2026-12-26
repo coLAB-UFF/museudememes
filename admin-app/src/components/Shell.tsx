@@ -22,7 +22,7 @@ const ECOSYSTEM = [
   { host: 'cloud.colab.meme', label: 'Nuvem' },
   { host: 'newsletter.colab.meme', label: 'Newsletter' },
   { host: 'todo.colab.meme', label: 'Tarefas' },
-  { host: 'data.colab.meme', label: 'Dados abertos' },
+  { host: 'datasets.colab.meme', label: 'Dados abertos' },
   { host: 'analise.colab.meme', label: 'Análise' },
 ]
 
