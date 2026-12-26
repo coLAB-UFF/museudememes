@@ -55,7 +55,7 @@ export function Acesso() {
   }
 
   async function onRemove(hash: string, name: string) {
-    if (!window.confirm(`Remover o acesso de ${name || 'este e-mail'}? A pessoa não consegue mais entrar no dashboard.`)) return
+    if (!window.confirm(`Remover o acesso de ${name || 'Admin'}? A pessoa não consegue mais entrar no dashboard.`)) return
     setDone(null)
     try {
       await save.mutateAsync({ kind: 'remove', hash })
@@ -106,11 +106,11 @@ export function Acesso() {
               return (
                 <li key={en.hash} className="flex items-center gap-3 py-3">
                   <span className="grid size-9 shrink-0 place-items-center rounded-full bg-brand-100 text-sm font-bold text-brand-600">
-                    {(en.label || '?').charAt(0).toUpperCase()}
+                    {(en.label || 'Admin').charAt(0).toUpperCase()}
                   </span>
                   <span className="min-w-0 flex-1">
                     <span className="flex items-center gap-2 text-sm font-semibold text-brand-700">
-                      <span className="truncate">{en.label || 'E-mail sem nome'}</span>
+                      <span className="truncate">{en.label || 'Admin'}</span>
                       {me && <span className="rounded-full bg-brand-100 px-2 py-0.5 text-[10px] font-semibold text-brand-600">você</span>}
                     </span>
                     <span className="block text-[11px] tabular-nums text-brand-400" title={en.hash}>{en.hash.slice(0, 8)}…{en.hash.slice(-6)}</span>
