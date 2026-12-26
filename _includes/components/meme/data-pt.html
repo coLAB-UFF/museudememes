@@ -1,0 +1,4 @@
+{%- comment -%}Formata uma data em português: "11 dez 2019". Uso: {% include components/meme/data-pt.html d=page.date %}{%- endcomment -%}
+{%- assign _meses = "jan,fev,mar,abr,mai,jun,jul,ago,set,out,nov,dez" | split: "," -%}
+{%- assign _m = include.d | date: "%-m" | minus: 1 -%}
+{{- include.d | date: "%-d" }} {{ _meses[_m] }} {{ include.d | date: "%Y" -}}

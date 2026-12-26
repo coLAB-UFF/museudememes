@@ -17,10 +17,18 @@
     <!-- LINHA 1: Última atualização + Compartilhar -->
     <div class="d-flex flex-wrap align-items-center justify-content-between gap-3 mb-6">
 
-      <p class="mb-0 fs-sm" style="color: #6b617f;">
-        <i class="uil uil-history me-1"></i>
-        Última atualização: <strong class="text-dark">{{ page.last_modified | default: page.date | date: "%d %b %Y" }}</strong>
-      </p>
+      {% assign data_incorporacao = page.date %}
+      {% assign data_atualizacao = page.last_modified | default: page.date %}
+      <div class="d-flex flex-wrap align-items-center column-gap-6 row-gap-1 fs-sm" style="color: #6b617f;">
+        <p class="mb-0">
+          <i class="uil uil-archive me-1"></i>
+          Incorporado ao acervo em: <strong class="text-dark">{% include components/meme/data-pt.html d=data_incorporacao %}</strong>
+        </p>
+        <p class="mb-0">
+          <i class="uil uil-history me-1"></i>
+          Última atualização: <strong class="text-dark">{% include components/meme/data-pt.html d=data_atualizacao %}</strong>
+        </p>
+      </div>
 
       <div class="dropdown share-dropdown btn-group">
         <button class="btn btn-primary rounded-pill btn-icon btn-icon-start dropdown-toggle mb-0"
