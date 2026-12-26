@@ -7,7 +7,7 @@ authors_line: "Rodrigo Firmino"
 authors:
   - "Rodrigo Firmino"
 categoria: "entrevistas"
-featured_image: /assets/img/blog/museudememes-entrevista-chapolin-sincero/featured.jpg
+featured_image: /assets/img/blog/museudememes-entrevista-chapolin-sincero/featured.png
 excerpt: ""
 tags:
   - "chapolin sincero"

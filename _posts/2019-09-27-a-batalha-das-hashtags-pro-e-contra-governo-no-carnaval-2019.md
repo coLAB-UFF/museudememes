@@ -7,7 +7,7 @@ authors_line: "Rangel Ramiro Ramos"
 authors:
   - "Rangel Ramiro Ramos"
 categoria: "artigos"
-featured_image: /assets/img/blog/a-batalha-das-hashtags-pro-e-contra-governo-no-carnaval-2019/featured.jpg
+featured_image: /assets/img/blog/a-batalha-das-hashtags-pro-e-contra-governo-no-carnaval-2019/featured.png
 excerpt: ""
 tags:
   - "hashtags"

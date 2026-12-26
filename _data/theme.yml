@@ -28,14 +28,14 @@ black_logo_2x: "/assets/img/logo-dark@2x.webp"
 light_logo_1x: "/images_static/logo_footer.png"
 light_logo_2x: "/images_static/logo_footer.png"
 
-address: 'Moonshine St. 14/05 Light City, London, United Kingdom'
-address_01: 'Moonshine St. <br>14/05 Light City,<br /> London, United Kingdom'
-phone_number: "+00 (123) 456 78 90"
-phone_number2: "+00 (987) 654 32 10"
-email: "tortoizthemes@gmail.com"
-email_2: "support@tortoizthemes.com"
-copyright: "© 2025 Sandbox."
-copyright_text: "All rights reserved."
+address: ''
+address_01: ''
+phone_number: ""
+phone_number2: ""
+email: "museudememes@midia.uff.br"
+email_2: ""
+copyright: "(cc) 2015 #MUSEUdeMEMES."
+copyright_text: "Alguns direitos reservados."
 
 #disqus comments
 disqus:

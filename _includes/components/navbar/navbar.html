@@ -37,7 +37,7 @@
     <div class="navbar-collapse offcanvas offcanvas-nav offcanvas-start">
       <!-- DEBUG START -->
       <div class="offcanvas-header d-lg-none">
-        <h3 class="text-white fs-30 mb-0">{{ site.data.theme.site_name | default: 'Sandbox' }}</h3>
+        <h3 class="text-white fs-30 mb-0">#MUSEUdeMEMES</h3>
         <button type="button" class="btn-close btn-close-white ms-auto" data-bs-dismiss="offcanvas" aria-label="Close"></button>
       </div>
       <!-- DEBUG END -->
@@ -57,15 +57,7 @@
         {% endif %}
         
         <div class="offcanvas-footer d-lg-none">
-          <div>
-            <a href="mailto:{{ site.data.theme.email | default: 'info@email.com' }}" class="link-inverse">{{ site.data.theme.email | default: 'info@email.com' }}</a>
-            <br>{{ site.data.theme.phone_number | default: '00 (123) 456 78 90' }}<br>
-            <nav class="nav social social-white mt-4">
-              {% for social in site.data.theme.social_accounts.links limit:site.data.theme.social_accounts.links_shown %}
-                <a href="{{ social.url }}"><i class="{{ social.icon }}"></i></a>
-              {% endfor %}
-            </nav>
-          </div>
+          <a href="{{ include.otherBtnLink | default: '/museudememes/admin' }}" class="btn btn-sm btn-primary rounded w-100">{{ include.otherBtnText | default: 'Área Restrita' }}</a>
         </div>
         <!-- /.offcanvas-footer -->
       </div>
