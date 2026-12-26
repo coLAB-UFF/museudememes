@@ -21,15 +21,64 @@ No painel: **Cloudflare Zero Trust → Networks → Tunnels →** (túnel do NAS
 
 Ao salvar, o Cloudflare cria sozinho o CNAME proxied `<id-do-túnel>.cfargotunnel.com`. Isso funciona porque `colab.meme` e `ombudsmanviktor.me` estão na mesma conta.
 
-**Configuração adicional (importante).** Em cada hostname novo, abra *Additional application settings → HTTP Settings → HTTP Host Header* e coloque o **hostname canônico** do serviço (por exemplo `plausible.colab.meme`). Assim o proxy reverso do NAS continua enxergando o nome de sempre e não é preciso criar vhosts novos.
+### 1.1 Passo a passo no Cloudflare (repita para cada hostname novo)
 
-**Ajuste em cada app, para que os links gerados apontem para o nome certo:**
+1. Abra <https://one.dash.cloudflare.com> → **Networks → Tunnels** e clique no túnel do NAS (em painéis mais novos: *Networks → Connectors → Cloudflare Tunnels*).
+2. Aba **Published application routes** (antes chamada *Public Hostname*) → **Add a published application route**.
+3. Preencha:
+   - **Subdomain:** `stats` · **Domain:** `colab.meme` · **Path:** vazio.
+   - **Service → Type:** o mesmo do serviço original (em geral `HTTP`) · **URL:** o mesmo `host:porta` da rota original (copie da linha do `plausible.colab.meme`).
+4. Expanda **Additional application settings → HTTP Settings → HTTP Host Header** e digite o **hostname canônico** do serviço (tabela abaixo). Isso faz o proxy do NAS continuar enxergando o nome de sempre, então não é preciso criar vhosts novos.
+5. Se a origem for `HTTPS`, abra também **TLS → Origin Server Name** e repita o hostname canônico (ou ative *No TLS Verify* se o certificado for autoassinado).
+6. **Save**. O Cloudflare cria sozinho o CNAME `proxied` no DNS de `colab.meme`.
 
-- **Plausible:** mantenha `BASE_URL=https://plausible.colab.meme`. O script de rastreio funciona nos dois nomes.
-- **Listmonk:** em *Settings → General → Root URL*, use um só endereço. Recomendo `https://newsletter.colab.meme`, que é a face pública e aparece nos e-mails e links de descadastro.
-- **CKAN:** em `ckan.ini`, `ckan.site_url = https://datasets.colab.meme`. Reinicie o container.
+| Hostname novo | Origem (URL do serviço) | HTTP Host Header |
+|---|---|---|
+| `stats.colab.meme` | igual à de `plausible.colab.meme` | `plausible.colab.meme` |
+| `listmonk.colab.meme` | igual à de `listmonk.ombudsmanviktor.me` | `listmonk.ombudsmanviktor.me` |
+| `newsletter.colab.meme` | igual à de `listmonk.ombudsmanviktor.me` | `listmonk.ombudsmanviktor.me` |
+| `datasets.colab.meme` | igual à de `ckan.colab.meme` | `ckan.colab.meme` |
 
-**Verificação:** `curl -sI https://stats.colab.meme | head -1` e o equivalente para os outros três devem devolver `HTTP/2 200` (ou 302 para login).
+> **Atenção:** se já existir um registro DNS com o mesmo nome (por exemplo um CNAME antigo de `data` ou `stats`), o Cloudflare recusa a rota. Apague o registro antigo em *DNS → Records* e salve de novo.
+>
+> `listmonk.ombudsmanviktor.me` está em outra zona. Como as duas zonas estão na mesma conta, o túnel atende ambas, e basta criar a rota nova em `colab.meme`. Não mexa na rota original.
+
+### 1.2 Ajustes dentro de cada app
+
+O Host Header acima já faz tudo funcionar. Estes ajustes só fazem os **links gerados** (e-mails, redirecionamentos, API) apontarem para o nome certo.
+
+**Plausible** (`plausible.colab.meme`)
+- Nada a mudar. Mantenha `BASE_URL=https://plausible.colab.meme` no `plausible-conf.env`.
+- O script de rastreio (`/js/script.js`) funciona pelos dois nomes. Os sites usam `plausible.colab.meme`, que é o que está no snippet.
+
+**Listmonk** (`newsletter.colab.meme`)
+1. Entre no admin: `https://newsletter.colab.meme/admin`.
+2. **Settings → General → Root URL** → `https://newsletter.colab.meme` → **Save**. O Listmonk reinicia sozinho.
+3. Esse endereço aparece nos links de descadastro e nos formulários de inscrição dos e-mails enviados. Teste mandando uma campanha para você mesmo e conferindo o rodapé.
+4. Se algum formulário público já embutido em sites usa o endereço antigo, ele continua funcionando, porque o antigo segue ativo.
+
+**CKAN** (`datasets.colab.meme`)
+1. No NAS, no `.env` do compose do CKAN (ou no `docker-compose.yml`), defina:
+   ```
+   CKAN_SITE_URL=https://datasets.colab.meme
+   ```
+2. Se o seu CKAN usa `ckan.ini` direto, edite a linha `ckan.site_url = https://datasets.colab.meme`. Em container, vale também:
+   ```bash
+   docker exec -it <container-ckan> ckan config-tool /srv/app/ckan.ini "ckan.site_url = https://datasets.colab.meme"
+   ```
+3. Reinicie: `docker compose restart ckan` (ou o nome do serviço no seu compose).
+4. Se o CKAN rodar atrás de proxy e redirecionar para `http://`, confirme que `ckan.site_url` começa com `https://`.
+
+**Verificação** (os quatro devem devolver `HTTP/2 200`, ou 302 para a tela de login):
+```bash
+for h in stats listmonk newsletter datasets; do printf '%s: ' $h; curl -sI https://$h.colab.meme | head -1; done
+```
+
+**Se der erro:**
+- `1033` ou `502`: a rota aponta para uma origem errada (compare `host:porta` com a rota original) ou o `cloudflared` está parado.
+- `404` ou página de outro site: faltou o **HTTP Host Header**.
+- Erro de certificado: a origem é HTTPS, então ajuste o *Origin Server Name* ou ative *No TLS Verify*.
+- `1000`/`1014`: o DNS tem um registro antigo com o mesmo nome. Apague e salve a rota de novo.
 
 ---
 
