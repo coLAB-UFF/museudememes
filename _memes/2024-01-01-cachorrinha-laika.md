@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Cachorrinha Laika"
-date: "2024-01-01"
+date: "2022-02-24 19:40:00 -0300"
 last_modified: ""
 author: ""
 moldura: ""
@@ -18,10 +18,34 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/cachorrinha-laika/featured.jpg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/cachorrinha-laika/img-001.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/cachorrinha-laika/img-002.png
+    alt: ""
+  - url: /assets/img/colecoes/cachorrinha-laika/img-003.png
+    alt: ""
+  - url: /assets/img/colecoes/cachorrinha-laika/img-004.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/cachorrinha-laika/img-005.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/cachorrinha-laika/img-006.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/cachorrinha-laika/img-007.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/cachorrinha-laika/img-008.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/cachorrinha-laika/img-009.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/cachorrinha-laika/img-010.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/cachorrinha-laika/img-011.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/cachorrinha-laika/img-012.jpeg
+    alt: ""
 ---
 
 ## Origem

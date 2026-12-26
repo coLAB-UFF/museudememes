@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Capivara do WhatsApp"
-date: "2024-01-01"
+date: "2023-03-06 17:22:00 -0300"
 last_modified: ""
 author: ""
 moldura: ""
@@ -18,10 +18,52 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/capivara-do-whatsapp/featured.jpg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/capivara-do-whatsapp/img-001.jpg
+    alt: ""
+  - url: /assets/img/colecoes/capivara-do-whatsapp/img-002.jpg
+    alt: ""
+  - url: /assets/img/colecoes/capivara-do-whatsapp/img-003.jpg
+    alt: ""
+  - url: /assets/img/colecoes/capivara-do-whatsapp/img-004.png
+    alt: ""
+  - url: /assets/img/colecoes/capivara-do-whatsapp/img-005.jpg
+    alt: ""
+  - url: /assets/img/colecoes/capivara-do-whatsapp/img-006.jpg
+    alt: ""
+  - url: /assets/img/colecoes/capivara-do-whatsapp/img-007.jpg
+    alt: ""
+  - url: /assets/img/colecoes/capivara-do-whatsapp/img-008.jpg
+    alt: ""
+  - url: /assets/img/colecoes/capivara-do-whatsapp/img-009.jpg
+    alt: ""
+  - url: /assets/img/colecoes/capivara-do-whatsapp/img-010.png
+    alt: ""
+  - url: /assets/img/colecoes/capivara-do-whatsapp/img-011.png
+    alt: ""
+  - url: /assets/img/colecoes/capivara-do-whatsapp/img-012.png
+    alt: ""
+  - url: /assets/img/colecoes/capivara-do-whatsapp/img-013.png
+    alt: ""
+  - url: /assets/img/colecoes/capivara-do-whatsapp/img-014.png
+    alt: ""
+  - url: /assets/img/colecoes/capivara-do-whatsapp/img-015.png
+    alt: ""
+  - url: /assets/img/colecoes/capivara-do-whatsapp/img-016.png
+    alt: ""
+  - url: /assets/img/colecoes/capivara-do-whatsapp/img-017.png
+    alt: ""
+  - url: /assets/img/colecoes/capivara-do-whatsapp/img-018.png
+    alt: ""
+  - url: /assets/img/colecoes/capivara-do-whatsapp/img-019.png
+    alt: ""
+  - url: /assets/img/colecoes/capivara-do-whatsapp/img-020.png
+    alt: ""
+  - url: /assets/img/colecoes/capivara-do-whatsapp/img-021.png
+    alt: ""
 ---
 
 ## Origem

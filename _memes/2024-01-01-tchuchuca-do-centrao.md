@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Tchuchuca do Centrão"
-date: "2024-01-01"
+date: "2022-09-08 17:33:00 -0300"
 last_modified: ""
 author: "Forget?"
 moldura: ""
@@ -19,10 +19,38 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/tchuchuca-do-centrao/featured.jpg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/tchuchuca-do-centrao/img-001.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/tchuchuca-do-centrao/img-002.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/tchuchuca-do-centrao/img-003.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/tchuchuca-do-centrao/img-004.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/tchuchuca-do-centrao/img-005.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/tchuchuca-do-centrao/img-006.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/tchuchuca-do-centrao/img-007.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/tchuchuca-do-centrao/img-008.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/tchuchuca-do-centrao/img-009.jpg
+    alt: ""
+  - url: /assets/img/colecoes/tchuchuca-do-centrao/img-010.png
+    alt: ""
+  - url: /assets/img/colecoes/tchuchuca-do-centrao/img-011.png
+    alt: ""
+  - url: /assets/img/colecoes/tchuchuca-do-centrao/img-012.jpg
+    alt: ""
+  - url: /assets/img/colecoes/tchuchuca-do-centrao/img-013.jpg
+    alt: ""
+  - url: /assets/img/colecoes/tchuchuca-do-centrao/img-014.jpg
+    alt: ""
 ---
 
 ## Origem

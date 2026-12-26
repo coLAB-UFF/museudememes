@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Bússola política"
-date: "2024-01-01"
+date: "2021-11-08 14:24:00 -0300"
 last_modified: ""
 author: "Lelê a 80km/h"
 moldura: ""
@@ -18,10 +18,112 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/bussola-politica/featured.jpg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/bussola-politica/img-001.jpg
+    alt: ""
+  - url: /assets/img/colecoes/bussola-politica/img-002.jpg
+    alt: ""
+  - url: /assets/img/colecoes/bussola-politica/img-003.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/bussola-politica/img-004.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/bussola-politica/img-005.png
+    alt: ""
+  - url: /assets/img/colecoes/bussola-politica/img-006.png
+    alt: ""
+  - url: /assets/img/colecoes/bussola-politica/img-007.png
+    alt: ""
+  - url: /assets/img/colecoes/bussola-politica/img-008.png
+    alt: ""
+  - url: /assets/img/colecoes/bussola-politica/img-009.jpg
+    alt: ""
+  - url: /assets/img/colecoes/bussola-politica/img-010.jpg
+    alt: ""
+  - url: /assets/img/colecoes/bussola-politica/img-011.jpg
+    alt: ""
+  - url: /assets/img/colecoes/bussola-politica/img-012.png
+    alt: ""
+  - url: /assets/img/colecoes/bussola-politica/img-013.jpg
+    alt: ""
+  - url: /assets/img/colecoes/bussola-politica/img-014.jpg
+    alt: ""
+  - url: /assets/img/colecoes/bussola-politica/img-015.jpg
+    alt: ""
+  - url: /assets/img/colecoes/bussola-politica/img-016.png
+    alt: ""
+  - url: /assets/img/colecoes/bussola-politica/img-017.png
+    alt: ""
+  - url: /assets/img/colecoes/bussola-politica/img-018.png
+    alt: ""
+  - url: /assets/img/colecoes/bussola-politica/img-019.jpg
+    alt: ""
+  - url: /assets/img/colecoes/bussola-politica/img-020.png
+    alt: ""
+  - url: /assets/img/colecoes/bussola-politica/img-021.jpg
+    alt: ""
+  - url: /assets/img/colecoes/bussola-politica/img-022.jpg
+    alt: ""
+  - url: /assets/img/colecoes/bussola-politica/img-023.png
+    alt: ""
+  - url: /assets/img/colecoes/bussola-politica/img-024.png
+    alt: ""
+  - url: /assets/img/colecoes/bussola-politica/img-025.jpg
+    alt: ""
+  - url: /assets/img/colecoes/bussola-politica/img-026.jpg
+    alt: ""
+  - url: /assets/img/colecoes/bussola-politica/img-027.jpg
+    alt: ""
+  - url: /assets/img/colecoes/bussola-politica/img-028.jpg
+    alt: ""
+  - url: /assets/img/colecoes/bussola-politica/img-029.jpg
+    alt: ""
+  - url: /assets/img/colecoes/bussola-politica/img-030.jpg
+    alt: ""
+  - url: /assets/img/colecoes/bussola-politica/img-031.jpg
+    alt: ""
+  - url: /assets/img/colecoes/bussola-politica/img-032.jpg
+    alt: ""
+  - url: /assets/img/colecoes/bussola-politica/img-033.jpg
+    alt: ""
+  - url: /assets/img/colecoes/bussola-politica/img-034.jpg
+    alt: ""
+  - url: /assets/img/colecoes/bussola-politica/img-035.jpg
+    alt: ""
+  - url: /assets/img/colecoes/bussola-politica/img-036.jpg
+    alt: ""
+  - url: /assets/img/colecoes/bussola-politica/img-037.png
+    alt: ""
+  - url: /assets/img/colecoes/bussola-politica/img-038.png
+    alt: ""
+  - url: /assets/img/colecoes/bussola-politica/img-039.jpg
+    alt: ""
+  - url: /assets/img/colecoes/bussola-politica/img-040.png
+    alt: ""
+  - url: /assets/img/colecoes/bussola-politica/img-041.png
+    alt: ""
+  - url: /assets/img/colecoes/bussola-politica/img-042.png
+    alt: ""
+  - url: /assets/img/colecoes/bussola-politica/img-043.jpg
+    alt: ""
+  - url: /assets/img/colecoes/bussola-politica/img-044.jpg
+    alt: ""
+  - url: /assets/img/colecoes/bussola-politica/img-045.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/bussola-politica/img-046.jpg
+    alt: ""
+  - url: /assets/img/colecoes/bussola-politica/img-047.png
+    alt: ""
+  - url: /assets/img/colecoes/bussola-politica/img-048.jpg
+    alt: ""
+  - url: /assets/img/colecoes/bussola-politica/img-049.png
+    alt: ""
+  - url: /assets/img/colecoes/bussola-politica/img-050.jpg
+    alt: ""
+  - url: /assets/img/colecoes/bussola-politica/img-051.png
+    alt: ""
 ---
 
 ## Origem

@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "O que está acontecendo?"
-date: "2024-01-01"
+date: "2023-01-04 20:14:00 -0300"
 last_modified: ""
 author: ""
 moldura: ""
@@ -18,10 +18,40 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/o-que-esta-acontecendo/featured.jpg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/o-que-esta-acontecendo/img-001.png
+    alt: ""
+  - url: /assets/img/colecoes/o-que-esta-acontecendo/img-002.png
+    alt: ""
+  - url: /assets/img/colecoes/o-que-esta-acontecendo/img-003.png
+    alt: ""
+  - url: /assets/img/colecoes/o-que-esta-acontecendo/img-004.png
+    alt: ""
+  - url: /assets/img/colecoes/o-que-esta-acontecendo/img-005.png
+    alt: ""
+  - url: /assets/img/colecoes/o-que-esta-acontecendo/img-006.png
+    alt: ""
+  - url: /assets/img/colecoes/o-que-esta-acontecendo/img-007.png
+    alt: ""
+  - url: /assets/img/colecoes/o-que-esta-acontecendo/img-008.png
+    alt: ""
+  - url: /assets/img/colecoes/o-que-esta-acontecendo/img-009.png
+    alt: ""
+  - url: /assets/img/colecoes/o-que-esta-acontecendo/img-010.png
+    alt: ""
+  - url: /assets/img/colecoes/o-que-esta-acontecendo/img-011.png
+    alt: ""
+  - url: /assets/img/colecoes/o-que-esta-acontecendo/img-012.png
+    alt: ""
+  - url: /assets/img/colecoes/o-que-esta-acontecendo/img-013.png
+    alt: ""
+  - url: /assets/img/colecoes/o-que-esta-acontecendo/img-014.png
+    alt: ""
+  - url: /assets/img/colecoes/o-que-esta-acontecendo/img-015.png
+    alt: ""
 ---
 
 ## Origem

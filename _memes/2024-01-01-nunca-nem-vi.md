@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Nunca nem vi"
-date: "2024-01-01"
+date: "2021-06-13 16:34:00 -0300"
 last_modified: ""
 author: ""
 moldura: ""
@@ -20,10 +20,42 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/nunca-nem-vi/featured.jpg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/nunca-nem-vi/img-001.jpg
+    alt: ""
+  - url: /assets/img/colecoes/nunca-nem-vi/img-002.jpg
+    alt: ""
+  - url: /assets/img/colecoes/nunca-nem-vi/img-003.jpg
+    alt: ""
+  - url: /assets/img/colecoes/nunca-nem-vi/img-004.jpg
+    alt: ""
+  - url: /assets/img/colecoes/nunca-nem-vi/img-005.jpg
+    alt: ""
+  - url: /assets/img/colecoes/nunca-nem-vi/img-006.jpg
+    alt: ""
+  - url: /assets/img/colecoes/nunca-nem-vi/img-007.jpg
+    alt: ""
+  - url: /assets/img/colecoes/nunca-nem-vi/img-008.jpg
+    alt: ""
+  - url: /assets/img/colecoes/nunca-nem-vi/img-009.jpg
+    alt: ""
+  - url: /assets/img/colecoes/nunca-nem-vi/img-010.png
+    alt: ""
+  - url: /assets/img/colecoes/nunca-nem-vi/img-011.jpg
+    alt: ""
+  - url: /assets/img/colecoes/nunca-nem-vi/img-012.jpg
+    alt: ""
+  - url: /assets/img/colecoes/nunca-nem-vi/img-013.jpg
+    alt: ""
+  - url: /assets/img/colecoes/nunca-nem-vi/img-014.jpg
+    alt: ""
+  - url: /assets/img/colecoes/nunca-nem-vi/img-015.jpg
+    alt: ""
+  - url: /assets/img/colecoes/nunca-nem-vi/img-016.jpg
+    alt: ""
 ---
 
 # Origem

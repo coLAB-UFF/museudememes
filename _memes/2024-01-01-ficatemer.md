@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "#FicaTemer"
-date: "2024-01-01"
+date: "2021-06-10 12:22:00 -0300"
 last_modified: ""
 author: ""
 moldura: ""
@@ -19,10 +19,24 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/ficatemer/featured.jpg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/ficatemer/img-001.png
+    alt: ""
+  - url: /assets/img/colecoes/ficatemer/img-002.png
+    alt: ""
+  - url: /assets/img/colecoes/ficatemer/img-003.png
+    alt: ""
+  - url: /assets/img/colecoes/ficatemer/img-004.png
+    alt: ""
+  - url: /assets/img/colecoes/ficatemer/img-005.jpg
+    alt: ""
+  - url: /assets/img/colecoes/ficatemer/img-006.png
+    alt: ""
+  - url: /assets/img/colecoes/ficatemer/img-007.jpg
+    alt: ""
 ---
 
 ### **Origem**

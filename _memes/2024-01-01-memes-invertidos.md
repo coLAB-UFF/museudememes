@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Memes invertidos"
-date: "2024-01-01"
+date: "2022-05-04 15:06:00 -0300"
 last_modified: ""
 author: "Lelê a 80km/h"
 moldura: ""
@@ -18,10 +18,74 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/memes-invertidos/featured.jpeg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/memes-invertidos/img-001.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/memes-invertidos/img-002.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/memes-invertidos/img-003.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/memes-invertidos/img-004.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/memes-invertidos/img-005.jpg
+    alt: ""
+  - url: /assets/img/colecoes/memes-invertidos/img-006.jpg
+    alt: ""
+  - url: /assets/img/colecoes/memes-invertidos/img-007.jpg
+    alt: ""
+  - url: /assets/img/colecoes/memes-invertidos/img-008.jpg
+    alt: ""
+  - url: /assets/img/colecoes/memes-invertidos/img-009.jpg
+    alt: ""
+  - url: /assets/img/colecoes/memes-invertidos/img-010.jpg
+    alt: ""
+  - url: /assets/img/colecoes/memes-invertidos/img-011.jpg
+    alt: ""
+  - url: /assets/img/colecoes/memes-invertidos/img-012.jpg
+    alt: ""
+  - url: /assets/img/colecoes/memes-invertidos/img-013.jpg
+    alt: ""
+  - url: /assets/img/colecoes/memes-invertidos/img-014.jpg
+    alt: ""
+  - url: /assets/img/colecoes/memes-invertidos/img-015.jpg
+    alt: ""
+  - url: /assets/img/colecoes/memes-invertidos/img-016.jpg
+    alt: ""
+  - url: /assets/img/colecoes/memes-invertidos/img-017.jpg
+    alt: ""
+  - url: /assets/img/colecoes/memes-invertidos/img-018.png
+    alt: ""
+  - url: /assets/img/colecoes/memes-invertidos/img-019.jpg
+    alt: ""
+  - url: /assets/img/colecoes/memes-invertidos/img-020.jpg
+    alt: ""
+  - url: /assets/img/colecoes/memes-invertidos/img-021.jpg
+    alt: ""
+  - url: /assets/img/colecoes/memes-invertidos/img-022.jpg
+    alt: ""
+  - url: /assets/img/colecoes/memes-invertidos/img-023.jpg
+    alt: ""
+  - url: /assets/img/colecoes/memes-invertidos/img-024.jpg
+    alt: ""
+  - url: /assets/img/colecoes/memes-invertidos/img-025.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/memes-invertidos/img-026.jpg
+    alt: ""
+  - url: /assets/img/colecoes/memes-invertidos/img-027.jpg
+    alt: ""
+  - url: /assets/img/colecoes/memes-invertidos/img-028.jpg
+    alt: ""
+  - url: /assets/img/colecoes/memes-invertidos/img-029.jpg
+    alt: ""
+  - url: /assets/img/colecoes/memes-invertidos/img-030.jpg
+    alt: ""
+  - url: /assets/img/colecoes/memes-invertidos/img-031.jpg
+    alt: ""
+  - url: /assets/img/colecoes/memes-invertidos/img-032.jpg
+    alt: ""
 ---
 
 ## Origem

@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Tô cagado de fome"
-date: "2024-01-01"
+date: "2023-08-04 10:56:00 -0300"
 last_modified: ""
 author: ""
 moldura: ""
@@ -19,10 +19,26 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/to-cagado-de-fome/featured.jpg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/to-cagado-de-fome/img-001.jpg
+    alt: ""
+  - url: /assets/img/colecoes/to-cagado-de-fome/img-002.jpg
+    alt: ""
+  - url: /assets/img/colecoes/to-cagado-de-fome/img-003.jpg
+    alt: ""
+  - url: /assets/img/colecoes/to-cagado-de-fome/img-004.jpg
+    alt: ""
+  - url: /assets/img/colecoes/to-cagado-de-fome/img-005.jpg
+    alt: ""
+  - url: /assets/img/colecoes/to-cagado-de-fome/img-006.jpg
+    alt: ""
+  - url: /assets/img/colecoes/to-cagado-de-fome/img-007.jpg
+    alt: ""
+  - url: /assets/img/colecoes/to-cagado-de-fome/img-008.jpg
+    alt: ""
 ---
 
 ***Este verbete foi confeccionado pela alunos de Estudos de Mídia (UFF),****Sabrina Dray de Freitas Sant’Anna e Mariana Rocha****, no escopo da disciplina Redes Colaborativas e Produção Cultural.***

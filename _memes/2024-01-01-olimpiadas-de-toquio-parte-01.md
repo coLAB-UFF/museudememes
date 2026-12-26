@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Olimpíadas de Tóquio- Parte 01"
-date: "2024-01-01"
+date: "2021-08-27 18:30:00 -0300"
 last_modified: ""
 author: "Lelê a 80km/h"
 moldura: ""
@@ -19,10 +19,194 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/olimpiadas-de-toquio-parte-01/featured.png
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-01/img-001.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-01/img-002.jpg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-01/img-003.jpg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-01/img-004.png
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-01/img-005.jpg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-01/img-006.jpg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-01/img-007.jpg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-01/img-008.jpg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-01/img-009.jpg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-01/img-010.jpg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-01/img-011.jpg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-01/img-012.jpg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-01/img-013.jpg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-01/img-014.jpg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-01/img-015.jpg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-01/img-016.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-01/img-017.jpg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-01/img-018.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-01/img-019.jpg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-01/img-020.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-01/img-021.jpg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-01/img-022.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-01/img-023.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-01/img-024.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-01/img-025.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-01/img-026.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-01/img-027.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-01/img-028.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-01/img-029.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-01/img-030.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-01/img-031.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-01/img-032.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-01/img-033.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-01/img-034.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-01/img-035.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-01/img-036.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-01/img-037.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-01/img-038.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-01/img-039.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-01/img-040.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-01/img-041.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-01/img-042.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-01/img-043.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-01/img-044.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-01/img-045.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-01/img-046.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-01/img-047.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-01/img-048.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-01/img-049.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-01/img-050.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-01/img-051.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-01/img-052.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-01/img-053.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-01/img-054.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-01/img-055.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-01/img-056.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-01/img-057.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-01/img-058.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-01/img-059.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-01/img-060.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-01/img-061.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-01/img-062.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-01/img-063.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-01/img-064.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-01/img-065.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-01/img-066.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-01/img-067.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-01/img-068.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-01/img-069.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-01/img-070.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-01/img-071.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-01/img-072.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-01/img-073.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-01/img-074.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-01/img-075.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-01/img-076.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-01/img-077.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-01/img-078.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-01/img-079.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-01/img-080.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-01/img-081.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-01/img-082.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-01/img-083.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-01/img-084.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-01/img-085.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-01/img-086.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-01/img-087.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-01/img-088.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-01/img-089.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-01/img-090.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-01/img-091.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-01/img-092.jpg
+    alt: ""
 ---
 
 As Olímpiadas de Tóquio mal terminaram e já deixaram saudades. Realizado entre julho e agosto de 2021, no Japão, o evento esportivo trouxe medalhas inéditas ao Brasil (alô, Bahia!), que obteve sua melhor performance em jogos olímpicos, com 21 medalhas: sete ouros, seis pratas e oito bronzes. Os memes também não ficaram para trás. Circulando por plataformas diversas, estes produtos culturais foram mobilizados para marcar momentos importantes, ironizar derrotas, reclamar de alguns resultados e, é claro, demonstrar aos outros países que o Brasil ganha em primeiro lugar quando o assunto é meme.

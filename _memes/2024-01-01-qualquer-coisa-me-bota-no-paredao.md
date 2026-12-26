@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Qualquer coisa me bota no paredão"
-date: "2024-01-01"
+date: "2023-04-17 19:56:00 -0300"
 last_modified: ""
 author: ""
 moldura: ""
@@ -19,10 +19,36 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/qualquer-coisa-me-bota-no-paredao/featured.jpg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/qualquer-coisa-me-bota-no-paredao/img-001.png
+    alt: ""
+  - url: /assets/img/colecoes/qualquer-coisa-me-bota-no-paredao/img-002.png
+    alt: ""
+  - url: /assets/img/colecoes/qualquer-coisa-me-bota-no-paredao/img-003.png
+    alt: ""
+  - url: /assets/img/colecoes/qualquer-coisa-me-bota-no-paredao/img-004.png
+    alt: ""
+  - url: /assets/img/colecoes/qualquer-coisa-me-bota-no-paredao/img-005.png
+    alt: ""
+  - url: /assets/img/colecoes/qualquer-coisa-me-bota-no-paredao/img-006.png
+    alt: ""
+  - url: /assets/img/colecoes/qualquer-coisa-me-bota-no-paredao/img-007.png
+    alt: ""
+  - url: /assets/img/colecoes/qualquer-coisa-me-bota-no-paredao/img-008.jpg
+    alt: ""
+  - url: /assets/img/colecoes/qualquer-coisa-me-bota-no-paredao/img-009.jpg
+    alt: ""
+  - url: /assets/img/colecoes/qualquer-coisa-me-bota-no-paredao/img-010.jpg
+    alt: ""
+  - url: /assets/img/colecoes/qualquer-coisa-me-bota-no-paredao/img-011.jpg
+    alt: ""
+  - url: /assets/img/colecoes/qualquer-coisa-me-bota-no-paredao/img-012.jpg
+    alt: ""
+  - url: /assets/img/colecoes/qualquer-coisa-me-bota-no-paredao/img-013.jpg
+    alt: ""
 ---
 
 ## Origem

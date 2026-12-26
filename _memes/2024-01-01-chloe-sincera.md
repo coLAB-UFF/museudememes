@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Chloe Sincera"
-date: "2024-01-01"
+date: "2021-06-12 10:30:00 -0300"
 last_modified: ""
 author: "Dandara Bolada"
 moldura: ""
@@ -18,10 +18,28 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/chloe-sincera/featured.jpg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/chloe-sincera/img-001.jpg
+    alt: ""
+  - url: /assets/img/colecoes/chloe-sincera/img-002.jpg
+    alt: ""
+  - url: /assets/img/colecoes/chloe-sincera/img-003.jpg
+    alt: ""
+  - url: /assets/img/colecoes/chloe-sincera/img-004.jpg
+    alt: ""
+  - url: /assets/img/colecoes/chloe-sincera/img-005.jpg
+    alt: ""
+  - url: /assets/img/colecoes/chloe-sincera/img-006.jpg
+    alt: ""
+  - url: /assets/img/colecoes/chloe-sincera/img-007.jpg
+    alt: ""
+  - url: /assets/img/colecoes/chloe-sincera/img-008.jpg
+    alt: ""
+  - url: /assets/img/colecoes/chloe-sincera/img-009.jpg
+    alt: ""
 ---
 
 Chloe é uma menina que virou meme com apenas três anos de idade, com um vídeo de temática familiar publicado pela sua mãe no site [YouTube](https://www.youtube.com/watch? v=NGhuLkjl4iI). Tornou-se sensação a partir dele, tanto no canal da sua mãe, quanto em outros sites de relacionamento – sendo um sucesso, especialmente, no Brasil

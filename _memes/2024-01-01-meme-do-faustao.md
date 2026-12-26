@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Meme do Faustão"
-date: "2024-01-01"
+date: "2021-06-08 16:36:00 -0300"
 last_modified: ""
 author: ""
 moldura: ""
@@ -18,10 +18,28 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/meme-do-faustao/featured.jpeg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/meme-do-faustao/img-001.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/meme-do-faustao/img-002.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/meme-do-faustao/img-003.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/meme-do-faustao/img-004.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/meme-do-faustao/img-005.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/meme-do-faustao/img-006.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/meme-do-faustao/img-007.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/meme-do-faustao/img-008.jpg
+    alt: ""
+  - url: /assets/img/colecoes/meme-do-faustao/img-009.jpeg
+    alt: ""
 ---
 
 ## Origem

@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "1º Turno das Eleições Municipais 2020"
-date: "2024-01-01"
+date: "2021-06-08 12:34:00 -0300"
 last_modified: ""
 author: "Lelê a 80km/h"
 moldura: ""
@@ -18,10 +18,176 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/1o-turno-das-eleicoes-municipais-2020/featured.jpg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/1o-turno-das-eleicoes-municipais-2020/img-001.jpg
+    alt: ""
+  - url: /assets/img/colecoes/1o-turno-das-eleicoes-municipais-2020/img-002.jpg
+    alt: ""
+  - url: /assets/img/colecoes/1o-turno-das-eleicoes-municipais-2020/img-003.jpg
+    alt: ""
+  - url: /assets/img/colecoes/1o-turno-das-eleicoes-municipais-2020/img-004.jpg
+    alt: ""
+  - url: /assets/img/colecoes/1o-turno-das-eleicoes-municipais-2020/img-005.jpg
+    alt: ""
+  - url: /assets/img/colecoes/1o-turno-das-eleicoes-municipais-2020/img-006.jpg
+    alt: ""
+  - url: /assets/img/colecoes/1o-turno-das-eleicoes-municipais-2020/img-007.jpg
+    alt: ""
+  - url: /assets/img/colecoes/1o-turno-das-eleicoes-municipais-2020/img-008.jpg
+    alt: ""
+  - url: /assets/img/colecoes/1o-turno-das-eleicoes-municipais-2020/img-009.jpg
+    alt: ""
+  - url: /assets/img/colecoes/1o-turno-das-eleicoes-municipais-2020/img-010.jpg
+    alt: ""
+  - url: /assets/img/colecoes/1o-turno-das-eleicoes-municipais-2020/img-011.jpg
+    alt: ""
+  - url: /assets/img/colecoes/1o-turno-das-eleicoes-municipais-2020/img-012.jpg
+    alt: ""
+  - url: /assets/img/colecoes/1o-turno-das-eleicoes-municipais-2020/img-013.jpg
+    alt: ""
+  - url: /assets/img/colecoes/1o-turno-das-eleicoes-municipais-2020/img-014.png
+    alt: ""
+  - url: /assets/img/colecoes/1o-turno-das-eleicoes-municipais-2020/img-015.jpg
+    alt: ""
+  - url: /assets/img/colecoes/1o-turno-das-eleicoes-municipais-2020/img-016.jpg
+    alt: ""
+  - url: /assets/img/colecoes/1o-turno-das-eleicoes-municipais-2020/img-017.jpg
+    alt: ""
+  - url: /assets/img/colecoes/1o-turno-das-eleicoes-municipais-2020/img-018.jpg
+    alt: ""
+  - url: /assets/img/colecoes/1o-turno-das-eleicoes-municipais-2020/img-019.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/1o-turno-das-eleicoes-municipais-2020/img-020.jpg
+    alt: ""
+  - url: /assets/img/colecoes/1o-turno-das-eleicoes-municipais-2020/img-021.jpg
+    alt: ""
+  - url: /assets/img/colecoes/1o-turno-das-eleicoes-municipais-2020/img-022.jpg
+    alt: ""
+  - url: /assets/img/colecoes/1o-turno-das-eleicoes-municipais-2020/img-023.jpg
+    alt: ""
+  - url: /assets/img/colecoes/1o-turno-das-eleicoes-municipais-2020/img-024.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/1o-turno-das-eleicoes-municipais-2020/img-025.jpg
+    alt: ""
+  - url: /assets/img/colecoes/1o-turno-das-eleicoes-municipais-2020/img-026.jpg
+    alt: ""
+  - url: /assets/img/colecoes/1o-turno-das-eleicoes-municipais-2020/img-027.jpg
+    alt: ""
+  - url: /assets/img/colecoes/1o-turno-das-eleicoes-municipais-2020/img-028.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/1o-turno-das-eleicoes-municipais-2020/img-029.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/1o-turno-das-eleicoes-municipais-2020/img-030.jpg
+    alt: ""
+  - url: /assets/img/colecoes/1o-turno-das-eleicoes-municipais-2020/img-031.jpg
+    alt: ""
+  - url: /assets/img/colecoes/1o-turno-das-eleicoes-municipais-2020/img-032.jpg
+    alt: ""
+  - url: /assets/img/colecoes/1o-turno-das-eleicoes-municipais-2020/img-033.jpg
+    alt: ""
+  - url: /assets/img/colecoes/1o-turno-das-eleicoes-municipais-2020/img-034.jpg
+    alt: ""
+  - url: /assets/img/colecoes/1o-turno-das-eleicoes-municipais-2020/img-035.jpg
+    alt: ""
+  - url: /assets/img/colecoes/1o-turno-das-eleicoes-municipais-2020/img-036.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/1o-turno-das-eleicoes-municipais-2020/img-037.jpg
+    alt: ""
+  - url: /assets/img/colecoes/1o-turno-das-eleicoes-municipais-2020/img-038.jpg
+    alt: ""
+  - url: /assets/img/colecoes/1o-turno-das-eleicoes-municipais-2020/img-039.jpg
+    alt: ""
+  - url: /assets/img/colecoes/1o-turno-das-eleicoes-municipais-2020/img-040.jpg
+    alt: ""
+  - url: /assets/img/colecoes/1o-turno-das-eleicoes-municipais-2020/img-041.jpg
+    alt: ""
+  - url: /assets/img/colecoes/1o-turno-das-eleicoes-municipais-2020/img-042.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/1o-turno-das-eleicoes-municipais-2020/img-043.jpg
+    alt: ""
+  - url: /assets/img/colecoes/1o-turno-das-eleicoes-municipais-2020/img-044.jpg
+    alt: ""
+  - url: /assets/img/colecoes/1o-turno-das-eleicoes-municipais-2020/img-045.jpg
+    alt: ""
+  - url: /assets/img/colecoes/1o-turno-das-eleicoes-municipais-2020/img-046.jpg
+    alt: ""
+  - url: /assets/img/colecoes/1o-turno-das-eleicoes-municipais-2020/img-047.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/1o-turno-das-eleicoes-municipais-2020/img-048.jpg
+    alt: ""
+  - url: /assets/img/colecoes/1o-turno-das-eleicoes-municipais-2020/img-049.jpg
+    alt: ""
+  - url: /assets/img/colecoes/1o-turno-das-eleicoes-municipais-2020/img-050.jpg
+    alt: ""
+  - url: /assets/img/colecoes/1o-turno-das-eleicoes-municipais-2020/img-051.jpg
+    alt: ""
+  - url: /assets/img/colecoes/1o-turno-das-eleicoes-municipais-2020/img-052.jpg
+    alt: ""
+  - url: /assets/img/colecoes/1o-turno-das-eleicoes-municipais-2020/img-053.jpg
+    alt: ""
+  - url: /assets/img/colecoes/1o-turno-das-eleicoes-municipais-2020/img-054.jpg
+    alt: ""
+  - url: /assets/img/colecoes/1o-turno-das-eleicoes-municipais-2020/img-055.jpg
+    alt: ""
+  - url: /assets/img/colecoes/1o-turno-das-eleicoes-municipais-2020/img-056.jpg
+    alt: ""
+  - url: /assets/img/colecoes/1o-turno-das-eleicoes-municipais-2020/img-057.jpg
+    alt: ""
+  - url: /assets/img/colecoes/1o-turno-das-eleicoes-municipais-2020/img-058.jpg
+    alt: ""
+  - url: /assets/img/colecoes/1o-turno-das-eleicoes-municipais-2020/img-059.jpg
+    alt: ""
+  - url: /assets/img/colecoes/1o-turno-das-eleicoes-municipais-2020/img-060.jpg
+    alt: ""
+  - url: /assets/img/colecoes/1o-turno-das-eleicoes-municipais-2020/img-061.jpg
+    alt: ""
+  - url: /assets/img/colecoes/1o-turno-das-eleicoes-municipais-2020/img-062.jpg
+    alt: ""
+  - url: /assets/img/colecoes/1o-turno-das-eleicoes-municipais-2020/img-063.jpg
+    alt: ""
+  - url: /assets/img/colecoes/1o-turno-das-eleicoes-municipais-2020/img-064.jpg
+    alt: ""
+  - url: /assets/img/colecoes/1o-turno-das-eleicoes-municipais-2020/img-065.jpg
+    alt: ""
+  - url: /assets/img/colecoes/1o-turno-das-eleicoes-municipais-2020/img-066.jpg
+    alt: ""
+  - url: /assets/img/colecoes/1o-turno-das-eleicoes-municipais-2020/img-067.jpg
+    alt: ""
+  - url: /assets/img/colecoes/1o-turno-das-eleicoes-municipais-2020/img-068.jpg
+    alt: ""
+  - url: /assets/img/colecoes/1o-turno-das-eleicoes-municipais-2020/img-069.jpg
+    alt: ""
+  - url: /assets/img/colecoes/1o-turno-das-eleicoes-municipais-2020/img-070.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/1o-turno-das-eleicoes-municipais-2020/img-071.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/1o-turno-das-eleicoes-municipais-2020/img-072.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/1o-turno-das-eleicoes-municipais-2020/img-073.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/1o-turno-das-eleicoes-municipais-2020/img-074.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/1o-turno-das-eleicoes-municipais-2020/img-075.jpg
+    alt: ""
+  - url: /assets/img/colecoes/1o-turno-das-eleicoes-municipais-2020/img-076.jpg
+    alt: ""
+  - url: /assets/img/colecoes/1o-turno-das-eleicoes-municipais-2020/img-077.jpg
+    alt: ""
+  - url: /assets/img/colecoes/1o-turno-das-eleicoes-municipais-2020/img-078.jpg
+    alt: ""
+  - url: /assets/img/colecoes/1o-turno-das-eleicoes-municipais-2020/img-079.jpg
+    alt: ""
+  - url: /assets/img/colecoes/1o-turno-das-eleicoes-municipais-2020/img-080.jpg
+    alt: ""
+  - url: /assets/img/colecoes/1o-turno-das-eleicoes-municipais-2020/img-081.jpg
+    alt: ""
+  - url: /assets/img/colecoes/1o-turno-das-eleicoes-municipais-2020/img-082.jpg
+    alt: ""
+  - url: /assets/img/colecoes/1o-turno-das-eleicoes-municipais-2020/img-083.jpg
+    alt: ""
 ---
 
 ## Origem

@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Grupos no Whatsapp para imitar sons"
-date: "2024-01-01"
+date: "2021-06-09 17:26:00 -0300"
 last_modified: ""
 author: ""
 moldura: ""
@@ -18,10 +18,18 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/grupos-no-whatsapp-para-imitar-sons/featured.png
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/grupos-no-whatsapp-para-imitar-sons/img-001.jpg
+    alt: ""
+  - url: /assets/img/colecoes/grupos-no-whatsapp-para-imitar-sons/img-002.png
+    alt: ""
+  - url: /assets/img/colecoes/grupos-no-whatsapp-para-imitar-sons/img-003.png
+    alt: ""
+  - url: /assets/img/colecoes/grupos-no-whatsapp-para-imitar-sons/img-004.png
+    alt: ""
 ---
 
 ### **Origem**

@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Podia Ser a Gente, Mas…"
-date: "2024-01-01"
+date: "2021-06-12 15:16:00 -0300"
 last_modified: ""
 author: ""
 moldura: ""
@@ -18,10 +18,20 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/podia-ser-a-gente-mas/featured.png
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/podia-ser-a-gente-mas/img-001.jpg
+    alt: ""
+  - url: /assets/img/colecoes/podia-ser-a-gente-mas/img-002.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/podia-ser-a-gente-mas/img-003.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/podia-ser-a-gente-mas/img-004.png
+    alt: ""
+  - url: /assets/img/colecoes/podia-ser-a-gente-mas/img-005.png
+    alt: ""
 ---
 
 # Origem

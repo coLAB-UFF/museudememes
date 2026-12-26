@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Turista da Morte (Tourist Guy / Tourist of Death)"
-date: "2024-01-01"
+date: "2021-06-10 15:27:00 -0300"
 last_modified: ""
 author: ""
 moldura: ""
@@ -18,10 +18,30 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/turista-da-morte/featured.jpg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/turista-da-morte/img-001.jpg
+    alt: ""
+  - url: /assets/img/colecoes/turista-da-morte/img-002.jpg
+    alt: ""
+  - url: /assets/img/colecoes/turista-da-morte/img-003.jpg
+    alt: ""
+  - url: /assets/img/colecoes/turista-da-morte/img-004.jpg
+    alt: ""
+  - url: /assets/img/colecoes/turista-da-morte/img-005.jpg
+    alt: ""
+  - url: /assets/img/colecoes/turista-da-morte/img-006.jpg
+    alt: ""
+  - url: /assets/img/colecoes/turista-da-morte/img-007.jpg
+    alt: ""
+  - url: /assets/img/colecoes/turista-da-morte/img-008.jpg
+    alt: ""
+  - url: /assets/img/colecoes/turista-da-morte/img-009.jpg
+    alt: ""
+  - url: /assets/img/colecoes/turista-da-morte/img-010.jpg
+    alt: ""
 ---
 
 O meme Tourist Guy é uma sequência de imagens exploitables em que seu protagonista é o húngaro Péter Guzli, um jovem que, em setembro de 2001, logo após os ataques terroristas de 11 de Setembro, teve uma fotografia sua no World Trade Center em Nova Iorque circulando por toda a internet. A imagem, manipulada pelo Photoshop, apresentava em destaque um avião que se direcionava à torre ao fundo. Orgulhoso da montagem, Guzli enviou a alguns amigos, como piada. Segundo Linda Börzsei, “A imagem se tornou viral, e uma história começou a circular, dando conta de uma explicação de que a câmera fotográfica do rapaz havia sido encontrada entre os destroços das torres colapsadas, com a imagem de um turista que teve sua foto captada segundos antes da colisão do avisão. A fotografia foi enviada em massa (…), incitando todo tipo de teorias da conspiração."

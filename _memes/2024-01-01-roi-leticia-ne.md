@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Roi… Letícia, né?"
-date: "2024-01-01"
+date: "2021-06-08 17:16:00 -0300"
 last_modified: ""
 author: "Lelê a 80km/h"
 moldura: ""
@@ -18,10 +18,48 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/roi-leticia-ne/featured.jpeg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/roi-leticia-ne/img-001.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/roi-leticia-ne/img-002.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/roi-leticia-ne/img-003.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/roi-leticia-ne/img-004.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/roi-leticia-ne/img-005.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/roi-leticia-ne/img-006.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/roi-leticia-ne/img-007.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/roi-leticia-ne/img-008.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/roi-leticia-ne/img-009.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/roi-leticia-ne/img-010.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/roi-leticia-ne/img-011.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/roi-leticia-ne/img-012.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/roi-leticia-ne/img-013.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/roi-leticia-ne/img-014.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/roi-leticia-ne/img-015.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/roi-leticia-ne/img-016.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/roi-leticia-ne/img-017.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/roi-leticia-ne/img-018.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/roi-leticia-ne/img-019.jpeg
+    alt: ""
 ---
 
 ## Origem

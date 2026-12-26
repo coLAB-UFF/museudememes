@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Bernie Sanders na posse de Joe Biden"
-date: "2024-01-01"
+date: "2021-08-03 16:14:00 -0300"
 last_modified: ""
 author: ""
 moldura: ""
@@ -18,10 +18,70 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/bernie-sanders-na-posse-de-joe-biden/featured.jpeg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/bernie-sanders-na-posse-de-joe-biden/img-001.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/bernie-sanders-na-posse-de-joe-biden/img-002.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/bernie-sanders-na-posse-de-joe-biden/img-003.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/bernie-sanders-na-posse-de-joe-biden/img-004.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/bernie-sanders-na-posse-de-joe-biden/img-005.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/bernie-sanders-na-posse-de-joe-biden/img-006.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/bernie-sanders-na-posse-de-joe-biden/img-007.jpg
+    alt: ""
+  - url: /assets/img/colecoes/bernie-sanders-na-posse-de-joe-biden/img-008.jpg
+    alt: ""
+  - url: /assets/img/colecoes/bernie-sanders-na-posse-de-joe-biden/img-009.jpg
+    alt: ""
+  - url: /assets/img/colecoes/bernie-sanders-na-posse-de-joe-biden/img-010.jpg
+    alt: ""
+  - url: /assets/img/colecoes/bernie-sanders-na-posse-de-joe-biden/img-011.jpg
+    alt: ""
+  - url: /assets/img/colecoes/bernie-sanders-na-posse-de-joe-biden/img-012.jpg
+    alt: ""
+  - url: /assets/img/colecoes/bernie-sanders-na-posse-de-joe-biden/img-013.jpg
+    alt: ""
+  - url: /assets/img/colecoes/bernie-sanders-na-posse-de-joe-biden/img-014.jpg
+    alt: ""
+  - url: /assets/img/colecoes/bernie-sanders-na-posse-de-joe-biden/img-015.jpg
+    alt: ""
+  - url: /assets/img/colecoes/bernie-sanders-na-posse-de-joe-biden/img-016.jpg
+    alt: ""
+  - url: /assets/img/colecoes/bernie-sanders-na-posse-de-joe-biden/img-017.jpg
+    alt: ""
+  - url: /assets/img/colecoes/bernie-sanders-na-posse-de-joe-biden/img-018.jpg
+    alt: ""
+  - url: /assets/img/colecoes/bernie-sanders-na-posse-de-joe-biden/img-019.jpg
+    alt: ""
+  - url: /assets/img/colecoes/bernie-sanders-na-posse-de-joe-biden/img-020.jpg
+    alt: ""
+  - url: /assets/img/colecoes/bernie-sanders-na-posse-de-joe-biden/img-021.jpg
+    alt: ""
+  - url: /assets/img/colecoes/bernie-sanders-na-posse-de-joe-biden/img-022.jpg
+    alt: ""
+  - url: /assets/img/colecoes/bernie-sanders-na-posse-de-joe-biden/img-023.jpg
+    alt: ""
+  - url: /assets/img/colecoes/bernie-sanders-na-posse-de-joe-biden/img-024.jpg
+    alt: ""
+  - url: /assets/img/colecoes/bernie-sanders-na-posse-de-joe-biden/img-025.jpg
+    alt: ""
+  - url: /assets/img/colecoes/bernie-sanders-na-posse-de-joe-biden/img-026.jpg
+    alt: ""
+  - url: /assets/img/colecoes/bernie-sanders-na-posse-de-joe-biden/img-027.png
+    alt: ""
+  - url: /assets/img/colecoes/bernie-sanders-na-posse-de-joe-biden/img-028.png
+    alt: ""
+  - url: /assets/img/colecoes/bernie-sanders-na-posse-de-joe-biden/img-029.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/bernie-sanders-na-posse-de-joe-biden/img-030.jpg
+    alt: ""
 ---
 
 ## Origem

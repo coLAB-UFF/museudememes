@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Ah shit, here we go again"
-date: "2024-01-01"
+date: "2021-06-08 16:21:00 -0300"
 last_modified: ""
 author: ""
 moldura: ""
@@ -19,10 +19,28 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/ah-shit-here-we-go-again/img-001.jpg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/ah-shit-here-we-go-again/img-001.jpg
+    alt: ""
+  - url: /assets/img/colecoes/ah-shit-here-we-go-again/img-002.gif
+    alt: ""
+  - url: /assets/img/colecoes/ah-shit-here-we-go-again/img-003.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/ah-shit-here-we-go-again/img-004.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/ah-shit-here-we-go-again/img-005.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/ah-shit-here-we-go-again/img-006.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/ah-shit-here-we-go-again/img-007.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/ah-shit-here-we-go-again/img-008.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/ah-shit-here-we-go-again/img-009.jpeg
+    alt: ""
 ---
 
 ## Origem

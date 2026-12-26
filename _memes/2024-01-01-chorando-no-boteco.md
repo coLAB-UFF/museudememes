@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Chorando no Boteco"
-date: "2024-01-01"
+date: "2021-06-08 11:32:00 -0300"
 last_modified: ""
 author: "Popolin Mello"
 moldura: ""
@@ -18,10 +18,30 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/chorando-no-boteco/featured.jpeg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/chorando-no-boteco/img-001.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/chorando-no-boteco/img-002.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/chorando-no-boteco/img-003.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/chorando-no-boteco/img-004.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/chorando-no-boteco/img-005.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/chorando-no-boteco/img-006.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/chorando-no-boteco/img-007.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/chorando-no-boteco/img-008.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/chorando-no-boteco/img-009.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/chorando-no-boteco/img-010.jpeg
+    alt: ""
 ---
 
 ## Origem

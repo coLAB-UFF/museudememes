@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Newfags Can’t Triforce"
-date: "2024-01-01"
+date: "2021-06-13 16:39:00 -0300"
 last_modified: ""
 author: ""
 moldura: ""
@@ -18,10 +18,40 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/newfags-cant-triforce/featured.png
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/newfags-cant-triforce/img-001.jpg
+    alt: ""
+  - url: /assets/img/colecoes/newfags-cant-triforce/img-002.png
+    alt: ""
+  - url: /assets/img/colecoes/newfags-cant-triforce/img-003.jpg
+    alt: ""
+  - url: /assets/img/colecoes/newfags-cant-triforce/img-004.png
+    alt: ""
+  - url: /assets/img/colecoes/newfags-cant-triforce/img-005.jpg
+    alt: ""
+  - url: /assets/img/colecoes/newfags-cant-triforce/img-006.jpg
+    alt: ""
+  - url: /assets/img/colecoes/newfags-cant-triforce/img-007.png
+    alt: ""
+  - url: /assets/img/colecoes/newfags-cant-triforce/img-008.jpg
+    alt: ""
+  - url: /assets/img/colecoes/newfags-cant-triforce/img-009.jpg
+    alt: ""
+  - url: /assets/img/colecoes/newfags-cant-triforce/img-010.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/newfags-cant-triforce/img-011.jpg
+    alt: ""
+  - url: /assets/img/colecoes/newfags-cant-triforce/img-012.jpg
+    alt: ""
+  - url: /assets/img/colecoes/newfags-cant-triforce/img-013.jpg
+    alt: ""
+  - url: /assets/img/colecoes/newfags-cant-triforce/img-014.jpg
+    alt: ""
+  - url: /assets/img/colecoes/newfags-cant-triforce/img-015.png
+    alt: ""
 ---
 
 # Origem:

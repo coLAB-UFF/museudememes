@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Carminha Perturbada"
-date: "2024-01-01"
+date: "2021-06-08 18:19:00 -0300"
 last_modified: ""
 author: ""
 moldura: ""
@@ -18,10 +18,26 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/carminha-perturbada/featured.jpeg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/carminha-perturbada/img-001.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/carminha-perturbada/img-002.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/carminha-perturbada/img-003.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/carminha-perturbada/img-004.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/carminha-perturbada/img-005.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/carminha-perturbada/img-006.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/carminha-perturbada/img-007.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/carminha-perturbada/img-008.jpeg
+    alt: ""
 ---
 
 ### **Origem**

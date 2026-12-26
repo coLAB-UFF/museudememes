@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Bolsonaro Genocida"
-date: "2024-01-01"
+date: "2021-06-07 21:54:00 -0300"
 last_modified: ""
 author: "Lelê a 80km/h"
 moldura: ""
@@ -18,10 +18,82 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/bolsonaro-genocida/featured.jpeg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/bolsonaro-genocida/img-001.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/bolsonaro-genocida/img-002.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/bolsonaro-genocida/img-003.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/bolsonaro-genocida/img-004.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/bolsonaro-genocida/img-005.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/bolsonaro-genocida/img-006.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/bolsonaro-genocida/img-007.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/bolsonaro-genocida/img-008.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/bolsonaro-genocida/img-009.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/bolsonaro-genocida/img-010.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/bolsonaro-genocida/img-011.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/bolsonaro-genocida/img-012.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/bolsonaro-genocida/img-013.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/bolsonaro-genocida/img-014.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/bolsonaro-genocida/img-015.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/bolsonaro-genocida/img-016.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/bolsonaro-genocida/img-017.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/bolsonaro-genocida/img-018.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/bolsonaro-genocida/img-019.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/bolsonaro-genocida/img-020.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/bolsonaro-genocida/img-021.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/bolsonaro-genocida/img-022.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/bolsonaro-genocida/img-023.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/bolsonaro-genocida/img-024.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/bolsonaro-genocida/img-025.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/bolsonaro-genocida/img-026.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/bolsonaro-genocida/img-027.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/bolsonaro-genocida/img-028.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/bolsonaro-genocida/img-029.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/bolsonaro-genocida/img-030.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/bolsonaro-genocida/img-031.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/bolsonaro-genocida/img-032.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/bolsonaro-genocida/img-033.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/bolsonaro-genocida/img-034.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/bolsonaro-genocida/img-035.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/bolsonaro-genocida/img-036.jpeg
+    alt: ""
 ---
 
 ## Origem

@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Spray de Pimenta no olho dos outros é meme"
-date: "2024-01-01"
+date: "2021-06-12 12:40:00 -0300"
 last_modified: ""
 author: "Dandara Bolada"
 moldura: ""
@@ -18,10 +18,48 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/spray-de-pimenta-no-olho-dos-outros-e-meme/featured.jpg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/spray-de-pimenta-no-olho-dos-outros-e-meme/img-001.jpg
+    alt: ""
+  - url: /assets/img/colecoes/spray-de-pimenta-no-olho-dos-outros-e-meme/img-002.jpg
+    alt: ""
+  - url: /assets/img/colecoes/spray-de-pimenta-no-olho-dos-outros-e-meme/img-003.jpg
+    alt: ""
+  - url: /assets/img/colecoes/spray-de-pimenta-no-olho-dos-outros-e-meme/img-004.jpg
+    alt: ""
+  - url: /assets/img/colecoes/spray-de-pimenta-no-olho-dos-outros-e-meme/img-005.jpg
+    alt: ""
+  - url: /assets/img/colecoes/spray-de-pimenta-no-olho-dos-outros-e-meme/img-006.jpg
+    alt: ""
+  - url: /assets/img/colecoes/spray-de-pimenta-no-olho-dos-outros-e-meme/img-007.jpg
+    alt: ""
+  - url: /assets/img/colecoes/spray-de-pimenta-no-olho-dos-outros-e-meme/img-008.jpg
+    alt: ""
+  - url: /assets/img/colecoes/spray-de-pimenta-no-olho-dos-outros-e-meme/img-009.jpg
+    alt: ""
+  - url: /assets/img/colecoes/spray-de-pimenta-no-olho-dos-outros-e-meme/img-010.jpg
+    alt: ""
+  - url: /assets/img/colecoes/spray-de-pimenta-no-olho-dos-outros-e-meme/img-011.jpg
+    alt: ""
+  - url: /assets/img/colecoes/spray-de-pimenta-no-olho-dos-outros-e-meme/img-012.jpg
+    alt: ""
+  - url: /assets/img/colecoes/spray-de-pimenta-no-olho-dos-outros-e-meme/img-013.jpg
+    alt: ""
+  - url: /assets/img/colecoes/spray-de-pimenta-no-olho-dos-outros-e-meme/img-014.jpg
+    alt: ""
+  - url: /assets/img/colecoes/spray-de-pimenta-no-olho-dos-outros-e-meme/img-015.jpg
+    alt: ""
+  - url: /assets/img/colecoes/spray-de-pimenta-no-olho-dos-outros-e-meme/img-016.jpg
+    alt: ""
+  - url: /assets/img/colecoes/spray-de-pimenta-no-olho-dos-outros-e-meme/img-017.jpg
+    alt: ""
+  - url: /assets/img/colecoes/spray-de-pimenta-no-olho-dos-outros-e-meme/img-018.jpg
+    alt: ""
+  - url: /assets/img/colecoes/spray-de-pimenta-no-olho-dos-outros-e-meme/img-019.jpg
+    alt: ""
 ---
 
 As manifestações populares não são novidade em nenhum país. Em um mundo onde a democracia é cada vez mais importante à sociedade, vemos milhares de pessoas irem às ruas lutarem por diversas causas.

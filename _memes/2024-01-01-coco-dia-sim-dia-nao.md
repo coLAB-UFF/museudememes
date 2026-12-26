@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Cocô dia sim, dia não"
-date: "2024-01-01"
+date: "2021-06-09 18:38:00 -0300"
 last_modified: ""
 author: ""
 moldura: ""
@@ -18,10 +18,30 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/coco-dia-sim-dia-nao/featured.jpeg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/coco-dia-sim-dia-nao/img-001.jpg
+    alt: ""
+  - url: /assets/img/colecoes/coco-dia-sim-dia-nao/img-002.jpg
+    alt: ""
+  - url: /assets/img/colecoes/coco-dia-sim-dia-nao/img-003.jpg
+    alt: ""
+  - url: /assets/img/colecoes/coco-dia-sim-dia-nao/img-004.jpg
+    alt: ""
+  - url: /assets/img/colecoes/coco-dia-sim-dia-nao/img-005.jpg
+    alt: ""
+  - url: /assets/img/colecoes/coco-dia-sim-dia-nao/img-006.jpg
+    alt: ""
+  - url: /assets/img/colecoes/coco-dia-sim-dia-nao/img-007.jpg
+    alt: ""
+  - url: /assets/img/colecoes/coco-dia-sim-dia-nao/img-008.jpg
+    alt: ""
+  - url: /assets/img/colecoes/coco-dia-sim-dia-nao/img-009.jpg
+    alt: ""
+  - url: /assets/img/colecoes/coco-dia-sim-dia-nao/img-010.jpeg
+    alt: ""
 ---
 
 ### **Origem**

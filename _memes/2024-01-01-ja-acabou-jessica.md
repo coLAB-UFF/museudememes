@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Já acabou, Jéssica?"
-date: "2024-01-01"
+date: "2021-06-13 16:00:00 -0300"
 last_modified: ""
 author: ""
 moldura: ""
@@ -18,10 +18,56 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/ja-acabou-jessica/featured.jpg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/ja-acabou-jessica/img-001.png
+    alt: ""
+  - url: /assets/img/colecoes/ja-acabou-jessica/img-002.jpg
+    alt: ""
+  - url: /assets/img/colecoes/ja-acabou-jessica/img-003.jpg
+    alt: ""
+  - url: /assets/img/colecoes/ja-acabou-jessica/img-004.jpg
+    alt: ""
+  - url: /assets/img/colecoes/ja-acabou-jessica/img-005.jpg
+    alt: ""
+  - url: /assets/img/colecoes/ja-acabou-jessica/img-006.jpg
+    alt: ""
+  - url: /assets/img/colecoes/ja-acabou-jessica/img-007.jpg
+    alt: ""
+  - url: /assets/img/colecoes/ja-acabou-jessica/img-008.jpg
+    alt: ""
+  - url: /assets/img/colecoes/ja-acabou-jessica/img-009.jpg
+    alt: ""
+  - url: /assets/img/colecoes/ja-acabou-jessica/img-010.jpg
+    alt: ""
+  - url: /assets/img/colecoes/ja-acabou-jessica/img-011.jpg
+    alt: ""
+  - url: /assets/img/colecoes/ja-acabou-jessica/img-012.jpg
+    alt: ""
+  - url: /assets/img/colecoes/ja-acabou-jessica/img-013.jpg
+    alt: ""
+  - url: /assets/img/colecoes/ja-acabou-jessica/img-014.jpg
+    alt: ""
+  - url: /assets/img/colecoes/ja-acabou-jessica/img-015.jpg
+    alt: ""
+  - url: /assets/img/colecoes/ja-acabou-jessica/img-016.jpg
+    alt: ""
+  - url: /assets/img/colecoes/ja-acabou-jessica/img-017.jpg
+    alt: ""
+  - url: /assets/img/colecoes/ja-acabou-jessica/img-018.jpg
+    alt: ""
+  - url: /assets/img/colecoes/ja-acabou-jessica/img-019.jpg
+    alt: ""
+  - url: /assets/img/colecoes/ja-acabou-jessica/img-020.jpg
+    alt: ""
+  - url: /assets/img/colecoes/ja-acabou-jessica/img-021.jpg
+    alt: ""
+  - url: /assets/img/colecoes/ja-acabou-jessica/img-022.jpg
+    alt: ""
+  - url: /assets/img/colecoes/ja-acabou-jessica/img-023.jpg
+    alt: ""
 ---
 
 # Origem

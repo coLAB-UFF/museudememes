@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Diferentona"
-date: "2024-01-01"
+date: "2021-06-13 17:09:00 -0300"
 last_modified: ""
 author: ""
 moldura: ""
@@ -18,10 +18,48 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/diferentona/featured.png
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/diferentona/img-001.jpg
+    alt: ""
+  - url: /assets/img/colecoes/diferentona/img-002.jpg
+    alt: ""
+  - url: /assets/img/colecoes/diferentona/img-003.jpg
+    alt: ""
+  - url: /assets/img/colecoes/diferentona/img-004.jpg
+    alt: ""
+  - url: /assets/img/colecoes/diferentona/img-005.jpg
+    alt: ""
+  - url: /assets/img/colecoes/diferentona/img-006.jpg
+    alt: ""
+  - url: /assets/img/colecoes/diferentona/img-007.jpg
+    alt: ""
+  - url: /assets/img/colecoes/diferentona/img-008.jpg
+    alt: ""
+  - url: /assets/img/colecoes/diferentona/img-009.jpg
+    alt: ""
+  - url: /assets/img/colecoes/diferentona/img-010.jpg
+    alt: ""
+  - url: /assets/img/colecoes/diferentona/img-011.jpg
+    alt: ""
+  - url: /assets/img/colecoes/diferentona/img-012.jpg
+    alt: ""
+  - url: /assets/img/colecoes/diferentona/img-013.jpg
+    alt: ""
+  - url: /assets/img/colecoes/diferentona/img-014.jpg
+    alt: ""
+  - url: /assets/img/colecoes/diferentona/img-015.jpg
+    alt: ""
+  - url: /assets/img/colecoes/diferentona/img-016.jpg
+    alt: ""
+  - url: /assets/img/colecoes/diferentona/img-017.jpg
+    alt: ""
+  - url: /assets/img/colecoes/diferentona/img-018.jpg
+    alt: ""
+  - url: /assets/img/colecoes/diferentona/img-019.jpg
+    alt: ""
 ---
 
 # Origem

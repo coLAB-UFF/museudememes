@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Occupy em memes"
-date: "2024-01-01"
+date: "2021-06-12 12:28:00 -0300"
 last_modified: ""
 author: "Dandara Bolada"
 moldura: ""
@@ -18,10 +18,36 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/memes-occupy/featured.jpg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/memes-occupy/img-001.jpg
+    alt: ""
+  - url: /assets/img/colecoes/memes-occupy/img-002.png
+    alt: ""
+  - url: /assets/img/colecoes/memes-occupy/img-003.png
+    alt: ""
+  - url: /assets/img/colecoes/memes-occupy/img-004.jpg
+    alt: ""
+  - url: /assets/img/colecoes/memes-occupy/img-005.jpg
+    alt: ""
+  - url: /assets/img/colecoes/memes-occupy/img-006.jpg
+    alt: ""
+  - url: /assets/img/colecoes/memes-occupy/img-007.jpg
+    alt: ""
+  - url: /assets/img/colecoes/memes-occupy/img-008.jpg
+    alt: ""
+  - url: /assets/img/colecoes/memes-occupy/img-009.jpg
+    alt: ""
+  - url: /assets/img/colecoes/memes-occupy/img-010.jpg
+    alt: ""
+  - url: /assets/img/colecoes/memes-occupy/img-011.jpg
+    alt: ""
+  - url: /assets/img/colecoes/memes-occupy/img-012.jpg
+    alt: ""
+  - url: /assets/img/colecoes/memes-occupy/img-013.jpg
+    alt: ""
 ---
 
 O “Occupy Wall Street” ocorreu em 2011 e foi um movimento de resistência nos Estados Unidos. Tinha como intenção protestar contra a desigualdade social e econômica presente no país (em decorrência, principalmente, do setor financeiro – que tem a famosa Wall Street como marca da Bolsa de Valores de Nova Iorque).

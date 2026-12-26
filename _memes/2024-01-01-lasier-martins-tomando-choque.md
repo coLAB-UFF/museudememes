@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Lasier Martins Tomando Choque"
-date: "2024-01-01"
+date: "2021-06-12 09:39:00 -0300"
 last_modified: ""
 author: ""
 moldura: ""
@@ -18,10 +18,16 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/lasier-martins-tomando-choque/featured.jpeg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/lasier-martins-tomando-choque/img-001.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/lasier-martins-tomando-choque/img-002.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/lasier-martins-tomando-choque/img-003.jpeg
+    alt: ""
 ---
 
 # Origem

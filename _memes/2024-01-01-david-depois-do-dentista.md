@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "David Depois do Dentista"
-date: "2024-01-01"
+date: "2021-06-12 12:10:00 -0300"
 last_modified: ""
 author: ""
 moldura: ""
@@ -19,10 +19,34 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/david-depois-do-dentista/featured.gif
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/david-depois-do-dentista/img-001.png
+    alt: ""
+  - url: /assets/img/colecoes/david-depois-do-dentista/img-002.jpg
+    alt: ""
+  - url: /assets/img/colecoes/david-depois-do-dentista/img-003.jpg
+    alt: ""
+  - url: /assets/img/colecoes/david-depois-do-dentista/img-004.jpg
+    alt: ""
+  - url: /assets/img/colecoes/david-depois-do-dentista/img-005.jpg
+    alt: ""
+  - url: /assets/img/colecoes/david-depois-do-dentista/img-006.gif
+    alt: ""
+  - url: /assets/img/colecoes/david-depois-do-dentista/img-007.jpg
+    alt: ""
+  - url: /assets/img/colecoes/david-depois-do-dentista/img-008.jpg
+    alt: ""
+  - url: /assets/img/colecoes/david-depois-do-dentista/img-009.gif
+    alt: ""
+  - url: /assets/img/colecoes/david-depois-do-dentista/img-010.jpg
+    alt: ""
+  - url: /assets/img/colecoes/david-depois-do-dentista/img-011.jpg
+    alt: ""
+  - url: /assets/img/colecoes/david-depois-do-dentista/img-012.jpg
+    alt: ""
 ---
 
 # Origem

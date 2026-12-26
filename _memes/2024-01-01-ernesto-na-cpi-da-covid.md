@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "CPI da Covid- Ernesto Araújo"
-date: "2024-01-01"
+date: "2021-07-06 17:44:00 -0300"
 last_modified: ""
 author: ""
 moldura: ""
@@ -19,7 +19,7 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/ernesto-na-cpi-da-covid/featured.png
 excerpt: ""
 tags: []
 gallery: []

@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "O Brasil tá lascado!"
-date: "2024-01-01"
+date: "2022-01-10 15:58:00 -0300"
 last_modified: ""
 author: "Lelê a 80km/h"
 moldura: ""
@@ -18,10 +18,116 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/o-brasil-ta-lascado/featured.jpg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/o-brasil-ta-lascado/img-001.jpg
+    alt: ""
+  - url: /assets/img/colecoes/o-brasil-ta-lascado/img-002.jpg
+    alt: ""
+  - url: /assets/img/colecoes/o-brasil-ta-lascado/img-003.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/o-brasil-ta-lascado/img-004.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/o-brasil-ta-lascado/img-005.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/o-brasil-ta-lascado/img-006.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/o-brasil-ta-lascado/img-007.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/o-brasil-ta-lascado/img-008.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/o-brasil-ta-lascado/img-009.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/o-brasil-ta-lascado/img-010.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/o-brasil-ta-lascado/img-011.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/o-brasil-ta-lascado/img-012.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/o-brasil-ta-lascado/img-013.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/o-brasil-ta-lascado/img-014.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/o-brasil-ta-lascado/img-015.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/o-brasil-ta-lascado/img-016.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/o-brasil-ta-lascado/img-017.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/o-brasil-ta-lascado/img-018.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/o-brasil-ta-lascado/img-019.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/o-brasil-ta-lascado/img-020.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/o-brasil-ta-lascado/img-021.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/o-brasil-ta-lascado/img-022.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/o-brasil-ta-lascado/img-023.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/o-brasil-ta-lascado/img-024.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/o-brasil-ta-lascado/img-025.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/o-brasil-ta-lascado/img-026.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/o-brasil-ta-lascado/img-027.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/o-brasil-ta-lascado/img-028.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/o-brasil-ta-lascado/img-029.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/o-brasil-ta-lascado/img-030.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/o-brasil-ta-lascado/img-031.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/o-brasil-ta-lascado/img-032.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/o-brasil-ta-lascado/img-033.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/o-brasil-ta-lascado/img-034.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/o-brasil-ta-lascado/img-035.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/o-brasil-ta-lascado/img-036.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/o-brasil-ta-lascado/img-037.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/o-brasil-ta-lascado/img-038.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/o-brasil-ta-lascado/img-039.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/o-brasil-ta-lascado/img-040.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/o-brasil-ta-lascado/img-041.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/o-brasil-ta-lascado/img-042.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/o-brasil-ta-lascado/img-043.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/o-brasil-ta-lascado/img-044.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/o-brasil-ta-lascado/img-045.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/o-brasil-ta-lascado/img-046.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/o-brasil-ta-lascado/img-047.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/o-brasil-ta-lascado/img-048.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/o-brasil-ta-lascado/img-049.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/o-brasil-ta-lascado/img-050.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/o-brasil-ta-lascado/img-051.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/o-brasil-ta-lascado/img-052.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/o-brasil-ta-lascado/img-053.jpeg
+    alt: ""
 ---
 
 ## Origem

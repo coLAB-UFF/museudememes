@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Cavalo Caramelo RS"
-date: "2024-01-01"
+date: "2024-06-17 11:38:00 -0300"
 last_modified: ""
 author: "Guilherme Coelho"
 moldura: ""
@@ -19,10 +19,22 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/cavalo-caramelo-rs/featured.jpg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/cavalo-caramelo-rs/img-001.jpg
+    alt: ""
+  - url: /assets/img/colecoes/cavalo-caramelo-rs/img-002.png
+    alt: ""
+  - url: /assets/img/colecoes/cavalo-caramelo-rs/img-003.jpg
+    alt: ""
+  - url: /assets/img/colecoes/cavalo-caramelo-rs/img-004.jpg
+    alt: ""
+  - url: /assets/img/colecoes/cavalo-caramelo-rs/img-005.avif
+    alt: ""
+  - url: /assets/img/colecoes/cavalo-caramelo-rs/img-006.webp
+    alt: ""
 ---
 
 ## Origem

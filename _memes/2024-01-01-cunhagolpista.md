@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "#CunhaGolpista"
-date: "2024-01-01"
+date: "2021-06-10 17:09:00 -0300"
 last_modified: ""
 author: ""
 moldura: ""
@@ -18,10 +18,22 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/cunhagolpista/featured.jpg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/cunhagolpista/img-001.jpg
+    alt: ""
+  - url: /assets/img/colecoes/cunhagolpista/img-002.jpg
+    alt: ""
+  - url: /assets/img/colecoes/cunhagolpista/img-003.jpg
+    alt: ""
+  - url: /assets/img/colecoes/cunhagolpista/img-004.jpg
+    alt: ""
+  - url: /assets/img/colecoes/cunhagolpista/img-005.jpg
+    alt: ""
+  - url: /assets/img/colecoes/cunhagolpista/img-006.jpg
+    alt: ""
 ---
 
 Na madrugada de quarta-feira, dia 1 de Julho, foi votada a Proposta de Emenda Constitucional que propõe a redução da maioridade penal de 18 para 16 anos. A principio, a PEC foi rejeitada pelo congresso, mas no dia seguinte, o texto foi reformulado e aprovado com 323 votos favoráveis. A proposta aprovada compreende a redução da maioridade penal em três casos em especial: crimes hediondos, homicídio doloso e lesão corporal seguinda de morte.

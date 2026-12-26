@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Cara Ridiculamente Fotogênico"
-date: "2024-01-01"
+date: "2021-06-13 15:10:00 -0300"
 last_modified: ""
 author: "Dandara Bolada"
 moldura: ""
@@ -18,10 +18,40 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/ridiculously-photogenic-guy/featured.jpg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/ridiculously-photogenic-guy/img-001.jpg
+    alt: ""
+  - url: /assets/img/colecoes/ridiculously-photogenic-guy/img-002.png
+    alt: ""
+  - url: /assets/img/colecoes/ridiculously-photogenic-guy/img-003.jpg
+    alt: ""
+  - url: /assets/img/colecoes/ridiculously-photogenic-guy/img-004.jpg
+    alt: ""
+  - url: /assets/img/colecoes/ridiculously-photogenic-guy/img-005.jpg
+    alt: ""
+  - url: /assets/img/colecoes/ridiculously-photogenic-guy/img-006.jpg
+    alt: ""
+  - url: /assets/img/colecoes/ridiculously-photogenic-guy/img-007.jpg
+    alt: ""
+  - url: /assets/img/colecoes/ridiculously-photogenic-guy/img-008.jpg
+    alt: ""
+  - url: /assets/img/colecoes/ridiculously-photogenic-guy/img-009.jpg
+    alt: ""
+  - url: /assets/img/colecoes/ridiculously-photogenic-guy/img-010.jpg
+    alt: ""
+  - url: /assets/img/colecoes/ridiculously-photogenic-guy/img-011.jpg
+    alt: ""
+  - url: /assets/img/colecoes/ridiculously-photogenic-guy/img-012.jpg
+    alt: ""
+  - url: /assets/img/colecoes/ridiculously-photogenic-guy/img-013.jpg
+    alt: ""
+  - url: /assets/img/colecoes/ridiculously-photogenic-guy/img-014.jpg
+    alt: ""
+  - url: /assets/img/colecoes/ridiculously-photogenic-guy/img-015.jpg
+    alt: ""
 ---
 
 [![3a5ab17bf9d3597e3f6224cbb53f701e.600x](http://www.museudememes.com.br/wp-content/uploads/2015/08/3a5ab17bf9d3597e3f6224cbb53f701e.600x-214x300.jpg)](http://www.museudememes.com.br/wp-content/uploads/2015/08/3a5ab17bf9d3597e3f6224cbb53f701e.600x.jpg)Se traduzirmos o nome desse meme ao pé da letra, ele seria chamado aqui no Brasil de “Cara Ridiculamente Fotogênico" – e é exatamente esse o seu sentindo. Caracterizado pela foto de um homem sorridente, que foi fotografado durante uma corrida em 2012, esse cara virou meme por um simples motivo: [ser ridiculamente fotogênico](https://www.youtube.com/watch?v=xjs2PZEh-ZQ).

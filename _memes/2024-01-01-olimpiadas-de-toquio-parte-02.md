@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Olimpíadas de Tóquio- Parte 02"
-date: "2024-01-01"
+date: "2021-11-08 14:27:00 -0300"
 last_modified: ""
 author: ""
 moldura: ""
@@ -17,10 +17,40 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/olimpiadas-de-toquio-parte-02/featured.png
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-02/img-001.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-02/img-002.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-02/img-003.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-02/img-004.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-02/img-005.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-02/img-006.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-02/img-007.jpg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-02/img-008.jpg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-02/img-009.jpg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-02/img-010.jpg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-02/img-011.jpg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-02/img-012.jpg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-02/img-013.jpg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-02/img-014.jpg
+    alt: ""
+  - url: /assets/img/colecoes/olimpiadas-de-toquio-parte-02/img-015.jpg
+    alt: ""
 ---
 
 As Olimpíadas de Tóquio chegaram ao fim, porém, o brasileiro não estava preparado para isso. Além de medalhas, o maior evento de esporte do mundo nos rendeu muitos memes. Já abordamos diversos memes dos Jogos Olímpicos [aqui](https://museudememes.com.br/collection/olimpiadas-de-toquio-parte-01), mas temos certeza que vocês sentiram falta de alguns. Por isso, criamos a segunda parte, para analisarmos outros memes dignos de medalha.

@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Nazaré Confusa (Math Lady)"
-date: "2024-01-01"
+date: "2021-06-12 12:02:00 -0300"
 last_modified: ""
 author: ""
 moldura: ""
@@ -18,10 +18,34 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/nazare-confusa/featured.jpg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/nazare-confusa/img-001.png
+    alt: ""
+  - url: /assets/img/colecoes/nazare-confusa/img-002.jpg
+    alt: ""
+  - url: /assets/img/colecoes/nazare-confusa/img-003.jpg
+    alt: ""
+  - url: /assets/img/colecoes/nazare-confusa/img-004.jpg
+    alt: ""
+  - url: /assets/img/colecoes/nazare-confusa/img-005.png
+    alt: ""
+  - url: /assets/img/colecoes/nazare-confusa/img-006.jpg
+    alt: ""
+  - url: /assets/img/colecoes/nazare-confusa/img-007.jpg
+    alt: ""
+  - url: /assets/img/colecoes/nazare-confusa/img-008.jpg
+    alt: ""
+  - url: /assets/img/colecoes/nazare-confusa/img-009.jpg
+    alt: ""
+  - url: /assets/img/colecoes/nazare-confusa/img-010.jpg
+    alt: ""
+  - url: /assets/img/colecoes/nazare-confusa/img-011.jpg
+    alt: ""
+  - url: /assets/img/colecoes/nazare-confusa/img-012.jpg
+    alt: ""
 ---
 
 # Origem

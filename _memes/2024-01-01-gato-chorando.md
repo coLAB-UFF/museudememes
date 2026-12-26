@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Gato chorando"
-date: "2024-01-01"
+date: "2022-05-20 14:55:00 -0300"
 last_modified: ""
 author: "Lelê a 80km/h"
 moldura: ""
@@ -18,10 +18,38 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/gato-chorando/featured.jpg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/gato-chorando/img-001.jpg
+    alt: ""
+  - url: /assets/img/colecoes/gato-chorando/img-002.jpg
+    alt: ""
+  - url: /assets/img/colecoes/gato-chorando/img-003.jpg
+    alt: ""
+  - url: /assets/img/colecoes/gato-chorando/img-004.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/gato-chorando/img-005.jpg
+    alt: ""
+  - url: /assets/img/colecoes/gato-chorando/img-006.jpg
+    alt: ""
+  - url: /assets/img/colecoes/gato-chorando/img-007.png
+    alt: ""
+  - url: /assets/img/colecoes/gato-chorando/img-008.jpg
+    alt: ""
+  - url: /assets/img/colecoes/gato-chorando/img-009.jpg
+    alt: ""
+  - url: /assets/img/colecoes/gato-chorando/img-010.jpg
+    alt: ""
+  - url: /assets/img/colecoes/gato-chorando/img-011.jpg
+    alt: ""
+  - url: /assets/img/colecoes/gato-chorando/img-012.jpg
+    alt: ""
+  - url: /assets/img/colecoes/gato-chorando/img-013.jpg
+    alt: ""
+  - url: /assets/img/colecoes/gato-chorando/img-014.png
+    alt: ""
 ---
 
 ## Origem

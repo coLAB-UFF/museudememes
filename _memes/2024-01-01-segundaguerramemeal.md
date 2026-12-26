@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "#SegundaGuerraMemeal"
-date: "2024-01-01"
+date: "2021-06-12 10:56:00 -0300"
 last_modified: ""
 author: "Rafael Polêmico"
 moldura: ""
@@ -19,10 +19,26 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/segundaguerramemeal/featured.jpg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/segundaguerramemeal/img-001.jpg
+    alt: ""
+  - url: /assets/img/colecoes/segundaguerramemeal/img-002.png
+    alt: ""
+  - url: /assets/img/colecoes/segundaguerramemeal/img-003.jpg
+    alt: ""
+  - url: /assets/img/colecoes/segundaguerramemeal/img-004.png
+    alt: ""
+  - url: /assets/img/colecoes/segundaguerramemeal/img-005.jpg
+    alt: ""
+  - url: /assets/img/colecoes/segundaguerramemeal/img-006.jpg
+    alt: ""
+  - url: /assets/img/colecoes/segundaguerramemeal/img-007.jpg
+    alt: ""
+  - url: /assets/img/colecoes/segundaguerramemeal/img-008.jpg
+    alt: ""
 ---
 
 # Origem

@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Bátima Feira da Fruta"
-date: "2024-01-01"
+date: "2024-08-28 16:57:00 -0300"
 last_modified: ""
 author: "Guilherme Coelho"
 moldura: ""
@@ -19,10 +19,36 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/batima-feira-da-fruta/featured.jpg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/batima-feira-da-fruta/img-001.png
+    alt: ""
+  - url: /assets/img/colecoes/batima-feira-da-fruta/img-002.png
+    alt: ""
+  - url: /assets/img/colecoes/batima-feira-da-fruta/img-003.png
+    alt: ""
+  - url: /assets/img/colecoes/batima-feira-da-fruta/img-004.png
+    alt: ""
+  - url: /assets/img/colecoes/batima-feira-da-fruta/img-005.png
+    alt: ""
+  - url: /assets/img/colecoes/batima-feira-da-fruta/img-006.png
+    alt: ""
+  - url: /assets/img/colecoes/batima-feira-da-fruta/img-007.png
+    alt: ""
+  - url: /assets/img/colecoes/batima-feira-da-fruta/img-008.png
+    alt: ""
+  - url: /assets/img/colecoes/batima-feira-da-fruta/img-009.png
+    alt: ""
+  - url: /assets/img/colecoes/batima-feira-da-fruta/img-010.png
+    alt: ""
+  - url: /assets/img/colecoes/batima-feira-da-fruta/img-011.png
+    alt: ""
+  - url: /assets/img/colecoes/batima-feira-da-fruta/img-012.png
+    alt: ""
+  - url: /assets/img/colecoes/batima-feira-da-fruta/img-013.png
+    alt: ""
 ---
 
 ## Origem

@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Levanta a cabeça, princesa"
-date: "2024-01-01"
+date: "2021-06-12 09:41:00 -0300"
 last_modified: ""
 author: ""
 moldura: ""
@@ -20,10 +20,40 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/levanta-a-cabeca-princesa/featured.jpeg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/levanta-a-cabeca-princesa/img-001.png
+    alt: ""
+  - url: /assets/img/colecoes/levanta-a-cabeca-princesa/img-002.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/levanta-a-cabeca-princesa/img-003.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/levanta-a-cabeca-princesa/img-004.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/levanta-a-cabeca-princesa/img-005.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/levanta-a-cabeca-princesa/img-006.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/levanta-a-cabeca-princesa/img-007.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/levanta-a-cabeca-princesa/img-008.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/levanta-a-cabeca-princesa/img-009.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/levanta-a-cabeca-princesa/img-010.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/levanta-a-cabeca-princesa/img-011.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/levanta-a-cabeca-princesa/img-012.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/levanta-a-cabeca-princesa/img-013.png
+    alt: ""
+  - url: /assets/img/colecoes/levanta-a-cabeca-princesa/img-014.png
+    alt: ""
+  - url: /assets/img/colecoes/levanta-a-cabeca-princesa/img-015.jpeg
+    alt: ""
 ---
 
 # Origem

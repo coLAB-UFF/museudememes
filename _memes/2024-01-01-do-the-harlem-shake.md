@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Do The Harlem Shake"
-date: "2024-01-01"
+date: "2021-06-10 15:55:00 -0300"
 last_modified: ""
 author: ""
 moldura: ""
@@ -18,7 +18,7 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/do-the-harlem-shake/featured.gif
 excerpt: ""
 tags: []
 gallery: []

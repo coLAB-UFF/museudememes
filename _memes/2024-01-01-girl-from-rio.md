@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Girl from Rio"
-date: "2024-01-01"
+date: "2021-10-14 17:00:00 -0300"
 last_modified: ""
 author: "Lelê a 80km/h"
 moldura: ""
@@ -18,10 +18,94 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/girl-from-rio/featured.png
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/girl-from-rio/img-001.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/girl-from-rio/img-002.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/girl-from-rio/img-003.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/girl-from-rio/img-004.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/girl-from-rio/img-005.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/girl-from-rio/img-006.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/girl-from-rio/img-007.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/girl-from-rio/img-008.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/girl-from-rio/img-009.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/girl-from-rio/img-010.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/girl-from-rio/img-011.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/girl-from-rio/img-012.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/girl-from-rio/img-013.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/girl-from-rio/img-014.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/girl-from-rio/img-015.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/girl-from-rio/img-016.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/girl-from-rio/img-017.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/girl-from-rio/img-018.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/girl-from-rio/img-019.jpg
+    alt: ""
+  - url: /assets/img/colecoes/girl-from-rio/img-020.jpg
+    alt: ""
+  - url: /assets/img/colecoes/girl-from-rio/img-021.jpg
+    alt: ""
+  - url: /assets/img/colecoes/girl-from-rio/img-022.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/girl-from-rio/img-023.jpg
+    alt: ""
+  - url: /assets/img/colecoes/girl-from-rio/img-024.jpg
+    alt: ""
+  - url: /assets/img/colecoes/girl-from-rio/img-025.jpg
+    alt: ""
+  - url: /assets/img/colecoes/girl-from-rio/img-026.jpg
+    alt: ""
+  - url: /assets/img/colecoes/girl-from-rio/img-027.jpg
+    alt: ""
+  - url: /assets/img/colecoes/girl-from-rio/img-028.jpg
+    alt: ""
+  - url: /assets/img/colecoes/girl-from-rio/img-029.jpg
+    alt: ""
+  - url: /assets/img/colecoes/girl-from-rio/img-030.jpg
+    alt: ""
+  - url: /assets/img/colecoes/girl-from-rio/img-031.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/girl-from-rio/img-032.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/girl-from-rio/img-033.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/girl-from-rio/img-034.jpg
+    alt: ""
+  - url: /assets/img/colecoes/girl-from-rio/img-035.jpg
+    alt: ""
+  - url: /assets/img/colecoes/girl-from-rio/img-036.jpg
+    alt: ""
+  - url: /assets/img/colecoes/girl-from-rio/img-037.jpg
+    alt: ""
+  - url: /assets/img/colecoes/girl-from-rio/img-038.jpg
+    alt: ""
+  - url: /assets/img/colecoes/girl-from-rio/img-039.jpg
+    alt: ""
+  - url: /assets/img/colecoes/girl-from-rio/img-040.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/girl-from-rio/img-041.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/girl-from-rio/img-042.jpeg
+    alt: ""
 ---
 
 ## Origem

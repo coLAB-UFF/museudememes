@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Vo Xinga Mt No Twitter e Puta Falta De Sacanagem"
-date: "2024-01-01"
+date: "2021-06-10 16:26:00 -0300"
 last_modified: ""
 author: ""
 moldura: ""
@@ -18,10 +18,30 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/vo-xinga-mt-no-twitter-e-puta-falta-de-sacanagem/featured.jpg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/vo-xinga-mt-no-twitter-e-puta-falta-de-sacanagem/img-001.jpg
+    alt: ""
+  - url: /assets/img/colecoes/vo-xinga-mt-no-twitter-e-puta-falta-de-sacanagem/img-002.jpg
+    alt: ""
+  - url: /assets/img/colecoes/vo-xinga-mt-no-twitter-e-puta-falta-de-sacanagem/img-003.jpg
+    alt: ""
+  - url: /assets/img/colecoes/vo-xinga-mt-no-twitter-e-puta-falta-de-sacanagem/img-004.png
+    alt: ""
+  - url: /assets/img/colecoes/vo-xinga-mt-no-twitter-e-puta-falta-de-sacanagem/img-005.jpg
+    alt: ""
+  - url: /assets/img/colecoes/vo-xinga-mt-no-twitter-e-puta-falta-de-sacanagem/img-006.jpg
+    alt: ""
+  - url: /assets/img/colecoes/vo-xinga-mt-no-twitter-e-puta-falta-de-sacanagem/img-007.jpg
+    alt: ""
+  - url: /assets/img/colecoes/vo-xinga-mt-no-twitter-e-puta-falta-de-sacanagem/img-008.jpg
+    alt: ""
+  - url: /assets/img/colecoes/vo-xinga-mt-no-twitter-e-puta-falta-de-sacanagem/img-009.jpg
+    alt: ""
+  - url: /assets/img/colecoes/vo-xinga-mt-no-twitter-e-puta-falta-de-sacanagem/img-010.jpg
+    alt: ""
 ---
 
 No dia 28 de abril de 2010, em uma biblioteca da Grande São Paulo, estava marcada uma tarde de autógrafos com a banda Restart ‐ que possuia uma fiel legião de fãs na época. Horas antes do evento começar, foram distribuídas 250 pulseirinhas para os primeiros fãs da fila ‐ esse seria o número máximo de autógrafos dados naquele dia. No entanto, compareceu ao local uma quantidade extremamente superior de “restarters" do que a produção imaginava; tal fato resultou no cancelamento da sessão.

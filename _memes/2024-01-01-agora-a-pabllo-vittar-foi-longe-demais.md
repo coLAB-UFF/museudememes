@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Agora a Pabllo Vittar foi longe demais"
-date: "2024-01-01"
+date: "2021-06-10 15:57:00 -0300"
 last_modified: ""
 author: ""
 moldura: ""
@@ -18,10 +18,26 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/agora-a-pabllo-vittar-foi-longe-demais/featured.jpg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/agora-a-pabllo-vittar-foi-longe-demais/img-001.png
+    alt: ""
+  - url: /assets/img/colecoes/agora-a-pabllo-vittar-foi-longe-demais/img-002.jpg
+    alt: ""
+  - url: /assets/img/colecoes/agora-a-pabllo-vittar-foi-longe-demais/img-003.png
+    alt: ""
+  - url: /assets/img/colecoes/agora-a-pabllo-vittar-foi-longe-demais/img-004.png
+    alt: ""
+  - url: /assets/img/colecoes/agora-a-pabllo-vittar-foi-longe-demais/img-005.png
+    alt: ""
+  - url: /assets/img/colecoes/agora-a-pabllo-vittar-foi-longe-demais/img-006.png
+    alt: ""
+  - url: /assets/img/colecoes/agora-a-pabllo-vittar-foi-longe-demais/img-007.png
+    alt: ""
+  - url: /assets/img/colecoes/agora-a-pabllo-vittar-foi-longe-demais/img-008.png
+    alt: ""
 ---
 
 ### **Origem**

@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Eleição Presidencial Estadunidense 2020"
-date: "2020-11-05"
+date: "2021-06-08 12:47:00 -0300"
 last_modified: ""
 author: "Lelê a 80km/h"
 moldura: ""
@@ -20,10 +20,136 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/eleicao-presidencial-estadunidense-2020/featured.jpeg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/eleicao-presidencial-estadunidense-2020/img-001.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/eleicao-presidencial-estadunidense-2020/img-002.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/eleicao-presidencial-estadunidense-2020/img-003.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/eleicao-presidencial-estadunidense-2020/img-004.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/eleicao-presidencial-estadunidense-2020/img-005.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/eleicao-presidencial-estadunidense-2020/img-006.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/eleicao-presidencial-estadunidense-2020/img-007.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/eleicao-presidencial-estadunidense-2020/img-008.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/eleicao-presidencial-estadunidense-2020/img-009.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/eleicao-presidencial-estadunidense-2020/img-010.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/eleicao-presidencial-estadunidense-2020/img-011.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/eleicao-presidencial-estadunidense-2020/img-012.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/eleicao-presidencial-estadunidense-2020/img-013.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/eleicao-presidencial-estadunidense-2020/img-014.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/eleicao-presidencial-estadunidense-2020/img-015.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/eleicao-presidencial-estadunidense-2020/img-016.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/eleicao-presidencial-estadunidense-2020/img-017.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/eleicao-presidencial-estadunidense-2020/img-018.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/eleicao-presidencial-estadunidense-2020/img-019.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/eleicao-presidencial-estadunidense-2020/img-020.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/eleicao-presidencial-estadunidense-2020/img-021.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/eleicao-presidencial-estadunidense-2020/img-022.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/eleicao-presidencial-estadunidense-2020/img-023.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/eleicao-presidencial-estadunidense-2020/img-024.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/eleicao-presidencial-estadunidense-2020/img-025.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/eleicao-presidencial-estadunidense-2020/img-026.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/eleicao-presidencial-estadunidense-2020/img-027.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/eleicao-presidencial-estadunidense-2020/img-028.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/eleicao-presidencial-estadunidense-2020/img-029.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/eleicao-presidencial-estadunidense-2020/img-030.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/eleicao-presidencial-estadunidense-2020/img-031.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/eleicao-presidencial-estadunidense-2020/img-032.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/eleicao-presidencial-estadunidense-2020/img-033.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/eleicao-presidencial-estadunidense-2020/img-034.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/eleicao-presidencial-estadunidense-2020/img-035.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/eleicao-presidencial-estadunidense-2020/img-036.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/eleicao-presidencial-estadunidense-2020/img-037.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/eleicao-presidencial-estadunidense-2020/img-038.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/eleicao-presidencial-estadunidense-2020/img-039.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/eleicao-presidencial-estadunidense-2020/img-040.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/eleicao-presidencial-estadunidense-2020/img-041.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/eleicao-presidencial-estadunidense-2020/img-042.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/eleicao-presidencial-estadunidense-2020/img-043.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/eleicao-presidencial-estadunidense-2020/img-044.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/eleicao-presidencial-estadunidense-2020/img-045.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/eleicao-presidencial-estadunidense-2020/img-046.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/eleicao-presidencial-estadunidense-2020/img-047.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/eleicao-presidencial-estadunidense-2020/img-048.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/eleicao-presidencial-estadunidense-2020/img-049.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/eleicao-presidencial-estadunidense-2020/img-050.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/eleicao-presidencial-estadunidense-2020/img-051.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/eleicao-presidencial-estadunidense-2020/img-052.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/eleicao-presidencial-estadunidense-2020/img-053.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/eleicao-presidencial-estadunidense-2020/img-054.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/eleicao-presidencial-estadunidense-2020/img-055.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/eleicao-presidencial-estadunidense-2020/img-056.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/eleicao-presidencial-estadunidense-2020/img-057.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/eleicao-presidencial-estadunidense-2020/img-058.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/eleicao-presidencial-estadunidense-2020/img-059.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/eleicao-presidencial-estadunidense-2020/img-060.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/eleicao-presidencial-estadunidense-2020/img-061.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/eleicao-presidencial-estadunidense-2020/img-062.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/eleicao-presidencial-estadunidense-2020/img-063.jpeg
+    alt: ""
 ---
 
 ## Origem

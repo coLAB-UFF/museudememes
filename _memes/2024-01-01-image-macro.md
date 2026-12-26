@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Image Macro"
-date: "2024-01-01"
+date: "2021-06-08 16:27:00 -0300"
 last_modified: ""
 author: "Lelê a 80km/h"
 moldura: ""
@@ -18,10 +18,22 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/image-macro/featured.jpg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/image-macro/img-001.jpg
+    alt: ""
+  - url: /assets/img/colecoes/image-macro/img-002.jpg
+    alt: ""
+  - url: /assets/img/colecoes/image-macro/img-003.png
+    alt: ""
+  - url: /assets/img/colecoes/image-macro/img-004.jpg
+    alt: ""
+  - url: /assets/img/colecoes/image-macro/img-005.jpg
+    alt: ""
+  - url: /assets/img/colecoes/image-macro/img-006.jpg
+    alt: ""
 ---
 
 ## Origem

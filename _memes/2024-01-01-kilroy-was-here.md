@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Kilroy Was Here"
-date: "2024-01-01"
+date: "2021-06-12 11:57:00 -0300"
 last_modified: ""
 author: "Dandara Bolada"
 moldura: ""
@@ -18,10 +18,24 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/kilroy-was-here/featured.jpg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/kilroy-was-here/img-001.jpg
+    alt: ""
+  - url: /assets/img/colecoes/kilroy-was-here/img-002.jpg
+    alt: ""
+  - url: /assets/img/colecoes/kilroy-was-here/img-003.jpg
+    alt: ""
+  - url: /assets/img/colecoes/kilroy-was-here/img-004.jpg
+    alt: ""
+  - url: /assets/img/colecoes/kilroy-was-here/img-005.jpg
+    alt: ""
+  - url: /assets/img/colecoes/kilroy-was-here/img-006.jpg
+    alt: ""
+  - url: /assets/img/colecoes/kilroy-was-here/img-007.png
+    alt: ""
 ---
 
 Ao contrário do que muitos pensam, os memes já existiam antes da era virtual. Embora esse fenômeno sempre tenha feito parte de nossa sociedade, autores como Limor Shifman argumentam que a internet exerceu um importante papel nos aspectos fundamentais dos memes.

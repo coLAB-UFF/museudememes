@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Crivella, corre aqui"
-date: "2024-01-01"
+date: "2021-06-08 11:42:00 -0300"
 last_modified: ""
 author: "Natalia de Belford Roxo"
 moldura: ""
@@ -18,10 +18,28 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/crivella-corre-aqui/featured.jpeg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/crivella-corre-aqui/img-001.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/crivella-corre-aqui/img-002.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/crivella-corre-aqui/img-003.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/crivella-corre-aqui/img-004.png
+    alt: ""
+  - url: /assets/img/colecoes/crivella-corre-aqui/img-005.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/crivella-corre-aqui/img-006.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/crivella-corre-aqui/img-007.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/crivella-corre-aqui/img-008.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/crivella-corre-aqui/img-009.jpeg
+    alt: ""
 ---
 
 ## Origem

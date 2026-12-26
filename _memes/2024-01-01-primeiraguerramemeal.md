@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "#PrimeiraGuerraMemeal"
-date: "2024-01-01"
+date: "2021-06-12 15:18:00 -0300"
 last_modified: ""
 author: "Rafael Polêmico"
 moldura: ""
@@ -20,10 +20,52 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/primeiraguerramemeal/featured.jpg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/primeiraguerramemeal/img-001.png
+    alt: ""
+  - url: /assets/img/colecoes/primeiraguerramemeal/img-002.jpg
+    alt: ""
+  - url: /assets/img/colecoes/primeiraguerramemeal/img-003.png
+    alt: ""
+  - url: /assets/img/colecoes/primeiraguerramemeal/img-004.jpg
+    alt: ""
+  - url: /assets/img/colecoes/primeiraguerramemeal/img-005.jpg
+    alt: ""
+  - url: /assets/img/colecoes/primeiraguerramemeal/img-006.jpg
+    alt: ""
+  - url: /assets/img/colecoes/primeiraguerramemeal/img-007.jpg
+    alt: ""
+  - url: /assets/img/colecoes/primeiraguerramemeal/img-008.jpg
+    alt: ""
+  - url: /assets/img/colecoes/primeiraguerramemeal/img-009.jpg
+    alt: ""
+  - url: /assets/img/colecoes/primeiraguerramemeal/img-010.jpg
+    alt: ""
+  - url: /assets/img/colecoes/primeiraguerramemeal/img-011.jpg
+    alt: ""
+  - url: /assets/img/colecoes/primeiraguerramemeal/img-012.jpg
+    alt: ""
+  - url: /assets/img/colecoes/primeiraguerramemeal/img-013.jpg
+    alt: ""
+  - url: /assets/img/colecoes/primeiraguerramemeal/img-014.png
+    alt: ""
+  - url: /assets/img/colecoes/primeiraguerramemeal/img-015.jpg
+    alt: ""
+  - url: /assets/img/colecoes/primeiraguerramemeal/img-016.jpg
+    alt: ""
+  - url: /assets/img/colecoes/primeiraguerramemeal/img-017.jpg
+    alt: ""
+  - url: /assets/img/colecoes/primeiraguerramemeal/img-018.jpg
+    alt: ""
+  - url: /assets/img/colecoes/primeiraguerramemeal/img-019.jpg
+    alt: ""
+  - url: /assets/img/colecoes/primeiraguerramemeal/img-020.jpg
+    alt: ""
+  - url: /assets/img/colecoes/primeiraguerramemeal/img-021.jpg
+    alt: ""
 ---
 
 # Origem

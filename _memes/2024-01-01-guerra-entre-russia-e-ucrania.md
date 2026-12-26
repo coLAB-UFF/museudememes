@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Guerra entre Rússia e Ucrânia"
-date: "2024-01-01"
+date: "2022-11-01 12:15:00 -0300"
 last_modified: ""
 author: "Lelê a 80km/h"
 moldura: ""
@@ -18,10 +18,100 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/guerra-entre-russia-e-ucrania/featured.jpeg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/guerra-entre-russia-e-ucrania/img-001.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/guerra-entre-russia-e-ucrania/img-002.jpg
+    alt: ""
+  - url: /assets/img/colecoes/guerra-entre-russia-e-ucrania/img-003.jpg
+    alt: ""
+  - url: /assets/img/colecoes/guerra-entre-russia-e-ucrania/img-004.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/guerra-entre-russia-e-ucrania/img-005.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/guerra-entre-russia-e-ucrania/img-006.jpg
+    alt: ""
+  - url: /assets/img/colecoes/guerra-entre-russia-e-ucrania/img-007.jpg
+    alt: ""
+  - url: /assets/img/colecoes/guerra-entre-russia-e-ucrania/img-008.jpg
+    alt: ""
+  - url: /assets/img/colecoes/guerra-entre-russia-e-ucrania/img-009.jpg
+    alt: ""
+  - url: /assets/img/colecoes/guerra-entre-russia-e-ucrania/img-010.jpg
+    alt: ""
+  - url: /assets/img/colecoes/guerra-entre-russia-e-ucrania/img-011.jpg
+    alt: ""
+  - url: /assets/img/colecoes/guerra-entre-russia-e-ucrania/img-012.jpg
+    alt: ""
+  - url: /assets/img/colecoes/guerra-entre-russia-e-ucrania/img-013.jpg
+    alt: ""
+  - url: /assets/img/colecoes/guerra-entre-russia-e-ucrania/img-014.jpg
+    alt: ""
+  - url: /assets/img/colecoes/guerra-entre-russia-e-ucrania/img-015.jpg
+    alt: ""
+  - url: /assets/img/colecoes/guerra-entre-russia-e-ucrania/img-016.jpg
+    alt: ""
+  - url: /assets/img/colecoes/guerra-entre-russia-e-ucrania/img-017.jpg
+    alt: ""
+  - url: /assets/img/colecoes/guerra-entre-russia-e-ucrania/img-018.jpg
+    alt: ""
+  - url: /assets/img/colecoes/guerra-entre-russia-e-ucrania/img-019.jpg
+    alt: ""
+  - url: /assets/img/colecoes/guerra-entre-russia-e-ucrania/img-020.jpg
+    alt: ""
+  - url: /assets/img/colecoes/guerra-entre-russia-e-ucrania/img-021.jpg
+    alt: ""
+  - url: /assets/img/colecoes/guerra-entre-russia-e-ucrania/img-022.png
+    alt: ""
+  - url: /assets/img/colecoes/guerra-entre-russia-e-ucrania/img-023.png
+    alt: ""
+  - url: /assets/img/colecoes/guerra-entre-russia-e-ucrania/img-024.png
+    alt: ""
+  - url: /assets/img/colecoes/guerra-entre-russia-e-ucrania/img-025.png
+    alt: ""
+  - url: /assets/img/colecoes/guerra-entre-russia-e-ucrania/img-026.png
+    alt: ""
+  - url: /assets/img/colecoes/guerra-entre-russia-e-ucrania/img-027.jpg
+    alt: ""
+  - url: /assets/img/colecoes/guerra-entre-russia-e-ucrania/img-028.jpg
+    alt: ""
+  - url: /assets/img/colecoes/guerra-entre-russia-e-ucrania/img-029.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/guerra-entre-russia-e-ucrania/img-030.jpg
+    alt: ""
+  - url: /assets/img/colecoes/guerra-entre-russia-e-ucrania/img-031.jpg
+    alt: ""
+  - url: /assets/img/colecoes/guerra-entre-russia-e-ucrania/img-032.jpg
+    alt: ""
+  - url: /assets/img/colecoes/guerra-entre-russia-e-ucrania/img-033.jpg
+    alt: ""
+  - url: /assets/img/colecoes/guerra-entre-russia-e-ucrania/img-034.jpg
+    alt: ""
+  - url: /assets/img/colecoes/guerra-entre-russia-e-ucrania/img-035.jpg
+    alt: ""
+  - url: /assets/img/colecoes/guerra-entre-russia-e-ucrania/img-036.jpg
+    alt: ""
+  - url: /assets/img/colecoes/guerra-entre-russia-e-ucrania/img-037.jpg
+    alt: ""
+  - url: /assets/img/colecoes/guerra-entre-russia-e-ucrania/img-038.jpg
+    alt: ""
+  - url: /assets/img/colecoes/guerra-entre-russia-e-ucrania/img-039.jpg
+    alt: ""
+  - url: /assets/img/colecoes/guerra-entre-russia-e-ucrania/img-040.jpg
+    alt: ""
+  - url: /assets/img/colecoes/guerra-entre-russia-e-ucrania/img-041.jpg
+    alt: ""
+  - url: /assets/img/colecoes/guerra-entre-russia-e-ucrania/img-042.jpg
+    alt: ""
+  - url: /assets/img/colecoes/guerra-entre-russia-e-ucrania/img-043.jpg
+    alt: ""
+  - url: /assets/img/colecoes/guerra-entre-russia-e-ucrania/img-044.jpg
+    alt: ""
+  - url: /assets/img/colecoes/guerra-entre-russia-e-ucrania/img-045.jpg
+    alt: ""
 ---
 
 ## Origem

@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "NINGUÉM ME TUCUTA, CUTUCA NO FACEBOOK"
-date: "2024-01-01"
+date: "2021-06-12 17:06:00 -0300"
 last_modified: ""
 author: "Rafael Polêmico"
 moldura: ""
@@ -18,7 +18,7 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/ninguem-me-tucuta-cutuca-no-facebook/featured.jpg
 excerpt: ""
 tags: []
 gallery: []

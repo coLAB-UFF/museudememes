@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Queria estar morta"
-date: "2024-01-01"
+date: "2021-06-12 10:02:00 -0300"
 last_modified: ""
 author: ""
 moldura: ""
@@ -18,10 +18,30 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/queria-estar-morta/featured.jpg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/queria-estar-morta/img-001.jpg
+    alt: ""
+  - url: /assets/img/colecoes/queria-estar-morta/img-002.png
+    alt: ""
+  - url: /assets/img/colecoes/queria-estar-morta/img-003.png
+    alt: ""
+  - url: /assets/img/colecoes/queria-estar-morta/img-004.jpg
+    alt: ""
+  - url: /assets/img/colecoes/queria-estar-morta/img-005.jpg
+    alt: ""
+  - url: /assets/img/colecoes/queria-estar-morta/img-006.png
+    alt: ""
+  - url: /assets/img/colecoes/queria-estar-morta/img-007.jpg
+    alt: ""
+  - url: /assets/img/colecoes/queria-estar-morta/img-008.jpg
+    alt: ""
+  - url: /assets/img/colecoes/queria-estar-morta/img-009.jpg
+    alt: ""
+  - url: /assets/img/colecoes/queria-estar-morta/img-010.png
+    alt: ""
 ---
 
 Em junho de 2014, em uma [entrevista](http://lanadellovers.com.br/lana-del-rey/entrevistas/the-guardian-lana-del-rey-eu-queria-estar-morta/) para Tim Jonze, do jornal inglês The Guardian, Lana Del Rey declarou que “queria estar morta" exatamente como seus ídolos, já falecidos, Kurt Cobain e Amy Winehouse – ambos mortos aos 27 anos. Ninguém sabe ao certo se ela realmente gostaria de morrer ou se seria apenas um erro de interpretação por parte do jornalista. O que se sabe é que Lana aparentemente se arrependeu de ter feito essa declaração e decidiu responsabilizar o jornalista pelo equívoco – além de se confundir com o nome dele em alguns de seus “tweets".

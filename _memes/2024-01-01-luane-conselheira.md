@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Luane Conselheira"
-date: "2024-01-01"
+date: "2021-06-12 16:32:00 -0300"
 last_modified: ""
 author: ""
 moldura: ""
@@ -19,10 +19,34 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/luane-conselheira/featured.jpg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/luane-conselheira/img-001.jpg
+    alt: ""
+  - url: /assets/img/colecoes/luane-conselheira/img-002.jpg
+    alt: ""
+  - url: /assets/img/colecoes/luane-conselheira/img-003.jpg
+    alt: ""
+  - url: /assets/img/colecoes/luane-conselheira/img-004.jpg
+    alt: ""
+  - url: /assets/img/colecoes/luane-conselheira/img-005.jpg
+    alt: ""
+  - url: /assets/img/colecoes/luane-conselheira/img-006.jpg
+    alt: ""
+  - url: /assets/img/colecoes/luane-conselheira/img-007.jpg
+    alt: ""
+  - url: /assets/img/colecoes/luane-conselheira/img-008.jpg
+    alt: ""
+  - url: /assets/img/colecoes/luane-conselheira/img-009.jpg
+    alt: ""
+  - url: /assets/img/colecoes/luane-conselheira/img-010.jpg
+    alt: ""
+  - url: /assets/img/colecoes/luane-conselheira/img-011.jpg
+    alt: ""
+  - url: /assets/img/colecoes/luane-conselheira/img-012.jpg
+    alt: ""
 ---
 
 # Origem

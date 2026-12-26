@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Atrasados do ENEM (#ShowDosAtrasados)"
-date: "2024-01-01"
+date: "2021-06-12 11:47:00 -0300"
 last_modified: ""
 author: ""
 moldura: ""
@@ -19,10 +19,58 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/atrasados-do-enem-showdosatrasados/featured.jpg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/atrasados-do-enem-showdosatrasados/img-001.png
+    alt: ""
+  - url: /assets/img/colecoes/atrasados-do-enem-showdosatrasados/img-002.png
+    alt: ""
+  - url: /assets/img/colecoes/atrasados-do-enem-showdosatrasados/img-003.png
+    alt: ""
+  - url: /assets/img/colecoes/atrasados-do-enem-showdosatrasados/img-004.jpg
+    alt: ""
+  - url: /assets/img/colecoes/atrasados-do-enem-showdosatrasados/img-005.jpg
+    alt: ""
+  - url: /assets/img/colecoes/atrasados-do-enem-showdosatrasados/img-006.png
+    alt: ""
+  - url: /assets/img/colecoes/atrasados-do-enem-showdosatrasados/img-007.png
+    alt: ""
+  - url: /assets/img/colecoes/atrasados-do-enem-showdosatrasados/img-008.png
+    alt: ""
+  - url: /assets/img/colecoes/atrasados-do-enem-showdosatrasados/img-009.png
+    alt: ""
+  - url: /assets/img/colecoes/atrasados-do-enem-showdosatrasados/img-010.jpg
+    alt: ""
+  - url: /assets/img/colecoes/atrasados-do-enem-showdosatrasados/img-011.jpg
+    alt: ""
+  - url: /assets/img/colecoes/atrasados-do-enem-showdosatrasados/img-012.png
+    alt: ""
+  - url: /assets/img/colecoes/atrasados-do-enem-showdosatrasados/img-013.jpg
+    alt: ""
+  - url: /assets/img/colecoes/atrasados-do-enem-showdosatrasados/img-014.jpg
+    alt: ""
+  - url: /assets/img/colecoes/atrasados-do-enem-showdosatrasados/img-015.jpg
+    alt: ""
+  - url: /assets/img/colecoes/atrasados-do-enem-showdosatrasados/img-016.jpg
+    alt: ""
+  - url: /assets/img/colecoes/atrasados-do-enem-showdosatrasados/img-017.jpg
+    alt: ""
+  - url: /assets/img/colecoes/atrasados-do-enem-showdosatrasados/img-018.jpg
+    alt: ""
+  - url: /assets/img/colecoes/atrasados-do-enem-showdosatrasados/img-019.jpg
+    alt: ""
+  - url: /assets/img/colecoes/atrasados-do-enem-showdosatrasados/img-020.jpg
+    alt: ""
+  - url: /assets/img/colecoes/atrasados-do-enem-showdosatrasados/img-021.jpg
+    alt: ""
+  - url: /assets/img/colecoes/atrasados-do-enem-showdosatrasados/img-022.jpg
+    alt: ""
+  - url: /assets/img/colecoes/atrasados-do-enem-showdosatrasados/img-023.jpg
+    alt: ""
+  - url: /assets/img/colecoes/atrasados-do-enem-showdosatrasados/img-024.png
+    alt: ""
 ---
 
 # **Origem**

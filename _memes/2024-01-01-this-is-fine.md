@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "This is Fine"
-date: "2024-01-01"
+date: "2021-10-22 16:42:00 -0300"
 last_modified: ""
 author: "Lelê a 80km/h"
 moldura: ""
@@ -18,10 +18,148 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/this-is-fine/featured.jpg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/this-is-fine/img-001.jpg
+    alt: ""
+  - url: /assets/img/colecoes/this-is-fine/img-002.jpg
+    alt: ""
+  - url: /assets/img/colecoes/this-is-fine/img-003.jpg
+    alt: ""
+  - url: /assets/img/colecoes/this-is-fine/img-004.jpg
+    alt: ""
+  - url: /assets/img/colecoes/this-is-fine/img-005.jpg
+    alt: ""
+  - url: /assets/img/colecoes/this-is-fine/img-006.jpg
+    alt: ""
+  - url: /assets/img/colecoes/this-is-fine/img-007.jpg
+    alt: ""
+  - url: /assets/img/colecoes/this-is-fine/img-008.jpg
+    alt: ""
+  - url: /assets/img/colecoes/this-is-fine/img-009.jpg
+    alt: ""
+  - url: /assets/img/colecoes/this-is-fine/img-010.jpg
+    alt: ""
+  - url: /assets/img/colecoes/this-is-fine/img-011.jpg
+    alt: ""
+  - url: /assets/img/colecoes/this-is-fine/img-012.jpg
+    alt: ""
+  - url: /assets/img/colecoes/this-is-fine/img-013.jpg
+    alt: ""
+  - url: /assets/img/colecoes/this-is-fine/img-014.png
+    alt: ""
+  - url: /assets/img/colecoes/this-is-fine/img-015.jpg
+    alt: ""
+  - url: /assets/img/colecoes/this-is-fine/img-016.jpg
+    alt: ""
+  - url: /assets/img/colecoes/this-is-fine/img-017.jpg
+    alt: ""
+  - url: /assets/img/colecoes/this-is-fine/img-018.jpg
+    alt: ""
+  - url: /assets/img/colecoes/this-is-fine/img-019.jpg
+    alt: ""
+  - url: /assets/img/colecoes/this-is-fine/img-020.jpg
+    alt: ""
+  - url: /assets/img/colecoes/this-is-fine/img-021.png
+    alt: ""
+  - url: /assets/img/colecoes/this-is-fine/img-022.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/this-is-fine/img-023.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/this-is-fine/img-024.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/this-is-fine/img-025.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/this-is-fine/img-026.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/this-is-fine/img-027.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/this-is-fine/img-028.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/this-is-fine/img-029.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/this-is-fine/img-030.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/this-is-fine/img-031.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/this-is-fine/img-032.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/this-is-fine/img-033.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/this-is-fine/img-034.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/this-is-fine/img-035.jpg
+    alt: ""
+  - url: /assets/img/colecoes/this-is-fine/img-036.jpg
+    alt: ""
+  - url: /assets/img/colecoes/this-is-fine/img-037.jpg
+    alt: ""
+  - url: /assets/img/colecoes/this-is-fine/img-038.png
+    alt: ""
+  - url: /assets/img/colecoes/this-is-fine/img-039.gif
+    alt: ""
+  - url: /assets/img/colecoes/this-is-fine/img-040.png
+    alt: ""
+  - url: /assets/img/colecoes/this-is-fine/img-041.png
+    alt: ""
+  - url: /assets/img/colecoes/this-is-fine/img-042.png
+    alt: ""
+  - url: /assets/img/colecoes/this-is-fine/img-043.jpg
+    alt: ""
+  - url: /assets/img/colecoes/this-is-fine/img-044.jpg
+    alt: ""
+  - url: /assets/img/colecoes/this-is-fine/img-045.jpg
+    alt: ""
+  - url: /assets/img/colecoes/this-is-fine/img-046.jpg
+    alt: ""
+  - url: /assets/img/colecoes/this-is-fine/img-047.png
+    alt: ""
+  - url: /assets/img/colecoes/this-is-fine/img-048.jpg
+    alt: ""
+  - url: /assets/img/colecoes/this-is-fine/img-049.jpg
+    alt: ""
+  - url: /assets/img/colecoes/this-is-fine/img-050.jpg
+    alt: ""
+  - url: /assets/img/colecoes/this-is-fine/img-051.jpg
+    alt: ""
+  - url: /assets/img/colecoes/this-is-fine/img-052.jpg
+    alt: ""
+  - url: /assets/img/colecoes/this-is-fine/img-053.jpg
+    alt: ""
+  - url: /assets/img/colecoes/this-is-fine/img-054.png
+    alt: ""
+  - url: /assets/img/colecoes/this-is-fine/img-055.jpg
+    alt: ""
+  - url: /assets/img/colecoes/this-is-fine/img-056.jpg
+    alt: ""
+  - url: /assets/img/colecoes/this-is-fine/img-057.jpg
+    alt: ""
+  - url: /assets/img/colecoes/this-is-fine/img-058.jpg
+    alt: ""
+  - url: /assets/img/colecoes/this-is-fine/img-059.jpg
+    alt: ""
+  - url: /assets/img/colecoes/this-is-fine/img-060.jpg
+    alt: ""
+  - url: /assets/img/colecoes/this-is-fine/img-061.gif
+    alt: ""
+  - url: /assets/img/colecoes/this-is-fine/img-062.gif
+    alt: ""
+  - url: /assets/img/colecoes/this-is-fine/img-063.jpg
+    alt: ""
+  - url: /assets/img/colecoes/this-is-fine/img-064.jpg
+    alt: ""
+  - url: /assets/img/colecoes/this-is-fine/img-065.jpg
+    alt: ""
+  - url: /assets/img/colecoes/this-is-fine/img-066.png
+    alt: ""
+  - url: /assets/img/colecoes/this-is-fine/img-067.jpg
+    alt: ""
+  - url: /assets/img/colecoes/this-is-fine/img-068.jpg
+    alt: ""
+  - url: /assets/img/colecoes/this-is-fine/img-069.jpg
+    alt: ""
 ---
 
 ## Origem

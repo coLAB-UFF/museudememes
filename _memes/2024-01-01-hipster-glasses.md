@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Óculos Hipster (Hipster Glasses)"
-date: "2024-01-01"
+date: "2021-06-09 20:21:00 -0300"
 last_modified: ""
 author: "Dandara Bolada"
 moldura: ""
@@ -18,10 +18,34 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/hipster-glasses/featured.jpg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/hipster-glasses/img-001.jpg
+    alt: ""
+  - url: /assets/img/colecoes/hipster-glasses/img-002.jpg
+    alt: ""
+  - url: /assets/img/colecoes/hipster-glasses/img-003.jpg
+    alt: ""
+  - url: /assets/img/colecoes/hipster-glasses/img-004.jpg
+    alt: ""
+  - url: /assets/img/colecoes/hipster-glasses/img-005.jpg
+    alt: ""
+  - url: /assets/img/colecoes/hipster-glasses/img-006.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/hipster-glasses/img-007.jpg
+    alt: ""
+  - url: /assets/img/colecoes/hipster-glasses/img-008.jpg
+    alt: ""
+  - url: /assets/img/colecoes/hipster-glasses/img-009.jpg
+    alt: ""
+  - url: /assets/img/colecoes/hipster-glasses/img-010.jpg
+    alt: ""
+  - url: /assets/img/colecoes/hipster-glasses/img-011.jpg
+    alt: ""
+  - url: /assets/img/colecoes/hipster-glasses/img-012.jpg
+    alt: ""
 ---
 
 # Origem

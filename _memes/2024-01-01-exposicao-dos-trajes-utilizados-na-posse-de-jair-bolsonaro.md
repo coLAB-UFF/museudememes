@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Exposição dos trajes utilizados na posse de Jair Bolsonaro"
-date: "2024-01-01"
+date: "2021-06-08 11:20:00 -0300"
 last_modified: ""
 author: "Lelê a 80km/h"
 moldura: ""
@@ -18,10 +18,36 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/exposicao-dos-trajes-utilizados-na-posse-de-jair-bolsonaro/featured.jpeg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/exposicao-dos-trajes-utilizados-na-posse-de-jair-bolsonaro/img-001.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/exposicao-dos-trajes-utilizados-na-posse-de-jair-bolsonaro/img-002.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/exposicao-dos-trajes-utilizados-na-posse-de-jair-bolsonaro/img-003.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/exposicao-dos-trajes-utilizados-na-posse-de-jair-bolsonaro/img-004.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/exposicao-dos-trajes-utilizados-na-posse-de-jair-bolsonaro/img-005.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/exposicao-dos-trajes-utilizados-na-posse-de-jair-bolsonaro/img-006.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/exposicao-dos-trajes-utilizados-na-posse-de-jair-bolsonaro/img-007.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/exposicao-dos-trajes-utilizados-na-posse-de-jair-bolsonaro/img-008.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/exposicao-dos-trajes-utilizados-na-posse-de-jair-bolsonaro/img-009.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/exposicao-dos-trajes-utilizados-na-posse-de-jair-bolsonaro/img-010.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/exposicao-dos-trajes-utilizados-na-posse-de-jair-bolsonaro/img-011.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/exposicao-dos-trajes-utilizados-na-posse-de-jair-bolsonaro/img-012.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/exposicao-dos-trajes-utilizados-na-posse-de-jair-bolsonaro/img-013.jpeg
+    alt: ""
 ---
 
 ## Origem

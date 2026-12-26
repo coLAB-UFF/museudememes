@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "O Faisão Deprimido"
-date: "2024-01-01"
+date: "2021-06-10 17:28:00 -0300"
 last_modified: ""
 author: ""
 moldura: ""
@@ -18,10 +18,22 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/o-faisao-deprimido/featured.jpg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/o-faisao-deprimido/img-001.jpg
+    alt: ""
+  - url: /assets/img/colecoes/o-faisao-deprimido/img-002.jpg
+    alt: ""
+  - url: /assets/img/colecoes/o-faisao-deprimido/img-003.jpg
+    alt: ""
+  - url: /assets/img/colecoes/o-faisao-deprimido/img-004.jpg
+    alt: ""
+  - url: /assets/img/colecoes/o-faisao-deprimido/img-005.jpg
+    alt: ""
+  - url: /assets/img/colecoes/o-faisao-deprimido/img-006.jpg
+    alt: ""
 ---
 
 MasterChef é um reality show internacional que coloca cozinheiros amadores para realizar diversos desafios semanalmente – cada desafio é baseado em um tipo de culinária. No Brasil, o programa se tornou um grande sucesso do canal Band no ano 2014, e uma das razões desse sucesso é a grande campanha no Twitter a respeito dos episódios. A própria emissora incentiva a criação de conteúdo nessa rede – com muito sucesso, a contagem de tweets que aparece na tela chega na casa dos milhares.

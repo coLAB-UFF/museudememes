@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Já é natal na Leader"
-date: "2024-01-01"
+date: "2022-11-25 14:35:00 -0300"
 last_modified: ""
 author: ""
 moldura: ""
@@ -18,10 +18,42 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/ja-e-natal-na-leader/featured.png
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/ja-e-natal-na-leader/img-001.png
+    alt: ""
+  - url: /assets/img/colecoes/ja-e-natal-na-leader/img-002.png
+    alt: ""
+  - url: /assets/img/colecoes/ja-e-natal-na-leader/img-003.png
+    alt: ""
+  - url: /assets/img/colecoes/ja-e-natal-na-leader/img-004.png
+    alt: ""
+  - url: /assets/img/colecoes/ja-e-natal-na-leader/img-005.png
+    alt: ""
+  - url: /assets/img/colecoes/ja-e-natal-na-leader/img-006.png
+    alt: ""
+  - url: /assets/img/colecoes/ja-e-natal-na-leader/img-007.png
+    alt: ""
+  - url: /assets/img/colecoes/ja-e-natal-na-leader/img-008.png
+    alt: ""
+  - url: /assets/img/colecoes/ja-e-natal-na-leader/img-009.png
+    alt: ""
+  - url: /assets/img/colecoes/ja-e-natal-na-leader/img-010.png
+    alt: ""
+  - url: /assets/img/colecoes/ja-e-natal-na-leader/img-011.png
+    alt: ""
+  - url: /assets/img/colecoes/ja-e-natal-na-leader/img-012.png
+    alt: ""
+  - url: /assets/img/colecoes/ja-e-natal-na-leader/img-013.png
+    alt: ""
+  - url: /assets/img/colecoes/ja-e-natal-na-leader/img-014.png
+    alt: ""
+  - url: /assets/img/colecoes/ja-e-natal-na-leader/img-015.png
+    alt: ""
+  - url: /assets/img/colecoes/ja-e-natal-na-leader/img-016.jpg
+    alt: ""
 ---
 
 ## Origem

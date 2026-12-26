@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Tá pensando que travesti é bagunça?"
-date: "2024-01-01"
+date: "2021-06-12 10:56:00 -0300"
 last_modified: ""
 author: "Rafael Polêmico"
 moldura: ""
@@ -18,10 +18,20 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/ta-pensando-que-travesti-e-bagunca/featured.jpeg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/ta-pensando-que-travesti-e-bagunca/img-001.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/ta-pensando-que-travesti-e-bagunca/img-002.png
+    alt: ""
+  - url: /assets/img/colecoes/ta-pensando-que-travesti-e-bagunca/img-003.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/ta-pensando-que-travesti-e-bagunca/img-004.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/ta-pensando-que-travesti-e-bagunca/img-005.jpeg
+    alt: ""
 ---
 
 # Origem

@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Carminha, Félix Bicha Má e memes de novela"
-date: "2024-01-01"
+date: "2021-06-09 20:01:00 -0300"
 last_modified: ""
 author: ""
 moldura: ""
@@ -18,10 +18,30 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/memes-de-novela/featured.jpg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/memes-de-novela/img-001.png
+    alt: ""
+  - url: /assets/img/colecoes/memes-de-novela/img-002.jpg
+    alt: ""
+  - url: /assets/img/colecoes/memes-de-novela/img-003.jpg
+    alt: ""
+  - url: /assets/img/colecoes/memes-de-novela/img-004.jpg
+    alt: ""
+  - url: /assets/img/colecoes/memes-de-novela/img-005.png
+    alt: ""
+  - url: /assets/img/colecoes/memes-de-novela/img-006.jpg
+    alt: ""
+  - url: /assets/img/colecoes/memes-de-novela/img-007.jpg
+    alt: ""
+  - url: /assets/img/colecoes/memes-de-novela/img-008.jpg
+    alt: ""
+  - url: /assets/img/colecoes/memes-de-novela/img-009.jpg
+    alt: ""
+  - url: /assets/img/colecoes/memes-de-novela/img-010.jpg
+    alt: ""
 ---
 
 # Origem

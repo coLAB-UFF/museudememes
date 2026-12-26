@@ -74,13 +74,29 @@ def ext_of(u):
     e = Path(urlparse(u).path).suffix.lower()
     return e if e else ".jpg"
 
+MAX_W = 1600  # reduz o peso do repositório: imagens maiores são redimensionadas
+
+def optimize(dest):
+    try:
+        from PIL import Image
+        if dest.suffix.lower() not in (".jpg", ".jpeg", ".png"): return
+        im = Image.open(dest)
+        if im.width > MAX_W:
+            im = im.resize((MAX_W, round(im.height * MAX_W / im.width)), Image.LANCZOS)
+        if dest.suffix.lower() == ".png":
+            im.save(dest, optimize=True)
+        else:
+            im.convert("RGB").save(dest, quality=85, optimize=True, progressive=True)
+    except Exception as e:
+        print("  (sem otimização)", dest.name, type(e).__name__)
+
 def download(u, dest):
     if dest.exists() and dest.stat().st_size > 0: return True
     for _ in range(3):
         try:
             r = requests.get(u, headers=H, timeout=40)
             if r.status_code == 200 and r.content:
-                dest.parent.mkdir(parents=True, exist_ok=True); dest.write_bytes(r.content); time.sleep(0.3); return True
+                dest.parent.mkdir(parents=True, exist_ok=True); dest.write_bytes(r.content); optimize(dest); time.sleep(0.3); return True
             if r.status_code == 404:
                 u2 = full(u)
                 if u2 != u: u = u2; continue

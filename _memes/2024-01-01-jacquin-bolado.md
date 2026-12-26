@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Jacquin Bolado"
-date: "2024-01-01"
+date: "2021-07-14 16:38:00 -0300"
 last_modified: ""
 author: "Dandara Bolada"
 moldura: ""
@@ -18,10 +18,82 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/jacquin-bolado/featured.png
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/jacquin-bolado/img-001.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/jacquin-bolado/img-002.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/jacquin-bolado/img-003.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/jacquin-bolado/img-004.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/jacquin-bolado/img-005.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/jacquin-bolado/img-006.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/jacquin-bolado/img-007.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/jacquin-bolado/img-008.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/jacquin-bolado/img-009.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/jacquin-bolado/img-010.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/jacquin-bolado/img-011.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/jacquin-bolado/img-012.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/jacquin-bolado/img-013.jpg
+    alt: ""
+  - url: /assets/img/colecoes/jacquin-bolado/img-014.jpg
+    alt: ""
+  - url: /assets/img/colecoes/jacquin-bolado/img-015.jpg
+    alt: ""
+  - url: /assets/img/colecoes/jacquin-bolado/img-016.jpg
+    alt: ""
+  - url: /assets/img/colecoes/jacquin-bolado/img-017.jpg
+    alt: ""
+  - url: /assets/img/colecoes/jacquin-bolado/img-018.png
+    alt: ""
+  - url: /assets/img/colecoes/jacquin-bolado/img-019.jpg
+    alt: ""
+  - url: /assets/img/colecoes/jacquin-bolado/img-020.png
+    alt: ""
+  - url: /assets/img/colecoes/jacquin-bolado/img-021.jpg
+    alt: ""
+  - url: /assets/img/colecoes/jacquin-bolado/img-022.jpg
+    alt: ""
+  - url: /assets/img/colecoes/jacquin-bolado/img-023.jpg
+    alt: ""
+  - url: /assets/img/colecoes/jacquin-bolado/img-024.jpg
+    alt: ""
+  - url: /assets/img/colecoes/jacquin-bolado/img-025.jpg
+    alt: ""
+  - url: /assets/img/colecoes/jacquin-bolado/img-026.jpg
+    alt: ""
+  - url: /assets/img/colecoes/jacquin-bolado/img-027.jpg
+    alt: ""
+  - url: /assets/img/colecoes/jacquin-bolado/img-028.png
+    alt: ""
+  - url: /assets/img/colecoes/jacquin-bolado/img-029.jpg
+    alt: ""
+  - url: /assets/img/colecoes/jacquin-bolado/img-030.jpg
+    alt: ""
+  - url: /assets/img/colecoes/jacquin-bolado/img-031.jpg
+    alt: ""
+  - url: /assets/img/colecoes/jacquin-bolado/img-032.jpg
+    alt: ""
+  - url: /assets/img/colecoes/jacquin-bolado/img-033.jpg
+    alt: ""
+  - url: /assets/img/colecoes/jacquin-bolado/img-034.jpg
+    alt: ""
+  - url: /assets/img/colecoes/jacquin-bolado/img-035.jpg
+    alt: ""
+  - url: /assets/img/colecoes/jacquin-bolado/img-036.jpg
+    alt: ""
 ---
 
 ## Origem

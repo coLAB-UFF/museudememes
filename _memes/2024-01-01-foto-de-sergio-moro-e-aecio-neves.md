@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Foto de Sérgio Moro e Aécio Neves"
-date: "2024-01-01"
+date: "2021-06-11 20:18:00 -0300"
 last_modified: ""
 author: ""
 moldura: ""
@@ -18,10 +18,30 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/foto-de-sergio-moro-e-aecio-neves/featured.jpg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/foto-de-sergio-moro-e-aecio-neves/img-001.jpg
+    alt: ""
+  - url: /assets/img/colecoes/foto-de-sergio-moro-e-aecio-neves/img-002.jpg
+    alt: ""
+  - url: /assets/img/colecoes/foto-de-sergio-moro-e-aecio-neves/img-003.jpg
+    alt: ""
+  - url: /assets/img/colecoes/foto-de-sergio-moro-e-aecio-neves/img-004.jpg
+    alt: ""
+  - url: /assets/img/colecoes/foto-de-sergio-moro-e-aecio-neves/img-005.jpg
+    alt: ""
+  - url: /assets/img/colecoes/foto-de-sergio-moro-e-aecio-neves/img-006.jpg
+    alt: ""
+  - url: /assets/img/colecoes/foto-de-sergio-moro-e-aecio-neves/img-007.png
+    alt: ""
+  - url: /assets/img/colecoes/foto-de-sergio-moro-e-aecio-neves/img-008.jpg
+    alt: ""
+  - url: /assets/img/colecoes/foto-de-sergio-moro-e-aecio-neves/img-009.jpg
+    alt: ""
+  - url: /assets/img/colecoes/foto-de-sergio-moro-e-aecio-neves/img-010.png
+    alt: ""
 ---
 
 # Origem

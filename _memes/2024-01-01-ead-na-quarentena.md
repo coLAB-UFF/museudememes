@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "EAD na Quarentena"
-date: "2024-01-01"
+date: "2021-06-07 22:54:00 -0300"
 last_modified: ""
 author: ""
 moldura: ""
@@ -18,10 +18,36 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/ead-na-quarentena/featured.jpeg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/ead-na-quarentena/img-001.jpg
+    alt: ""
+  - url: /assets/img/colecoes/ead-na-quarentena/img-002.jpg
+    alt: ""
+  - url: /assets/img/colecoes/ead-na-quarentena/img-003.jpg
+    alt: ""
+  - url: /assets/img/colecoes/ead-na-quarentena/img-004.jpg
+    alt: ""
+  - url: /assets/img/colecoes/ead-na-quarentena/img-005.jpg
+    alt: ""
+  - url: /assets/img/colecoes/ead-na-quarentena/img-006.png
+    alt: ""
+  - url: /assets/img/colecoes/ead-na-quarentena/img-007.jpg
+    alt: ""
+  - url: /assets/img/colecoes/ead-na-quarentena/img-008.jpg
+    alt: ""
+  - url: /assets/img/colecoes/ead-na-quarentena/img-009.jpg
+    alt: ""
+  - url: /assets/img/colecoes/ead-na-quarentena/img-010.png
+    alt: ""
+  - url: /assets/img/colecoes/ead-na-quarentena/img-011.jpg
+    alt: ""
+  - url: /assets/img/colecoes/ead-na-quarentena/img-012.jpg
+    alt: ""
+  - url: /assets/img/colecoes/ead-na-quarentena/img-013.jpg
+    alt: ""
 ---
 
 ## Origem

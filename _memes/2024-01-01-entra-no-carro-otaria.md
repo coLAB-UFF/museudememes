@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Entra no carro, otária"
-date: "2024-01-01"
+date: "2021-06-07 22:13:00 -0300"
 last_modified: ""
 author: ""
 moldura: ""
@@ -18,10 +18,44 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/entra-no-carro-otaria/featured.jpeg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/entra-no-carro-otaria/img-001.jpg
+    alt: ""
+  - url: /assets/img/colecoes/entra-no-carro-otaria/img-002.png
+    alt: ""
+  - url: /assets/img/colecoes/entra-no-carro-otaria/img-003.jpg
+    alt: ""
+  - url: /assets/img/colecoes/entra-no-carro-otaria/img-004.png
+    alt: ""
+  - url: /assets/img/colecoes/entra-no-carro-otaria/img-005.jpg
+    alt: ""
+  - url: /assets/img/colecoes/entra-no-carro-otaria/img-006.png
+    alt: ""
+  - url: /assets/img/colecoes/entra-no-carro-otaria/img-007.jpg
+    alt: ""
+  - url: /assets/img/colecoes/entra-no-carro-otaria/img-008.jpg
+    alt: ""
+  - url: /assets/img/colecoes/entra-no-carro-otaria/img-009.jpg
+    alt: ""
+  - url: /assets/img/colecoes/entra-no-carro-otaria/img-010.jpg
+    alt: ""
+  - url: /assets/img/colecoes/entra-no-carro-otaria/img-011.jpg
+    alt: ""
+  - url: /assets/img/colecoes/entra-no-carro-otaria/img-012.png
+    alt: ""
+  - url: /assets/img/colecoes/entra-no-carro-otaria/img-013.jpg
+    alt: ""
+  - url: /assets/img/colecoes/entra-no-carro-otaria/img-014.jpg
+    alt: ""
+  - url: /assets/img/colecoes/entra-no-carro-otaria/img-015.jpg
+    alt: ""
+  - url: /assets/img/colecoes/entra-no-carro-otaria/img-016.png
+    alt: ""
+  - url: /assets/img/colecoes/entra-no-carro-otaria/img-017.png
+    alt: ""
 ---
 
 ## Origem

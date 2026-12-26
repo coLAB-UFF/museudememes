@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Irmã Zuleide"
-date: "2024-01-01"
+date: "2021-06-12 13:33:00 -0300"
 last_modified: ""
 author: "Dandara Bolada"
 moldura: ""
@@ -18,10 +18,34 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/irma-zuleide/featured.jpeg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/irma-zuleide/img-001.png
+    alt: ""
+  - url: /assets/img/colecoes/irma-zuleide/img-002.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/irma-zuleide/img-003.jpg
+    alt: ""
+  - url: /assets/img/colecoes/irma-zuleide/img-004.jpg
+    alt: ""
+  - url: /assets/img/colecoes/irma-zuleide/img-005.jpg
+    alt: ""
+  - url: /assets/img/colecoes/irma-zuleide/img-006.jpg
+    alt: ""
+  - url: /assets/img/colecoes/irma-zuleide/img-007.jpg
+    alt: ""
+  - url: /assets/img/colecoes/irma-zuleide/img-008.jpg
+    alt: ""
+  - url: /assets/img/colecoes/irma-zuleide/img-009.jpg
+    alt: ""
+  - url: /assets/img/colecoes/irma-zuleide/img-010.jpg
+    alt: ""
+  - url: /assets/img/colecoes/irma-zuleide/img-011.jpg
+    alt: ""
+  - url: /assets/img/colecoes/irma-zuleide/img-012.jpg
+    alt: ""
 ---
 
 O meme da Irmã Zuleide surgiu e ganhou destaque em 2011, interferindo um pouco no formato que estamos acostumados a entender como meme. Irmã Zuleide é também uma webcelebridade e um perfil “fake", que se popularizou através de redes sociais (como Facebook e Twitter), conseguindo milhares de seguidores que começaram a compartilhar seus conhecimentos irônicos.

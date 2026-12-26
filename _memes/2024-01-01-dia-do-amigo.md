@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Dia do Amigo"
-date: "2024-01-01"
+date: "2021-06-10 17:41:00 -0300"
 last_modified: ""
 author: "Dandara Bolada"
 moldura: ""
@@ -18,10 +18,22 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/dia-do-amigo/featured.jpg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/dia-do-amigo/img-001.jpg
+    alt: ""
+  - url: /assets/img/colecoes/dia-do-amigo/img-002.jpg
+    alt: ""
+  - url: /assets/img/colecoes/dia-do-amigo/img-003.jpg
+    alt: ""
+  - url: /assets/img/colecoes/dia-do-amigo/img-004.jpg
+    alt: ""
+  - url: /assets/img/colecoes/dia-do-amigo/img-005.jpg
+    alt: ""
+  - url: /assets/img/colecoes/dia-do-amigo/img-006.jpg
+    alt: ""
 ---
 
 Já é comum que datas como o Dia do Amigo sejam comemoradas em sites de relacionamento e grupos privados como os do aplicativo WhatsApp. Dentro dessas plataformas circulam várias imagens, vídeos e até mesmo aúdios relacionados a data que se comemora, muitos contendo apenas mensagens com recados amorosos para as pessoas do mesmo círculo. Porém, a grande maioria são memes que tem como intenção tornar tudo aquilo uma grande piada.

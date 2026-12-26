@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Avatar de Arco-Íris no Facebook (Love Wins)"
-date: "2024-01-01"
+date: "2021-06-10 16:15:00 -0300"
 last_modified: ""
 author: "Dandara Bolada"
 moldura: ""
@@ -18,10 +18,22 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/arco-iris-no-facebook/featured.jpg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/arco-iris-no-facebook/img-001.jpg
+    alt: ""
+  - url: /assets/img/colecoes/arco-iris-no-facebook/img-002.jpg
+    alt: ""
+  - url: /assets/img/colecoes/arco-iris-no-facebook/img-003.jpg
+    alt: ""
+  - url: /assets/img/colecoes/arco-iris-no-facebook/img-004.jpg
+    alt: ""
+  - url: /assets/img/colecoes/arco-iris-no-facebook/img-005.jpg
+    alt: ""
+  - url: /assets/img/colecoes/arco-iris-no-facebook/img-006.jpg
+    alt: ""
 ---
 
 Junho de 2015 tornou-se um mês marcante, afinal, não é todo o dia que a maior potência do mundo determina que todos os homossexuais do seu país podem se casar, certo? Pois foi exatamente isso que aconteceu, a Suprema Corte dos Estados Unidos legalizou no dia 26 de junho a união civil entre pessoas do mesmo sexo em todos os seus cinquenta estados.

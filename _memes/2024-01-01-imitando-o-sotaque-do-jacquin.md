@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Imitando o sotaque do Jacquin"
-date: "2024-01-01"
+date: "2021-11-03 16:07:00 -0300"
 last_modified: ""
 author: "Lelê a 80km/h"
 moldura: ""
@@ -18,10 +18,70 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/imitando-o-sotaque-do-jacquin/featured.jpg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/imitando-o-sotaque-do-jacquin/img-001.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/imitando-o-sotaque-do-jacquin/img-002.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/imitando-o-sotaque-do-jacquin/img-003.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/imitando-o-sotaque-do-jacquin/img-004.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/imitando-o-sotaque-do-jacquin/img-005.jpg
+    alt: ""
+  - url: /assets/img/colecoes/imitando-o-sotaque-do-jacquin/img-006.jpg
+    alt: ""
+  - url: /assets/img/colecoes/imitando-o-sotaque-do-jacquin/img-007.jpg
+    alt: ""
+  - url: /assets/img/colecoes/imitando-o-sotaque-do-jacquin/img-008.jpg
+    alt: ""
+  - url: /assets/img/colecoes/imitando-o-sotaque-do-jacquin/img-009.jpg
+    alt: ""
+  - url: /assets/img/colecoes/imitando-o-sotaque-do-jacquin/img-010.png
+    alt: ""
+  - url: /assets/img/colecoes/imitando-o-sotaque-do-jacquin/img-011.jpg
+    alt: ""
+  - url: /assets/img/colecoes/imitando-o-sotaque-do-jacquin/img-012.jpg
+    alt: ""
+  - url: /assets/img/colecoes/imitando-o-sotaque-do-jacquin/img-013.jpg
+    alt: ""
+  - url: /assets/img/colecoes/imitando-o-sotaque-do-jacquin/img-014.jpg
+    alt: ""
+  - url: /assets/img/colecoes/imitando-o-sotaque-do-jacquin/img-015.jpg
+    alt: ""
+  - url: /assets/img/colecoes/imitando-o-sotaque-do-jacquin/img-016.jpg
+    alt: ""
+  - url: /assets/img/colecoes/imitando-o-sotaque-do-jacquin/img-017.jpg
+    alt: ""
+  - url: /assets/img/colecoes/imitando-o-sotaque-do-jacquin/img-018.jpg
+    alt: ""
+  - url: /assets/img/colecoes/imitando-o-sotaque-do-jacquin/img-019.jpg
+    alt: ""
+  - url: /assets/img/colecoes/imitando-o-sotaque-do-jacquin/img-020.jpg
+    alt: ""
+  - url: /assets/img/colecoes/imitando-o-sotaque-do-jacquin/img-021.jpg
+    alt: ""
+  - url: /assets/img/colecoes/imitando-o-sotaque-do-jacquin/img-022.png
+    alt: ""
+  - url: /assets/img/colecoes/imitando-o-sotaque-do-jacquin/img-023.jpg
+    alt: ""
+  - url: /assets/img/colecoes/imitando-o-sotaque-do-jacquin/img-024.jpg
+    alt: ""
+  - url: /assets/img/colecoes/imitando-o-sotaque-do-jacquin/img-025.jpg
+    alt: ""
+  - url: /assets/img/colecoes/imitando-o-sotaque-do-jacquin/img-026.jpg
+    alt: ""
+  - url: /assets/img/colecoes/imitando-o-sotaque-do-jacquin/img-027.jpg
+    alt: ""
+  - url: /assets/img/colecoes/imitando-o-sotaque-do-jacquin/img-028.jpg
+    alt: ""
+  - url: /assets/img/colecoes/imitando-o-sotaque-do-jacquin/img-029.jpg
+    alt: ""
+  - url: /assets/img/colecoes/imitando-o-sotaque-do-jacquin/img-030.jpg
+    alt: ""
 ---
 
 ## Origem

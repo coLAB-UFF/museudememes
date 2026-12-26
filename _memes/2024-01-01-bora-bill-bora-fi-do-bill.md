@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Bora Bill! Bora Fi do Bill!!"
-date: "2024-01-01"
+date: "2024-05-23 11:56:00 -0300"
 last_modified: ""
 author: "Guilherme Coelho"
 moldura: ""
@@ -20,10 +20,30 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/bora-bill-bora-fi-do-bill/featured.jpg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/bora-bill-bora-fi-do-bill/img-001.webp
+    alt: ""
+  - url: /assets/img/colecoes/bora-bill-bora-fi-do-bill/img-002.jpg
+    alt: ""
+  - url: /assets/img/colecoes/bora-bill-bora-fi-do-bill/img-003.jpg
+    alt: ""
+  - url: /assets/img/colecoes/bora-bill-bora-fi-do-bill/img-004.jpg
+    alt: ""
+  - url: /assets/img/colecoes/bora-bill-bora-fi-do-bill/img-005.jpg
+    alt: ""
+  - url: /assets/img/colecoes/bora-bill-bora-fi-do-bill/img-006.png
+    alt: ""
+  - url: /assets/img/colecoes/bora-bill-bora-fi-do-bill/img-007.jpg
+    alt: ""
+  - url: /assets/img/colecoes/bora-bill-bora-fi-do-bill/img-008.webp
+    alt: ""
+  - url: /assets/img/colecoes/bora-bill-bora-fi-do-bill/img-009.jpg
+    alt: ""
+  - url: /assets/img/colecoes/bora-bill-bora-fi-do-bill/img-010.png
+    alt: ""
 ---
 
 ## Origem

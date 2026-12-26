@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Que Tiro Foi Esse?"
-date: "2024-01-01"
+date: "2021-06-13 16:56:00 -0300"
 last_modified: ""
 author: ""
 moldura: ""
@@ -18,7 +18,7 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/que-tiro-foi-esse/featured.jpg
 excerpt: ""
 tags: []
 gallery: []

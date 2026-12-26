@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Cristiano Ronaldo e filho"
-date: "2024-01-01"
+date: "2021-06-10 16:10:00 -0300"
 last_modified: ""
 author: ""
 moldura: ""
@@ -18,10 +18,44 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/cristiano-ronaldo-e-filho/featured.jpg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/cristiano-ronaldo-e-filho/img-001.png
+    alt: ""
+  - url: /assets/img/colecoes/cristiano-ronaldo-e-filho/img-002.png
+    alt: ""
+  - url: /assets/img/colecoes/cristiano-ronaldo-e-filho/img-003.png
+    alt: ""
+  - url: /assets/img/colecoes/cristiano-ronaldo-e-filho/img-004.png
+    alt: ""
+  - url: /assets/img/colecoes/cristiano-ronaldo-e-filho/img-005.png
+    alt: ""
+  - url: /assets/img/colecoes/cristiano-ronaldo-e-filho/img-006.png
+    alt: ""
+  - url: /assets/img/colecoes/cristiano-ronaldo-e-filho/img-007.png
+    alt: ""
+  - url: /assets/img/colecoes/cristiano-ronaldo-e-filho/img-008.png
+    alt: ""
+  - url: /assets/img/colecoes/cristiano-ronaldo-e-filho/img-009.png
+    alt: ""
+  - url: /assets/img/colecoes/cristiano-ronaldo-e-filho/img-010.png
+    alt: ""
+  - url: /assets/img/colecoes/cristiano-ronaldo-e-filho/img-011.png
+    alt: ""
+  - url: /assets/img/colecoes/cristiano-ronaldo-e-filho/img-012.jpg
+    alt: ""
+  - url: /assets/img/colecoes/cristiano-ronaldo-e-filho/img-013.jpg
+    alt: ""
+  - url: /assets/img/colecoes/cristiano-ronaldo-e-filho/img-014.jpg
+    alt: ""
+  - url: /assets/img/colecoes/cristiano-ronaldo-e-filho/img-015.jpg
+    alt: ""
+  - url: /assets/img/colecoes/cristiano-ronaldo-e-filho/img-016.jpg
+    alt: ""
+  - url: /assets/img/colecoes/cristiano-ronaldo-e-filho/img-017.jpg
+    alt: ""
 ---
 
 ### **Origem**

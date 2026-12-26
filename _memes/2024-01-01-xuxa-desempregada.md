@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Xuxa Desempregada"
-date: "2024-01-01"
+date: "2021-06-08 17:59:00 -0300"
 last_modified: ""
 author: "Dandara Bolada"
 moldura: ""
@@ -18,10 +18,24 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/xuxa-desempregada/featured.jpg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/xuxa-desempregada/img-001.jpg
+    alt: ""
+  - url: /assets/img/colecoes/xuxa-desempregada/img-002.jpg
+    alt: ""
+  - url: /assets/img/colecoes/xuxa-desempregada/img-003.jpg
+    alt: ""
+  - url: /assets/img/colecoes/xuxa-desempregada/img-004.jpg
+    alt: ""
+  - url: /assets/img/colecoes/xuxa-desempregada/img-005.jpg
+    alt: ""
+  - url: /assets/img/colecoes/xuxa-desempregada/img-006.png
+    alt: ""
+  - url: /assets/img/colecoes/xuxa-desempregada/img-007.png
+    alt: ""
 ---
 
 # Origem

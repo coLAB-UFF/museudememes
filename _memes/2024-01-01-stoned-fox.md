@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Raposinha Chapada (Stoned Fox)"
-date: "2024-01-01"
+date: "2021-06-11 15:25:00 -0300"
 last_modified: ""
 author: ""
 moldura: ""
@@ -18,10 +18,40 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/stoned-fox/featured.jpg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/stoned-fox/img-001.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/stoned-fox/img-002.jpg
+    alt: ""
+  - url: /assets/img/colecoes/stoned-fox/img-003.jpg
+    alt: ""
+  - url: /assets/img/colecoes/stoned-fox/img-004.jpg
+    alt: ""
+  - url: /assets/img/colecoes/stoned-fox/img-005.jpg
+    alt: ""
+  - url: /assets/img/colecoes/stoned-fox/img-006.jpg
+    alt: ""
+  - url: /assets/img/colecoes/stoned-fox/img-007.jpg
+    alt: ""
+  - url: /assets/img/colecoes/stoned-fox/img-008.jpg
+    alt: ""
+  - url: /assets/img/colecoes/stoned-fox/img-009.jpg
+    alt: ""
+  - url: /assets/img/colecoes/stoned-fox/img-010.jpg
+    alt: ""
+  - url: /assets/img/colecoes/stoned-fox/img-011.jpg
+    alt: ""
+  - url: /assets/img/colecoes/stoned-fox/img-012.jpg
+    alt: ""
+  - url: /assets/img/colecoes/stoned-fox/img-013.jpg
+    alt: ""
+  - url: /assets/img/colecoes/stoned-fox/img-014.jpg
+    alt: ""
+  - url: /assets/img/colecoes/stoned-fox/img-015.jpg
+    alt: ""
 ---
 
 # Origem

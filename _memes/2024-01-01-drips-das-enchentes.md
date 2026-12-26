@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Drips das enchentes"
-date: "2024-01-01"
+date: "2024-06-20 18:20:00 -0300"
 last_modified: ""
 author: "Guilherme Coelho"
 moldura: ""
@@ -19,10 +19,30 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/drips-das-enchentes/featured.png
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/drips-das-enchentes/img-001.png
+    alt: ""
+  - url: /assets/img/colecoes/drips-das-enchentes/img-002.png
+    alt: ""
+  - url: /assets/img/colecoes/drips-das-enchentes/img-003.png
+    alt: ""
+  - url: /assets/img/colecoes/drips-das-enchentes/img-004.png
+    alt: ""
+  - url: /assets/img/colecoes/drips-das-enchentes/img-005.png
+    alt: ""
+  - url: /assets/img/colecoes/drips-das-enchentes/img-006.png
+    alt: ""
+  - url: /assets/img/colecoes/drips-das-enchentes/img-007.png
+    alt: ""
+  - url: /assets/img/colecoes/drips-das-enchentes/img-008.png
+    alt: ""
+  - url: /assets/img/colecoes/drips-das-enchentes/img-009.png
+    alt: ""
+  - url: /assets/img/colecoes/drips-das-enchentes/img-010.jpg
+    alt: ""
 ---
 
 ## Origem

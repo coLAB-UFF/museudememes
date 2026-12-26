@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "EUA e Cuba Amigos"
-date: "2024-01-01"
+date: "2021-06-08 17:44:00 -0300"
 last_modified: ""
 author: "Dandara Bolada"
 moldura: ""
@@ -18,10 +18,16 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/eua-e-cuba-amigos/featured.jpg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/eua-e-cuba-amigos/img-001.jpg
+    alt: ""
+  - url: /assets/img/colecoes/eua-e-cuba-amigos/img-002.jpg
+    alt: ""
+  - url: /assets/img/colecoes/eua-e-cuba-amigos/img-003.jpg
+    alt: ""
 ---
 
 ## Origem

@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Ô Malafaia, vai procurar uma *#%@"
-date: "2024-01-01"
+date: "2021-06-10 11:14:00 -0300"
 last_modified: ""
 author: ""
 moldura: ""
@@ -18,10 +18,28 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/o-malafaia-vai-procurar-uma/featured.jpeg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/o-malafaia-vai-procurar-uma/img-001.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/o-malafaia-vai-procurar-uma/img-002.jpg
+    alt: ""
+  - url: /assets/img/colecoes/o-malafaia-vai-procurar-uma/img-003.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/o-malafaia-vai-procurar-uma/img-004.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/o-malafaia-vai-procurar-uma/img-005.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/o-malafaia-vai-procurar-uma/img-006.jpg
+    alt: ""
+  - url: /assets/img/colecoes/o-malafaia-vai-procurar-uma/img-007.jpg
+    alt: ""
+  - url: /assets/img/colecoes/o-malafaia-vai-procurar-uma/img-008.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/o-malafaia-vai-procurar-uma/img-009.jpg
+    alt: ""
 ---
 
 # Origem e difusão

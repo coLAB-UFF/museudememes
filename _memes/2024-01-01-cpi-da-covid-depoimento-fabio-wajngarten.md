@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "CPI da Covid- Depoimento Fábio Wajngarten"
-date: "2024-01-01"
+date: "2021-06-07 20:13:00 -0300"
 last_modified: ""
 author: "Lelê a 80km/h"
 moldura: ""
@@ -18,10 +18,148 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/cpi-da-covid-depoimento-fabio-wajngarten/featured.jpeg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/cpi-da-covid-depoimento-fabio-wajngarten/img-001.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/cpi-da-covid-depoimento-fabio-wajngarten/img-002.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/cpi-da-covid-depoimento-fabio-wajngarten/img-003.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/cpi-da-covid-depoimento-fabio-wajngarten/img-004.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/cpi-da-covid-depoimento-fabio-wajngarten/img-005.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/cpi-da-covid-depoimento-fabio-wajngarten/img-006.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/cpi-da-covid-depoimento-fabio-wajngarten/img-007.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/cpi-da-covid-depoimento-fabio-wajngarten/img-008.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/cpi-da-covid-depoimento-fabio-wajngarten/img-009.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/cpi-da-covid-depoimento-fabio-wajngarten/img-010.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/cpi-da-covid-depoimento-fabio-wajngarten/img-011.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/cpi-da-covid-depoimento-fabio-wajngarten/img-012.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/cpi-da-covid-depoimento-fabio-wajngarten/img-013.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/cpi-da-covid-depoimento-fabio-wajngarten/img-014.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/cpi-da-covid-depoimento-fabio-wajngarten/img-015.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/cpi-da-covid-depoimento-fabio-wajngarten/img-016.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/cpi-da-covid-depoimento-fabio-wajngarten/img-017.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/cpi-da-covid-depoimento-fabio-wajngarten/img-018.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/cpi-da-covid-depoimento-fabio-wajngarten/img-019.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/cpi-da-covid-depoimento-fabio-wajngarten/img-020.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/cpi-da-covid-depoimento-fabio-wajngarten/img-021.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/cpi-da-covid-depoimento-fabio-wajngarten/img-022.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/cpi-da-covid-depoimento-fabio-wajngarten/img-023.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/cpi-da-covid-depoimento-fabio-wajngarten/img-024.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/cpi-da-covid-depoimento-fabio-wajngarten/img-025.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/cpi-da-covid-depoimento-fabio-wajngarten/img-026.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/cpi-da-covid-depoimento-fabio-wajngarten/img-027.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/cpi-da-covid-depoimento-fabio-wajngarten/img-028.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/cpi-da-covid-depoimento-fabio-wajngarten/img-029.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/cpi-da-covid-depoimento-fabio-wajngarten/img-030.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/cpi-da-covid-depoimento-fabio-wajngarten/img-031.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/cpi-da-covid-depoimento-fabio-wajngarten/img-032.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/cpi-da-covid-depoimento-fabio-wajngarten/img-033.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/cpi-da-covid-depoimento-fabio-wajngarten/img-034.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/cpi-da-covid-depoimento-fabio-wajngarten/img-035.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/cpi-da-covid-depoimento-fabio-wajngarten/img-036.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/cpi-da-covid-depoimento-fabio-wajngarten/img-037.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/cpi-da-covid-depoimento-fabio-wajngarten/img-038.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/cpi-da-covid-depoimento-fabio-wajngarten/img-039.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/cpi-da-covid-depoimento-fabio-wajngarten/img-040.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/cpi-da-covid-depoimento-fabio-wajngarten/img-041.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/cpi-da-covid-depoimento-fabio-wajngarten/img-042.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/cpi-da-covid-depoimento-fabio-wajngarten/img-043.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/cpi-da-covid-depoimento-fabio-wajngarten/img-044.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/cpi-da-covid-depoimento-fabio-wajngarten/img-045.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/cpi-da-covid-depoimento-fabio-wajngarten/img-046.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/cpi-da-covid-depoimento-fabio-wajngarten/img-047.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/cpi-da-covid-depoimento-fabio-wajngarten/img-048.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/cpi-da-covid-depoimento-fabio-wajngarten/img-049.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/cpi-da-covid-depoimento-fabio-wajngarten/img-050.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/cpi-da-covid-depoimento-fabio-wajngarten/img-051.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/cpi-da-covid-depoimento-fabio-wajngarten/img-052.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/cpi-da-covid-depoimento-fabio-wajngarten/img-053.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/cpi-da-covid-depoimento-fabio-wajngarten/img-054.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/cpi-da-covid-depoimento-fabio-wajngarten/img-055.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/cpi-da-covid-depoimento-fabio-wajngarten/img-056.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/cpi-da-covid-depoimento-fabio-wajngarten/img-057.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/cpi-da-covid-depoimento-fabio-wajngarten/img-058.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/cpi-da-covid-depoimento-fabio-wajngarten/img-059.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/cpi-da-covid-depoimento-fabio-wajngarten/img-060.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/cpi-da-covid-depoimento-fabio-wajngarten/img-061.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/cpi-da-covid-depoimento-fabio-wajngarten/img-062.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/cpi-da-covid-depoimento-fabio-wajngarten/img-063.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/cpi-da-covid-depoimento-fabio-wajngarten/img-064.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/cpi-da-covid-depoimento-fabio-wajngarten/img-065.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/cpi-da-covid-depoimento-fabio-wajngarten/img-066.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/cpi-da-covid-depoimento-fabio-wajngarten/img-067.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/cpi-da-covid-depoimento-fabio-wajngarten/img-068.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/cpi-da-covid-depoimento-fabio-wajngarten/img-069.jpeg
+    alt: ""
 ---
 
 ## Origem

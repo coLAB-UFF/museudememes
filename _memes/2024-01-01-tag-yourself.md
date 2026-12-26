@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Tag Yourself"
-date: "2024-01-01"
+date: "2021-06-08 17:26:00 -0300"
 last_modified: ""
 author: "Lelê a 80km/h"
 moldura: ""
@@ -18,10 +18,32 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/tag-yourself/featured.jpg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/tag-yourself/img-001.jpg
+    alt: ""
+  - url: /assets/img/colecoes/tag-yourself/img-002.png
+    alt: ""
+  - url: /assets/img/colecoes/tag-yourself/img-003.jpg
+    alt: ""
+  - url: /assets/img/colecoes/tag-yourself/img-004.png
+    alt: ""
+  - url: /assets/img/colecoes/tag-yourself/img-005.png
+    alt: ""
+  - url: /assets/img/colecoes/tag-yourself/img-006.jpg
+    alt: ""
+  - url: /assets/img/colecoes/tag-yourself/img-007.jpg
+    alt: ""
+  - url: /assets/img/colecoes/tag-yourself/img-008.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/tag-yourself/img-009.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/tag-yourself/img-010.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/tag-yourself/img-011.jpeg
+    alt: ""
 ---
 
 ## Origem

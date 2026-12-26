@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Lula Leu 21 Livros em 57 Dias"
-date: "2024-01-01"
+date: "2021-06-11 14:32:00 -0300"
 last_modified: ""
 author: "Bia Diferentona"
 moldura: ""
@@ -18,10 +18,32 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/lula-leu-21-livros-em-57-dias/featured.jpg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/lula-leu-21-livros-em-57-dias/img-001.png
+    alt: ""
+  - url: /assets/img/colecoes/lula-leu-21-livros-em-57-dias/img-002.png
+    alt: ""
+  - url: /assets/img/colecoes/lula-leu-21-livros-em-57-dias/img-003.png
+    alt: ""
+  - url: /assets/img/colecoes/lula-leu-21-livros-em-57-dias/img-004.png
+    alt: ""
+  - url: /assets/img/colecoes/lula-leu-21-livros-em-57-dias/img-005.png
+    alt: ""
+  - url: /assets/img/colecoes/lula-leu-21-livros-em-57-dias/img-006.png
+    alt: ""
+  - url: /assets/img/colecoes/lula-leu-21-livros-em-57-dias/img-007.png
+    alt: ""
+  - url: /assets/img/colecoes/lula-leu-21-livros-em-57-dias/img-008.png
+    alt: ""
+  - url: /assets/img/colecoes/lula-leu-21-livros-em-57-dias/img-009.png
+    alt: ""
+  - url: /assets/img/colecoes/lula-leu-21-livros-em-57-dias/img-010.png
+    alt: ""
+  - url: /assets/img/colecoes/lula-leu-21-livros-em-57-dias/img-011.png
+    alt: ""
 ---
 
 # Origem

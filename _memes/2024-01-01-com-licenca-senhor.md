@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Com licença, senhor"
-date: "2024-01-01"
+date: "2022-09-14 20:57:00 -0300"
 last_modified: ""
 author: "Lelê a 80km/h"
 moldura: ""
@@ -18,10 +18,64 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/com-licenca-senhor/featured.jpg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/com-licenca-senhor/img-001.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/com-licenca-senhor/img-002.jpg
+    alt: ""
+  - url: /assets/img/colecoes/com-licenca-senhor/img-003.jpg
+    alt: ""
+  - url: /assets/img/colecoes/com-licenca-senhor/img-004.jpg
+    alt: ""
+  - url: /assets/img/colecoes/com-licenca-senhor/img-005.jpg
+    alt: ""
+  - url: /assets/img/colecoes/com-licenca-senhor/img-006.jpg
+    alt: ""
+  - url: /assets/img/colecoes/com-licenca-senhor/img-007.jpg
+    alt: ""
+  - url: /assets/img/colecoes/com-licenca-senhor/img-008.png
+    alt: ""
+  - url: /assets/img/colecoes/com-licenca-senhor/img-009.jpg
+    alt: ""
+  - url: /assets/img/colecoes/com-licenca-senhor/img-010.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/com-licenca-senhor/img-011.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/com-licenca-senhor/img-012.jpg
+    alt: ""
+  - url: /assets/img/colecoes/com-licenca-senhor/img-013.jpg
+    alt: ""
+  - url: /assets/img/colecoes/com-licenca-senhor/img-014.jpg
+    alt: ""
+  - url: /assets/img/colecoes/com-licenca-senhor/img-015.jpg
+    alt: ""
+  - url: /assets/img/colecoes/com-licenca-senhor/img-016.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/com-licenca-senhor/img-017.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/com-licenca-senhor/img-018.jpg
+    alt: ""
+  - url: /assets/img/colecoes/com-licenca-senhor/img-019.jpg
+    alt: ""
+  - url: /assets/img/colecoes/com-licenca-senhor/img-020.jpg
+    alt: ""
+  - url: /assets/img/colecoes/com-licenca-senhor/img-021.jpg
+    alt: ""
+  - url: /assets/img/colecoes/com-licenca-senhor/img-022.jpg
+    alt: ""
+  - url: /assets/img/colecoes/com-licenca-senhor/img-023.jpg
+    alt: ""
+  - url: /assets/img/colecoes/com-licenca-senhor/img-024.jpg
+    alt: ""
+  - url: /assets/img/colecoes/com-licenca-senhor/img-025.jpg
+    alt: ""
+  - url: /assets/img/colecoes/com-licenca-senhor/img-026.jpg
+    alt: ""
+  - url: /assets/img/colecoes/com-licenca-senhor/img-027.jpg
+    alt: ""
 ---
 
 ## Origem

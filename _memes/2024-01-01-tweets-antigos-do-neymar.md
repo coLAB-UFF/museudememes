@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Tweets Antigos do Neymar"
-date: "2024-01-01"
+date: "2021-06-13 16:12:00 -0300"
 last_modified: ""
 author: ""
 moldura: ""
@@ -18,10 +18,50 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/tweets-antigos-do-neymar/featured.jpg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/tweets-antigos-do-neymar/img-001.png
+    alt: ""
+  - url: /assets/img/colecoes/tweets-antigos-do-neymar/img-002.png
+    alt: ""
+  - url: /assets/img/colecoes/tweets-antigos-do-neymar/img-003.png
+    alt: ""
+  - url: /assets/img/colecoes/tweets-antigos-do-neymar/img-004.png
+    alt: ""
+  - url: /assets/img/colecoes/tweets-antigos-do-neymar/img-005.png
+    alt: ""
+  - url: /assets/img/colecoes/tweets-antigos-do-neymar/img-006.png
+    alt: ""
+  - url: /assets/img/colecoes/tweets-antigos-do-neymar/img-007.png
+    alt: ""
+  - url: /assets/img/colecoes/tweets-antigos-do-neymar/img-008.png
+    alt: ""
+  - url: /assets/img/colecoes/tweets-antigos-do-neymar/img-009.png
+    alt: ""
+  - url: /assets/img/colecoes/tweets-antigos-do-neymar/img-010.jpg
+    alt: ""
+  - url: /assets/img/colecoes/tweets-antigos-do-neymar/img-011.png
+    alt: ""
+  - url: /assets/img/colecoes/tweets-antigos-do-neymar/img-012.jpg
+    alt: ""
+  - url: /assets/img/colecoes/tweets-antigos-do-neymar/img-013.jpg
+    alt: ""
+  - url: /assets/img/colecoes/tweets-antigos-do-neymar/img-014.jpg
+    alt: ""
+  - url: /assets/img/colecoes/tweets-antigos-do-neymar/img-015.png
+    alt: ""
+  - url: /assets/img/colecoes/tweets-antigos-do-neymar/img-016.png
+    alt: ""
+  - url: /assets/img/colecoes/tweets-antigos-do-neymar/img-017.png
+    alt: ""
+  - url: /assets/img/colecoes/tweets-antigos-do-neymar/img-018.png
+    alt: ""
+  - url: /assets/img/colecoes/tweets-antigos-do-neymar/img-019.png
+    alt: ""
+  - url: /assets/img/colecoes/tweets-antigos-do-neymar/img-020.jpg
+    alt: ""
 ---
 
 # Origem

@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Willy Wonka Irônico (Condescending Wonka)"
-date: "2024-01-01"
+date: "2021-06-09 21:16:00 -0300"
 last_modified: ""
 author: ""
 moldura: ""
@@ -18,10 +18,38 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/willy-wonka-ironico/featured.jpg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/willy-wonka-ironico/img-001.jpg
+    alt: ""
+  - url: /assets/img/colecoes/willy-wonka-ironico/img-002.gif
+    alt: ""
+  - url: /assets/img/colecoes/willy-wonka-ironico/img-003.jpg
+    alt: ""
+  - url: /assets/img/colecoes/willy-wonka-ironico/img-004.jpg
+    alt: ""
+  - url: /assets/img/colecoes/willy-wonka-ironico/img-005.jpg
+    alt: ""
+  - url: /assets/img/colecoes/willy-wonka-ironico/img-006.jpg
+    alt: ""
+  - url: /assets/img/colecoes/willy-wonka-ironico/img-007.jpg
+    alt: ""
+  - url: /assets/img/colecoes/willy-wonka-ironico/img-008.jpg
+    alt: ""
+  - url: /assets/img/colecoes/willy-wonka-ironico/img-009.jpg
+    alt: ""
+  - url: /assets/img/colecoes/willy-wonka-ironico/img-010.jpg
+    alt: ""
+  - url: /assets/img/colecoes/willy-wonka-ironico/img-011.jpg
+    alt: ""
+  - url: /assets/img/colecoes/willy-wonka-ironico/img-012.jpg
+    alt: ""
+  - url: /assets/img/colecoes/willy-wonka-ironico/img-013.jpg
+    alt: ""
+  - url: /assets/img/colecoes/willy-wonka-ironico/img-014.jpg
+    alt: ""
 ---
 
 # Origem e Difusão

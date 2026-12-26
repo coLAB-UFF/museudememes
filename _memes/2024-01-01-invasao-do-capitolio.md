@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Invasão do Capitólio"
-date: "2024-01-01"
+date: "2021-06-07 22:42:00 -0300"
 last_modified: ""
 author: "Popolin Mello"
 moldura: ""
@@ -21,10 +21,62 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/invasao-do-capitolio/featured.jpeg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/invasao-do-capitolio/img-001.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/invasao-do-capitolio/img-002.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/invasao-do-capitolio/img-003.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/invasao-do-capitolio/img-004.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/invasao-do-capitolio/img-005.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/invasao-do-capitolio/img-006.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/invasao-do-capitolio/img-007.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/invasao-do-capitolio/img-008.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/invasao-do-capitolio/img-009.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/invasao-do-capitolio/img-010.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/invasao-do-capitolio/img-011.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/invasao-do-capitolio/img-012.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/invasao-do-capitolio/img-013.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/invasao-do-capitolio/img-014.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/invasao-do-capitolio/img-015.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/invasao-do-capitolio/img-016.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/invasao-do-capitolio/img-017.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/invasao-do-capitolio/img-018.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/invasao-do-capitolio/img-019.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/invasao-do-capitolio/img-020.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/invasao-do-capitolio/img-021.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/invasao-do-capitolio/img-022.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/invasao-do-capitolio/img-023.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/invasao-do-capitolio/img-024.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/invasao-do-capitolio/img-025.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/invasao-do-capitolio/img-026.jpeg
+    alt: ""
 ---
 
 ## Origem

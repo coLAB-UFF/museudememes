@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Manda Nudes"
-date: "2024-01-01"
+date: "2021-06-12 09:54:00 -0300"
 last_modified: ""
 author: ""
 moldura: ""
@@ -18,10 +18,44 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/manda-nudes/featured.png
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/manda-nudes/img-001.jpg
+    alt: ""
+  - url: /assets/img/colecoes/manda-nudes/img-002.jpg
+    alt: ""
+  - url: /assets/img/colecoes/manda-nudes/img-003.jpg
+    alt: ""
+  - url: /assets/img/colecoes/manda-nudes/img-004.jpg
+    alt: ""
+  - url: /assets/img/colecoes/manda-nudes/img-005.jpg
+    alt: ""
+  - url: /assets/img/colecoes/manda-nudes/img-006.jpg
+    alt: ""
+  - url: /assets/img/colecoes/manda-nudes/img-007.jpg
+    alt: ""
+  - url: /assets/img/colecoes/manda-nudes/img-008.jpg
+    alt: ""
+  - url: /assets/img/colecoes/manda-nudes/img-009.jpg
+    alt: ""
+  - url: /assets/img/colecoes/manda-nudes/img-010.jpg
+    alt: ""
+  - url: /assets/img/colecoes/manda-nudes/img-011.jpg
+    alt: ""
+  - url: /assets/img/colecoes/manda-nudes/img-012.jpg
+    alt: ""
+  - url: /assets/img/colecoes/manda-nudes/img-013.jpg
+    alt: ""
+  - url: /assets/img/colecoes/manda-nudes/img-014.jpg
+    alt: ""
+  - url: /assets/img/colecoes/manda-nudes/img-015.jpg
+    alt: ""
+  - url: /assets/img/colecoes/manda-nudes/img-016.png
+    alt: ""
+  - url: /assets/img/colecoes/manda-nudes/img-017.jpg
+    alt: ""
 ---
 
 Recentemente, surgiu nas redes uma nova moda: a de pedir nudes. Essa febre tem repercutido bastante, principalmente no Twitter e no Tumblr (rendendo diversas publicações que se alastram em outras mídias sociais , como o Facebook e o Whatsapp). Mas o que seria uma nude?

@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Esquilo Dramático (Dramatic Chipmunk / Dramatic Prairie Dog)"
-date: "2024-01-01"
+date: "2021-06-10 12:28:00 -0300"
 last_modified: ""
 author: ""
 moldura: ""
@@ -18,10 +18,24 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/esquilo-dramatico/featured.gif
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/esquilo-dramatico/img-001.jpg
+    alt: ""
+  - url: /assets/img/colecoes/esquilo-dramatico/img-002.gif
+    alt: ""
+  - url: /assets/img/colecoes/esquilo-dramatico/img-003.jpg
+    alt: ""
+  - url: /assets/img/colecoes/esquilo-dramatico/img-004.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/esquilo-dramatico/img-005.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/esquilo-dramatico/img-006.jpg
+    alt: ""
+  - url: /assets/img/colecoes/esquilo-dramatico/img-007.jpeg
+    alt: ""
 ---
 
 O meme Dramatic Chipmunk foi originalmente criado a partir de um vídeo de cinco segundos que apresenta um cão-da-pradaria em uma cena em que o animal meneia a cabeça. Segundo o site “Know You Meme” o vídeo foi tirado de um programa japonês chamado “Hello! Morning”. O upload do trecho original do vídeo foi realizado no YouTube em 6 de junho de 2007 e intitulado “Dramatic look”, ao som do tema do filme “O Jovem Frankenstein”, de 1974. Em 19 de Junho de 2007 o vídeo foi replicado por outro usuário.

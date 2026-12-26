@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "SAC Twitter"
-date: "2024-01-01"
+date: "2021-06-13 14:49:00 -0300"
 last_modified: ""
 author: ""
 moldura: ""
@@ -18,10 +18,48 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/sac-twitter/featured.jpg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/sac-twitter/img-001.jpg
+    alt: ""
+  - url: /assets/img/colecoes/sac-twitter/img-002.jpg
+    alt: ""
+  - url: /assets/img/colecoes/sac-twitter/img-003.jpg
+    alt: ""
+  - url: /assets/img/colecoes/sac-twitter/img-004.jpg
+    alt: ""
+  - url: /assets/img/colecoes/sac-twitter/img-005.jpg
+    alt: ""
+  - url: /assets/img/colecoes/sac-twitter/img-006.jpg
+    alt: ""
+  - url: /assets/img/colecoes/sac-twitter/img-007.jpg
+    alt: ""
+  - url: /assets/img/colecoes/sac-twitter/img-008.jpg
+    alt: ""
+  - url: /assets/img/colecoes/sac-twitter/img-009.jpg
+    alt: ""
+  - url: /assets/img/colecoes/sac-twitter/img-010.jpg
+    alt: ""
+  - url: /assets/img/colecoes/sac-twitter/img-011.jpg
+    alt: ""
+  - url: /assets/img/colecoes/sac-twitter/img-012.jpg
+    alt: ""
+  - url: /assets/img/colecoes/sac-twitter/img-013.jpg
+    alt: ""
+  - url: /assets/img/colecoes/sac-twitter/img-014.jpg
+    alt: ""
+  - url: /assets/img/colecoes/sac-twitter/img-015.jpg
+    alt: ""
+  - url: /assets/img/colecoes/sac-twitter/img-016.jpg
+    alt: ""
+  - url: /assets/img/colecoes/sac-twitter/img-017.jpg
+    alt: ""
+  - url: /assets/img/colecoes/sac-twitter/img-018.jpg
+    alt: ""
+  - url: /assets/img/colecoes/sac-twitter/img-019.jpg
+    alt: ""
 ---
 
 # Origem

@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Dorime e Ameno"
-date: "2019-12-11"
+date: "2021-06-08 14:32:00 -0300"
 last_modified: ""
 author: "Lelê a 80km/h"
 moldura: ""
@@ -18,10 +18,46 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/dorime-e-ameno/featured.jpeg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/dorime-e-ameno/img-001.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/dorime-e-ameno/img-002.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/dorime-e-ameno/img-003.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/dorime-e-ameno/img-004.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/dorime-e-ameno/img-005.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/dorime-e-ameno/img-006.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/dorime-e-ameno/img-007.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/dorime-e-ameno/img-008.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/dorime-e-ameno/img-009.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/dorime-e-ameno/img-010.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/dorime-e-ameno/img-011.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/dorime-e-ameno/img-012.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/dorime-e-ameno/img-013.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/dorime-e-ameno/img-014.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/dorime-e-ameno/img-015.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/dorime-e-ameno/img-016.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/dorime-e-ameno/img-017.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/dorime-e-ameno/img-018.jpeg
+    alt: ""
 ---
 
 ## Origem

@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Choque de Cultura"
-date: "2024-01-01"
+date: "2021-06-12 09:34:00 -0300"
 last_modified: ""
 author: ""
 moldura: ""
@@ -20,10 +20,42 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/choque-de-cultura/featured.jpeg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/choque-de-cultura/img-001.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/choque-de-cultura/img-002.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/choque-de-cultura/img-003.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/choque-de-cultura/img-004.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/choque-de-cultura/img-005.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/choque-de-cultura/img-006.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/choque-de-cultura/img-007.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/choque-de-cultura/img-008.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/choque-de-cultura/img-009.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/choque-de-cultura/img-010.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/choque-de-cultura/img-011.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/choque-de-cultura/img-012.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/choque-de-cultura/img-013.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/choque-de-cultura/img-014.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/choque-de-cultura/img-015.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/choque-de-cultura/img-016.jpeg
+    alt: ""
 ---
 
 Origem

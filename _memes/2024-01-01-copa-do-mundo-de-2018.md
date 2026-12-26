@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Copa do Mundo de 2018"
-date: "2024-01-01"
+date: "2021-06-10 15:46:00 -0300"
 last_modified: ""
 author: ""
 moldura: ""
@@ -18,10 +18,36 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/copa-do-mundo-de-2018/featured.jpg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/copa-do-mundo-de-2018/img-001.jpg
+    alt: ""
+  - url: /assets/img/colecoes/copa-do-mundo-de-2018/img-002.jpg
+    alt: ""
+  - url: /assets/img/colecoes/copa-do-mundo-de-2018/img-003.jpg
+    alt: ""
+  - url: /assets/img/colecoes/copa-do-mundo-de-2018/img-004.jpg
+    alt: ""
+  - url: /assets/img/colecoes/copa-do-mundo-de-2018/img-005.jpg
+    alt: ""
+  - url: /assets/img/colecoes/copa-do-mundo-de-2018/img-006.jpg
+    alt: ""
+  - url: /assets/img/colecoes/copa-do-mundo-de-2018/img-007.png
+    alt: ""
+  - url: /assets/img/colecoes/copa-do-mundo-de-2018/img-008.jpg
+    alt: ""
+  - url: /assets/img/colecoes/copa-do-mundo-de-2018/img-009.jpg
+    alt: ""
+  - url: /assets/img/colecoes/copa-do-mundo-de-2018/img-010.jpg
+    alt: ""
+  - url: /assets/img/colecoes/copa-do-mundo-de-2018/img-011.jpg
+    alt: ""
+  - url: /assets/img/colecoes/copa-do-mundo-de-2018/img-012.jpg
+    alt: ""
+  - url: /assets/img/colecoes/copa-do-mundo-de-2018/img-013.jpg
+    alt: ""
 ---
 
 ### **Origem**

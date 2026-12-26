@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Eliminação da Karol Conká"
-date: "2024-01-01"
+date: "2021-06-07 21:30:00 -0300"
 last_modified: ""
 author: ""
 moldura: ""
@@ -18,10 +18,84 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/eliminacao-da-karol-conka/featured.jpeg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/eliminacao-da-karol-conka/img-001.jpg
+    alt: ""
+  - url: /assets/img/colecoes/eliminacao-da-karol-conka/img-002.jpg
+    alt: ""
+  - url: /assets/img/colecoes/eliminacao-da-karol-conka/img-003.jpg
+    alt: ""
+  - url: /assets/img/colecoes/eliminacao-da-karol-conka/img-004.jpg
+    alt: ""
+  - url: /assets/img/colecoes/eliminacao-da-karol-conka/img-005.jpg
+    alt: ""
+  - url: /assets/img/colecoes/eliminacao-da-karol-conka/img-006.jpg
+    alt: ""
+  - url: /assets/img/colecoes/eliminacao-da-karol-conka/img-007.jpg
+    alt: ""
+  - url: /assets/img/colecoes/eliminacao-da-karol-conka/img-008.jpg
+    alt: ""
+  - url: /assets/img/colecoes/eliminacao-da-karol-conka/img-009.jpg
+    alt: ""
+  - url: /assets/img/colecoes/eliminacao-da-karol-conka/img-010.jpg
+    alt: ""
+  - url: /assets/img/colecoes/eliminacao-da-karol-conka/img-011.jpg
+    alt: ""
+  - url: /assets/img/colecoes/eliminacao-da-karol-conka/img-012.jpg
+    alt: ""
+  - url: /assets/img/colecoes/eliminacao-da-karol-conka/img-013.jpg
+    alt: ""
+  - url: /assets/img/colecoes/eliminacao-da-karol-conka/img-014.jpg
+    alt: ""
+  - url: /assets/img/colecoes/eliminacao-da-karol-conka/img-015.jpg
+    alt: ""
+  - url: /assets/img/colecoes/eliminacao-da-karol-conka/img-016.jpg
+    alt: ""
+  - url: /assets/img/colecoes/eliminacao-da-karol-conka/img-017.jpg
+    alt: ""
+  - url: /assets/img/colecoes/eliminacao-da-karol-conka/img-018.jpg
+    alt: ""
+  - url: /assets/img/colecoes/eliminacao-da-karol-conka/img-019.jpg
+    alt: ""
+  - url: /assets/img/colecoes/eliminacao-da-karol-conka/img-020.jpg
+    alt: ""
+  - url: /assets/img/colecoes/eliminacao-da-karol-conka/img-021.jpg
+    alt: ""
+  - url: /assets/img/colecoes/eliminacao-da-karol-conka/img-022.jpg
+    alt: ""
+  - url: /assets/img/colecoes/eliminacao-da-karol-conka/img-023.jpg
+    alt: ""
+  - url: /assets/img/colecoes/eliminacao-da-karol-conka/img-024.jpg
+    alt: ""
+  - url: /assets/img/colecoes/eliminacao-da-karol-conka/img-025.jpg
+    alt: ""
+  - url: /assets/img/colecoes/eliminacao-da-karol-conka/img-026.jpg
+    alt: ""
+  - url: /assets/img/colecoes/eliminacao-da-karol-conka/img-027.jpg
+    alt: ""
+  - url: /assets/img/colecoes/eliminacao-da-karol-conka/img-028.jpg
+    alt: ""
+  - url: /assets/img/colecoes/eliminacao-da-karol-conka/img-029.jpg
+    alt: ""
+  - url: /assets/img/colecoes/eliminacao-da-karol-conka/img-030.jpg
+    alt: ""
+  - url: /assets/img/colecoes/eliminacao-da-karol-conka/img-031.jpg
+    alt: ""
+  - url: /assets/img/colecoes/eliminacao-da-karol-conka/img-032.jpg
+    alt: ""
+  - url: /assets/img/colecoes/eliminacao-da-karol-conka/img-033.jpg
+    alt: ""
+  - url: /assets/img/colecoes/eliminacao-da-karol-conka/img-034.jpg
+    alt: ""
+  - url: /assets/img/colecoes/eliminacao-da-karol-conka/img-035.jpg
+    alt: ""
+  - url: /assets/img/colecoes/eliminacao-da-karol-conka/img-036.jpg
+    alt: ""
+  - url: /assets/img/colecoes/eliminacao-da-karol-conka/img-037.png
+    alt: ""
 ---
 
 ## Origem

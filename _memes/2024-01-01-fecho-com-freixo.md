@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Fecho com Freixo"
-date: "2024-01-01"
+date: "2021-06-13 16:53:00 -0300"
 last_modified: ""
 author: ""
 moldura: ""
@@ -19,10 +19,38 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/fecho-com-freixo/featured.png
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/fecho-com-freixo/img-001.png
+    alt: ""
+  - url: /assets/img/colecoes/fecho-com-freixo/img-002.png
+    alt: ""
+  - url: /assets/img/colecoes/fecho-com-freixo/img-003.png
+    alt: ""
+  - url: /assets/img/colecoes/fecho-com-freixo/img-004.png
+    alt: ""
+  - url: /assets/img/colecoes/fecho-com-freixo/img-005.jpg
+    alt: ""
+  - url: /assets/img/colecoes/fecho-com-freixo/img-006.png
+    alt: ""
+  - url: /assets/img/colecoes/fecho-com-freixo/img-007.png
+    alt: ""
+  - url: /assets/img/colecoes/fecho-com-freixo/img-008.png
+    alt: ""
+  - url: /assets/img/colecoes/fecho-com-freixo/img-009.png
+    alt: ""
+  - url: /assets/img/colecoes/fecho-com-freixo/img-010.png
+    alt: ""
+  - url: /assets/img/colecoes/fecho-com-freixo/img-011.png
+    alt: ""
+  - url: /assets/img/colecoes/fecho-com-freixo/img-012.png
+    alt: ""
+  - url: /assets/img/colecoes/fecho-com-freixo/img-013.png
+    alt: ""
+  - url: /assets/img/colecoes/fecho-com-freixo/img-014.png
+    alt: ""
 ---
 
 # Origem

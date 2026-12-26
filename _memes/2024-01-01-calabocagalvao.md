@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "#CalaBocaGalvão"
-date: "2024-01-01"
+date: "2021-06-10 16:46:00 -0300"
 last_modified: ""
 author: "Dandara Bolada"
 moldura: ""
@@ -18,10 +18,22 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/calabocagalvao/featured.jpg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/calabocagalvao/img-001.jpg
+    alt: ""
+  - url: /assets/img/colecoes/calabocagalvao/img-002.jpg
+    alt: ""
+  - url: /assets/img/colecoes/calabocagalvao/img-003.jpg
+    alt: ""
+  - url: /assets/img/colecoes/calabocagalvao/img-004.jpg
+    alt: ""
+  - url: /assets/img/colecoes/calabocagalvao/img-005.jpg
+    alt: ""
+  - url: /assets/img/colecoes/calabocagalvao/img-006.jpg
+    alt: ""
 ---
 
 O meme #CalaBocaGalvão gerou tanta repercussão que ganhou a atenção fora do Brasil e tornou-se uma ótima oportunidade para que os brasileiros zoassem tanto com a cabeça dos estrangeiros, quanto com a imagem do narrador esportivo Galvão Bueno.

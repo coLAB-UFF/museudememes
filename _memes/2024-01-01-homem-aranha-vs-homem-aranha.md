@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Homem-Aranha vs. Homem-Aranha"
-date: "2024-01-01"
+date: "2021-06-08 15:49:00 -0300"
 last_modified: ""
 author: ""
 moldura: ""
@@ -18,10 +18,54 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/homem-aranha-vs-homem-aranha/featured.jpeg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/homem-aranha-vs-homem-aranha/img-001.jpg
+    alt: ""
+  - url: /assets/img/colecoes/homem-aranha-vs-homem-aranha/img-002.jpg
+    alt: ""
+  - url: /assets/img/colecoes/homem-aranha-vs-homem-aranha/img-003.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/homem-aranha-vs-homem-aranha/img-004.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/homem-aranha-vs-homem-aranha/img-005.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/homem-aranha-vs-homem-aranha/img-006.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/homem-aranha-vs-homem-aranha/img-007.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/homem-aranha-vs-homem-aranha/img-008.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/homem-aranha-vs-homem-aranha/img-009.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/homem-aranha-vs-homem-aranha/img-010.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/homem-aranha-vs-homem-aranha/img-011.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/homem-aranha-vs-homem-aranha/img-012.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/homem-aranha-vs-homem-aranha/img-013.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/homem-aranha-vs-homem-aranha/img-014.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/homem-aranha-vs-homem-aranha/img-015.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/homem-aranha-vs-homem-aranha/img-016.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/homem-aranha-vs-homem-aranha/img-017.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/homem-aranha-vs-homem-aranha/img-018.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/homem-aranha-vs-homem-aranha/img-019.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/homem-aranha-vs-homem-aranha/img-020.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/homem-aranha-vs-homem-aranha/img-021.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/homem-aranha-vs-homem-aranha/img-022.jpeg
+    alt: ""
 ---
 
 ## **Origem**

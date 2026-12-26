@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "A Onda Verde #AbortoLegalYa"
-date: "2024-01-01"
+date: "2021-06-10 16:30:00 -0300"
 last_modified: ""
 author: "Bia Diferentona"
 moldura: ""
@@ -18,10 +18,30 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/a-onda-verde-abortolegalya/featured.png
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/a-onda-verde-abortolegalya/img-001.jpg
+    alt: ""
+  - url: /assets/img/colecoes/a-onda-verde-abortolegalya/img-002.jpg
+    alt: ""
+  - url: /assets/img/colecoes/a-onda-verde-abortolegalya/img-003.jpg
+    alt: ""
+  - url: /assets/img/colecoes/a-onda-verde-abortolegalya/img-004.png
+    alt: ""
+  - url: /assets/img/colecoes/a-onda-verde-abortolegalya/img-005.png
+    alt: ""
+  - url: /assets/img/colecoes/a-onda-verde-abortolegalya/img-006.png
+    alt: ""
+  - url: /assets/img/colecoes/a-onda-verde-abortolegalya/img-007.png
+    alt: ""
+  - url: /assets/img/colecoes/a-onda-verde-abortolegalya/img-008.png
+    alt: ""
+  - url: /assets/img/colecoes/a-onda-verde-abortolegalya/img-009.jpg
+    alt: ""
+  - url: /assets/img/colecoes/a-onda-verde-abortolegalya/img-010.jpeg
+    alt: ""
 ---
 
 # O meme

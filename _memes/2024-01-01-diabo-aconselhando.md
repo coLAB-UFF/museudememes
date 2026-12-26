@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Diabo aconselhando"
-date: "2024-01-01"
+date: "2024-12-13 13:37:00 -0300"
 last_modified: ""
 author: "Guilherme Coelho"
 moldura: ""
@@ -22,10 +22,34 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/diabo-aconselhando/featured.jpg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/diabo-aconselhando/img-001.png
+    alt: ""
+  - url: /assets/img/colecoes/diabo-aconselhando/img-002.png
+    alt: ""
+  - url: /assets/img/colecoes/diabo-aconselhando/img-003.png
+    alt: ""
+  - url: /assets/img/colecoes/diabo-aconselhando/img-004.png
+    alt: ""
+  - url: /assets/img/colecoes/diabo-aconselhando/img-005.png
+    alt: ""
+  - url: /assets/img/colecoes/diabo-aconselhando/img-006.png
+    alt: ""
+  - url: /assets/img/colecoes/diabo-aconselhando/img-007.png
+    alt: ""
+  - url: /assets/img/colecoes/diabo-aconselhando/img-008.png
+    alt: ""
+  - url: /assets/img/colecoes/diabo-aconselhando/img-009.png
+    alt: ""
+  - url: /assets/img/colecoes/diabo-aconselhando/img-010.png
+    alt: ""
+  - url: /assets/img/colecoes/diabo-aconselhando/img-011.png
+    alt: ""
+  - url: /assets/img/colecoes/diabo-aconselhando/img-012.png
+    alt: ""
 ---
 
 ## Origem

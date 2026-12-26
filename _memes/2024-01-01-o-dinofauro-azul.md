@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "O Dinofauro Azul & O Dinofauvo Fanho, a fauna dinofáurica da internet"
-date: "2024-01-01"
+date: "2021-06-10 13:16:00 -0300"
 last_modified: ""
 author: ""
 moldura: ""
@@ -18,10 +18,38 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/o-dinofauro-azul/featured.jpg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/o-dinofauro-azul/img-001.jpg
+    alt: ""
+  - url: /assets/img/colecoes/o-dinofauro-azul/img-002.jpg
+    alt: ""
+  - url: /assets/img/colecoes/o-dinofauro-azul/img-003.jpg
+    alt: ""
+  - url: /assets/img/colecoes/o-dinofauro-azul/img-004.jpg
+    alt: ""
+  - url: /assets/img/colecoes/o-dinofauro-azul/img-005.jpg
+    alt: ""
+  - url: /assets/img/colecoes/o-dinofauro-azul/img-006.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/o-dinofauro-azul/img-007.jpg
+    alt: ""
+  - url: /assets/img/colecoes/o-dinofauro-azul/img-008.png
+    alt: ""
+  - url: /assets/img/colecoes/o-dinofauro-azul/img-009.jpg
+    alt: ""
+  - url: /assets/img/colecoes/o-dinofauro-azul/img-010.png
+    alt: ""
+  - url: /assets/img/colecoes/o-dinofauro-azul/img-011.png
+    alt: ""
+  - url: /assets/img/colecoes/o-dinofauro-azul/img-012.jpg
+    alt: ""
+  - url: /assets/img/colecoes/o-dinofauro-azul/img-013.png
+    alt: ""
+  - url: /assets/img/colecoes/o-dinofauro-azul/img-014.png
+    alt: ""
 ---
 
 Fofê conhefe o Dinofauvo?

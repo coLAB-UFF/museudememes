@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Senhor Incrível Perturbado"
-date: "2024-01-01"
+date: "2022-04-29 16:35:00 -0300"
 last_modified: ""
 author: "Lelê a 80km/h"
 moldura: ""
@@ -18,10 +18,24 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/senhor-incrivel-perturbado/featured.jpeg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/senhor-incrivel-perturbado/img-001.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/senhor-incrivel-perturbado/img-002.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/senhor-incrivel-perturbado/img-003.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/senhor-incrivel-perturbado/img-004.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/senhor-incrivel-perturbado/img-005.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/senhor-incrivel-perturbado/img-006.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/senhor-incrivel-perturbado/img-007.jpeg
+    alt: ""
 ---
 
 ## Origem

@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Ninguém solta a mão de ninguém"
-date: "2024-01-01"
+date: "2021-06-10 11:22:00 -0300"
 last_modified: ""
 author: ""
 moldura: ""
@@ -18,10 +18,24 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/ninguem-solta-a-mao-de-ninguem/featured.jpg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/ninguem-solta-a-mao-de-ninguem/img-001.jpg
+    alt: ""
+  - url: /assets/img/colecoes/ninguem-solta-a-mao-de-ninguem/img-002.jpg
+    alt: ""
+  - url: /assets/img/colecoes/ninguem-solta-a-mao-de-ninguem/img-003.jpg
+    alt: ""
+  - url: /assets/img/colecoes/ninguem-solta-a-mao-de-ninguem/img-004.jpg
+    alt: ""
+  - url: /assets/img/colecoes/ninguem-solta-a-mao-de-ninguem/img-005.jpg
+    alt: ""
+  - url: /assets/img/colecoes/ninguem-solta-a-mao-de-ninguem/img-006.jpg
+    alt: ""
+  - url: /assets/img/colecoes/ninguem-solta-a-mao-de-ninguem/img-007.jpg
+    alt: ""
 ---
 
 ### **Origem**

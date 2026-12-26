@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Amiga, a África"
-date: "2024-01-01"
+date: "2021-06-07 23:17:00 -0300"
 last_modified: ""
 author: ""
 moldura: ""
@@ -18,10 +18,20 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/amiga-a-africa/featured.jpg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/amiga-a-africa/img-001.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/amiga-a-africa/img-002.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/amiga-a-africa/img-003.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/amiga-a-africa/img-004.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/amiga-a-africa/img-005.jpeg
+    alt: ""
 ---
 
 ## Origem

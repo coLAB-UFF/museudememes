@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Somos todos Guarani-Kaiowá"
-date: "2024-01-01"
+date: "2021-06-12 12:04:00 -0300"
 last_modified: ""
 author: "Dandara Bolada"
 moldura: ""
@@ -18,10 +18,20 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/somos-todos-guarani-kaiowa/featured.jpg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/somos-todos-guarani-kaiowa/img-001.jpg
+    alt: ""
+  - url: /assets/img/colecoes/somos-todos-guarani-kaiowa/img-002.jpg
+    alt: ""
+  - url: /assets/img/colecoes/somos-todos-guarani-kaiowa/img-003.jpg
+    alt: ""
+  - url: /assets/img/colecoes/somos-todos-guarani-kaiowa/img-004.jpg
+    alt: ""
+  - url: /assets/img/colecoes/somos-todos-guarani-kaiowa/img-005.jpg
+    alt: ""
 ---
 
 Guarani-Kaiowá é uma tribo indígena brasileira que ganhou o apoio de milhões de pessoas no final de 2012, após a comunidade divulgar uma carta assinada pelos próprios indígenas – originários do Mato Grosso do Sul – que anunciava a morte coletiva daquela comunidade.

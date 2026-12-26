@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Partiu tomar vacina em SP"
-date: "2024-01-01"
+date: "2021-06-07 23:57:00 -0300"
 last_modified: ""
 author: "Lelê a 80km/h"
 moldura: ""
@@ -19,10 +19,58 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/partiu-tomar-vacina-em-sp/featured.jpeg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/partiu-tomar-vacina-em-sp/img-001.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/partiu-tomar-vacina-em-sp/img-002.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/partiu-tomar-vacina-em-sp/img-003.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/partiu-tomar-vacina-em-sp/img-004.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/partiu-tomar-vacina-em-sp/img-005.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/partiu-tomar-vacina-em-sp/img-006.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/partiu-tomar-vacina-em-sp/img-007.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/partiu-tomar-vacina-em-sp/img-008.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/partiu-tomar-vacina-em-sp/img-009.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/partiu-tomar-vacina-em-sp/img-010.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/partiu-tomar-vacina-em-sp/img-011.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/partiu-tomar-vacina-em-sp/img-012.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/partiu-tomar-vacina-em-sp/img-013.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/partiu-tomar-vacina-em-sp/img-014.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/partiu-tomar-vacina-em-sp/img-015.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/partiu-tomar-vacina-em-sp/img-016.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/partiu-tomar-vacina-em-sp/img-017.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/partiu-tomar-vacina-em-sp/img-018.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/partiu-tomar-vacina-em-sp/img-019.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/partiu-tomar-vacina-em-sp/img-020.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/partiu-tomar-vacina-em-sp/img-021.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/partiu-tomar-vacina-em-sp/img-022.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/partiu-tomar-vacina-em-sp/img-023.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/partiu-tomar-vacina-em-sp/img-024.jpeg
+    alt: ""
 ---
 
 ## Origem

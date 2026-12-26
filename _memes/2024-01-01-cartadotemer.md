@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "#CartaDoTemer"
-date: "2024-01-01"
+date: "2021-06-13 17:20:00 -0300"
 last_modified: ""
 author: "Rafael Polêmico"
 moldura: ""
@@ -18,10 +18,46 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/cartadotemer/featured.jpg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/cartadotemer/img-001.jpg
+    alt: ""
+  - url: /assets/img/colecoes/cartadotemer/img-002.jpg
+    alt: ""
+  - url: /assets/img/colecoes/cartadotemer/img-003.jpg
+    alt: ""
+  - url: /assets/img/colecoes/cartadotemer/img-004.jpg
+    alt: ""
+  - url: /assets/img/colecoes/cartadotemer/img-005.jpg
+    alt: ""
+  - url: /assets/img/colecoes/cartadotemer/img-006.jpg
+    alt: ""
+  - url: /assets/img/colecoes/cartadotemer/img-007.jpg
+    alt: ""
+  - url: /assets/img/colecoes/cartadotemer/img-008.jpg
+    alt: ""
+  - url: /assets/img/colecoes/cartadotemer/img-009.jpg
+    alt: ""
+  - url: /assets/img/colecoes/cartadotemer/img-010.jpg
+    alt: ""
+  - url: /assets/img/colecoes/cartadotemer/img-011.jpg
+    alt: ""
+  - url: /assets/img/colecoes/cartadotemer/img-012.jpg
+    alt: ""
+  - url: /assets/img/colecoes/cartadotemer/img-013.jpg
+    alt: ""
+  - url: /assets/img/colecoes/cartadotemer/img-014.jpg
+    alt: ""
+  - url: /assets/img/colecoes/cartadotemer/img-015.jpg
+    alt: ""
+  - url: /assets/img/colecoes/cartadotemer/img-016.jpg
+    alt: ""
+  - url: /assets/img/colecoes/cartadotemer/img-017.jpg
+    alt: ""
+  - url: /assets/img/colecoes/cartadotemer/img-018.jpg
+    alt: ""
 ---
 
 # Origem

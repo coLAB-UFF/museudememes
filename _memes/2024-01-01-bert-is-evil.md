@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Bert é Mau (Bert Is Evil)"
-date: "2024-01-01"
+date: "2021-06-10 15:38:00 -0300"
 last_modified: ""
 author: ""
 moldura: ""
@@ -18,10 +18,34 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/bert-is-evil/featured.gif
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/bert-is-evil/img-001.gif
+    alt: ""
+  - url: /assets/img/colecoes/bert-is-evil/img-002.jpg
+    alt: ""
+  - url: /assets/img/colecoes/bert-is-evil/img-003.jpg
+    alt: ""
+  - url: /assets/img/colecoes/bert-is-evil/img-004.jpg
+    alt: ""
+  - url: /assets/img/colecoes/bert-is-evil/img-005.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/bert-is-evil/img-006.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/bert-is-evil/img-007.jpg
+    alt: ""
+  - url: /assets/img/colecoes/bert-is-evil/img-008.gif
+    alt: ""
+  - url: /assets/img/colecoes/bert-is-evil/img-009.jpg
+    alt: ""
+  - url: /assets/img/colecoes/bert-is-evil/img-010.jpg
+    alt: ""
+  - url: /assets/img/colecoes/bert-is-evil/img-011.jpg
+    alt: ""
+  - url: /assets/img/colecoes/bert-is-evil/img-012.jpeg
+    alt: ""
 ---
 
 Bert Is Evil é um meme criado por Dino Ignacio em 1997, a partir de uma série de montagens com o personagem Bert de Vila Sésamo. O meme é referido por uma série de pesquisadores, particularmente a partir da menção de Henry Jenkins em seu consagrado livro “A Cultura da Convergência", publicado pela primeira vez em 2006.

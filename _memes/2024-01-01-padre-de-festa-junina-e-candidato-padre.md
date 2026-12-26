@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Padre de festa junina e Candidato Padre"
-date: "2024-01-01"
+date: "2022-11-23 18:08:00 -0300"
 last_modified: ""
 author: ""
 moldura: ""
@@ -18,10 +18,30 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/padre-de-festa-junina-e-candidato-padre/featured.jpg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/padre-de-festa-junina-e-candidato-padre/img-001.jpg
+    alt: ""
+  - url: /assets/img/colecoes/padre-de-festa-junina-e-candidato-padre/img-002.jpg
+    alt: ""
+  - url: /assets/img/colecoes/padre-de-festa-junina-e-candidato-padre/img-003.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/padre-de-festa-junina-e-candidato-padre/img-004.jpg
+    alt: ""
+  - url: /assets/img/colecoes/padre-de-festa-junina-e-candidato-padre/img-005.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/padre-de-festa-junina-e-candidato-padre/img-006.jpg
+    alt: ""
+  - url: /assets/img/colecoes/padre-de-festa-junina-e-candidato-padre/img-007.jpg
+    alt: ""
+  - url: /assets/img/colecoes/padre-de-festa-junina-e-candidato-padre/img-008.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/padre-de-festa-junina-e-candidato-padre/img-009.jpg
+    alt: ""
+  - url: /assets/img/colecoes/padre-de-festa-junina-e-candidato-padre/img-010.jpg
+    alt: ""
 ---
 
 Origem

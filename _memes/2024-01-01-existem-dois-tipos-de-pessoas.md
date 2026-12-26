@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Existem dois tipos de pessoas"
-date: "2024-01-01"
+date: "2021-06-07 21:06:00 -0300"
 last_modified: ""
 author: "Popolin Mello"
 moldura: ""
@@ -18,10 +18,44 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/existem-dois-tipos-de-pessoas/featured.jpeg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/existem-dois-tipos-de-pessoas/img-001.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/existem-dois-tipos-de-pessoas/img-002.jpg
+    alt: ""
+  - url: /assets/img/colecoes/existem-dois-tipos-de-pessoas/img-003.jpg
+    alt: ""
+  - url: /assets/img/colecoes/existem-dois-tipos-de-pessoas/img-004.jpg
+    alt: ""
+  - url: /assets/img/colecoes/existem-dois-tipos-de-pessoas/img-005.jpg
+    alt: ""
+  - url: /assets/img/colecoes/existem-dois-tipos-de-pessoas/img-006.jpg
+    alt: ""
+  - url: /assets/img/colecoes/existem-dois-tipos-de-pessoas/img-007.jpg
+    alt: ""
+  - url: /assets/img/colecoes/existem-dois-tipos-de-pessoas/img-008.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/existem-dois-tipos-de-pessoas/img-009.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/existem-dois-tipos-de-pessoas/img-010.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/existem-dois-tipos-de-pessoas/img-011.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/existem-dois-tipos-de-pessoas/img-012.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/existem-dois-tipos-de-pessoas/img-013.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/existem-dois-tipos-de-pessoas/img-014.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/existem-dois-tipos-de-pessoas/img-015.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/existem-dois-tipos-de-pessoas/img-016.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/existem-dois-tipos-de-pessoas/img-017.jpeg
+    alt: ""
 ---
 
 ## Origem

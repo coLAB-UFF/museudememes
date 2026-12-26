@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "É Verdade Esse Bilete"
-date: "2024-01-01"
+date: "2021-06-10 14:57:00 -0300"
 last_modified: ""
 author: ""
 moldura: ""
@@ -18,10 +18,42 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/e-verdade-esse-bilete/featured.jpg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/e-verdade-esse-bilete/img-001.jpg
+    alt: ""
+  - url: /assets/img/colecoes/e-verdade-esse-bilete/img-002.png
+    alt: ""
+  - url: /assets/img/colecoes/e-verdade-esse-bilete/img-003.jpg
+    alt: ""
+  - url: /assets/img/colecoes/e-verdade-esse-bilete/img-004.jpg
+    alt: ""
+  - url: /assets/img/colecoes/e-verdade-esse-bilete/img-005.png
+    alt: ""
+  - url: /assets/img/colecoes/e-verdade-esse-bilete/img-006.png
+    alt: ""
+  - url: /assets/img/colecoes/e-verdade-esse-bilete/img-007.png
+    alt: ""
+  - url: /assets/img/colecoes/e-verdade-esse-bilete/img-008.png
+    alt: ""
+  - url: /assets/img/colecoes/e-verdade-esse-bilete/img-009.png
+    alt: ""
+  - url: /assets/img/colecoes/e-verdade-esse-bilete/img-010.png
+    alt: ""
+  - url: /assets/img/colecoes/e-verdade-esse-bilete/img-011.jpg
+    alt: ""
+  - url: /assets/img/colecoes/e-verdade-esse-bilete/img-012.png
+    alt: ""
+  - url: /assets/img/colecoes/e-verdade-esse-bilete/img-013.png
+    alt: ""
+  - url: /assets/img/colecoes/e-verdade-esse-bilete/img-014.png
+    alt: ""
+  - url: /assets/img/colecoes/e-verdade-esse-bilete/img-015.png
+    alt: ""
+  - url: /assets/img/colecoes/e-verdade-esse-bilete/img-016.jpg
+    alt: ""
 ---
 
 # **Origem**

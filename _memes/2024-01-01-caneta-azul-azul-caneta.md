@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Caneta Azul, Azul Caneta"
-date: "2024-01-01"
+date: "2024-05-27 13:57:00 -0300"
 last_modified: ""
 author: "Guilherme Coelho"
 moldura: ""
@@ -19,10 +19,38 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/caneta-azul-azul-caneta/featured.jpg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/caneta-azul-azul-caneta/img-001.jpg
+    alt: ""
+  - url: /assets/img/colecoes/caneta-azul-azul-caneta/img-002.jpg
+    alt: ""
+  - url: /assets/img/colecoes/caneta-azul-azul-caneta/img-003.jpg
+    alt: ""
+  - url: /assets/img/colecoes/caneta-azul-azul-caneta/img-004.jpg
+    alt: ""
+  - url: /assets/img/colecoes/caneta-azul-azul-caneta/img-005.webp
+    alt: ""
+  - url: /assets/img/colecoes/caneta-azul-azul-caneta/img-006.jpg
+    alt: ""
+  - url: /assets/img/colecoes/caneta-azul-azul-caneta/img-007.jpg
+    alt: ""
+  - url: /assets/img/colecoes/caneta-azul-azul-caneta/img-008.jpg
+    alt: ""
+  - url: /assets/img/colecoes/caneta-azul-azul-caneta/img-009.webp
+    alt: ""
+  - url: /assets/img/colecoes/caneta-azul-azul-caneta/img-010.jpg
+    alt: ""
+  - url: /assets/img/colecoes/caneta-azul-azul-caneta/img-011.jpg
+    alt: ""
+  - url: /assets/img/colecoes/caneta-azul-azul-caneta/img-012.jpg
+    alt: ""
+  - url: /assets/img/colecoes/caneta-azul-azul-caneta/img-013.avif
+    alt: ""
+  - url: /assets/img/colecoes/caneta-azul-azul-caneta/img-014.jpg
+    alt: ""
 ---
 
 ## Origem

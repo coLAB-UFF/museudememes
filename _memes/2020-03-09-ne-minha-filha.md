@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Né, minha filha?"
-date: "2020-03-09"
+date: "2021-06-08 18:46:00 -0300"
 last_modified: ""
 author: ""
 moldura: ""
@@ -17,7 +17,7 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/ne-minha-filha/featured.jpeg
 excerpt: ""
 tags: []
 gallery: []

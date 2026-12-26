@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Sigma da Bahia IA"
-date: "2024-01-01"
+date: "2024-06-28 14:46:00 -0300"
 last_modified: ""
 author: "Guilherme Coelho"
 moldura: ""
@@ -18,10 +18,34 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/sigma-da-bahia-ia/featured.jpg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/sigma-da-bahia-ia/img-001.png
+    alt: ""
+  - url: /assets/img/colecoes/sigma-da-bahia-ia/img-002.png
+    alt: ""
+  - url: /assets/img/colecoes/sigma-da-bahia-ia/img-003.png
+    alt: ""
+  - url: /assets/img/colecoes/sigma-da-bahia-ia/img-004.png
+    alt: ""
+  - url: /assets/img/colecoes/sigma-da-bahia-ia/img-005.png
+    alt: ""
+  - url: /assets/img/colecoes/sigma-da-bahia-ia/img-006.png
+    alt: ""
+  - url: /assets/img/colecoes/sigma-da-bahia-ia/img-007.png
+    alt: ""
+  - url: /assets/img/colecoes/sigma-da-bahia-ia/img-008.png
+    alt: ""
+  - url: /assets/img/colecoes/sigma-da-bahia-ia/img-009.png
+    alt: ""
+  - url: /assets/img/colecoes/sigma-da-bahia-ia/img-010.png
+    alt: ""
+  - url: /assets/img/colecoes/sigma-da-bahia-ia/img-011.png
+    alt: ""
+  - url: /assets/img/colecoes/sigma-da-bahia-ia/img-012.png
+    alt: ""
 ---
 
 ## Origem

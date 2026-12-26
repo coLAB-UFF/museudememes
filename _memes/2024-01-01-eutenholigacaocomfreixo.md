@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "#EuTenhoLigaçãoComFreixo"
-date: "2024-01-01"
+date: "2021-06-12 09:46:00 -0300"
 last_modified: ""
 author: "Dandara Bolada"
 moldura: ""
@@ -18,10 +18,26 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/eutenholigacaocomfreixo/featured.jpg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/eutenholigacaocomfreixo/img-001.jpg
+    alt: ""
+  - url: /assets/img/colecoes/eutenholigacaocomfreixo/img-002.jpg
+    alt: ""
+  - url: /assets/img/colecoes/eutenholigacaocomfreixo/img-003.jpg
+    alt: ""
+  - url: /assets/img/colecoes/eutenholigacaocomfreixo/img-004.jpg
+    alt: ""
+  - url: /assets/img/colecoes/eutenholigacaocomfreixo/img-005.jpg
+    alt: ""
+  - url: /assets/img/colecoes/eutenholigacaocomfreixo/img-006.jpg
+    alt: ""
+  - url: /assets/img/colecoes/eutenholigacaocomfreixo/img-007.jpg
+    alt: ""
+  - url: /assets/img/colecoes/eutenholigacaocomfreixo/img-008.jpg
+    alt: ""
 ---
 
 O meme #EuTenhoLigaçãoComFreixo surgiu após uma polêmica que envolvia o político Marcelo Freixo em uma acusação feita pela imprensa de que o deputado teria ligação com o autor do disparo de um rojão que matou um cinegrafista em uma manifestação no Rio de Janeiro, em 2014.

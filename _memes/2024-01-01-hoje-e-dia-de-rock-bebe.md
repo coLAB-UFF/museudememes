@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Hoje é Dia de Rock, Bebê!"
-date: "2024-01-01"
+date: "2021-06-13 13:48:00 -0300"
 last_modified: ""
 author: ""
 moldura: ""
@@ -19,10 +19,26 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/hoje-e-dia-de-rock-bebe/featured.gif
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/hoje-e-dia-de-rock-bebe/img-001.gif
+    alt: ""
+  - url: /assets/img/colecoes/hoje-e-dia-de-rock-bebe/img-002.jpg
+    alt: ""
+  - url: /assets/img/colecoes/hoje-e-dia-de-rock-bebe/img-003.jpg
+    alt: ""
+  - url: /assets/img/colecoes/hoje-e-dia-de-rock-bebe/img-004.jpg
+    alt: ""
+  - url: /assets/img/colecoes/hoje-e-dia-de-rock-bebe/img-005.jpg
+    alt: ""
+  - url: /assets/img/colecoes/hoje-e-dia-de-rock-bebe/img-006.jpg
+    alt: ""
+  - url: /assets/img/colecoes/hoje-e-dia-de-rock-bebe/img-007.jpg
+    alt: ""
+  - url: /assets/img/colecoes/hoje-e-dia-de-rock-bebe/img-008.jpg
+    alt: ""
 ---
 
 # Origem

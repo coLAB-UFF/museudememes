@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Serra Gangnam Style"
-date: "2024-01-01"
+date: "2021-06-13 20:27:00 -0300"
 last_modified: ""
 author: "Dandara Bolada"
 moldura: ""
@@ -18,10 +18,40 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/serra-gangnam-style/featured.jpeg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/serra-gangnam-style/img-001.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/serra-gangnam-style/img-002.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/serra-gangnam-style/img-003.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/serra-gangnam-style/img-004.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/serra-gangnam-style/img-005.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/serra-gangnam-style/img-006.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/serra-gangnam-style/img-007.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/serra-gangnam-style/img-008.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/serra-gangnam-style/img-009.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/serra-gangnam-style/img-010.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/serra-gangnam-style/img-011.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/serra-gangnam-style/img-012.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/serra-gangnam-style/img-013.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/serra-gangnam-style/img-014.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/serra-gangnam-style/img-015.jpeg
+    alt: ""
 ---
 
 Origem

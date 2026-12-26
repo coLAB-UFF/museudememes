@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Namorada Sinistra (Overly Attached Girlfriend)"
-date: "2024-01-01"
+date: "2021-06-12 10:22:00 -0300"
 last_modified: ""
 author: ""
 moldura: ""
@@ -18,10 +18,30 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/namorada-sinistra/featured.jpg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/namorada-sinistra/img-001.jpg
+    alt: ""
+  - url: /assets/img/colecoes/namorada-sinistra/img-002.jpg
+    alt: ""
+  - url: /assets/img/colecoes/namorada-sinistra/img-003.jpg
+    alt: ""
+  - url: /assets/img/colecoes/namorada-sinistra/img-004.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/namorada-sinistra/img-005.jpg
+    alt: ""
+  - url: /assets/img/colecoes/namorada-sinistra/img-006.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/namorada-sinistra/img-007.jpg
+    alt: ""
+  - url: /assets/img/colecoes/namorada-sinistra/img-008.jpg
+    alt: ""
+  - url: /assets/img/colecoes/namorada-sinistra/img-009.jpg
+    alt: ""
+  - url: /assets/img/colecoes/namorada-sinistra/img-010.jpg
+    alt: ""
 ---
 
 Em Junho de 2012, foi realizado um concurso para promover a fragrância de Justin Bieber, chamada “Girlfriend". Para participar, as fãs do cantor tinham que gravar uma paródia de sua canção “[Boyfriend](https://www.youtube.com/watch? v=4GuqB1BQVr4)“, de maneira que parecesse uma música de um eu-lírico feminino para Justin. Bieber escolheria suas favoritas e então elas seriam reproduzidas no canal americano NBC.

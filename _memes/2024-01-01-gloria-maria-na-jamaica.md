@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Glória Maria na Jamaica"
-date: "2024-01-01"
+date: "2021-06-11 16:05:00 -0300"
 last_modified: ""
 author: ""
 moldura: ""
@@ -18,10 +18,34 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/gloria-maria-na-jamaica/featured.png
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/gloria-maria-na-jamaica/img-001.jpg
+    alt: ""
+  - url: /assets/img/colecoes/gloria-maria-na-jamaica/img-002.jpg
+    alt: ""
+  - url: /assets/img/colecoes/gloria-maria-na-jamaica/img-003.jpg
+    alt: ""
+  - url: /assets/img/colecoes/gloria-maria-na-jamaica/img-004.jpg
+    alt: ""
+  - url: /assets/img/colecoes/gloria-maria-na-jamaica/img-005.jpg
+    alt: ""
+  - url: /assets/img/colecoes/gloria-maria-na-jamaica/img-006.jpg
+    alt: ""
+  - url: /assets/img/colecoes/gloria-maria-na-jamaica/img-007.jpg
+    alt: ""
+  - url: /assets/img/colecoes/gloria-maria-na-jamaica/img-008.jpg
+    alt: ""
+  - url: /assets/img/colecoes/gloria-maria-na-jamaica/img-009.png
+    alt: ""
+  - url: /assets/img/colecoes/gloria-maria-na-jamaica/img-010.jpg
+    alt: ""
+  - url: /assets/img/colecoes/gloria-maria-na-jamaica/img-011.jpg
+    alt: ""
+  - url: /assets/img/colecoes/gloria-maria-na-jamaica/img-012.png
+    alt: ""
 ---
 
 # Origem

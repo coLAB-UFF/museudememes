@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Evergreen, o Navio encalhado no Canal de Suez"
-date: "2024-01-01"
+date: "2021-06-07 20:36:00 -0300"
 last_modified: ""
 author: "Popolin Mello"
 moldura: ""
@@ -18,10 +18,82 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/evergreen-navio-encalhado-no-canal-de-suez/featured.jpeg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/evergreen-navio-encalhado-no-canal-de-suez/img-001.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/evergreen-navio-encalhado-no-canal-de-suez/img-002.jpg
+    alt: ""
+  - url: /assets/img/colecoes/evergreen-navio-encalhado-no-canal-de-suez/img-003.jpg
+    alt: ""
+  - url: /assets/img/colecoes/evergreen-navio-encalhado-no-canal-de-suez/img-004.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/evergreen-navio-encalhado-no-canal-de-suez/img-005.jpg
+    alt: ""
+  - url: /assets/img/colecoes/evergreen-navio-encalhado-no-canal-de-suez/img-006.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/evergreen-navio-encalhado-no-canal-de-suez/img-007.jpg
+    alt: ""
+  - url: /assets/img/colecoes/evergreen-navio-encalhado-no-canal-de-suez/img-008.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/evergreen-navio-encalhado-no-canal-de-suez/img-009.jpg
+    alt: ""
+  - url: /assets/img/colecoes/evergreen-navio-encalhado-no-canal-de-suez/img-010.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/evergreen-navio-encalhado-no-canal-de-suez/img-011.jpg
+    alt: ""
+  - url: /assets/img/colecoes/evergreen-navio-encalhado-no-canal-de-suez/img-012.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/evergreen-navio-encalhado-no-canal-de-suez/img-013.jpg
+    alt: ""
+  - url: /assets/img/colecoes/evergreen-navio-encalhado-no-canal-de-suez/img-014.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/evergreen-navio-encalhado-no-canal-de-suez/img-015.jpg
+    alt: ""
+  - url: /assets/img/colecoes/evergreen-navio-encalhado-no-canal-de-suez/img-016.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/evergreen-navio-encalhado-no-canal-de-suez/img-017.jpg
+    alt: ""
+  - url: /assets/img/colecoes/evergreen-navio-encalhado-no-canal-de-suez/img-018.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/evergreen-navio-encalhado-no-canal-de-suez/img-019.jpg
+    alt: ""
+  - url: /assets/img/colecoes/evergreen-navio-encalhado-no-canal-de-suez/img-020.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/evergreen-navio-encalhado-no-canal-de-suez/img-021.jpg
+    alt: ""
+  - url: /assets/img/colecoes/evergreen-navio-encalhado-no-canal-de-suez/img-022.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/evergreen-navio-encalhado-no-canal-de-suez/img-023.jpg
+    alt: ""
+  - url: /assets/img/colecoes/evergreen-navio-encalhado-no-canal-de-suez/img-024.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/evergreen-navio-encalhado-no-canal-de-suez/img-025.jpg
+    alt: ""
+  - url: /assets/img/colecoes/evergreen-navio-encalhado-no-canal-de-suez/img-026.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/evergreen-navio-encalhado-no-canal-de-suez/img-027.jpg
+    alt: ""
+  - url: /assets/img/colecoes/evergreen-navio-encalhado-no-canal-de-suez/img-028.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/evergreen-navio-encalhado-no-canal-de-suez/img-029.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/evergreen-navio-encalhado-no-canal-de-suez/img-030.jpg
+    alt: ""
+  - url: /assets/img/colecoes/evergreen-navio-encalhado-no-canal-de-suez/img-031.jpg
+    alt: ""
+  - url: /assets/img/colecoes/evergreen-navio-encalhado-no-canal-de-suez/img-032.jpg
+    alt: ""
+  - url: /assets/img/colecoes/evergreen-navio-encalhado-no-canal-de-suez/img-033.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/evergreen-navio-encalhado-no-canal-de-suez/img-034.jpg
+    alt: ""
+  - url: /assets/img/colecoes/evergreen-navio-encalhado-no-canal-de-suez/img-035.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/evergreen-navio-encalhado-no-canal-de-suez/img-036.jpg
+    alt: ""
 ---
 
 ## Origem

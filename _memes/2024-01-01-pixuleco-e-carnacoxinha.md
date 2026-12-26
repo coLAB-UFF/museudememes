@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Pixuleco e #CarnaCoxinha"
-date: "2024-01-01"
+date: "2021-06-12 13:14:00 -0300"
 last_modified: ""
 author: ""
 moldura: ""
@@ -18,10 +18,38 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/pixuleco-e-carnacoxinha/featured.jpg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/pixuleco-e-carnacoxinha/img-001.jpg
+    alt: ""
+  - url: /assets/img/colecoes/pixuleco-e-carnacoxinha/img-002.jpg
+    alt: ""
+  - url: /assets/img/colecoes/pixuleco-e-carnacoxinha/img-003.jpg
+    alt: ""
+  - url: /assets/img/colecoes/pixuleco-e-carnacoxinha/img-004.jpg
+    alt: ""
+  - url: /assets/img/colecoes/pixuleco-e-carnacoxinha/img-005.jpg
+    alt: ""
+  - url: /assets/img/colecoes/pixuleco-e-carnacoxinha/img-006.jpg
+    alt: ""
+  - url: /assets/img/colecoes/pixuleco-e-carnacoxinha/img-007.jpg
+    alt: ""
+  - url: /assets/img/colecoes/pixuleco-e-carnacoxinha/img-008.jpg
+    alt: ""
+  - url: /assets/img/colecoes/pixuleco-e-carnacoxinha/img-009.jpg
+    alt: ""
+  - url: /assets/img/colecoes/pixuleco-e-carnacoxinha/img-010.jpg
+    alt: ""
+  - url: /assets/img/colecoes/pixuleco-e-carnacoxinha/img-011.jpg
+    alt: ""
+  - url: /assets/img/colecoes/pixuleco-e-carnacoxinha/img-012.jpg
+    alt: ""
+  - url: /assets/img/colecoes/pixuleco-e-carnacoxinha/img-013.jpg
+    alt: ""
+  - url: /assets/img/colecoes/pixuleco-e-carnacoxinha/img-014.jpg
+    alt: ""
 ---
 
 No dia 16 de Agosto de 2015, houve mais uma grande mobilização de protestos contra o atual governo brasileiro. Dentre as muitas imagens associadas à hashtag #CarnaCoxinha no Twitter – que mostravam desde pessoas com caras pintadas, a cartazes com levantes duvidosos a favor da volta do regime militar; passando por pedidos de retorno à monarquia e até mesmo por desejos de morte no ano de 1964 – um boneco inflável de 12 metros de altura se destacou entre os manifestantes durante o protesto, no Distrito Federal.

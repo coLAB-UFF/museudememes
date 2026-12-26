@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Assunto Polêmico!"
-date: "2024-01-01"
+date: "2021-06-18 11:27:00 -0300"
 last_modified: ""
 author: "Dandara Bolada"
 moldura: ""
@@ -18,10 +18,16 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/assunto-polemico/featured.jpg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/assunto-polemico/img-001.jpg
+    alt: ""
+  - url: /assets/img/colecoes/assunto-polemico/img-002.png
+    alt: ""
+  - url: /assets/img/colecoes/assunto-polemico/img-003.jpg
+    alt: ""
 ---
 
 # Origem

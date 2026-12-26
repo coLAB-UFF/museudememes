@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Hoje é dia de Maldade!"
-date: "2024-01-01"
+date: "2023-02-24 11:40:00 -0300"
 last_modified: ""
 author: "Lelê a 80km/h"
 moldura: ""
@@ -19,10 +19,50 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/hoje-e-dia-de-maldade/featured.jpg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/hoje-e-dia-de-maldade/img-001.jpg
+    alt: ""
+  - url: /assets/img/colecoes/hoje-e-dia-de-maldade/img-002.jpg
+    alt: ""
+  - url: /assets/img/colecoes/hoje-e-dia-de-maldade/img-003.png
+    alt: ""
+  - url: /assets/img/colecoes/hoje-e-dia-de-maldade/img-004.png
+    alt: ""
+  - url: /assets/img/colecoes/hoje-e-dia-de-maldade/img-005.png
+    alt: ""
+  - url: /assets/img/colecoes/hoje-e-dia-de-maldade/img-006.jpg
+    alt: ""
+  - url: /assets/img/colecoes/hoje-e-dia-de-maldade/img-007.jpg
+    alt: ""
+  - url: /assets/img/colecoes/hoje-e-dia-de-maldade/img-008.jpg
+    alt: ""
+  - url: /assets/img/colecoes/hoje-e-dia-de-maldade/img-009.jpg
+    alt: ""
+  - url: /assets/img/colecoes/hoje-e-dia-de-maldade/img-010.jpg
+    alt: ""
+  - url: /assets/img/colecoes/hoje-e-dia-de-maldade/img-011.jpg
+    alt: ""
+  - url: /assets/img/colecoes/hoje-e-dia-de-maldade/img-012.png
+    alt: ""
+  - url: /assets/img/colecoes/hoje-e-dia-de-maldade/img-013.png
+    alt: ""
+  - url: /assets/img/colecoes/hoje-e-dia-de-maldade/img-014.png
+    alt: ""
+  - url: /assets/img/colecoes/hoje-e-dia-de-maldade/img-015.jpg
+    alt: ""
+  - url: /assets/img/colecoes/hoje-e-dia-de-maldade/img-016.png
+    alt: ""
+  - url: /assets/img/colecoes/hoje-e-dia-de-maldade/img-017.png
+    alt: ""
+  - url: /assets/img/colecoes/hoje-e-dia-de-maldade/img-018.png
+    alt: ""
+  - url: /assets/img/colecoes/hoje-e-dia-de-maldade/img-019.png
+    alt: ""
+  - url: /assets/img/colecoes/hoje-e-dia-de-maldade/img-020.png
+    alt: ""
 ---
 
 ## Origem

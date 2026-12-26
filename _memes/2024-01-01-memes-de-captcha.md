@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Memes de captcha"
-date: "2024-01-01"
+date: "2024-11-15 17:05:00 -0300"
 last_modified: ""
 author: "Guilherme Coelho"
 moldura: ""
@@ -20,10 +20,48 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/memes-de-captcha/featured.png
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/memes-de-captcha/img-001.png
+    alt: ""
+  - url: /assets/img/colecoes/memes-de-captcha/img-002.png
+    alt: ""
+  - url: /assets/img/colecoes/memes-de-captcha/img-003.png
+    alt: ""
+  - url: /assets/img/colecoes/memes-de-captcha/img-004.png
+    alt: ""
+  - url: /assets/img/colecoes/memes-de-captcha/img-005.png
+    alt: ""
+  - url: /assets/img/colecoes/memes-de-captcha/img-006.png
+    alt: ""
+  - url: /assets/img/colecoes/memes-de-captcha/img-007.png
+    alt: ""
+  - url: /assets/img/colecoes/memes-de-captcha/img-008.png
+    alt: ""
+  - url: /assets/img/colecoes/memes-de-captcha/img-009.png
+    alt: ""
+  - url: /assets/img/colecoes/memes-de-captcha/img-010.png
+    alt: ""
+  - url: /assets/img/colecoes/memes-de-captcha/img-011.png
+    alt: ""
+  - url: /assets/img/colecoes/memes-de-captcha/img-012.png
+    alt: ""
+  - url: /assets/img/colecoes/memes-de-captcha/img-013.png
+    alt: ""
+  - url: /assets/img/colecoes/memes-de-captcha/img-014.png
+    alt: ""
+  - url: /assets/img/colecoes/memes-de-captcha/img-015.png
+    alt: ""
+  - url: /assets/img/colecoes/memes-de-captcha/img-016.png
+    alt: ""
+  - url: /assets/img/colecoes/memes-de-captcha/img-017.png
+    alt: ""
+  - url: /assets/img/colecoes/memes-de-captcha/img-018.png
+    alt: ""
+  - url: /assets/img/colecoes/memes-de-captcha/img-019.png
+    alt: ""
 ---
 
 ## Origem

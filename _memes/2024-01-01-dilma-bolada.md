@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Dilma Bolada"
-date: "2024-01-01"
+date: "2021-06-12 12:23:00 -0300"
 last_modified: ""
 author: "Rafael Polêmico"
 moldura: ""
@@ -18,10 +18,44 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/dilma-bolada/featured.png
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/dilma-bolada/img-001.jpg
+    alt: ""
+  - url: /assets/img/colecoes/dilma-bolada/img-002.jpg
+    alt: ""
+  - url: /assets/img/colecoes/dilma-bolada/img-003.jpg
+    alt: ""
+  - url: /assets/img/colecoes/dilma-bolada/img-004.jpg
+    alt: ""
+  - url: /assets/img/colecoes/dilma-bolada/img-005.jpg
+    alt: ""
+  - url: /assets/img/colecoes/dilma-bolada/img-006.jpg
+    alt: ""
+  - url: /assets/img/colecoes/dilma-bolada/img-007.png
+    alt: ""
+  - url: /assets/img/colecoes/dilma-bolada/img-008.jpg
+    alt: ""
+  - url: /assets/img/colecoes/dilma-bolada/img-009.jpg
+    alt: ""
+  - url: /assets/img/colecoes/dilma-bolada/img-010.jpg
+    alt: ""
+  - url: /assets/img/colecoes/dilma-bolada/img-011.png
+    alt: ""
+  - url: /assets/img/colecoes/dilma-bolada/img-012.jpg
+    alt: ""
+  - url: /assets/img/colecoes/dilma-bolada/img-013.jpg
+    alt: ""
+  - url: /assets/img/colecoes/dilma-bolada/img-014.jpg
+    alt: ""
+  - url: /assets/img/colecoes/dilma-bolada/img-015.jpg
+    alt: ""
+  - url: /assets/img/colecoes/dilma-bolada/img-016.jpg
+    alt: ""
+  - url: /assets/img/colecoes/dilma-bolada/img-017.jpg
+    alt: ""
 ---
 
 # Origem

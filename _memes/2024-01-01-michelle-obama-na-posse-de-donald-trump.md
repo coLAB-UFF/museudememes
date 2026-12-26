@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Michelle Obama na posse de Donald Trump"
-date: "2024-01-01"
+date: "2021-06-11 20:53:00 -0300"
 last_modified: ""
 author: ""
 moldura: ""
@@ -19,10 +19,22 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/michelle-obama-na-posse-de-donald-trump/featured.png
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/michelle-obama-na-posse-de-donald-trump/img-001.png
+    alt: ""
+  - url: /assets/img/colecoes/michelle-obama-na-posse-de-donald-trump/img-002.png
+    alt: ""
+  - url: /assets/img/colecoes/michelle-obama-na-posse-de-donald-trump/img-003.png
+    alt: ""
+  - url: /assets/img/colecoes/michelle-obama-na-posse-de-donald-trump/img-004.png
+    alt: ""
+  - url: /assets/img/colecoes/michelle-obama-na-posse-de-donald-trump/img-005.png
+    alt: ""
+  - url: /assets/img/colecoes/michelle-obama-na-posse-de-donald-trump/img-006.png
+    alt: ""
 ---
 
 # Origem

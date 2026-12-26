@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Garota Desastre (Disaster Girl)"
-date: "2024-01-01"
+date: "2021-06-12 13:24:00 -0300"
 last_modified: ""
 author: "Dandara Bolada"
 moldura: ""
@@ -18,10 +18,32 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/disaster-girl/featured.jpg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/disaster-girl/img-001.jpg
+    alt: ""
+  - url: /assets/img/colecoes/disaster-girl/img-002.jpg
+    alt: ""
+  - url: /assets/img/colecoes/disaster-girl/img-003.jpg
+    alt: ""
+  - url: /assets/img/colecoes/disaster-girl/img-004.jpg
+    alt: ""
+  - url: /assets/img/colecoes/disaster-girl/img-005.jpg
+    alt: ""
+  - url: /assets/img/colecoes/disaster-girl/img-006.jpg
+    alt: ""
+  - url: /assets/img/colecoes/disaster-girl/img-007.jpg
+    alt: ""
+  - url: /assets/img/colecoes/disaster-girl/img-008.jpg
+    alt: ""
+  - url: /assets/img/colecoes/disaster-girl/img-009.jpg
+    alt: ""
+  - url: /assets/img/colecoes/disaster-girl/img-010.jpg
+    alt: ""
+  - url: /assets/img/colecoes/disaster-girl/img-011.jpg
+    alt: ""
 ---
 
 O meme “Disaster Girl" tornou-se famoso na internet por mostrar uma menina que foi fotografada em frente à uma casa em chamas, com um sorriso discreto e debochado em direção às câmeras. Enxergar o efeito cômico dessa imagem é fácil, porém muitas pessoas ainda se perguntam se ela é real, bem como qual a história por trás desse meme.

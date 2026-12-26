@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Todo Dia Um Macho Diferente Passando Vergonha"
-date: "2024-01-01"
+date: "2021-06-11 22:28:00 -0300"
 last_modified: ""
 author: ""
 moldura: ""
@@ -18,10 +18,20 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/todo-dia-um-macho-diferente-passando-vergonha/featured.jpg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/todo-dia-um-macho-diferente-passando-vergonha/img-001.jpg
+    alt: ""
+  - url: /assets/img/colecoes/todo-dia-um-macho-diferente-passando-vergonha/img-002.jpg
+    alt: ""
+  - url: /assets/img/colecoes/todo-dia-um-macho-diferente-passando-vergonha/img-003.jpg
+    alt: ""
+  - url: /assets/img/colecoes/todo-dia-um-macho-diferente-passando-vergonha/img-004.jpg
+    alt: ""
+  - url: /assets/img/colecoes/todo-dia-um-macho-diferente-passando-vergonha/img-005.jpg
+    alt: ""
 ---
 
 # Origem

@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Choque de monstro e fechação de tempo: Glitter, memes e comunidade LGBT"
-date: "2024-01-01"
+date: "2021-06-12 14:42:00 -0300"
 last_modified: ""
 author: "Dandara Bolada"
 moldura: ""
@@ -19,7 +19,7 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/choque-de-monstro-e-fechacao-de-tempo-glitter-memes-e-comunidade-lgbt/featured.gif
 excerpt: ""
 tags: []
 gallery: []

@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Reage, mulher, bota um cropped!"
-date: "2024-01-01"
+date: "2022-02-08 17:00:00 -0300"
 last_modified: ""
 author: "Lelê a 80km/h"
 moldura: ""
@@ -19,10 +19,88 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/reage-mulher-bota-um-cropped/featured.jpg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/reage-mulher-bota-um-cropped/img-001.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/reage-mulher-bota-um-cropped/img-002.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/reage-mulher-bota-um-cropped/img-003.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/reage-mulher-bota-um-cropped/img-004.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/reage-mulher-bota-um-cropped/img-005.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/reage-mulher-bota-um-cropped/img-006.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/reage-mulher-bota-um-cropped/img-007.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/reage-mulher-bota-um-cropped/img-008.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/reage-mulher-bota-um-cropped/img-009.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/reage-mulher-bota-um-cropped/img-010.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/reage-mulher-bota-um-cropped/img-011.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/reage-mulher-bota-um-cropped/img-012.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/reage-mulher-bota-um-cropped/img-013.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/reage-mulher-bota-um-cropped/img-014.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/reage-mulher-bota-um-cropped/img-015.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/reage-mulher-bota-um-cropped/img-016.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/reage-mulher-bota-um-cropped/img-017.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/reage-mulher-bota-um-cropped/img-018.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/reage-mulher-bota-um-cropped/img-019.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/reage-mulher-bota-um-cropped/img-020.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/reage-mulher-bota-um-cropped/img-021.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/reage-mulher-bota-um-cropped/img-022.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/reage-mulher-bota-um-cropped/img-023.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/reage-mulher-bota-um-cropped/img-024.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/reage-mulher-bota-um-cropped/img-025.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/reage-mulher-bota-um-cropped/img-026.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/reage-mulher-bota-um-cropped/img-027.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/reage-mulher-bota-um-cropped/img-028.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/reage-mulher-bota-um-cropped/img-029.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/reage-mulher-bota-um-cropped/img-030.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/reage-mulher-bota-um-cropped/img-031.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/reage-mulher-bota-um-cropped/img-032.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/reage-mulher-bota-um-cropped/img-033.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/reage-mulher-bota-um-cropped/img-034.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/reage-mulher-bota-um-cropped/img-035.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/reage-mulher-bota-um-cropped/img-036.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/reage-mulher-bota-um-cropped/img-037.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/reage-mulher-bota-um-cropped/img-038.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/reage-mulher-bota-um-cropped/img-039.jpeg
+    alt: ""
 ---
 
 ## Origem

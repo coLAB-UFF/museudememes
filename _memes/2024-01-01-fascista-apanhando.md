@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Fascista Apanhando"
-date: "2024-01-01"
+date: "2021-06-08 17:45:00 -0300"
 last_modified: ""
 author: ""
 moldura: ""
@@ -18,10 +18,22 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/fascista-apanhando/featured.jpeg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/fascista-apanhando/img-001.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/fascista-apanhando/img-002.png
+    alt: ""
+  - url: /assets/img/colecoes/fascista-apanhando/img-003.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/fascista-apanhando/img-004.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/fascista-apanhando/img-005.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/fascista-apanhando/img-006.jpeg
+    alt: ""
 ---
 
 ## Origem

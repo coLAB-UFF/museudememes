@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Que Tipo de … é Essa?"
-date: "2024-01-01"
+date: "2021-06-10 15:35:00 -0300"
 last_modified: ""
 author: ""
 moldura: ""
@@ -18,10 +18,48 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/que-tipo-de-e-essa/featured.jpg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/que-tipo-de-e-essa/img-001.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/que-tipo-de-e-essa/img-002.jpg
+    alt: ""
+  - url: /assets/img/colecoes/que-tipo-de-e-essa/img-003.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/que-tipo-de-e-essa/img-004.jpg
+    alt: ""
+  - url: /assets/img/colecoes/que-tipo-de-e-essa/img-005.jpg
+    alt: ""
+  - url: /assets/img/colecoes/que-tipo-de-e-essa/img-006.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/que-tipo-de-e-essa/img-007.jpg
+    alt: ""
+  - url: /assets/img/colecoes/que-tipo-de-e-essa/img-008.jpg
+    alt: ""
+  - url: /assets/img/colecoes/que-tipo-de-e-essa/img-009.jpg
+    alt: ""
+  - url: /assets/img/colecoes/que-tipo-de-e-essa/img-010.jpg
+    alt: ""
+  - url: /assets/img/colecoes/que-tipo-de-e-essa/img-011.jpg
+    alt: ""
+  - url: /assets/img/colecoes/que-tipo-de-e-essa/img-012.jpg
+    alt: ""
+  - url: /assets/img/colecoes/que-tipo-de-e-essa/img-013.jpg
+    alt: ""
+  - url: /assets/img/colecoes/que-tipo-de-e-essa/img-014.jpg
+    alt: ""
+  - url: /assets/img/colecoes/que-tipo-de-e-essa/img-015.jpg
+    alt: ""
+  - url: /assets/img/colecoes/que-tipo-de-e-essa/img-016.png
+    alt: ""
+  - url: /assets/img/colecoes/que-tipo-de-e-essa/img-017.jpg
+    alt: ""
+  - url: /assets/img/colecoes/que-tipo-de-e-essa/img-018.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/que-tipo-de-e-essa/img-019.jpeg
+    alt: ""
 ---
 
 # Origem

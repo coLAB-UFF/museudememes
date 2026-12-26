@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Bolsonaro com peixe na mão em vários lugares"
-date: "2024-01-01"
+date: "2021-06-11 20:44:00 -0300"
 last_modified: ""
 author: ""
 moldura: ""
@@ -18,10 +18,22 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/bolsonaro-com-peixe-na-mao-em-varios-lugares/featured.jpg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/bolsonaro-com-peixe-na-mao-em-varios-lugares/img-001.jpg
+    alt: ""
+  - url: /assets/img/colecoes/bolsonaro-com-peixe-na-mao-em-varios-lugares/img-002.jpg
+    alt: ""
+  - url: /assets/img/colecoes/bolsonaro-com-peixe-na-mao-em-varios-lugares/img-003.jpg
+    alt: ""
+  - url: /assets/img/colecoes/bolsonaro-com-peixe-na-mao-em-varios-lugares/img-004.jpg
+    alt: ""
+  - url: /assets/img/colecoes/bolsonaro-com-peixe-na-mao-em-varios-lugares/img-005.jpg
+    alt: ""
+  - url: /assets/img/colecoes/bolsonaro-com-peixe-na-mao-em-varios-lugares/img-006.jpg
+    alt: ""
 ---
 
 # Origem

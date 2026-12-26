@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Muro da Vergonha Petra Lazslo"
-date: "2024-01-01"
+date: "2021-06-13 16:24:00 -0300"
 last_modified: ""
 author: "Dandara Bolada"
 moldura: ""
@@ -18,10 +18,30 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/muro-da-vergonha-petra-lazslo/featured.jpg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/muro-da-vergonha-petra-lazslo/img-001.jpg
+    alt: ""
+  - url: /assets/img/colecoes/muro-da-vergonha-petra-lazslo/img-002.jpg
+    alt: ""
+  - url: /assets/img/colecoes/muro-da-vergonha-petra-lazslo/img-003.jpg
+    alt: ""
+  - url: /assets/img/colecoes/muro-da-vergonha-petra-lazslo/img-004.jpg
+    alt: ""
+  - url: /assets/img/colecoes/muro-da-vergonha-petra-lazslo/img-005.jpg
+    alt: ""
+  - url: /assets/img/colecoes/muro-da-vergonha-petra-lazslo/img-006.jpg
+    alt: ""
+  - url: /assets/img/colecoes/muro-da-vergonha-petra-lazslo/img-007.jpg
+    alt: ""
+  - url: /assets/img/colecoes/muro-da-vergonha-petra-lazslo/img-008.jpg
+    alt: ""
+  - url: /assets/img/colecoes/muro-da-vergonha-petra-lazslo/img-009.jpg
+    alt: ""
+  - url: /assets/img/colecoes/muro-da-vergonha-petra-lazslo/img-010.jpg
+    alt: ""
 ---
 
 # Origem

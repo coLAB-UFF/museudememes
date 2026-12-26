@@ -1,7 +1,7 @@
 ---
 layout: meme/verbete
 title: "Patriota do Caminhão"
-date: "2024-01-01"
+date: "2023-01-10 13:03:00 -0300"
 last_modified: ""
 author: "Dandara Bolada"
 moldura: ""
@@ -19,10 +19,42 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/patriota-do-caminhao/featured.jpg
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/patriota-do-caminhao/img-001.jpg
+    alt: ""
+  - url: /assets/img/colecoes/patriota-do-caminhao/img-002.png
+    alt: ""
+  - url: /assets/img/colecoes/patriota-do-caminhao/img-003.jpg
+    alt: ""
+  - url: /assets/img/colecoes/patriota-do-caminhao/img-004.jpg
+    alt: ""
+  - url: /assets/img/colecoes/patriota-do-caminhao/img-005.jpg
+    alt: ""
+  - url: /assets/img/colecoes/patriota-do-caminhao/img-006.jpg
+    alt: ""
+  - url: /assets/img/colecoes/patriota-do-caminhao/img-007.png
+    alt: ""
+  - url: /assets/img/colecoes/patriota-do-caminhao/img-008.jpg
+    alt: ""
+  - url: /assets/img/colecoes/patriota-do-caminhao/img-009.jpg
+    alt: ""
+  - url: /assets/img/colecoes/patriota-do-caminhao/img-010.jpg
+    alt: ""
+  - url: /assets/img/colecoes/patriota-do-caminhao/img-011.jpg
+    alt: ""
+  - url: /assets/img/colecoes/patriota-do-caminhao/img-012.jpg
+    alt: ""
+  - url: /assets/img/colecoes/patriota-do-caminhao/img-013.jpg
+    alt: ""
+  - url: /assets/img/colecoes/patriota-do-caminhao/img-014.jpeg
+    alt: ""
+  - url: /assets/img/colecoes/patriota-do-caminhao/img-015.jpg
+    alt: ""
+  - url: /assets/img/colecoes/patriota-do-caminhao/img-016.png
+    alt: ""
 ---
 
 ## Origem
