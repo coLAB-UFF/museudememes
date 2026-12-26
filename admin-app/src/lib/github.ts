@@ -34,3 +34,36 @@ export async function canPush(token: string, cfg: AppConfig): Promise<boolean> {
 
 export const getCommits = (token: string, cfg: AppConfig, perPage = 8) =>
   gh<GhCommit[]>(token, `/repos/${cfg.repo}/commits?sha=${cfg.branch}&per_page=${perPage}`)
+
+export interface RepoFile { text: string; sha: string }
+
+const fromB64 = (b64: string) => new TextDecoder().decode(Uint8Array.from(atob(b64.replace(/\s/g, '')), (c) => c.charCodeAt(0)))
+const toB64 = (text: string) => {
+  let bin = ''
+  new TextEncoder().encode(text).forEach((b) => (bin += String.fromCharCode(b)))
+  return btoa(bin)
+}
+
+export async function getRepoFile(token: string, cfg: AppConfig, path: string): Promise<RepoFile> {
+  const res = await fetch(`https://api.github.com/repos/${cfg.repo}/contents/${path}?ref=${cfg.branch}`, {
+    headers: { Authorization: `Bearer ${token}`, Accept: 'application/vnd.github+json' },
+    cache: 'no-store',
+  })
+  if (!res.ok) throw new Error(((await res.json().catch(() => ({}))) as { message?: string }).message ?? `GitHub HTTP ${res.status}`)
+  const j = (await res.json()) as { content: string; sha: string }
+  return { text: fromB64(j.content), sha: j.sha }
+}
+
+export async function putRepoFile(token: string, cfg: AppConfig, path: string, text: string, sha: string, message: string) {
+  const res = await fetch(`https://api.github.com/repos/${cfg.repo}/contents/${path}`, {
+    method: 'PUT',
+    headers: { Authorization: `Bearer ${token}`, Accept: 'application/vnd.github+json' },
+    body: JSON.stringify({ message, content: toB64(text), sha, branch: cfg.branch }),
+  })
+  if (!res.ok) {
+    const msg = ((await res.json().catch(() => ({}))) as { message?: string }).message
+    if (res.status === 409 || res.status === 422) throw new Error('O arquivo foi alterado por outra pessoa. Recarregue a página e tente de novo.')
+    if (res.status === 403 || res.status === 404) throw new Error('Seu token não tem permissão de escrita no repositório (Contents: leitura e escrita).')
+    throw new Error(msg ?? `GitHub HTTP ${res.status}`)
+  }
+}

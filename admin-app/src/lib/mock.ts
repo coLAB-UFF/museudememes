@@ -51,13 +51,29 @@ const routes: [RegExp, () => unknown][] = [
   ] })],
 ]
 
+// Hash de "voce@exemplo.com" (o e-mail fictício do modo mock)
+let adminsYml = `# exemplo
+emails_sha256:
+- cc7094603c425503f7428aa07d8cfeed1795fbf4965afe1c41b81d46d1ad48e9  # Você (mock)
+- 3f2a9c1d7b6e4f5a8c0d1e2f3a4b5c6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2b  # Ana, coordenação
+`
+const b64 = (t: string) => btoa(String.fromCharCode(...new TextEncoder().encode(t)))
+
 export function installMock() {
   localStorage.setItem('museudememes_session', JSON.stringify({
-    email: 'viktor@contoaberto.org', token: 'mock', login: 'viktor', githubId: 1, name: 'Viktor Chagas', avatarUrl: '',
+    email: 'voce@exemplo.com', token: 'mock', login: 'viktor', githubId: 1, name: 'Viktor Chagas', avatarUrl: '',
   }))
   const real = window.fetch.bind(window)
   window.fetch = (input: RequestInfo | URL, init?: RequestInit) => {
     const url = typeof input === 'string' ? input : input instanceof URL ? input.href : input.url
+    if (/contents\/_data\/admins\.yml/.test(url)) {
+      if (init?.method === 'PUT') {
+        const body = JSON.parse(String(init.body)) as { content: string }
+        adminsYml = new TextDecoder().decode(Uint8Array.from(atob(body.content), (c) => c.charCodeAt(0)))
+        return Promise.resolve(new Response('{}', { headers: { 'Content-Type': 'application/json' } }))
+      }
+      return Promise.resolve(new Response(JSON.stringify({ content: b64(adminsYml), sha: 'mock-sha' }), { headers: { 'Content-Type': 'application/json' } }))
+    }
     const hit = routes.find(([re]) => re.test(url))
     return hit ? Promise.resolve(new Response(JSON.stringify(hit[1]()), { headers: { 'Content-Type': 'application/json' } })) : real(input, init)
   }

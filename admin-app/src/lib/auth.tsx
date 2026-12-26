@@ -1,6 +1,7 @@
 import { createContext, useContext, useState, type ReactNode } from 'react'
 import { ADMINS_URL, loadConfig } from './config'
 import { canPush, getUser } from './github'
+import { sha256Hex } from './hash'
 
 const SESSION_KEY = 'museudememes_session'
 const SVELTIA_KEY = 'sveltia-cms.user'
@@ -29,11 +30,6 @@ function readSession(): Session | null {
   } catch {
     return null
   }
-}
-
-async function sha256Hex(text: string): Promise<string> {
-  const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(text))
-  return [...new Uint8Array(buf)].map((b) => b.toString(16).padStart(2, '0')).join('')
 }
 
 export function AuthProvider({ children }: { children: ReactNode }) {

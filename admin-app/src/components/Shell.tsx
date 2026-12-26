@@ -1,9 +1,10 @@
 import { useState, type ReactNode } from 'react'
 import clsx from 'clsx'
 import {
-  BookMarked, BookOpen, ExternalLink, FileText, Landmark, LayoutDashboard, Library, LogOut, Menu, Newspaper, Users, X,
+  BookMarked, BookOpen, ExternalLink, FileText, Landmark, LayoutDashboard, Library, LogOut, Menu, Newspaper, ShieldCheck, Users, X,
   type LucideIcon,
 } from 'lucide-react'
+import { NavLink, useLocation } from 'react-router-dom'
 import { useAuth } from '@/lib/auth'
 import { EDITOR_URL } from '@/lib/config'
 
@@ -39,17 +40,19 @@ function openEditor(collection: string) {
   window.setTimeout(() => { window.location.href = `${EDITOR_URL}#/collections/${collection}` }, 170)
 }
 
+const navItem = ({ isActive }: { isActive: boolean }) =>
+  clsx(
+    'flex items-center gap-3 rounded-xl px-3 py-2.5 text-sm transition',
+    isActive ? 'bg-white/12 font-semibold text-white' : 'text-brand-100 hover:bg-white/10 hover:text-white',
+  )
+
 function Nav({ onNavigate }: { onNavigate?: () => void }) {
   return (
     <nav className="flex flex-1 flex-col gap-6 overflow-y-auto px-3 py-2">
       <div>
-        <a
-          href="#/"
-          onClick={onNavigate}
-          className="flex items-center gap-3 rounded-xl bg-white/12 px-3 py-2.5 text-sm font-semibold text-white"
-        >
+        <NavLink to="/" end onClick={onNavigate} className={navItem}>
           <LayoutDashboard className="size-4" /> Dashboard
-        </a>
+        </NavLink>
       </div>
 
       <div>
@@ -63,6 +66,28 @@ function Nav({ onNavigate }: { onNavigate?: () => void }) {
               >
                 <Icon className="size-4 opacity-80" /> {label}
               </button>
+            </li>
+          ))}
+        </ul>
+      </div>
+
+      <div>
+        <p className="mb-2 px-3 text-[11px] font-semibold uppercase tracking-[0.14em] text-brand-200/70">Planilhas coLAB</p>
+        <ul className="space-y-0.5">
+          {SHEETS.map((e) => (
+            <li key={e.href}>
+              <a
+                href={e.href}
+                target="_blank"
+                rel="noreferrer"
+                className="group flex items-center justify-between rounded-xl px-3 py-2 text-sm text-brand-100 transition hover:bg-white/10 hover:text-white"
+              >
+                <span>
+                  {e.label}
+                  <span className="block text-[11px] text-brand-200/60">{e.sub}</span>
+                </span>
+                <ExternalLink className="size-3.5 opacity-0 transition group-hover:opacity-70" />
+              </a>
             </li>
           ))}
         </ul>
@@ -91,25 +116,10 @@ function Nav({ onNavigate }: { onNavigate?: () => void }) {
       </div>
 
       <div>
-        <p className="mb-2 px-3 text-[11px] font-semibold uppercase tracking-[0.14em] text-brand-200/70">Planilhas coLAB</p>
-        <ul className="space-y-0.5">
-          {SHEETS.map((e) => (
-            <li key={e.href}>
-              <a
-                href={e.href}
-                target="_blank"
-                rel="noreferrer"
-                className="group flex items-center justify-between rounded-xl px-3 py-2 text-sm text-brand-100 transition hover:bg-white/10 hover:text-white"
-              >
-                <span>
-                  {e.label}
-                  <span className="block text-[11px] text-brand-200/60">{e.sub}</span>
-                </span>
-                <ExternalLink className="size-3.5 opacity-0 transition group-hover:opacity-70" />
-              </a>
-            </li>
-          ))}
-        </ul>
+        <p className="mb-2 px-3 text-[11px] font-semibold uppercase tracking-[0.14em] text-brand-200/70">Configurações</p>
+        <NavLink to="/acesso" onClick={onNavigate} className={navItem}>
+          <ShieldCheck className="size-4 opacity-80" /> Acesso ao dashboard
+        </NavLink>
       </div>
     </nav>
   )
@@ -130,6 +140,7 @@ function Brand() {
 export function Shell({ children }: { children: ReactNode }) {
   const { session, signOut } = useAuth()
   const [open, setOpen] = useState(false)
+  const { pathname } = useLocation()
 
   return (
     <div className="min-h-full lg:grid lg:grid-cols-[272px_1fr]">
@@ -150,7 +161,7 @@ export function Shell({ children }: { children: ReactNode }) {
         <main className="mx-auto max-w-[1280px] px-4 py-8 sm:px-8 lg:py-10">
           <div className="mb-8">
             <p className="text-sm text-brand-400">Olá, {session?.name.split(' ')[0]}</p>
-            <h1 className="text-3xl font-bold tracking-tight text-brand-700">Painel do museu</h1>
+            <h1 className="text-3xl font-bold tracking-tight text-brand-700">{pathname === '/acesso' ? 'Acesso ao dashboard' : 'Painel do museu'}</h1>
           </div>
           {children}
         </main>
