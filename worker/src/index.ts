@@ -188,18 +188,29 @@ async function googleAccessToken(env: Env): Promise<string> {
   return gToken.value;
 }
 
+/** Conta e-mails únicos: usa a coluna cujo cabeçalho contém "mail"; sem cabeçalho, varre todas as colunas. */
+export function countEmails(rows: string[][], headerRows: number): number {
+  const isEmail = (v: unknown) => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(String(v ?? "").trim());
+  const header = headerRows >= 1 ? rows[0] ?? [] : [];
+  const col = header.findIndex((h) => /e-?mail/i.test(String(h ?? "")));
+  const seen = new Set<string>();
+  for (const row of rows.slice(headerRows)) {
+    const cells = col >= 0 ? [row[col]] : row;
+    for (const c of cells) if (isEmail(c)) seen.add(String(c).trim().toLowerCase());
+  }
+  return seen.size;
+}
+
 async function countMailing(env: Env): Promise<number> {
   const token = await googleAccessToken(env);
-  const range = encodeURIComponent(env.SHEET_MAILING_RANGE || "A:A");
+  const range = encodeURIComponent(env.SHEET_MAILING_RANGE || "A:Z");
   const r = await fetch(
-    `https://sheets.googleapis.com/v4/spreadsheets/${env.SHEET_MAILING_ID}/values/${range}?majorDimension=COLUMNS`,
+    `https://sheets.googleapis.com/v4/spreadsheets/${env.SHEET_MAILING_ID}/values/${range}`,
     { headers: { Authorization: `Bearer ${token}` } },
   );
   if (!r.ok) throw new Error(`Sheets API: HTTP ${r.status}`);
   const j = (await r.json()) as { values?: string[][] };
-  const col = j.values?.[0] ?? [];
-  const filled = col.filter((v) => String(v ?? "").trim() !== "").length;
-  return Math.max(0, filled - Number(env.SHEET_MAILING_HEADER_ROWS ?? "1"));
+  return countEmails(j.values ?? [], Number(env.SHEET_MAILING_HEADER_ROWS ?? "1"));
 }
 
 // ─── /dados ────────────────────────────────────────────────────────────────
