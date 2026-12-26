@@ -26,6 +26,13 @@ const ECOSYSTEM = [
   { host: 'analise.colab.meme', label: 'Análise' },
 ]
 
+const sheet = (id: string) => `https://docs.google.com/spreadsheets/d/${id}/edit`
+const SHEETS = [
+  { label: 'Referências Bibliográficas', sub: 'coLAB Biblio', href: sheet('1hBXejeFBPMGAhKx028zAgcgTje5ln35l75npiI7Mfjs') },
+  { label: 'Clipping', sub: 'coLAB Clipping', href: sheet('1qzCZkxj9AeJ8LKt5xJp_snYqXixoq93jK2trl3Xnj6Q') },
+  { label: 'Mailing', sub: 'coLAB Mailing', href: sheet('1YBVyShWdkpYJ_YCHlJXgkY-jjDtHydx3W5z_Am4k87Q') },
+]
+
 // Abre o editor em tela cheia com um fade, para dar a sensação de um único app.
 function openEditor(collection: string) {
   document.body.classList.add('leaving')
@@ -75,6 +82,28 @@ function Nav({ onNavigate }: { onNavigate?: () => void }) {
                 <span>
                   {e.label}
                   <span className="block text-[11px] text-brand-200/60">{e.host}</span>
+                </span>
+                <ExternalLink className="size-3.5 opacity-0 transition group-hover:opacity-70" />
+              </a>
+            </li>
+          ))}
+        </ul>
+      </div>
+
+      <div>
+        <p className="mb-2 px-3 text-[11px] font-semibold uppercase tracking-[0.14em] text-brand-200/70">Planilhas coLAB</p>
+        <ul className="space-y-0.5">
+          {SHEETS.map((e) => (
+            <li key={e.href}>
+              <a
+                href={e.href}
+                target="_blank"
+                rel="noreferrer"
+                className="group flex items-center justify-between rounded-xl px-3 py-2 text-sm text-brand-100 transition hover:bg-white/10 hover:text-white"
+              >
+                <span>
+                  {e.label}
+                  <span className="block text-[11px] text-brand-200/60">{e.sub}</span>
                 </span>
                 <ExternalLink className="size-3.5 opacity-0 transition group-hover:opacity-70" />
               </a>
