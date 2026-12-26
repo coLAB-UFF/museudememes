@@ -11,6 +11,8 @@ pagination:
   enabled: true
   collection: memes
   per_page: 12
-  permalink: '/museudememes/acervo/page:num/'
+  permalink: '/page:num/'
+  sort_field: date
+  sort_reverse: true
   title: 'Acervo — Página :num'
 ---

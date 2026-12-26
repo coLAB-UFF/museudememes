@@ -1,49 +1,48 @@
+{% comment %}
+  Paginação com janela de no máximo 10 números + «primeira ‹anterior próxima› última».
+  O caminho da página N é calculado a partir da primeira página (…/pageN/).
+{% endcomment %}
 {% if paginator.total_pages > 1 %}
-<nav class="d-flex justify-content-{{ include.alignment | default: 'center' }}" aria-label="pagination">
-  <ul class="pagination">
-    {% if paginator.previous_page %}
-    <li class="page-item">
-      <a class="page-link" href="{{ paginator.previous_page_path | relative_url }}" aria-label="Previous">
-        <span aria-hidden="true"><i class="uil uil-arrow-left"></i></span>
-      </a>
-    </li>
+{% assign total = paginator.total_pages %}
+{% assign cur = paginator.page %}
+{% assign win = 10 %}
+{% assign start = cur | minus: 4 %}
+{% if start < 1 %}{% assign start = 1 %}{% endif %}
+{% assign stop = start | plus: win | minus: 1 %}
+{% if stop > total %}
+  {% assign stop = total %}
+  {% assign start = stop | minus: win | plus: 1 %}
+  {% if start < 1 %}{% assign start = 1 %}{% endif %}
+{% endif %}
+{% assign first_path = paginator.first_page_path | default: page.url %}
+<nav class="d-flex justify-content-{{ include.alignment | default: 'center' }}" aria-label="Paginação">
+  <ul class="pagination flex-wrap justify-content-center mb-0">
+    {% if cur > 1 %}
+    <li class="page-item"><a class="page-link" href="{{ first_path | relative_url }}" aria-label="Primeira página"><i class="uil uil-angle-double-left"></i></a></li>
+    <li class="page-item"><a class="page-link" href="{{ paginator.previous_page_path | relative_url }}" aria-label="Página anterior"><i class="uil uil-angle-left"></i></a></li>
     {% else %}
-    <li class="page-item disabled">
-      <a class="page-link" href="#" aria-label="Previous">
-        <span aria-hidden="true"><i class="uil uil-arrow-left"></i></span>
-      </a>
-    </li>
+    <li class="page-item disabled"><span class="page-link" aria-label="Primeira página"><i class="uil uil-angle-double-left"></i></span></li>
+    <li class="page-item disabled"><span class="page-link" aria-label="Página anterior"><i class="uil uil-angle-left"></i></span></li>
     {% endif %}
-    
-    {% assign base_path = page.url | remove: 'index.html' | split: 'page' | first %}
-    {% if base_path == '' %}{% assign base_path = '/' %}{% endif %}
-    
-    {% for p in (1..paginator.total_pages) %}
-      {% if p == paginator.page %}
-        <li class="page-item active"><a class="page-link" href="#">{{ p }}</a></li>
+
+    {% for p in (start..stop) %}
+      {% if p == cur %}
+        <li class="page-item active" aria-current="page"><span class="page-link">{{ p }}</span></li>
+      {% elsif p == 1 %}
+        <li class="page-item"><a class="page-link" href="{{ first_path | relative_url }}">1</a></li>
       {% else %}
-        <li class="page-item">
-          {% if p == 1 %}
-            <a class="page-link" href="{{ base_path | relative_url }}">{{ p }}</a>
-          {% else %}
-            <a class="page-link" href="{{ paginator.next_page_path | relative_url }}">{{ p }}</a>
-          {% endif %}
-        </li>
+        {% capture p_path %}{{ first_path }}page{{ p }}/{% endcapture %}
+        <li class="page-item"><a class="page-link" href="{{ p_path | relative_url }}">{{ p }}</a></li>
       {% endif %}
     {% endfor %}
-    
-    {% if paginator.next_page %}
-    <li class="page-item">
-      <a class="page-link" href="{{ paginator.next_page_path | relative_url }}" aria-label="Next">
-        <span aria-hidden="true"><i class="uil uil-arrow-right"></i></span>
-      </a>
-    </li>
+
+    {% if cur < total %}
+    <li class="page-item"><a class="page-link" href="{{ paginator.next_page_path | relative_url }}" aria-label="Próxima página"><i class="uil uil-angle-right"></i></a></li>
+    {% capture last_path %}{{ first_path }}page{{ total }}/{% endcapture %}
+    <li class="page-item"><a class="page-link" href="{{ last_path | relative_url }}" aria-label="Última página"><i class="uil uil-angle-double-right"></i></a></li>
     {% else %}
-    <li class="page-item disabled">
-      <a class="page-link" href="#" aria-label="Next">
-        <span aria-hidden="true"><i class="uil uil-arrow-right"></i></span>
-      </a>
-    </li>
+    <li class="page-item disabled"><span class="page-link" aria-label="Próxima página"><i class="uil uil-angle-right"></i></span></li>
+    <li class="page-item disabled"><span class="page-link" aria-label="Última página"><i class="uil uil-angle-double-right"></i></span></li>
     {% endif %}
   </ul>
 </nav>

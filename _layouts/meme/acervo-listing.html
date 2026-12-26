@@ -43,6 +43,8 @@ custom_color: museudememes
 
         <!-- Verbetes (direita) -->
         <div class="col-lg-8 order-lg-2">
+          <div id="acervo-chips"></div>
+          <div id="acervo-grid">
           <div class="row g-6">
             {% for meme in paginator.posts %}
             <div class="col-md-6">
@@ -60,7 +62,7 @@ custom_color: museudememes
                   </figcaption>
                 </figure>
                 {% endif %}
-                <div class="card-body p-5">
+                <div class="card-body p-5 flex-grow-1">
                   {% if meme.categoria and meme.categoria != "" %}
                   <div class="post-category text-line mb-2">
                     <a href="/museudememes/acervo/categoria/{{ meme.categoria | slugify }}/" class="hover">{{ meme.categoria }}</a>
@@ -100,7 +102,8 @@ custom_color: museudememes
             {% endfor %}
           </div>
           <!-- /.row verbetes -->
-          <div class="mt-10">
+          </div>
+          <div class="mt-10" id="acervo-paginacao">
             {% include components/blog/pagination.html alignment="center" %}
           </div>
         </div>

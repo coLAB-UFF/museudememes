@@ -1,0 +1,23 @@
+---
+layout: null
+permalink: /museudememes/acervo/data.json
+---
+[
+{%- for m in site.memes -%}
+{%- assign img = m.featured_image | default: m.hero_image -%}
+{
+"t": {{ m.title | jsonify }},
+"u": {{ m.url | relative_url | jsonify }},
+"i": {{ img | relative_url | jsonify }},
+"d": {{ m.date | date: "%Y-%m-%d" | jsonify }},
+"a": {{ m.ano_origem | jsonify }},
+"f": {{ m.formato | jsonify }},
+"c": {{ m.criador | jsonify }},
+"p": {{ m.plataforma | jsonify }},
+"g": {{ m.categoria | jsonify }},
+"e": {{ m.tema | jsonify }},
+"k": {{ m.palavras_chaves | jsonify }},
+"x": {{ m.description | default: m.excerpt | strip_html | strip_newlines | truncatewords: 18 | jsonify }}
+}{% unless forloop.last %},{% endunless %}
+{%- endfor -%}
+]
