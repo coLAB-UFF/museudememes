@@ -6,4 +6,6 @@ permalink: /museudememes/blog/
 custom_color: museudememes
 pagination:
   enabled: true
+  sort_field: date
+  sort_reverse: true
 ---
