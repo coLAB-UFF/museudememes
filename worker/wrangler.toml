@@ -10,7 +10,7 @@ crons = ["*/3 * * * *"]
 # Crie com:  npx wrangler kv namespace create STATUS   e cole o id abaixo
 [[kv_namespaces]]
 binding = "STATUS"
-id = "COLE_AQUI_O_ID_DO_KV"
+id = "40380dd92b204a64b68549bb3b9cecdf"
 
 [vars]
 GITHUB_REPO = "coLAB-UFF/museudememes"
@@ -25,8 +25,8 @@ PLAUSIBLE_TARGETS = '[{"label":"colab.meme (todo o site)","site_id":"colab.meme"
 CKAN_BASE = "https://ckan.colab.meme"
 SHEET_REFERENCIAS_ID = "1hBXejeFBPMGAhKx028zAgcgTje5ln35l75npiI7Mfjs"
 SHEET_CLIPPING_ID = "1qzCZkxj9AeJ8LKt5xJp_snYqXixoq93jK2trl3Xnj6Q"
-SHEET_MAILING_ID = "COLE_AQUI_O_ID_DA_PLANILHA_DO_MAILING"
-SHEET_MAILING_RANGE = "A:A"
+SHEET_MAILING_ID = "1YBVyShWdkpYJ_YCHlJXgkY-jjDtHydx3W5z_Am4k87Q"
+SHEET_MAILING_RANGE = "C:C"
 SHEET_MAILING_HEADER_ROWS = "1"
 
 # Segredos (NÃO ficam aqui): npx wrangler secret put PLAUSIBLE_API_KEY
