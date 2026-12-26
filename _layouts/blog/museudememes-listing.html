@@ -93,7 +93,7 @@ custom_color: museudememes
             {% assign post_img = post.featured_image | default: post.hero_image %}
             {% if post_img %}
             <figure class="card-img-top overlay overlay-1 hover-scale mb-0"
-                    style="aspect-ratio:21/9; overflow:hidden;">
+                    style="aspect-ratio:16/9; overflow:hidden;">
               <a href="{{ post.url | relative_url }}">
                 <img src="{{ post_img | relative_url }}"
                      alt="{{ post.title }}"

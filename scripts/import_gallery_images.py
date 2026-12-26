@@ -51,11 +51,14 @@ def main(args):
         for src, t in zip(srcs, targets):
             dest = ROOT / t.lstrip("/")
             if dest.exists(): ok += 1; continue
-            r = requests.get(src, headers=H, timeout=60)
+            try:
+                r = requests.get(src, headers=H, timeout=30)
+            except requests.RequestException as e:
+                print(f"  erro de rede {src}: {type(e).__name__}", flush=True); continue
             if r.status_code == 200 and r.content:
                 dest.parent.mkdir(parents=True, exist_ok=True); dest.write_bytes(r.content); ok += 1; time.sleep(0.4)
             else:
                 print(f"  falha {r.status_code} {src}")
-        print(f"{slug}: {ok}/{len(targets)}")
+        print(f"{slug}: {ok}/{len(targets)}", flush=True)
 
 main(sys.argv[1:])
