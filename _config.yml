@@ -53,11 +53,11 @@ pagination:
     - name: 'projects'
       per_page: 9
       permalink: '/projects/page:num/'
-      title: ':title - Page :num'
+      title: ':title - Página :num'
     - name: 'posts'
       per_page: 6
       permalink: '/museudememes/blog/page:num/'
-      title: ':title - Page :num'
+      title: ':title - Página :num'
     - name: 'memes'
       per_page: 12
       permalink: '/museudememes/acervo/page:num/'
