@@ -28,6 +28,8 @@ main:
         url: /museudememes/gestao/
       - title: Políticas de Licenciamento e Propriedade Intelectual
         url: /museudememes/licenciamento/
+      - title: Políticas de Uso de IA
+        url: /museudememes/politicas-de-ia/
       - title: Reserva Técnica
         url: /museudememes/reserva/
       - title: Thesaurus

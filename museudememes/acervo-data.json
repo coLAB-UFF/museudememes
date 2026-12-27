@@ -11,6 +11,7 @@ permalink: /museudememes/acervo/data.json
 "i": {{ img | relative_url | jsonify }},
 "d": {{ m.date | date: "%Y-%m-%dT%H:%M" | jsonify }},
 "a": {{ m.ano_origem | jsonify }},
+"y": {% if m.data_incorporacao_pendente %}""{% else %}{{ m.date | date: "%Y" | jsonify }}{% endif %},
 "f": {{ m.formato | jsonify }},
 "c": {{ m.criador | jsonify }},
 "p": {{ m.plataforma | jsonify }},

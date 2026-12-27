@@ -89,19 +89,22 @@
   }
 
   function card(m) {
-    var meta = '';
-    if (m.a) meta += '<li class="fs-xs"><i class="uil uil-calendar-alt me-1" style="color:#433f62;"></i>' + esc(m.a) + '</li>';
-    if (m.f) meta += '<li class="fs-xs"><i class="uil uil-image me-1" style="color:#433f62;"></i>' + esc(m.f) + '</li>';
+    function info(rotulo, valor, largo) {
+      return valor ? '<div' + (largo ? ' class="acervo-meta-largo"' : '') + '><dt>' + rotulo + '</dt><dd>' + esc(valor) + '</dd></div>' : '';
+    }
+    var tags = [].concat(m.k || []).filter(Boolean).map(function (k) { return '<li>' + esc(k) + '</li>'; }).join('');
+    var meta = '<dl class="acervo-meta">' + info('Origem', m.a) + info('No acervo desde', m.y) + info('Formato', m.f, true) + '</dl>' +
+      (tags ? '<ul class="acervo-tags" aria-label="Palavras-chave">' + tags + '</ul>' : '');
     return '<div class="col-md-6"><article class="card h-100 border-0 shadow-sm">' +
-      (m.i ? '<figure class="card-img-top overlay overlay-1 hover-scale rounded-top mb-0" style="overflow:hidden; aspect-ratio:16/9;">' +
+      (m.i ? '<figure class="card-img-top overlay overlay-1 hover-scale rounded-top mb-0" style="overflow:hidden; aspect-ratio:5/4;">' +
         '<a href="' + esc(m.u) + '"><img src="' + esc(m.i) + '" alt="' + esc(m.t) + '" loading="lazy" style="width:100%; height:100%; object-fit:cover;"></a>' +
         '<figcaption><h5 class="from-top mb-0">Ver Verbete</h5></figcaption></figure>' : '') +
       '<div class="card-body p-5 flex-grow-1">' +
       (m.g ? '<div class="post-category text-line mb-2"><span class="hover">' + esc(m.g) + '</span></div>' : '') +
       '<h3 class="h5 mt-1 mb-2"><a class="link-dark" href="' + esc(m.u) + '" style="text-decoration:none;">' + esc(m.t) + '</a></h3>' +
       (m.x ? '<p class="fs-sm mb-0">' + esc(m.x) + '</p>' : '') + '</div>' +
-      '<div class="card-footer bg-pale-primary border-0 px-5 py-3"><ul class="post-meta d-flex mb-0 align-items-center flex-wrap gap-3">' + meta +
-      '<li class="ms-auto"><a href="' + esc(m.u) + '" class="btn btn-sm btn-primary rounded-pill">Ver Verbete</a></li></ul></div>' +
+      '<div class="card-footer bg-pale-primary border-0 px-5 py-4">' + meta +
+      '<div class="text-end"><a href="' + esc(m.u) + '" class="btn btn-sm btn-primary rounded-pill">Ver Verbete</a></div></div>' +
       '</article></div>';
   }
 

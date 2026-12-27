@@ -18,10 +18,21 @@ featured: false
 header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/photos/b1.webp
+featured_image: /assets/img/colecoes/para-nossa-alegria/featured.jpg
+data_incorporacao_pendente: true
 excerpt: ""
 tags: []
-gallery: []
+gallery:
+  - url: /assets/img/colecoes/para-nossa-alegria/img-001.jpg
+    alt: ""
+  - url: /assets/img/colecoes/para-nossa-alegria/img-002.jpg
+    alt: ""
+  - url: /assets/img/colecoes/para-nossa-alegria/img-003.jpg
+    alt: ""
+  - url: /assets/img/colecoes/para-nossa-alegria/img-004.jpg
+    alt: ""
+  - url: /assets/img/colecoes/para-nossa-alegria/img-005.jpg
+    alt: ""
 ---
 
 # Origem

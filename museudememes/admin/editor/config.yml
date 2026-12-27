@@ -2130,6 +2130,107 @@ collections:
         default_language: markdown
         output_code_only: true
         required: false
+    - name: politicas-de-uso-de-ia
+      label: Políticas de Uso de IA
+      file: pages/politicas-de-uso-de-ia.md
+      format: frontmatter
+      fields:
+      - label: Layout (técnico)
+        name: layout
+        hint: Campo técnico. Não altere sem necessidade.
+        widget: string
+        required: false
+      - label: Título
+        name: title
+        widget: string
+        required: false
+      - label: Endereço (permalink)
+        name: permalink
+        hint: Campo técnico. Não altere sem necessidade.
+        widget: string
+        required: false
+      - label: Redirecionamentos de URLs antigas (técnico)
+        name: redirect_from
+        hint: Campo técnico. Não altere sem necessidade.
+        widget: list
+        required: false
+        collapsed: true
+        field:
+          label: Item
+          name: item
+          widget: string
+      - label: Cor do tema (técnico)
+        name: custom_color
+        hint: Campo técnico. Não altere sem necessidade.
+        widget: string
+        required: false
+      - label: Fonte do tema (técnico)
+        name: custom_font
+        hint: Campo técnico. Não altere sem necessidade.
+        widget: string
+        required: false
+      - label: Botão voltar ao topo (técnico)
+        name: scroll_top_btn
+        hint: Campo técnico. Não altere sem necessidade.
+        widget: object
+        collapsed: true
+        fields:
+        - label: Enable
+          name: enable
+          widget: boolean
+          default: true
+      - label: Terms sections
+        name: terms_sections
+        widget: list
+        required: false
+        collapsed: true
+        fields:
+        - label: Id
+          name: id
+          widget: string
+          required: false
+        - label: Título
+          name: title
+          widget: string
+          required: false
+        - label: Content
+          name: content
+          widget: text
+          required: false
+        - label: List items
+          name: list_items
+          widget: list
+          required: false
+          collapsed: true
+          fields:
+          - label: Text
+            name: text
+            widget: text
+            required: false
+      - label: Sidebar nav
+        name: sidebar_nav
+        widget: list
+        required: false
+        collapsed: true
+        fields:
+        - label: Título
+          name: title
+          widget: string
+          required: false
+        - label: Url
+          name: url
+          widget: string
+          required: false
+        - label: Active
+          name: active
+          widget: boolean
+          default: true
+      - label: Corpo da página (HTML/Liquid — edite com cuidado)
+        name: body
+        widget: code
+        default_language: markdown
+        output_code_only: true
+        required: false
     - name: producao-cientifica
       label: Nossa Produção Científica
       file: pages/producao-cientifica.md
