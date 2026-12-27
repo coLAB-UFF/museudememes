@@ -52,4 +52,4 @@ Outro ponto a ser levado em conta é o teor do ataque. Geer (2006) aponta que a 
 
 De um modo ou de outro, justamente por ocultar o autor do ataque, os memes políticos, utilizados como campanha negativa apócrifa, conseguem abordar temas pessoais, que seriam menos aceitos pelo eleitorado se o ataque fosse realizado de forma oficial ‐ tornando o jogo político ainda mais acirrado e polarizado. E você aí achando que meme era sempre uma imagem fofinha?
 
-{% include components/blog/gallery.html id="galeria_imagens" cols=2 %}
+{% include components/blog/gallery.html id="galeria_imagens" %}

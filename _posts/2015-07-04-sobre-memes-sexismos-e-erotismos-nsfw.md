@@ -86,4 +86,4 @@ Donath, Judith. *Identity and deception in the virtual community*. In: Smith, M
 
 Sosa-Abella, Mireya & Reyes, Ricardo M. *Political humor in comic strips: a comparative analysis between Oriental and Occidental approaches*. In: International Journal of Cultural Studies 18(2), 2015.
 
-{% include components/blog/gallery.html id="galeria_imagens" cols=2 %}
+{% include components/blog/gallery.html id="galeria_imagens" %}

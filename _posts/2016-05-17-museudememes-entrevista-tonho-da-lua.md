@@ -134,4 +134,4 @@ Tonho da Lua Sim, existem. O Sô Donato, a Ruthinha e a Raquel, tento criar di�
 #MUSEUdeMEMES E, para encerrarmos, o que diria Tonho da Lua ao assistir Gloria Pires comentando o Oscar? 🙂  
 Tonho da Lua *[Risos]* Boa pergunta! O Tonho diria: *OOAAaa OOOAaaa ocê num é a Ruthinha! Ocê é a RaAquel!*
 
-{% include components/blog/gallery.html id="galeria_imagens" cols=2 %}
+{% include components/blog/gallery.html id="galeria_imagens" %}

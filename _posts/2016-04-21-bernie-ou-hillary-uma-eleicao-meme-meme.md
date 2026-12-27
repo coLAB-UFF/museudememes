@@ -89,4 +89,4 @@ HERRERA, J. “Influyendo en el ciberespacio con humor: imemes y otros fenómeno
 
 SHIFMAN, L. Memes in digital culture. Cambridge, MA: The MIT Press, 2013.
 
-{% include components/blog/gallery.html id="galeria_imagens" cols=2 %}
+{% include components/blog/gallery.html id="galeria_imagens" %}

@@ -139,4 +139,4 @@ Atena Irônica Nós buscamos deixar as postagens “uniformes", somente com fot
 #MUSEUdeMEMES Nós temos percebido que algumas páginas de personagens “globais" são extintas ou mescladas com outras ao fim da novela. Outras, persistem. Você pretende continuar com a página após a novela?  
 Atena Irônica Nós passamos por isso uma vez, conforme já foi dito. Éramos Helô Irônica e a página ficou um “cemitério com 430k", até que o Facebook deixou mudarmos *[o nome d]*a página. Pode ser que mudemos, sim, o nome, para que *[a fanpage]* não morra novamente. Estamos falando de 440 mil seguidores, é um número favorável. Quem sabe mudamos para um novo personagem? A ideia é não deixar a página morrer, como antes.
 
-{% include components/blog/gallery.html id="galeria_imagens" cols=2 %}
+{% include components/blog/gallery.html id="galeria_imagens" %}

@@ -76,4 +76,4 @@ SOSA-ABELLA, M. & REYES, R. Political humor in comic strips: A comparative analy
 
 BÖRZSEI, L. Political culture on the National Web: the role of political culture in online political activity and the case of hungarian politics on Facebook.
 
-{% include components/blog/gallery.html id="galeria_imagens" cols=2 %}
+{% include components/blog/gallery.html id="galeria_imagens" %}

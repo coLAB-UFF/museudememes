@@ -65,4 +65,4 @@ SANTOS, J. G. (2016). Turbulência política: pluralismo caótico, mídias socia
 
 SOARES, A. A. (2020). A Espiral do Silêncio. Compolítica, 10(1), 161-178.
 
-{% include components/blog/gallery.html id="galeria_imagens" cols=2 %}
+{% include components/blog/gallery.html id="galeria_imagens" %}

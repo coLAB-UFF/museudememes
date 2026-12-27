@@ -98,4 +98,4 @@ STEFANO, L. **Convergência Midiática e Segunda Tela**: uma análise das plataf
 
 STEFANO, L.; VIEIRA, S. Práticas de consumo dos fãs de Big Brother Brasil e a cultura de memes. **Animus**: Revista Interamericana de Comunicação Midiática, v. 20 n. 44, 2021.
 
-{% include components/blog/gallery.html id="galeria_imagens" cols=2 %}
+{% include components/blog/gallery.html id="galeria_imagens" %}

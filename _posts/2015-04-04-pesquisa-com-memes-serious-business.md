@@ -44,4 +44,4 @@ H. Horst, “Free social and inclusive: appropriation and resistance of new medi
 
 K. Miltner, “SRSLY phenomenal: an investigation into the appeal of LOLcats,” Dissertação de Mestrado PhD Thesis, Londres/Inglaterra, 2011.
 
-{% include components/blog/gallery.html id="galeria_imagens" cols=2 %}
+{% include components/blog/gallery.html id="galeria_imagens" %}

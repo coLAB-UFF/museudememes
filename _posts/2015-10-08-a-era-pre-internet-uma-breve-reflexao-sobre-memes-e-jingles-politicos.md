@@ -56,4 +56,4 @@ SHIFMAN, Limor (2014). Memes in a Digital Culture. The MIT Press Essential Knowl
 
 SIEGEL, Bruce H. (1992) Creative radio prodution. Boston: Focal Press.
 
-{% include components/blog/gallery.html id="galeria_imagens" cols=2 %}
+{% include components/blog/gallery.html id="galeria_imagens" %}

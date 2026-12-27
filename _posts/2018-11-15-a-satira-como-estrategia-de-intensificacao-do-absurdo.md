@@ -84,4 +84,4 @@ Ricoeur, P. A memória, a história, o esquecimento. Campinas: Unicamp, 2018.
 
 Rosenfeld, G. D. Hi Hitler! How the Nazi past is being normalized in contemporary culture. Cambridge: Cambridge University Press, 2015.
 
-{% include components/blog/gallery.html id="galeria_imagens" cols=2 %}
+{% include components/blog/gallery.html id="galeria_imagens" %}

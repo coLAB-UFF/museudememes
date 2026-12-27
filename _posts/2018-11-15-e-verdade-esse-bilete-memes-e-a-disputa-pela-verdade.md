@@ -91,4 +91,4 @@ MANSBRIDGE, J. A conversação cotidiana no sistema deliberativo. In: MARQUES,
 WARDLE, Claire. Fake news. It’s complicated. First Draft News. Harvard Kennedy School. Shorenstein Center on media, politics and public policy. Disponível em:  
 [<https://firstdraftnews.com/fake-news-complicated/>]. Acesso em 30 de set. 2018.
 
-{% include components/blog/gallery.html id="galeria_imagens" cols=2 %}
+{% include components/blog/gallery.html id="galeria_imagens" %}

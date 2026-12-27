@@ -61,4 +61,4 @@ Saad, L. (2019). “Fumo de negro”: a criminalização da maconha no pós-abol
 Zaccone, O. (2007). Acionistas do nada: quem são os traficantes de drogas. Rio de Janeiro: Revan, 2.  
 Zaffaroni, E. R. (2006). El enemigo en el derecho penal. Buenos Aires, 3.
 
-{% include components/blog/gallery.html id="galeria_imagens" cols=2 %}
+{% include components/blog/gallery.html id="galeria_imagens" %}

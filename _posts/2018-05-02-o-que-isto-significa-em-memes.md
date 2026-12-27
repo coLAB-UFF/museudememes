@@ -168,4 +168,4 @@ Minha pesquisa de doutorado examina como o padrão existente de gerenciamento do
 
 ### *\* Este artigo é baseado numa palestra dada no MCNx London, em fevereiro de 2018, posteriormente [publicada no MuseumID](http://museum-id.com/meme-social-media-becomes-part-museum-collection/), e traduzida, com autorização do autor, para publicação no #MUSEUdeMEMES. A tradução do inglês foi realizada por Mohandas Souza.*
 
-{% include components/blog/gallery.html id="galeria_imagens" cols=2 %}
+{% include components/blog/gallery.html id="galeria_imagens" %}

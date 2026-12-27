@@ -169,4 +169,4 @@ Dinofauro Azul Nossa equipe tem alguns planos para o futuro, sim, estamos firma
 
 ### *\* Atualização: No dia 28/08/2020, realizamos uma [live com o criador do Dinofauro, André Crevi](https://www.youtube.com/watch?v=TqrkU9IXDcA). A conversa, que contou também com a criadora do meme “O que queremos", Francine Grando, abordou a temática dos direitos autorais e economia criativa no universo dos memes.*
 
-{% include components/blog/gallery.html id="galeria_imagens" cols=2 %}
+{% include components/blog/gallery.html id="galeria_imagens" %}

@@ -76,4 +76,4 @@ SHIFMAN, Limor. *Memes in a Digital Culture*. The MIT Press Essential Knowledge
 
 TRAQUINA, N. *O paradigma do agenda-setting: redescoberta do poder jornalístico*. Revista de Comunicação e Linguagens, n. 21/22.
 
-{% include components/blog/gallery.html id="galeria_imagens" cols=2 %}
+{% include components/blog/gallery.html id="galeria_imagens" %}

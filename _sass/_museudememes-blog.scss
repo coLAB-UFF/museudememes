@@ -25,11 +25,15 @@
 // ----------------------------------------------------------
 .blog-gallery-grid {
   display:               grid;
-  grid-template-columns: repeat(2, 1fr);      // mobile: 2 colunas
+  grid-template-columns: repeat(min(var(--gcols, 6), 3), minmax(0, 1fr));   // celular
   gap:                   0.5rem;
 
   @media (min-width: 768px) {
-    grid-template-columns: repeat(var(--gcols, 2), 1fr);
+    grid-template-columns: repeat(min(var(--gcols, 6), 4), minmax(0, 1fr)); // tablet
+  }
+
+  @media (min-width: 992px) {
+    grid-template-columns: repeat(var(--gcols, 6), minmax(0, 1fr));
   }
 }
 

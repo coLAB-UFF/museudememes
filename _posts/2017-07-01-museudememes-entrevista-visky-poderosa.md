@@ -94,4 +94,4 @@ Visky Poderosa Já usei algumas imagens com alguns dos personagens, mas muito p
 #MUSEUdeMEMES E, para encerrarmos, o que diria Visky Poderosa ao saber que Carolina (Drica Moraes) ‐ ao, finalmente, descobrir a traição na qual estava envolvida ‐ acabou não se vingando nem de Alex (Rodrigo Lombardi) nem da filha Angel (Camila Queiroz), mas sim se suicidando no final da novela?  
 Visky Poderosa Difícil isso, visto que ele é sempre muito bem humorado… Mas, vamos lá: “O que é isso, amada??? Se matou no fim da novela só pra sair mais famosa do que eu, neh???? Conseguiu não, bixa… Tô aqui linda, rica, amiga da sua filha e ainda dando uns pegas no bofe que era seu!"
 
-{% include components/blog/gallery.html id="galeria_imagens" cols=2 %}
+{% include components/blog/gallery.html id="galeria_imagens" %}

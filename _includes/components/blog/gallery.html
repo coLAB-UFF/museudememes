@@ -3,8 +3,8 @@
 
   PARÂMETROS
     id    → chave no front matter que contém o array de imagens (obrigatório)
-    cols  → colunas por linha: 1 | 2 | 3 | 4 | 5  (padrão: 2)
-            em mobile sempre máximo 2 colunas
+    cols  → colunas por linha (padrão: 6). O campo `galeria_colunas` do front matter tem prioridade.
+            No celular são 3 colunas e, em tablets, até 4.
 
   LAYOUTS SUPORTADOS (rows × cols)
     1×2 → cols=2 + 2 imagens      3×2 → cols=2 + 6 imagens
@@ -25,7 +25,7 @@
 {% endcomment %}
 
 {% assign gallery_images = page[include.id] %}
-{% assign cols = include.cols | default: 2 %}
+{% assign cols = page.galeria_colunas | default: include.cols | default: 6 %}
 {% assign gallery_id = include.id | default: "gallery" %}
 
 {% if gallery_images and gallery_images.size > 0 %}

@@ -139,4 +139,4 @@ Ao combinar os personagens das novelas com a estética dos image macros, esses i
 
 25 Fonte: Castellano, M.; Rios, D. (2019). Os Memes da Netflix: construção de marca e comunicação nos sites de redes sociais. Trabalho apresentado no Simpósio #MUSEUdeMEMES: a política dos memes e os memes da política. Disponível em: https://simposio.museudememes.com.br/anais/anais-simposio-memes.pdf.
 
-{% include components/blog/gallery.html id="galeria_imagens" cols=2 %}
+{% include components/blog/gallery.html id="galeria_imagens" %}

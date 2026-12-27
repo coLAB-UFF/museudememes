@@ -149,7 +149,7 @@ custom_color: museudememes
   {% endif %}
 
   <!-- ============================================================
-       IMAGENS DA VERNISSAGE — grade 4 colunas
+       IMAGENS DA VERNISSAGE — grade de miniaturas (padrão: 6 colunas)
   ============================================================ -->
   {% if page.galeria_vernissage and page.galeria_vernissage.size > 0 %}
   <section class="wrapper" style="background:#f9f7fe;">
@@ -161,7 +161,7 @@ custom_color: museudememes
           </h2>
         </div>
       </div>
-      <div class="blog-gallery-grid" style="--gcols:4">
+      <div class="blog-gallery-grid" style="--gcols:{{ page.galeria_colunas | default: 6 }}">
         {% for image in page.galeria_vernissage %}
         <figure class="blog-gallery-thumb rounded-2 overflow-hidden">
           <a href="{{ image.url | relative_url }}"

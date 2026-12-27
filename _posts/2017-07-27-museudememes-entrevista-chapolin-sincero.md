@@ -135,4 +135,4 @@ Renan Schwarz Então, lá no começo eu via muito a [9GAG](https://9gag.com/),
 
 ### *\* Agradecemos publicamente a Luiza Bittencourt e Daniel Domingues pelo contato inicial, que resultou na participação de Schwarz como convidado em palestra proferida na universidade, e possibilitou a entrevista na sequência.*
 
-{% include components/blog/gallery.html id="galeria_imagens" cols=2 %}
+{% include components/blog/gallery.html id="galeria_imagens" %}

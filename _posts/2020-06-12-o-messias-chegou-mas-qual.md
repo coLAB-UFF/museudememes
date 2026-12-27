@@ -141,4 +141,4 @@ POPOLIN, G. Intervenção militar já: os memes da internet e o imaginário da n
 
 SHIFMAN, Limor. Memes in Digital Culture. London: MIT Press, 2014.
 
-{% include components/blog/gallery.html id="galeria_imagens" cols=2 %}
+{% include components/blog/gallery.html id="galeria_imagens" %}

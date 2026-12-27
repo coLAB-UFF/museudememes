@@ -88,4 +88,4 @@ E, o mais próximo que posso chegar de uma compreensão sobre o estranhamento qu
 - SEARLE, J. R. (2001). Mente, lenguaje y sociedad. Alianza, Madrid.
 - SHIFMAN, Limor. Memes in digital culture. Massachusetts: MIT Press, 2014.
 
-{% include components/blog/gallery.html id="galeria_imagens" cols=2 %}
+{% include components/blog/gallery.html id="galeria_imagens" %}

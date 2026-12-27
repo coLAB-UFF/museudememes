@@ -61,4 +61,4 @@ Se consideramos que um meme é todo e qualquer conteúdo replicado por outros us
 
 A resposta a estas duas questões não é fácil. Antes de mais nada, é preciso reforçamos o entendimento de Shifman sobre a necessidade de avaliarmos os memes não como unidades de conteúdo isoladamente apreensíveis, mas como conjunto semântico, coleção, sem o que não é possível alcançar seu significado. Depois, é preciso entender que o estudo dos memes obedece às dificuldades impostas por qualquer análise de conjuntura. Muito embora, eles se apresentem como peças fluidas, que circulam em grande velocidade pela rede, é simplesmente impossível caracterizar os memes como tal em tempo real. O olhar do pesquisador se dá sempre em retrospecto, porque é assim que o conjunto ganha sentido. O que faz de um meme um meme? Simples. É a construção compartilhada de significados. Em outras palavras, os memes são uma experiência de memória social.
 
-{% include components/blog/gallery.html id="galeria_imagens" cols=2 %}
+{% include components/blog/gallery.html id="galeria_imagens" %}

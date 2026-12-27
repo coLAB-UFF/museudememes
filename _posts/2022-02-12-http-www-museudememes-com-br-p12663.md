@@ -58,4 +58,4 @@ As charges, assim como os memes, são impregnadas de intertextualidade, intencio
 
 Para refutar ou sustentar as discussões aqui elencadas, em artigo recentemente publicado pela Revista Logos (Vol. 27, Nº01) estruturamos uma metodologia de análise de enquadramentos que compara os memes e charges do governo Temer procurando identificar as similaridades e divergências nos conteúdos circulados no período. [Leia o artigo na íntegra!](https://www.e-publicacoes.uerj.br/index.php/logos/article/view/49278)
 
-{% include components/blog/gallery.html id="galeria_imagens" cols=2 %}
+{% include components/blog/gallery.html id="galeria_imagens" %}

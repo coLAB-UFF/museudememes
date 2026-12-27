@@ -92,4 +92,4 @@ SHIFMAN, Limor. (2012). An anatomy of a youtube meme. New Media and Society, 14(
 
 SHIFMAN, Limor. Memes In Digital Culture, 2014.
 
-{% include components/blog/gallery.html id="galeria_imagens" cols=2 %}
+{% include components/blog/gallery.html id="galeria_imagens" %}

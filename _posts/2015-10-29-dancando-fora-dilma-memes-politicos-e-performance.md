@@ -115,4 +115,4 @@ GOMES, Wilson. *Transformações da política na era da comunicação de massa*
 
 SANTOS, J.G.B. & CHAGAS, V. A televisão será memetizada: engajamento e ação coletiva nos memes dos debates eleitorais em 2014. 2018.
 
-{% include components/blog/gallery.html id="galeria_imagens" cols=2 %}
+{% include components/blog/gallery.html id="galeria_imagens" %}

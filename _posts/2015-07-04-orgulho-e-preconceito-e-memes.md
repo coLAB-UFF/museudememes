@@ -99,4 +99,4 @@ Esta compreensão nos lega uma abordagem sobre o universo dos memes que os enxer
 
 Pesquisar esta política, a que se desenvolve no substrato cultural das nossas relações sociais, é tarefa das mais complicadas. Entendê-la a partir dos memes, é olhar para os elementos que lhe conferem alguma materialidade. A materialidade possível para uma observação sistemática, própria da pesquisa social. Dizer que essas “modas" não levam a nada é enviesar o olhar pelo curto prazo. Um olhar que não combina com a cultura política dos memes de internet.
 
-{% include components/blog/gallery.html id="galeria_imagens" cols=2 %}
+{% include components/blog/gallery.html id="galeria_imagens" %}

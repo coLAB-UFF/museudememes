@@ -71,4 +71,4 @@ SHIFMAN, Limor. Memes In Digital Culture. MIT Press, 2014.
 
 TAYLOR, Charles. A política do reconhecimento. Argumentos filosóficos. São Paulo: Edições Loyola, p. 241-274, 2000.
 
-{% include components/blog/gallery.html id="galeria_imagens" cols=2 %}
+{% include components/blog/gallery.html id="galeria_imagens" %}

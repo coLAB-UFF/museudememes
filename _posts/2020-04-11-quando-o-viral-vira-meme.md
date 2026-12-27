@@ -131,4 +131,4 @@ Felizmente, aprendemos com a ajuda dos memes que o isolamento social é importan
 
 Enquanto o próximo meme não vem, façamos o possível para que a crise seja atenuada e para que os melhores memes vençam. Permita-se rir, mas com responsabilidade. A propagação on-line não é muito diferente da que temos nas ruas. Por isso, fique em casa, use máscaras, lave as mãos… e compartilhe memes!
 
-{% include components/blog/gallery.html id="galeria_imagens" cols=2 %}
+{% include components/blog/gallery.html id="galeria_imagens" %}

@@ -74,8 +74,8 @@ layout: default
                 {% endif %}
                 {% assign por_que = page.por_que_importa | strip %}
                 {% if por_que != "" %}
-                <div class="verbete-callout rounded p-5 mb-8" style="background:#fff8d6;">
-                  <h2 class="h4">Por que este meme importa?</h2>
+                <div class="verbete-callout verbete-content rounded p-5 mb-8" style="background:#fff8d6;">
+                  <h2>Por que este meme importa?</h2>
                   {{ por_que | markdownify }}
                 </div>
                 {% endif %}
@@ -95,20 +95,10 @@ layout: default
 
             <!-- GALERIA -->
             {% if page.gallery and page.gallery.size > 0 %}
-            <div class="row mt-8 gx-md-6 gy-6">
-              {% unless content contains "Exemplos Notáveis" %}<div class="col-12"><h2 class="mb-0">Exemplos Notáveis</h2></div>{% endunless %}
-              {% for image in page.gallery %}
-              <div class="item col-md-6">
-                <figure class="hover-scale rounded cursor-dark">
-                  <a href="{{ image.url | relative_url }}" data-glightbox data-gallery="meme-{{ page.slug }}">
-                    <img src="{{ image.url | relative_url }}" alt="{{ image.alt | default: page.title }}" />
-                  </a>
-                </figure>
-              </div>
-              <!-- /column -->
-              {% endfor %}
+            <div class="mt-8">
+              {% unless content contains "Exemplos Notáveis" %}<div class="verbete-content"><h2>Exemplos Notáveis</h2></div>{% endunless %}
+              {% include components/blog/gallery.html id="gallery" %}
             </div>
-            <!-- /.row gallery -->
             {% endif %}
 
           </article>

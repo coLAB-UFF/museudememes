@@ -69,4 +69,4 @@ KNOBEL, Michele & LANKSHEAR, Colin. *Online memes, affinities, and cultural pro
 
 SHIFMAN, Limor. *When ethnic humor goes digital*. *New Media & Society*.
 
-{% include components/blog/gallery.html id="galeria_imagens" cols=2 %}
+{% include components/blog/gallery.html id="galeria_imagens" %}

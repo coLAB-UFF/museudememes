@@ -95,4 +95,4 @@ Falar em memes e comentários nas redes sociais é também falar de segurança p
 
 Estamos falando, acima de tudo, de violência.
 
-{% include components/blog/gallery.html id="galeria_imagens" cols=2 %}
+{% include components/blog/gallery.html id="galeria_imagens" %}

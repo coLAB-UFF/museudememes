@@ -79,4 +79,4 @@ E ainda, podemos ver pessoas negras sendo reconhecidas por seus trabalhos e leva
 
 *Só digo uma coisa:*
 
-{% include components/blog/gallery.html id="galeria_imagens" cols=2 %}
+{% include components/blog/gallery.html id="galeria_imagens" %}

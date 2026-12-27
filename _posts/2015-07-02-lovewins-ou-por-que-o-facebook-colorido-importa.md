@@ -46,4 +46,4 @@ Nada como um arco-íris depois de tantos dias chuvosos na política brasileira.
 
 ### \* O texto acima foi originalmente publicado no site [Comunicação & Política](http://comunicacaoepolitica.com.br/) e reproduzido no #MUSEUdeMEMES com autorização do pesquisador.
 
-{% include components/blog/gallery.html id="galeria_imagens" cols=2 %}
+{% include components/blog/gallery.html id="galeria_imagens" %}

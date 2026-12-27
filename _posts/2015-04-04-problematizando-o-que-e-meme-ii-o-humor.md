@@ -68,4 +68,4 @@ R. Recuero, “Memes em weblogs: proposta de uma taxonomia,” Revista famecos, 
 
 S. P. de Sá, “The Numa Numa Dance e Gangnam Style: vídeos musicais no Youtube em múltiplas mediações,” Galáxia, iss. 28, pp. 159-172, 2014.
 
-{% include components/blog/gallery.html id="galeria_imagens" cols=2 %}
+{% include components/blog/gallery.html id="galeria_imagens" %}

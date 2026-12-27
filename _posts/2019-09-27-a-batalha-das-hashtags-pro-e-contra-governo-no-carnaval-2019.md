@@ -45,4 +45,4 @@ MALINI, F. A internet e a rua: ciberativismo e mobilização nas redes sociais. 
    
 RIZZOTTO, C., SARAIVA, A.; NASCIMENTO, L. #Elenão: conversação política em rede e trama discursiva do movimento contra Bolsonaro no Twitter. In: Encontro Anual da Associação Nacional dos Programas de Pós-Graduação em Comunicação, 27, 2019. Anais do 27º Encontro Anual da Associação Nacional dos Programas de Pós-Graduação em Comunicação. Porto Alegre: Compós, 2019.
 
-{% include components/blog/gallery.html id="galeria_imagens" cols=2 %}
+{% include components/blog/gallery.html id="galeria_imagens" %}

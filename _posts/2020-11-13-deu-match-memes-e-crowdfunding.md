@@ -56,4 +56,4 @@ DIAS, Natalia. O *Crowdfunding* a partir das perspectivas sobre a cultura mate
 
 CHAGAS, Viktor (org.). A cultura dos memes: aspectos sociológicos e dimensões políticas de um fenômeno do mundo digital. Salvador: EDUFBA, 2020.
 
-{% include components/blog/gallery.html id="galeria_imagens" cols=2 %}
+{% include components/blog/gallery.html id="galeria_imagens" %}

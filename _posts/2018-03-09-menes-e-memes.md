@@ -106,4 +106,4 @@ Dentre essas, porém, talvez a mais importante peculiaridade seja o fato de os m
 
 ### Segev et al. “Families and Networks of Internet Memes: The Relationship Between Cohesiveness, Uniqueness, and Quiddity Concreteness", in: Journal of Computer-Mediated Communication
 
-{% include components/blog/gallery.html id="galeria_imagens" cols=2 %}
+{% include components/blog/gallery.html id="galeria_imagens" %}

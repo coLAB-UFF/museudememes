@@ -440,7 +440,7 @@ excerpt: "{yaml_escape(excerpt)}"
 def build_body(content_md: str, has_gallery: bool) -> str:
     body = content_md
     if has_gallery:
-        body += "\n\n{% include components/blog/gallery.html id=\"galeria_imagens\" cols=2 %}"
+        body += "\n\n{% include components/blog/gallery.html id=\"galeria_imagens\" %}"
     return body
 
 

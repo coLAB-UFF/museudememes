@@ -153,4 +153,4 @@ Francine Grando Nossa, seria maravilhoso. Uma Universidade dos Memes, chega man
 #MUSEUdeMEMES Então pra finalizar: no seu perfil do Facebook diz que você tem envolvimento com a [Carreta Furacão](https://www.youtube.com/watch?v=tmJ0tzAZ4aM). Poderia falar um pouco disso?  
 Francine Grando *[risos]* Ganhei uma fantasia de [Mickey de Chernobyl](https://www.youtube.com/watch?v=NxwwKiZYQFw). Não resisti em colocar lá que trabalho com eles *[risos].*
 
-{% include components/blog/gallery.html id="galeria_imagens" cols=2 %}
+{% include components/blog/gallery.html id="galeria_imagens" %}

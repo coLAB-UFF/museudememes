@@ -96,4 +96,4 @@ Plante Uma Neyde A página jamais foi criada com o objetivo de ganhar dinheiro.
 #MUSEUdeMEMES Os seus fãs são muito ~ativos~, eles enviam vídeos e fotos, e contribuem na produção de conteúdo para a página?  
 Plante Uma Neyde Mais ou menos. Hoje em dia, todo material da página ‐ imagens ‐ é feito por nós. Mas, às vezes, nos enviam coisas bem legais sim e acabamos usando na página. Geralmente são vídeos. Como todas as pessoas comuns, temos nossa vida pessoal, e outros trabalhos além da página, então não temos todo tempo que gostaríamos disponível para ficarmos pesquisando, e editando vídeos, então nesse ponto os fãs ajudam bastante!
 
-{% include components/blog/gallery.html id="galeria_imagens" cols=2 %}
+{% include components/blog/gallery.html id="galeria_imagens" %}

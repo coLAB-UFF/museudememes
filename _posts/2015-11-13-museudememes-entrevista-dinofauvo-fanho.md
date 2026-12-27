@@ -97,4 +97,4 @@ Dinofauvo Fanho O Dinofauvo adora responder os *haters* com mensagens de debo
 #MUSEUdeMEMES Qual a sua opinião sobre o futuro dos dinossauros nas mídias sociais?  
 Dinofauvo Fanho Toda piada é efêmera, portanto, que seja boa enquanto dure!
 
-{% include components/blog/gallery.html id="galeria_imagens" cols=2 %}
+{% include components/blog/gallery.html id="galeria_imagens" %}
