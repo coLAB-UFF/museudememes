@@ -3,15 +3,18 @@ layout: meme/verbete
 title: "Avatar de Arco-Íris no Facebook (Love Wins)"
 date: "2021-06-10 16:15:00 -0300"
 last_modified: ""
-author: "Dandara Bolada"
+author:
+  - "Dandara Bolada"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2015"
-formato: "Ação popular"
+formato:
+  - "Ação popular"
 criador: "Desconhecido"
-plataforma: "Facebook"
+plataforma:
+  - "Facebook"
 palavras_chaves:
   - "Imagem"
 featured: false

@@ -3,15 +3,25 @@ layout: meme/verbete
 title: "Eleição Presidencial Estadunidense 2020"
 date: "2021-06-08 12:47:00 -0300"
 last_modified: ""
-author: "Lelê a 80km/h"
+author:
+  - "Lelê a 80km/h"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2020 - c. 2020"
-formato: "Catchphrase, Exploitable, Image macro, Reaction Face"
+formato:
+  - "Catchphrase"
+  - "Exploitable"
+  - "Image macro"
+  - "Reaction face"
 criador: "Desconhecido (a)"
-plataforma: "Facebook, Instagram, Tik Tok, Twitter, Whatsapp"
+plataforma:
+  - "Facebook"
+  - "Instagram"
+  - "TikTok"
+  - "Twitter"
+  - "WhatsApp"
 palavras_chaves:
   - "Imagem"
   - "vídeo"

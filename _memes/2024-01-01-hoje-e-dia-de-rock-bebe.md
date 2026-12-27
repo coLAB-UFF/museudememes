@@ -3,15 +3,23 @@ layout: meme/verbete
 title: "Hoje é Dia de Rock, Bebê!"
 date: "2021-06-13 13:48:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2011"
-formato: "Catchphrase, Hashtag, Image macro"
+formato:
+  - "Catchphrase"
+  - "Hashtag"
+  - "Image macro"
 criador: "Christiane Torloni"
-plataforma: "Dubsmash, Facebook, Instagram, Twitter, YouTube"
+plataforma:
+  - "Dubsmash"
+  - "Facebook"
+  - "Instagram"
+  - "Twitter"
+  - "YouTube"
 palavras_chaves:
   - "Imagem"
   - "GIF e vídeo"

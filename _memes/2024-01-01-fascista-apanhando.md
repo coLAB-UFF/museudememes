@@ -3,15 +3,19 @@ layout: meme/verbete
 title: "Fascista Apanhando"
 date: "2021-06-08 17:45:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2020"
-formato: "Catchphrase, Snowclone"
+formato:
+  - "Catchphrase"
+  - "Snowclone"
 criador: "Desconhecido (a)"
-plataforma: "Facebook, Twitter"
+plataforma:
+  - "Facebook"
+  - "Twitter"
 palavras_chaves:
   - "texto e vídeo"
 featured: false

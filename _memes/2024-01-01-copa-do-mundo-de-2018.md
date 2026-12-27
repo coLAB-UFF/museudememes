@@ -3,15 +3,23 @@ layout: meme/verbete
 title: "Copa do Mundo de 2018"
 date: "2021-06-10 15:46:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2018"
-formato: "Exploitable, Image Macro, Reaction Face"
+formato:
+  - "Exploitable"
+  - "Image macro"
+  - "Reaction face"
 criador: "Desconhecido (a)"
-plataforma: "Buzzfeed, Facebook, Instagram, Twitter, Whatsapp"
+plataforma:
+  - "BuzzFeed"
+  - "Facebook"
+  - "Instagram"
+  - "Twitter"
+  - "WhatsApp"
 palavras_chaves:
   - "Imagem"
 featured: false

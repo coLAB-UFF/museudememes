@@ -3,15 +3,21 @@ layout: meme/verbete
 title: "Qualquer coisa me bota no paredão"
 date: "2023-04-17 19:56:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2021"
-formato: "Catchphrase, Snowclone e Exploitable"
+formato:
+  - "Catchphrase"
+  - "Snowclone"
+  - "Exploitable"
 criador: "Karol Conká"
-plataforma: "Twitter, TikTok e Instagram"
+plataforma:
+  - "Twitter"
+  - "TikTok"
+  - "Instagram"
 palavras_chaves:
   - "Texto"
   - "imagem e vídeo"

@@ -3,15 +3,20 @@ layout: meme/verbete
 title: "Grumpy Cat"
 date: "2021-06-09 19:48:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2013"
-formato: "Image macro, Meme autoral"
+formato:
+  - "Image macro"
+  - "Meme autoral"
 criador: "Desconhecido"
-plataforma: "Facebook, Twitter, YouTube"
+plataforma:
+  - "Facebook"
+  - "Twitter"
+  - "YouTube"
 palavras_chaves:
   - "Imagem e vídeo"
 featured: false

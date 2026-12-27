@@ -3,15 +3,23 @@ layout: meme/verbete
 title: "This is Fine"
 date: "2021-10-22 16:42:00 -0300"
 last_modified: ""
-author: "Lelê a 80km/h"
+author:
+  - "Lelê a 80km/h"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "desde 2013"
-formato: "Exploitable e Reaction"
+formato:
+  - "Exploitable"
+  - "Reaction"
 criador: "Desconhecido (a)"
-plataforma: "Twitter, Instagram, Pinterest, 4Chan e Reddit"
+plataforma:
+  - "Twitter"
+  - "Instagram"
+  - "Pinterest"
+  - "4chan"
+  - "Reddit"
 palavras_chaves:
   - "Imagem e Gif"
 featured: false

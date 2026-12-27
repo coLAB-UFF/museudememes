@@ -3,15 +3,19 @@ layout: meme/verbete
 title: "Catioro e Gatíneo"
 date: "2021-06-11 21:32:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "desde 2016"
-formato: "Image macro, snowclone"
+formato:
+  - "Image macro"
+  - "Snowclone"
 criador: "Carlos Alencar"
-plataforma: "Facebook, Twitter"
+plataforma:
+  - "Facebook"
+  - "Twitter"
 palavras_chaves:
   - "Imagem e texto"
 featured: false

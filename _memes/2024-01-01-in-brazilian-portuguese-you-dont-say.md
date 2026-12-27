@@ -3,15 +3,19 @@ layout: meme/verbete
 title: "In Brazilian Portuguese You don’t say…"
 date: "2021-06-14 08:59:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2015"
-formato: "Catchphrase,  Exploitables"
+formato:
+  - "Catchphrase"
+  - "Exploitable"
 criador: "Desconhecido"
-plataforma: "Twitter, Tumblr"
+plataforma:
+  - "Twitter"
+  - "Tumblr"
 palavras_chaves:
   - "Texto"
 featured: false

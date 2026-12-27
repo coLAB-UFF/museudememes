@@ -3,15 +3,19 @@ layout: meme/verbete
 title: "Todo Dia Um Macho Diferente Passando Vergonha"
 date: "2021-06-11 22:28:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "desde 2016"
-formato: "Catchphrase e Reactions"
+formato:
+  - "Catchphrase"
+  - "Reaction"
 criador: "Desconhecido (a)"
-plataforma: "Facebook e Twitter"
+plataforma:
+  - "Facebook"
+  - "Twitter"
 palavras_chaves:
   - "Imagem e texto"
 featured: false

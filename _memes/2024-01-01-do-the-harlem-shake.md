@@ -3,15 +3,18 @@ layout: meme/verbete
 title: "Do The Harlem Shake"
 date: "2021-06-10 15:55:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2013"
-formato: "Catchphrase, Image macro"
+formato:
+  - "Catchphrase"
+  - "Image macro"
 criador: "Filthy Frank"
-plataforma: "Youtube"
+plataforma:
+  - "YouTube"
 palavras_chaves:
   - "Vídeo e GIF"
 featured: false

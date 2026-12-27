@@ -3,15 +3,19 @@ layout: meme/verbete
 title: "Diferentona"
 date: "2021-06-13 17:09:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "Desde de 2015"
-formato: "Catchphrase, Exploitable"
+formato:
+  - "Catchphrase"
+  - "Exploitable"
 criador: "@nicething"
-plataforma: "Twitter, Facebook"
+plataforma:
+  - "Twitter"
+  - "Facebook"
 palavras_chaves:
   - "Texto"
 featured: false

@@ -3,15 +3,20 @@ layout: meme/verbete
 title: "O Faisão Deprimido"
 date: "2021-06-10 17:28:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2015"
-formato: "Exploitable, Reaction Face"
+formato:
+  - "Exploitable"
+  - "Reaction face"
 criador: "Desconhecido"
-plataforma: "Buzzfeed, Sensacionalista, Twitter"
+plataforma:
+  - "BuzzFeed"
+  - "Sensacionalista"
+  - "Twitter"
 palavras_chaves:
   - "Imagem"
 featured: false

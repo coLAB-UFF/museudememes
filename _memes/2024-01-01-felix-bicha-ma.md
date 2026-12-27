@@ -3,15 +3,18 @@ layout: meme/verbete
 title: "Félix Bicha Má"
 date: "2021-06-12 11:19:00 -0300"
 last_modified: ""
-author: "Rafael Polêmico"
+author:
+  - "Rafael Polêmico"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2013"
-formato: "Image Macro"
+formato:
+  - "Image macro"
 criador: "Desconhecido (a)"
-plataforma: "Facebook"
+plataforma:
+  - "Facebook"
 palavras_chaves:
   - "Imagem"
 featured: false

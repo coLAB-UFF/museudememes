@@ -3,15 +3,22 @@ layout: meme/verbete
 title: "Diabo aconselhando"
 date: "2024-12-13 13:37:00 -0300"
 last_modified: ""
-author: "Guilherme Coelho"
+author:
+  - "Guilherme Coelho"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2015 - Atualmente"
-formato: "Dual Pane, look alike, bad advice"
+formato:
+  - "Dual Pane"
+  - "Look-alike"
+  - "Bad advice"
 criador: "Bill Goldberg e Emilie Ullerup"
-plataforma: "Reddit, x, instagram"
+plataforma:
+  - "Reddit"
+  - "Twitter"
+  - "Instagram"
 palavras_chaves:
   - "reddit"
   - "whatsapp"

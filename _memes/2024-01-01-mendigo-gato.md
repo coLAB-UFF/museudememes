@@ -3,15 +3,19 @@ layout: meme/verbete
 title: "Mendigo Gato"
 date: "2021-06-13 15:24:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2012"
-formato: "Image Macro, Exploitable"
+formato:
+  - "Image macro"
+  - "Exploitable"
 criador: "Indy Zanardo, Rafael Nunes"
-plataforma: "Facebook, Twitter"
+plataforma:
+  - "Facebook"
+  - "Twitter"
 palavras_chaves:
   - "Imagem"
 featured: false

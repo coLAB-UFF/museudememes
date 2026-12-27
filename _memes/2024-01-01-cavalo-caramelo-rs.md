@@ -3,15 +3,26 @@ layout: meme/verbete
 title: "Cavalo Caramelo RS"
 date: "2024-06-17 11:38:00 -0300"
 last_modified: ""
-author: "Guilherme Coelho"
+author:
+  - "Guilherme Coelho"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2024"
-formato: "Exploitable, Image Macro, memes de animais"
+formato:
+  - "Exploitable"
+  - "Image macro"
+  - "Memes de animais"
 criador: "Desconhecido"
-plataforma: "Televisão aberta, WhatsApp, TikTok, YouTube, Twitter, Facebook, Pinterest"
+plataforma:
+  - "Televisão aberta"
+  - "WhatsApp"
+  - "TikTok"
+  - "YouTube"
+  - "Twitter"
+  - "Facebook"
+  - "Pinterest"
 palavras_chaves:
   - "Video"
   - "imagem"

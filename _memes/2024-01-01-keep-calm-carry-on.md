@@ -3,15 +3,19 @@ layout: meme/verbete
 title: "Keep Calm & Carry On"
 date: "2021-06-10 12:59:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2007"
-formato: "Catchphrase, Image macro"
+formato:
+  - "Catchphrase"
+  - "Image macro"
 criador: "Desconhecido"
-plataforma: "Twitter, Facebook"
+plataforma:
+  - "Twitter"
+  - "Facebook"
 palavras_chaves:
   - "Imagem"
 featured: false

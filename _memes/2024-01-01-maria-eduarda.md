@@ -3,15 +3,17 @@ layout: meme/verbete
 title: "“MARIA EDUARDA, o passageiro sumiu do meu carro”"
 date: "2021-06-08 19:57:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2020"
-formato: "Catchphrase"
+formato:
+  - "Catchphrase"
 criador: "Matheus Afonso"
-plataforma: "Twitter"
+plataforma:
+  - "Twitter"
 palavras_chaves:
   - "Imagem e vídeo"
 featured: false

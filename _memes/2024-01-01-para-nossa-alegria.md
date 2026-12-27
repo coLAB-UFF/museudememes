@@ -3,15 +3,21 @@ layout: meme/verbete
 title: "Para Nossa Alegria"
 date: "2024-01-01"
 last_modified: ""
-author: "Dandara Bolada"
+author:
+  - "Dandara Bolada"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2012"
-formato: "Paródia, Reaction"
+formato:
+  - "Paródia"
+  - "Reaction"
 criador: "Jefferson e Suellen"
-plataforma: "Facebook, Twitter, YouTube"
+plataforma:
+  - "Facebook"
+  - "Twitter"
+  - "YouTube"
 palavras_chaves:
   - "Vídeo e imagem"
 featured: false

@@ -3,15 +3,18 @@ layout: meme/verbete
 title: "Carminha, Félix Bicha Má e memes de novela"
 date: "2021-06-09 20:01:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2012"
-formato: "Image macro, Meme autoral"
+formato:
+  - "Image macro"
+  - "Meme autoral"
 criador: "Desconhecido"
-plataforma: "Facebook"
+plataforma:
+  - "Facebook"
 palavras_chaves:
   - "Imagem"
 featured: false

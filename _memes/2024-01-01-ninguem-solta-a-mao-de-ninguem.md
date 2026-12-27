@@ -3,15 +3,20 @@ layout: meme/verbete
 title: "Ninguém solta a mão de ninguém"
 date: "2021-06-10 11:22:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2018"
-formato: "Ação popular e Image Macro"
+formato:
+  - "Ação popular"
+  - "Image macro"
 criador: "Thereza Nardelli"
-plataforma: "Facebook, Instagram, Twitter"
+plataforma:
+  - "Facebook"
+  - "Instagram"
+  - "Twitter"
 palavras_chaves:
   - "Imagem e vídeo"
 featured: false

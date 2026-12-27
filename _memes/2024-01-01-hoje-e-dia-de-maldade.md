@@ -3,15 +3,25 @@ layout: meme/verbete
 title: "Hoje é dia de Maldade!"
 date: "2023-02-24 11:40:00 -0300"
 last_modified: ""
-author: "Lelê a 80km/h"
+author:
+  - "Lelê a 80km/h"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "desde 2016"
-formato: "Exploitable, Image Macro e Catchphrase"
+formato:
+  - "Exploitable"
+  - "Image macro"
+  - "Catchphrase"
 criador: "Jessé Fiuza da Silva (MC Dia de Maldade)"
-plataforma: "WhatsApp, TikTok, YouTube, Twitter, Facebook, Pinterest"
+plataforma:
+  - "WhatsApp"
+  - "TikTok"
+  - "YouTube"
+  - "Twitter"
+  - "Facebook"
+  - "Pinterest"
 palavras_chaves:
   - "Áudio"
   - "imagem e texto"

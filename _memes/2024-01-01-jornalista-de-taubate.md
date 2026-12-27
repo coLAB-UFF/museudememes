@@ -3,15 +3,19 @@ layout: meme/verbete
 title: "Jornalista de Taubaté"
 date: "2021-06-09 18:46:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2010 - c. 2015"
-formato: "Exploitable, Metameme e Hashtag"
+formato:
+  - "Exploitable"
+  - "Metameme"
+  - "Hashtag"
 criador: "Desconhecido (a)"
-plataforma: "Twitter"
+plataforma:
+  - "Twitter"
 palavras_chaves:
   - "Imagem"
 featured: false

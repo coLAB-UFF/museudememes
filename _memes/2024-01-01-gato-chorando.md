@@ -3,15 +3,24 @@ layout: meme/verbete
 title: "Gato chorando"
 date: "2022-05-20 14:55:00 -0300"
 last_modified: ""
-author: "Lelê a 80km/h"
+author:
+  - "Lelê a 80km/h"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "desde 2014"
-formato: "Image macro, snowclone"
+formato:
+  - "Image macro"
+  - "Snowclone"
 criador: "Desconhecido"
-plataforma: "Facebook, Twitter, WhatsApp, Reddit, 4Chan, MemeGenerator"
+plataforma:
+  - "Facebook"
+  - "Twitter"
+  - "WhatsApp"
+  - "Reddit"
+  - "4chan"
+  - "MemeGenerator"
 palavras_chaves:
   - "Imagem e texto"
 featured: false

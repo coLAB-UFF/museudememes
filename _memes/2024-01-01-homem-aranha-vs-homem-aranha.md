@@ -3,15 +3,20 @@ layout: meme/verbete
 title: "Homem-Aranha vs. Homem-Aranha"
 date: "2021-06-08 15:49:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2011 - c. 2017 - c. 2020"
-formato: "Catchphrase, Image macro e Exploitable"
+formato:
+  - "Catchphrase"
+  - "Image macro"
+  - "Exploitable"
 criador: "Desconhecido (a)"
-plataforma: "Reddit, Twitter"
+plataforma:
+  - "Reddit"
+  - "Twitter"
 palavras_chaves:
   - "Imagem"
 featured: false

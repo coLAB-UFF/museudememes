@@ -3,15 +3,23 @@ layout: meme/verbete
 title: "Vo Xinga Mt No Twitter e Puta Falta De Sacanagem"
 date: "2021-06-10 16:26:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2010"
-formato: "Catchphrase, Exploitable, Hashtag, Image macro, Vídeo de paródia"
+formato:
+  - "Catchphrase"
+  - "Exploitable"
+  - "Hashtag"
+  - "Image macro"
+  - "Vídeo de paródia"
 criador: "Georgia Massa e  Luis Carlos Marinho"
-plataforma: "Twitter, Facebook, Youtube"
+plataforma:
+  - "Twitter"
+  - "Facebook"
+  - "YouTube"
 palavras_chaves:
   - "Imagem e Vídeo"
 featured: false

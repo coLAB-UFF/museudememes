@@ -3,15 +3,19 @@ layout: meme/verbete
 title: "Murro na POC"
 date: "2021-06-10 14:32:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2018"
-formato: "Catchphrase, Image macro e Exploitable"
+formato:
+  - "Catchphrase"
+  - "Image macro"
+  - "Exploitable"
 criador: "Desconhecido (a)"
-plataforma: "Twitter"
+plataforma:
+  - "Twitter"
 palavras_chaves:
   - "Imagem"
   - "texto e GIF"

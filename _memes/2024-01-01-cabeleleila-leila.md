@@ -3,15 +3,20 @@ layout: meme/verbete
 title: "Cabeleleila Leila"
 date: "2021-06-08 15:18:00 -0300"
 last_modified: ""
-author: "Lelê a 80km/h"
+author:
+  - "Lelê a 80km/h"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2020"
-formato: "Catchphrase"
+formato:
+  - "Catchphrase"
 criador: "Eduardo Sterblitch"
-plataforma: "Instagram, Tik Tok, Twitter"
+plataforma:
+  - "Instagram"
+  - "TikTok"
+  - "Twitter"
 palavras_chaves:
   - "Imagem e vídeo"
 featured: false

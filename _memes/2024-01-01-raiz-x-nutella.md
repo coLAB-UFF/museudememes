@@ -3,15 +3,20 @@ layout: meme/verbete
 title: "Raiz x Nutella"
 date: "2021-06-11 14:49:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2017"
-formato: "Look-a-like"
+formato:
+  - "Look-alike"
 criador: "@JOAQUINVOLTOU (Twitter)"
-plataforma: "Facebook, Twitter, Whatsapp, YouTube"
+plataforma:
+  - "Facebook"
+  - "Twitter"
+  - "WhatsApp"
+  - "YouTube"
 palavras_chaves:
   - "Imagem"
 featured: false

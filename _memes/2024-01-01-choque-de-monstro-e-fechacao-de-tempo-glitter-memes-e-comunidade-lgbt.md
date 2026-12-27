@@ -3,15 +3,24 @@ layout: meme/verbete
 title: "Choque de monstro e fechação de tempo: Glitter, memes e comunidade LGBT"
 date: "2021-06-12 14:42:00 -0300"
 last_modified: ""
-author: "Dandara Bolada"
+author:
+  - "Dandara Bolada"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2012 - c. 2016"
-formato: "Catchphrase, Image macro, Vídeo de reação, viral"
+formato:
+  - "Catchphrase"
+  - "Image macro"
+  - "Vídeo de reação"
+  - "Viral"
 criador: "Desconhecido (a)"
-plataforma: "Facebook, Tumblr, Twitter, YouTube"
+plataforma:
+  - "Facebook"
+  - "Tumblr"
+  - "Twitter"
+  - "YouTube"
 palavras_chaves:
   - "Imagem"
   - "texto e vídeo"

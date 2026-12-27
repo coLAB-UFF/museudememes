@@ -3,15 +3,20 @@ layout: meme/verbete
 title: "#EuTenhoLigaçãoComFreixo"
 date: "2021-06-12 09:46:00 -0300"
 last_modified: ""
-author: "Dandara Bolada"
+author:
+  - "Dandara Bolada"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2014"
-formato: "Catchphrase, Hashtag"
+formato:
+  - "Catchphrase"
+  - "Hashtag"
 criador: "Desconhecido"
-plataforma: "Twitter, Facebook"
+plataforma:
+  - "Twitter"
+  - "Facebook"
 palavras_chaves:
   - "Imagem"
 featured: false

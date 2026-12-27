@@ -3,15 +3,18 @@ layout: meme/verbete
 title: "CPI da Covid- Ernesto Araújo"
 date: "2021-07-06 17:44:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2021"
-formato: "Reaction, Explotaible"
+formato:
+  - "Reaction"
+  - "Exploitable"
 criador: "Desconhecido"
-plataforma: "Twitter"
+plataforma:
+  - "Twitter"
 palavras_chaves:
   - "Imagem"
   - "GIF"

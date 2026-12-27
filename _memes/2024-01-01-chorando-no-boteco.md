@@ -3,15 +3,23 @@ layout: meme/verbete
 title: "Chorando no Boteco"
 date: "2021-06-08 11:32:00 -0300"
 last_modified: ""
-author: "Popolin Mello"
+author:
+  - "Popolin Mello"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2015 - c. 2021"
-formato: "Catchphrase, Exploitable, Image macro"
+formato:
+  - "Catchphrase"
+  - "Exploitable"
+  - "Image macro"
 criador: "Desconhecido (a)"
-plataforma: "Facebook, Instagram, Twitter, Whatsapp"
+plataforma:
+  - "Facebook"
+  - "Instagram"
+  - "Twitter"
+  - "WhatsApp"
 palavras_chaves:
   - "Imagem"
 featured: false

@@ -3,15 +3,18 @@ layout: meme/verbete
 title: "Esquilo Dramático (Dramatic Chipmunk / Dramatic Prairie Dog)"
 date: "2021-06-10 12:28:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2007"
-formato: "Exploitable, Reaction Face"
+formato:
+  - "Exploitable"
+  - "Reaction face"
 criador: "Desconhecido"
-plataforma: "Youtube"
+plataforma:
+  - "YouTube"
 palavras_chaves:
   - "GIF"
 featured: false

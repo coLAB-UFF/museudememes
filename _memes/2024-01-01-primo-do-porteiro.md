@@ -3,15 +3,17 @@ layout: meme/verbete
 title: "Primo do Porteiro"
 date: "2021-06-08 18:27:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2020"
-formato: "Viral"
+formato:
+  - "Viral"
 criador: "Desconhecido (a)"
-plataforma: "Twitter"
+plataforma:
+  - "Twitter"
 palavras_chaves:
   - "Imagem e texto"
 featured: false

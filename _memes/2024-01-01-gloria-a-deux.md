@@ -3,15 +3,21 @@ layout: meme/verbete
 title: "Glória a Deux"
 date: "2021-06-10 13:47:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2018"
-formato: "Catchphrase"
+formato:
+  - "Catchphrase"
 criador: "Cabo Daciolo"
-plataforma: "Facebook, Instagram, Twitter, Whatsapp, YouTube"
+plataforma:
+  - "Facebook"
+  - "Instagram"
+  - "Twitter"
+  - "WhatsApp"
+  - "YouTube"
 palavras_chaves:
   - "Imagem"
   - "texto e vídeo"

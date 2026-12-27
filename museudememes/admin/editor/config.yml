@@ -54,26 +54,29 @@ collections:
       - {label: "Ocultar da home", name: "ocultar_home", widget: "boolean", default: false, required: false, hint: "Marque para que este verbete não apareça na página inicial. Ele continua no acervo."}
       - {label: "Data de publicação", name: "date", widget: "datetime", date_format: "YYYY-MM-DD", time_format: false}
       - {label: "Última modificação", name: "last_modified", widget: "datetime", date_format: "YYYY-MM-DD", time_format: false, required: false}
-      - {label: "Curador(a)", name: "author", widget: "string"}
-      - {label: "Excerto", name: "excerpt", widget: "text", required: false, hint: "Resumo curto exibido nos cards de listagem"}
-      - label: "Categoria"
+      - {label: "Curadores(as)", name: "author", widget: "list", required: false, label_singular: "Curador(a)", field: {label: "Nome", name: "nome", widget: "string"}}
+      - {label: "Excerto", name: "excerpt", widget: "text", required: false, hint: "Frase curta exibida no cartão do verbete no acervo e considerada na busca. Não aparece na página do verbete."}
+      - label: "Categorias"
         name: "categoria"
         widget: "select"
+        multiple: true
         required: false
         options: ["Meme Político", "Meme de Humor", "Meme Técnico", "Meme Estético", "Meme Cultural", "Meme Comportamental", "Meme de Subcultura", "Meme de Marca", "Meme de Nicho", "Meme Viral", "Outro"]
       - {label: "Tema", name: "tema", widget: "string", required: false}
       - {label: "Ano de Origem", name: "ano_origem", widget: "string", required: false, hint: "Ex: 2019"}
-      - label: "Formato"
+      - label: "Formatos"
         name: "formato"
         widget: "select"
+        multiple: true
         required: false
-        options: ["Imagem", "GIF", "Vídeo", "Áudio", "Texto", "Sticker", "Misto", "Outro"]
+        options: ["3 Pane", "4 Pane", "Audiovisual", "Ação popular", "Bad advice", "BioGIF", "Catchphrase", "Comportamento social", "Coreografado", "Corrente", "Discussão pública", "Dual Pane", "Evento", "Expectativa-realidade", "Exploitable", "GIF", "GIF animado", "Gíria", "Hashtag", "Idioleto", "Image macro", "Look-alike", "Meme autoral", "Memes de animais", "Metameme", "Multipane", "Musical", "Paródia", "Photo fads", "Pré-internet", "Reaction", "Reaction face", "Reaction GIF", "Redublagem", "Remix", "Snowclone", "Tema musical", "Trolling", "Video fad", "Viral", "Vídeo", "Vídeo autoral", "Vídeo de paródia", "Vídeo de reação", "Vídeo musical", "Vídeo viral", "Áudio"]
       - {label: "Criador / Origem", name: "criador", widget: "string", required: false}
-      - label: "Plataforma"
+      - label: "Plataformas"
         name: "plataforma"
         widget: "select"
+        multiple: true
         required: false
-        options: ["WhatsApp", "Twitter / X", "Twitter", "Facebook", "Instagram", "TikTok", "Reddit", "YouTube", "Telegram", "4chan", "Orkut", "Tumblr", "Pinterest", "LinkedIn", "Outro"]
+        options: ["4chan", "BertIsEvil.TV", "Blogs", "BuzzFeed", "Comunidades de jogos on-line", "DeviantArt", "Discord", "Dubsmash", "E-mail", "Facebook", "Flickr", "Fóruns on-line", "Imgur", "Insanus", "Instagram", "Jogos de videogame", "MemeGenerator", "Orkut", "PapelPop", "Pinterest", "Quickmeme", "Reddit", "Second Life", "Sensacionalista", "SFWChan", "Sites de humor", "Sites de notícias", "Snapchat", "Something Awful", "Spotify", "Televisão aberta", "TikTok", "Tumblr", "Twitter", "VHS", "VK", "WhatsApp", "YouTube"]
       - label: "Palavras-Chave"
         name: "palavras_chaves"
         widget: "list"
@@ -82,9 +85,12 @@ collections:
         name: "tags"
         widget: "list"
         required: false
-      - {label: "Imagem Destacada", name: "featured_image", widget: "image", required: false}
-      - {label: "Imagem Hero (banner)", name: "hero_image", widget: "image", required: false}
-      - label: "Galeria de Variações"
+      - {label: "Imagem Destacada", name: "featured_image", widget: "image", required: false, hint: "Capa do verbete: aparece nos cartões do acervo, na home e no topo da página do verbete."}
+      - {label: "Imagem Hero (topo da página)", name: "hero_image", widget: "image", required: false, hint: "Opcional. Substitui a Imagem Destacada apenas no topo da página do verbete. Em branco, usa a Destacada."}
+      - {label: "Descrição Geral", name: "descricao_geral", widget: "markdown", required: false, hint: "Registre uma descrição geral do meme, incluindo os elementos visuais e a narrativa."}
+      - {label: "Por Que Este Meme Importa?", name: "por_que_importa", widget: "markdown", required: false, hint: "Justifique por que este meme integra o acervo do #MUSEUdeMEMES."}
+      - {label: "Conteúdo do Verbete", name: "body", widget: "markdown", hint: "Seções sugeridas: ## Origem / ## Disseminação / ## Estética e Linguagem / ## Impacto Social e Cultural"}
+      - label: "Exemplos Notáveis"
         name: "gallery"
         widget: "list"
         required: false
@@ -92,7 +98,6 @@ collections:
         fields:
           - {label: "Imagem", name: "url", widget: "image"}
           - {label: "Legenda / Alt", name: "alt", widget: "string", required: false}
-      - {label: "Conteúdo do Verbete", name: "body", widget: "markdown", hint: "Seções: ## Descrição Geral / ## Origens / ## Disseminação / ## Estética e Linguagem / ## Impacto Social e Cultural"}
       - {label: "Layout", name: "layout", widget: "hidden", default: "meme/verbete"}
 
 

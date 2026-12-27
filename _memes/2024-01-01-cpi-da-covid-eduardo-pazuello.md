@@ -3,15 +3,20 @@ layout: meme/verbete
 title: "CPI da Covid- Eduardo Pazuello"
 date: "2021-08-23 18:21:00 -0300"
 last_modified: ""
-author: "Lelê a 80km/h"
+author:
+  - "Lelê a 80km/h"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2021"
-formato: "Exploitable e Reactions"
+formato:
+  - "Exploitable"
+  - "Reaction"
 criador: "Desconhecido (a)"
-plataforma: "Twitter e Instagram"
+plataforma:
+  - "Twitter"
+  - "Instagram"
 palavras_chaves:
   - "Imagem e GIF"
 featured: false

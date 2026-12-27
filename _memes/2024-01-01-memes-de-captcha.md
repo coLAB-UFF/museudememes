@@ -3,15 +3,21 @@ layout: meme/verbete
 title: "Memes de captcha"
 date: "2024-11-15 17:05:00 -0300"
 last_modified: ""
-author: "Guilherme Coelho"
+author:
+  - "Guilherme Coelho"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2018"
-formato: "Vídeo viral, parodia,"
+formato:
+  - "Vídeo viral"
+  - "Paródia"
 criador: "Desconhecido"
-plataforma: "Reddit, x, instagram"
+plataforma:
+  - "Reddit"
+  - "Twitter"
+  - "Instagram"
 palavras_chaves:
   - "instagram"
   - "facebook"

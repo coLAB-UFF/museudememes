@@ -3,15 +3,25 @@ layout: meme/verbete
 title: "A Crise é Estética"
 date: "2021-06-08 13:22:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2016"
-formato: "Catchphrase, Discussão Pública, Dual Pane, Exploitable, Snowclone"
+formato:
+  - "Catchphrase"
+  - "Discussão pública"
+  - "Dual Pane"
+  - "Exploitable"
+  - "Snowclone"
 criador: "André Dahmer"
-plataforma: "Facebook, Instagram, Twitter, Whatsapp, YouTube"
+plataforma:
+  - "Facebook"
+  - "Instagram"
+  - "Twitter"
+  - "WhatsApp"
+  - "YouTube"
 palavras_chaves:
   - "Imagem e texto"
 featured: false

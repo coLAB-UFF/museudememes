@@ -3,15 +3,21 @@ layout: meme/verbete
 title: "Bode Gaiato"
 date: "2021-06-12 11:25:00 -0300"
 last_modified: ""
-author: "Rafael Polêmico"
+author:
+  - "Rafael Polêmico"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2013"
-formato: "Image Macro e Exploitable"
+formato:
+  - "Image macro"
+  - "Exploitable"
 criador: "Bruno Melo"
-plataforma: "Facebook, Instagram, Twitter"
+plataforma:
+  - "Facebook"
+  - "Instagram"
+  - "Twitter"
 palavras_chaves:
   - "Imagem"
 featured: false

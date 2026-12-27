@@ -3,15 +3,23 @@ layout: meme/verbete
 title: "Suricate Seboso"
 date: "2021-06-12 11:32:00 -0300"
 last_modified: ""
-author: "Rafael Polêmico"
+author:
+  - "Rafael Polêmico"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2012"
-formato: "Image Macro e Exploitable"
+formato:
+  - "Image macro"
+  - "Exploitable"
 criador: "Diego Jovino"
-plataforma: "Blogs, Facebook, Instagram, Twitter, YouTube"
+plataforma:
+  - "Blogs"
+  - "Facebook"
+  - "Instagram"
+  - "Twitter"
+  - "YouTube"
 palavras_chaves:
   - "Imagem"
 featured: false

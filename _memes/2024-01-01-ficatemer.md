@@ -3,15 +3,21 @@ layout: meme/verbete
 title: "#FicaTemer"
 date: "2021-06-10 12:22:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2018"
-formato: "Hashtag, Metameme, Ação popular, Catchphrase"
+formato:
+  - "Hashtag"
+  - "Metameme"
+  - "Ação popular"
+  - "Catchphrase"
 criador: "Desconhecido (a)"
-plataforma: "Facebook, Twitter"
+plataforma:
+  - "Facebook"
+  - "Twitter"
 palavras_chaves:
   - "Texto"
   - "Imagem e GIF"

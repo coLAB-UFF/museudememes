@@ -3,15 +3,21 @@ layout: meme/verbete
 title: "Por que você não amadurece?"
 date: "2021-06-11 20:07:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "desde 2016"
-formato: "Exploitable, Image macro, Snowclone"
+formato:
+  - "Exploitable"
+  - "Image macro"
+  - "Snowclone"
 criador: "@boudelaires (Twitter)"
-plataforma: "Buzzfeed, Facebook, Twitter"
+plataforma:
+  - "BuzzFeed"
+  - "Facebook"
+  - "Twitter"
 palavras_chaves:
   - "Imagem e texto"
 featured: false

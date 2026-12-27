@@ -3,15 +3,22 @@ layout: meme/verbete
 title: "Panificadora Alfa"
 date: "2021-06-11 22:06:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2011"
-formato: "Catchphrase, Image macro, Snowclone e Exploitable"
+formato:
+  - "Catchphrase"
+  - "Image macro"
+  - "Snowclone"
+  - "Exploitable"
 criador: "Desconhecido (a)"
-plataforma: "Facebook, Twitter, YouTube"
+plataforma:
+  - "Facebook"
+  - "Twitter"
+  - "YouTube"
 palavras_chaves:
   - "GIF"
   - "imagem e texto"

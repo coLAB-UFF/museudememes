@@ -3,15 +3,26 @@ layout: meme/verbete
 title: "Bolsonaro Genocida"
 date: "2021-06-07 21:54:00 -0300"
 last_modified: ""
-author: "Lelê a 80km/h"
+author:
+  - "Lelê a 80km/h"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2021"
-formato: "Ação popular, Catchphrase, Exploitable, Reaction Face, Hashtag"
+formato:
+  - "Ação popular"
+  - "Catchphrase"
+  - "Exploitable"
+  - "Reaction face"
+  - "Hashtag"
 criador: "Felipe Neto"
-plataforma: "Facebook, Instagram, Tik Tok, Twitter, Whatsapp"
+plataforma:
+  - "Facebook"
+  - "Instagram"
+  - "TikTok"
+  - "Twitter"
+  - "WhatsApp"
 palavras_chaves:
   - "Imagem e texto"
 featured: false

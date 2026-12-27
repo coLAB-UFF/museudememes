@@ -3,15 +3,20 @@ layout: meme/verbete
 title: "Levanta a cabeça, princesa"
 date: "2021-06-12 09:41:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "desde 2018"
-formato: "Catchphrase"
+formato:
+  - "Catchphrase"
 criador: "Desconhecido (a)"
-plataforma: "Facebook, Twitter, Instagram, WhatsApp"
+plataforma:
+  - "Facebook"
+  - "Twitter"
+  - "Instagram"
+  - "WhatsApp"
 palavras_chaves:
   - "Imagem"
   - "Gif"

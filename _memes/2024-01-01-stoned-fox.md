@@ -3,15 +3,18 @@ layout: meme/verbete
 title: "Raposinha Chapada (Stoned Fox)"
 date: "2021-06-11 15:25:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2012 - c. 2013"
-formato: "Exploitable, Reaction Face"
+formato:
+  - "Exploitable"
+  - "Reaction face"
 criador: "Desconhecido (a)"
-plataforma: "VK"
+plataforma:
+  - "VK"
 palavras_chaves:
   - "Imagem"
 featured: false

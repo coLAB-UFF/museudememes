@@ -3,15 +3,21 @@ layout: meme/verbete
 title: "Sniper Serra"
 date: "2021-06-13 16:48:00 -0300"
 last_modified: ""
-author: "Dandara Bolada"
+author:
+  - "Dandara Bolada"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2010"
-formato: "4Pane"
+formato:
+  - "4 Pane"
 criador: "Desconhecido"
-plataforma: "Facebook, Reddit, Tumblr, Twitter"
+plataforma:
+  - "Facebook"
+  - "Reddit"
+  - "Tumblr"
+  - "Twitter"
 palavras_chaves:
   - "Imagem"
 featured: false

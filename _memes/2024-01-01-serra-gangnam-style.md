@@ -3,15 +3,20 @@ layout: meme/verbete
 title: "Serra Gangnam Style"
 date: "2021-06-13 20:27:00 -0300"
 last_modified: ""
-author: "Dandara Bolada"
+author:
+  - "Dandara Bolada"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "Desde de 2012"
-formato: "Exploitable"
+formato:
+  - "Exploitable"
 criador: "Desconhecido"
-plataforma: "Twitter, Facebook, Jogos de Vídeo Game"
+plataforma:
+  - "Twitter"
+  - "Facebook"
+  - "Jogos de videogame"
 palavras_chaves:
   - "Imagem"
 featured: false

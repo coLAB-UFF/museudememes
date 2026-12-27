@@ -3,15 +3,21 @@ layout: meme/verbete
 title: "Nazaré Confusa (Math Lady)"
 date: "2021-06-12 12:02:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "desde 2016"
-formato: "Image Macro e Reaction"
+formato:
+  - "Image macro"
+  - "Reaction"
 criador: "Desconhecido"
-plataforma: "Facebook, Twitter, Instagram e WhatsApp"
+plataforma:
+  - "Facebook"
+  - "Twitter"
+  - "Instagram"
+  - "WhatsApp"
 palavras_chaves:
   - "Imagem e GIF"
 featured: false

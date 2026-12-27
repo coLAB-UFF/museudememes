@@ -3,15 +3,20 @@ layout: meme/verbete
 title: "Chihuahua Clifford"
 date: "2021-06-12 11:38:00 -0300"
 last_modified: ""
-author: "Rafael Polêmico"
+author:
+  - "Rafael Polêmico"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2013 - c. 2014"
-formato: "Image Macro e Reaction Face"
+formato:
+  - "Image macro"
+  - "Reaction face"
 criador: "Desconhecido (a)"
-plataforma: "Facebook e Tumblr"
+plataforma:
+  - "Facebook"
+  - "Tumblr"
 palavras_chaves:
   - "Imagem"
 featured: false

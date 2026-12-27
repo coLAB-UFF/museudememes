@@ -3,15 +3,19 @@ layout: meme/verbete
 title: "Meme do Faustão"
 date: "2021-06-08 16:36:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2017 - c. 2020"
-formato: "Expectativa-Realidade, Exploitable, Image Macro"
+formato:
+  - "Expectativa-realidade"
+  - "Exploitable"
+  - "Image macro"
 criador: "Desconhecido (a)"
-plataforma: "Twitter"
+plataforma:
+  - "Twitter"
 palavras_chaves:
   - "Imagem"
 featured: false

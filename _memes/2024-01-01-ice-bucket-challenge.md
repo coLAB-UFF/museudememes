@@ -3,15 +3,19 @@ layout: meme/verbete
 title: "Desafio do Balde de Gelo (Ice Bucket Challenge)"
 date: "2021-06-13 15:42:00 -0300"
 last_modified: ""
-author: "Dandara Bolada"
+author:
+  - "Dandara Bolada"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2014"
-formato: "Corrente, Vídeo de reação"
+formato:
+  - "Corrente"
+  - "Vídeo de reação"
 criador: "Desconhecido (a)"
-plataforma: "Facebook"
+plataforma:
+  - "Facebook"
 palavras_chaves:
   - "Vídeo"
 featured: false

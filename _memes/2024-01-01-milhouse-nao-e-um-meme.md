@@ -3,15 +3,20 @@ layout: meme/verbete
 title: "Milhouse não é um meme"
 date: "2021-06-10 14:31:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2005"
-formato: "Catchphrase, Exploitable, Image macro, Metameme"
+formato:
+  - "Catchphrase"
+  - "Exploitable"
+  - "Image macro"
+  - "Metameme"
 criador: "Desconhecido"
-plataforma: "4Chan"
+plataforma:
+  - "4chan"
 palavras_chaves:
   - "Imagem"
 featured: false

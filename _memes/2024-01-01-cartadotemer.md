@@ -3,15 +3,26 @@ layout: meme/verbete
 title: "#CartaDoTemer"
 date: "2021-06-13 17:20:00 -0300"
 last_modified: ""
-author: "Rafael Polêmico"
+author:
+  - "Rafael Polêmico"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2015"
-formato: "Hashtag, Image macro, Snowclone"
+formato:
+  - "Hashtag"
+  - "Image macro"
+  - "Snowclone"
 criador: "Desconhecido"
-plataforma: "Blogs, Facebook, Instagram, Tumblr, Twitter, Whatsapp, YouTube"
+plataforma:
+  - "Blogs"
+  - "Facebook"
+  - "Instagram"
+  - "Tumblr"
+  - "Twitter"
+  - "WhatsApp"
+  - "YouTube"
 palavras_chaves:
   - "Imagem"
 featured: false

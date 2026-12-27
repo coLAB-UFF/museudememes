@@ -3,15 +3,21 @@ layout: meme/verbete
 title: "Tchuchuca do Centrão"
 date: "2022-09-08 17:33:00 -0300"
 last_modified: ""
-author: "Forget?"
+author:
+  - "Forget?"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2022"
-formato: "Catchphrase"
+formato:
+  - "Catchphrase"
 criador: "Youtuber Wilker Leão"
-plataforma: "Facebook, Twitter, WhatsApp e Instagram"
+plataforma:
+  - "Facebook"
+  - "Twitter"
+  - "WhatsApp"
+  - "Instagram"
 palavras_chaves:
   - "Imagem"
   - "texto e vídeo"

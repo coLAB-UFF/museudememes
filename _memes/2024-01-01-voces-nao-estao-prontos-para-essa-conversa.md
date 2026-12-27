@@ -3,15 +3,17 @@ layout: meme/verbete
 title: "Vocês não estão prontos para essa conversa"
 date: "2021-06-08 17:53:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2014 - c. 2019 - c. 2020"
-formato: "Catchphrase"
+formato:
+  - "Catchphrase"
 criador: "Desconhecido (a)"
-plataforma: "Twitter"
+plataforma:
+  - "Twitter"
 palavras_chaves:
   - "Imagem e texto"
 featured: false

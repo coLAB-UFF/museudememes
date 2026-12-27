@@ -3,15 +3,20 @@ layout: meme/verbete
 title: "Bob Esponja"
 date: "2021-06-08 19:08:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2019 - c. 2020 - c. 2021"
-formato: "Catchphrase, Reaction Face e Image Macro"
+formato:
+  - "Catchphrase"
+  - "Reaction face"
+  - "Image macro"
 criador: "Desconhecido (a)"
-plataforma: "Twitter, Whatsapp"
+plataforma:
+  - "Twitter"
+  - "WhatsApp"
 palavras_chaves:
   - "Imagem e texto"
 featured: false

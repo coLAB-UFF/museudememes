@@ -3,15 +3,19 @@ layout: meme/verbete
 title: "Óculos Hipster (Hipster Glasses)"
 date: "2021-06-09 20:21:00 -0300"
 last_modified: ""
-author: "Dandara Bolada"
+author:
+  - "Dandara Bolada"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2009"
-formato: "Image Macro"
+formato:
+  - "Image macro"
 criador: "Desconhecido"
-plataforma: "Twitter, Facebook"
+plataforma:
+  - "Twitter"
+  - "Facebook"
 palavras_chaves:
   - "Imagem"
 featured: false

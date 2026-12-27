@@ -3,15 +3,21 @@ layout: meme/verbete
 title: "NINGUÉM ME TUCUTA, CUTUCA NO FACEBOOK"
 date: "2021-06-12 17:06:00 -0300"
 last_modified: ""
-author: "Rafael Polêmico"
+author:
+  - "Rafael Polêmico"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2011"
-formato: "Catchphrase, Vídeo Autoral, viral"
+formato:
+  - "Catchphrase"
+  - "Vídeo autoral"
+  - "Viral"
 criador: "José Rossoni Rodrigues"
-plataforma: "Facebook, YouTube"
+plataforma:
+  - "Facebook"
+  - "YouTube"
 palavras_chaves:
   - "Vídeo"
 featured: false

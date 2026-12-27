@@ -3,15 +3,24 @@ layout: meme/verbete
 title: "Tá pensando que travesti é bagunça?"
 date: "2021-06-12 10:56:00 -0300"
 last_modified: ""
-author: "Rafael Polêmico"
+author:
+  - "Rafael Polêmico"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "desde 2010"
-formato: "Image macro, snowclone, catchphrase e exploitable"
+formato:
+  - "Image macro"
+  - "Snowclone"
+  - "Catchphrase"
+  - "Exploitable"
 criador: "Desconhecido (a)"
-plataforma: "Blogs, Sites de humor, Twitter, Facebook"
+plataforma:
+  - "Blogs"
+  - "Sites de humor"
+  - "Twitter"
+  - "Facebook"
 palavras_chaves:
   - "Texto"
 featured: false

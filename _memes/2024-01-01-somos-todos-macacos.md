@@ -3,15 +3,22 @@ layout: meme/verbete
 title: "Somos Todos Macacos"
 date: "2021-06-10 20:56:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2014"
-formato: "Image Macro, Catchphrase, Exploitable, Hashtag"
+formato:
+  - "Image macro"
+  - "Catchphrase"
+  - "Exploitable"
+  - "Hashtag"
 criador: "Desconhecido(a)"
-plataforma: "Facebook, Twitter, Instagram"
+plataforma:
+  - "Facebook"
+  - "Twitter"
+  - "Instagram"
 palavras_chaves:
   - "Texto"
 featured: false

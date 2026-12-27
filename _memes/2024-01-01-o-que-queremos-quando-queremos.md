@@ -3,15 +3,19 @@ layout: meme/verbete
 title: "O que queremos / Quando queremos?"
 date: "2021-06-09 21:37:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2010 - c. 2012"
-formato: "4 Pane, Expectativa-Realidade"
+formato:
+  - "4 Pane"
+  - "Expectativa-realidade"
 criador: "Allie Brosh"
-plataforma: "Facebook, Instagram"
+plataforma:
+  - "Facebook"
+  - "Instagram"
 palavras_chaves:
   - "Imagem"
 featured: false

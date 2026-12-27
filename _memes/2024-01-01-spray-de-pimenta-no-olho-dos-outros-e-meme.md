@@ -3,15 +3,19 @@ layout: meme/verbete
 title: "Spray de Pimenta no olho dos outros é meme"
 date: "2021-06-12 12:40:00 -0300"
 last_modified: ""
-author: "Dandara Bolada"
+author:
+  - "Dandara Bolada"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2011"
-formato: "Exploitable"
+formato:
+  - "Exploitable"
 criador: "Desconhecido"
-plataforma: "Buzzfeed, Tumblr"
+plataforma:
+  - "BuzzFeed"
+  - "Tumblr"
 palavras_chaves:
   - "Imagem"
 featured: false

@@ -3,15 +3,18 @@ layout: meme/verbete
 title: "Cara Ridiculamente Fotogênico"
 date: "2021-06-13 15:10:00 -0300"
 last_modified: ""
-author: "Dandara Bolada"
+author:
+  - "Dandara Bolada"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2012"
-formato: "Image Macro"
+formato:
+  - "Image macro"
 criador: "Desconhecido (a)"
-plataforma: "Reddit"
+plataforma:
+  - "Reddit"
 palavras_chaves:
   - "Imagem"
 featured: false

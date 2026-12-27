@@ -3,15 +3,20 @@ layout: meme/verbete
 title: "Foto de Sérgio Moro e Aécio Neves"
 date: "2021-06-11 20:18:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2016"
-formato: "Exploitable, Image macro e Look-a-like"
+formato:
+  - "Exploitable"
+  - "Image macro"
+  - "Look-alike"
 criador: "Desconhecido (a)"
-plataforma: "Facebook, Twitter"
+plataforma:
+  - "Facebook"
+  - "Twitter"
 palavras_chaves:
   - "Imagem"
 featured: false

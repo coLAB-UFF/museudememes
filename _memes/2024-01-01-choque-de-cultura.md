@@ -3,15 +3,22 @@ layout: meme/verbete
 title: "Choque de Cultura"
 date: "2021-06-12 09:34:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "desde 2016"
-formato: "Catchphrase, Gif, Image Macro"
+formato:
+  - "Catchphrase"
+  - "GIF"
+  - "Image macro"
 criador: "Desconhecido (a)"
-plataforma: "Facebook, Twitter, Instagram, YouTube"
+plataforma:
+  - "Facebook"
+  - "Twitter"
+  - "Instagram"
+  - "YouTube"
 palavras_chaves:
   - "Imagem"
   - "Gif"

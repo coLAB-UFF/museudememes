@@ -3,15 +3,20 @@ layout: meme/verbete
 title: "Star Wars Kid"
 date: "2021-06-13 21:12:00 -0300"
 last_modified: ""
-author: "Dandara Bolada"
+author:
+  - "Dandara Bolada"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2002"
-formato: "Gif"
+formato:
+  - "GIF"
 criador: "Desconhecido"
-plataforma: "Twitter, Facebook, Youtube"
+plataforma:
+  - "Twitter"
+  - "Facebook"
+  - "YouTube"
 palavras_chaves:
   - "Imagem"
 featured: false

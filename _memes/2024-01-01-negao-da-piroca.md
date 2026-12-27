@@ -3,15 +3,24 @@ layout: meme/verbete
 title: "Negão do Zap"
 date: "2020-11-29 11:43:00 -0300"
 last_modified: ""
-author: "Guilherme Coelho"
+author:
+  - "Guilherme Coelho"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2012"
-formato: "Vídeo viral, parodia,"
+formato:
+  - "Vídeo viral"
+  - "Paródia"
 criador: "Wardy Joubert III"
-plataforma: "Reddit, 4chan, Whatsapp Instagram, Twitter, Facebook"
+plataforma:
+  - "Reddit"
+  - "4chan"
+  - "WhatsApp"
+  - "Instagram"
+  - "Twitter"
+  - "Facebook"
 palavras_chaves:
   - "instagram"
   - "facebook"

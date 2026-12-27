@@ -3,15 +3,23 @@ layout: meme/verbete
 title: "Bela, Recatada e do Lar"
 date: "2021-06-11 19:20:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2016"
-formato: "Ação popular, Hashtag, Image macro"
+formato:
+  - "Ação popular"
+  - "Hashtag"
+  - "Image macro"
 criador: "Desconhecido (a)"
-plataforma: "Facebook, Instagram, Tumblr, Twitter, YouTube"
+plataforma:
+  - "Facebook"
+  - "Instagram"
+  - "Tumblr"
+  - "Twitter"
+  - "YouTube"
 palavras_chaves:
   - "Imagem e texto"
 featured: false

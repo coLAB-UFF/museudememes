@@ -3,15 +3,25 @@ layout: meme/verbete
 title: "#cidadeolimPICA"
 date: "2021-06-12 14:35:00 -0300"
 last_modified: ""
-author: "Rafael Polêmico"
+author:
+  - "Rafael Polêmico"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2015, 2016"
-formato: "Ação Popular, Comportamento Social, Hashtag, Trolling"
+formato:
+  - "Ação popular"
+  - "Comportamento social"
+  - "Hashtag"
+  - "Trolling"
 criador: "Desconhecido (a)"
-plataforma: "Buzzfeed, Facebook, Instagram, Twitter, Whatsapp"
+plataforma:
+  - "BuzzFeed"
+  - "Facebook"
+  - "Instagram"
+  - "Twitter"
+  - "WhatsApp"
 palavras_chaves:
   - "Imagem"
 featured: false

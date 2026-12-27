@@ -3,15 +3,19 @@ layout: meme/verbete
 title: "Chapolin Sincero"
 date: "2021-06-08 16:12:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2012"
-formato: "Image Macros"
+formato:
+  - "Image macro"
 criador: "Desconhecido"
-plataforma: "Twitter, Facebook, Instagram"
+plataforma:
+  - "Twitter"
+  - "Facebook"
+  - "Instagram"
 palavras_chaves:
   - "Imagem"
 featured: false

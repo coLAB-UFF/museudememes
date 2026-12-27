@@ -3,15 +3,18 @@ layout: meme/verbete
 title: "Bolsonaro com peixe na mão em vários lugares"
 date: "2021-06-11 20:44:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2016 - c. 2017"
-formato: "Exploitable"
+formato:
+  - "Exploitable"
 criador: "Desconhecido (a)"
-plataforma: "Facebook, Twitter"
+plataforma:
+  - "Facebook"
+  - "Twitter"
 palavras_chaves:
   - "Imagem"
 featured: false

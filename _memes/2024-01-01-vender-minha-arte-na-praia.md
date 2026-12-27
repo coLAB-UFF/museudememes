@@ -3,15 +3,21 @@ layout: meme/verbete
 title: "Vender minha arte na praia (Milena)"
 date: "2021-06-11 19:10:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2013"
-formato: "Catchphrase, Exploitable, Image macro, viral"
+formato:
+  - "Catchphrase"
+  - "Exploitable"
+  - "Image macro"
+  - "Viral"
 criador: "Mituo MIyake Jr."
-plataforma: "Facebook, Twitter"
+plataforma:
+  - "Facebook"
+  - "Twitter"
 palavras_chaves:
   - "Imagem"
   - "GIF  e vídeo"

@@ -3,15 +3,21 @@ layout: meme/verbete
 title: "Quem é essa gente toda aqui?"
 date: "2022-03-23 12:39:00 -0300"
 last_modified: ""
-author: "Lelê a 80km/h"
+author:
+  - "Lelê a 80km/h"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2016- atual"
-formato: "Catchphrase e Reaction"
+formato:
+  - "Catchphrase"
+  - "Reaction"
 criador: "Desconhecido"
-plataforma: "Twitter, Facebook, Pinterest"
+plataforma:
+  - "Twitter"
+  - "Facebook"
+  - "Pinterest"
 palavras_chaves:
   - "Texto e imagem"
 featured: false

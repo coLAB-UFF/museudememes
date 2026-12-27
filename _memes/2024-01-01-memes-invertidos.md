@@ -3,15 +3,22 @@ layout: meme/verbete
 title: "Memes invertidos"
 date: "2022-05-04 15:06:00 -0300"
 last_modified: ""
-author: "Lelê a 80km/h"
+author:
+  - "Lelê a 80km/h"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2021"
-formato: "Image Macro e Exploitable"
+formato:
+  - "Image macro"
+  - "Exploitable"
 criador: "Desconhecido (a)"
-plataforma: "Twitter, Instagram, Reddit e Facebook"
+plataforma:
+  - "Twitter"
+  - "Instagram"
+  - "Reddit"
+  - "Facebook"
 palavras_chaves:
   - "Imagem"
 featured: false

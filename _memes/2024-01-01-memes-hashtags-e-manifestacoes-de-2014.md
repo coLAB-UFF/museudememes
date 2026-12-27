@@ -3,15 +3,25 @@ layout: meme/verbete
 title: "Memes, hashtags e manifestações de 2014"
 date: "2021-06-13 13:40:00 -0300"
 last_modified: ""
-author: "Dandara Bolada"
+author:
+  - "Dandara Bolada"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2014"
-formato: "Ação popular, Comportamento social, Hashtag"
+formato:
+  - "Ação popular"
+  - "Comportamento social"
+  - "Hashtag"
 criador: "Desconhecido"
-plataforma: "Blogs, Buzzfeed, Facebook, Instagram, Twitter, YouTube"
+plataforma:
+  - "Blogs"
+  - "BuzzFeed"
+  - "Facebook"
+  - "Instagram"
+  - "Twitter"
+  - "YouTube"
 palavras_chaves:
   - "Imagem"
   - "GIFs"

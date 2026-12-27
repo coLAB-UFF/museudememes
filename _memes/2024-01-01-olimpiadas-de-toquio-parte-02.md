@@ -3,15 +3,15 @@ layout: meme/verbete
 title: "Olimpíadas de Tóquio- Parte 02"
 date: "2021-11-08 14:27:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: ""
-formato: ""
+formato: []
 criador: ""
-plataforma: ""
+plataforma: []
 palavras_chaves: []
 featured: false
 header_style: overlay

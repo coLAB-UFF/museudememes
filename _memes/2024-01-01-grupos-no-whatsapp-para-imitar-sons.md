@@ -3,15 +3,17 @@ layout: meme/verbete
 title: "Grupos no Whatsapp para imitar sons"
 date: "2021-06-09 17:26:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2019"
-formato: "Áudio"
+formato:
+  - "Áudio"
 criador: "Lucas Pereira Pedroso"
-plataforma: "WhatsApp"
+plataforma:
+  - "WhatsApp"
 palavras_chaves:
   - "Imagem e vídeo"
 featured: false

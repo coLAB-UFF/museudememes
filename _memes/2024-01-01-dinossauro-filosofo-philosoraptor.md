@@ -3,15 +3,17 @@ layout: meme/verbete
 title: "Dinossauro Filósofo (Philosoraptor)"
 date: "2021-06-08 19:43:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2009 - c. 2010 - c. 2011 - c. 2012"
-formato: "Image Macro"
+formato:
+  - "Image macro"
 criador: "Desconhecido (a)"
-plataforma: "4Chan"
+plataforma:
+  - "4chan"
 palavras_chaves:
   - "Imagem"
 featured: false

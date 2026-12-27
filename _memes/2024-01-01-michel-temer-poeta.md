@@ -3,15 +3,25 @@ layout: meme/verbete
 title: "Michel Temer Poeta"
 date: "2021-06-12 15:49:00 -0300"
 last_modified: ""
-author: "Rafael Polêmico"
+author:
+  - "Rafael Polêmico"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2012, 2016"
-formato: "Exploitable, GIF animado, Hashtag, Image macro, Meme autoral"
+formato:
+  - "Exploitable"
+  - "GIF animado"
+  - "Hashtag"
+  - "Image macro"
+  - "Meme autoral"
 criador: "Gabriel Gianordoli"
-plataforma: "Facebook, Sensacionalista, Twitter, Whatsapp"
+plataforma:
+  - "Facebook"
+  - "Sensacionalista"
+  - "Twitter"
+  - "WhatsApp"
 palavras_chaves:
   - "Texto"
 featured: false

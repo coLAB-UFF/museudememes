@@ -3,15 +3,22 @@ layout: meme/verbete
 title: "Patriota do Caminhão"
 date: "2023-01-10 13:03:00 -0300"
 last_modified: ""
-author: "Dandara Bolada"
+author:
+  - "Dandara Bolada"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2022"
-formato: "Exploitable e Catchphrase"
+formato:
+  - "Exploitable"
+  - "Catchphrase"
 criador: "Desconhecido (a)"
-plataforma: "Twitter, YouTube, Instagram e WhatsApp"
+plataforma:
+  - "Twitter"
+  - "YouTube"
+  - "Instagram"
+  - "WhatsApp"
 palavras_chaves:
   - "Vídeo"
   - "imagem e texto"

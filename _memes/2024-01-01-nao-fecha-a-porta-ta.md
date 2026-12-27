@@ -3,15 +3,18 @@ layout: meme/verbete
 title: "Não fecha a porta, tá?"
 date: "2021-06-13 14:56:00 -0300"
 last_modified: ""
-author: "Dandara Bolada"
+author:
+  - "Dandara Bolada"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2010"
-formato: "Vídeo de Paródia"
+formato:
+  - "Vídeo de paródia"
 criador: "Isabela Horst"
-plataforma: "YouTube"
+plataforma:
+  - "YouTube"
 palavras_chaves:
   - "Vídeo"
 featured: false

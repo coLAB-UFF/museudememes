@@ -3,15 +3,18 @@ layout: meme/verbete
 title: "Luisa Marilac"
 date: "2021-06-12 17:16:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2010"
-formato: "Catchphrase, Vídeo de paródia"
+formato:
+  - "Catchphrase"
+  - "Vídeo de paródia"
 criador: "Luisa Marilac"
-plataforma: "YouTube"
+plataforma:
+  - "YouTube"
 palavras_chaves:
   - "Vídeo"
 featured: false

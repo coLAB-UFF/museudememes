@@ -3,15 +3,18 @@ layout: meme/verbete
 title: "Coreografia do “Fora Dilma”"
 date: "2021-06-12 13:00:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2015"
-formato: "Paródia"
+formato:
+  - "Paródia"
 criador: "Desconhecido"
-plataforma: "Twitter, Facebook"
+plataforma:
+  - "Twitter"
+  - "Facebook"
 palavras_chaves:
   - "Vídeo"
 featured: false

@@ -3,15 +3,22 @@ layout: meme/verbete
 title: "Fiuk morto"
 date: "2024-05-17 21:10:00 -0300"
 last_modified: ""
-author: "Lelê a 80km/h"
+author:
+  - "Lelê a 80km/h"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2021"
-formato: "Exploitable"
+formato:
+  - "Exploitable"
 criador: "Desconhecido"
-plataforma: "Twitter, Instagram, WhatsApp, Facebook e TikTok"
+plataforma:
+  - "Twitter"
+  - "Instagram"
+  - "WhatsApp"
+  - "Facebook"
+  - "TikTok"
 palavras_chaves:
   - "Imagem"
 featured: false

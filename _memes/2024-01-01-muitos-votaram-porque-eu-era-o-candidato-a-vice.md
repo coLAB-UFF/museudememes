@@ -3,15 +3,18 @@ layout: meme/verbete
 title: "Muitos votaram porque eu era o candidato a vice"
 date: "2021-06-12 09:42:00 -0300"
 last_modified: ""
-author: "Rafael Polêmico"
+author:
+  - "Rafael Polêmico"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "desde 2016"
-formato: "Catchphrase"
+formato:
+  - "Catchphrase"
 criador: "Desconhecido (a)"
-plataforma: "Twitter"
+plataforma:
+  - "Twitter"
 palavras_chaves: []
 featured: false
 header_style: overlay

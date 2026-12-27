@@ -3,15 +3,22 @@ layout: meme/verbete
 title: "Missionária Vitória de Deus"
 date: "2021-06-12 09:32:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "desde 2017"
-formato: "Vídeos, Image Macro, Gif e Catchphrase"
+formato:
+  - "Vídeo"
+  - "Image macro"
+  - "GIF"
+  - "Catchphrase"
 criador: "Desconhecido (a)"
-plataforma: "Youtube, Facebook, Twitter"
+plataforma:
+  - "YouTube"
+  - "Facebook"
+  - "Twitter"
 palavras_chaves:
   - "Vídeo"
   - "Imagem"

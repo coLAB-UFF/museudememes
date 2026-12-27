@@ -3,15 +3,21 @@ layout: meme/verbete
 title: "Sigma da Bahia IA"
 date: "2024-06-28 14:46:00 -0300"
 last_modified: ""
-author: "Guilherme Coelho"
+author:
+  - "Guilherme Coelho"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2024"
-formato: "Parodia, Redublagem"
+formato:
+  - "Paródia"
+  - "Redublagem"
 criador: "Desconhecido"
-plataforma: "Tik tok, youtube, instagram"
+plataforma:
+  - "TikTok"
+  - "YouTube"
+  - "Instagram"
 palavras_chaves:
   - "Audiovisual"
 featured: false

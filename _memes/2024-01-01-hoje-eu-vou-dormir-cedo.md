@@ -3,15 +3,21 @@ layout: meme/verbete
 title: "Hoje eu vou dormir cedo"
 date: "2021-06-12 11:57:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2012, 2016, 2017"
-formato: "Catchphrase, Image Macro, Exploitable, GIF Animado,"
+formato:
+  - "Catchphrase"
+  - "Image macro"
+  - "Exploitable"
+  - "GIF animado"
 criador: "Desconhecido (a)"
-plataforma: "Facebook, Twitter"
+plataforma:
+  - "Facebook"
+  - "Twitter"
 palavras_chaves:
   - "Imagem"
   - "Frase"

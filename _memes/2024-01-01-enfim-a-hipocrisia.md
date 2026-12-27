@@ -3,15 +3,23 @@ layout: meme/verbete
 title: "Enfim, a Hipocrisia"
 date: "2021-06-08 13:50:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2020 - c. 2021"
-formato: "Catchphrase, Snowclone e Image Macro"
+formato:
+  - "Catchphrase"
+  - "Snowclone"
+  - "Image macro"
 criador: "Fulano de Tal"
-plataforma: "Facebook, Instagram, Tik Tok, Twitter, Whatsapp"
+plataforma:
+  - "Facebook"
+  - "Instagram"
+  - "TikTok"
+  - "Twitter"
+  - "WhatsApp"
 palavras_chaves:
   - "Imagem"
   - "vídeo e texto"

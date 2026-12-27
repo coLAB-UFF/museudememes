@@ -3,15 +3,17 @@ layout: meme/verbete
 title: "SAC Twitter"
 date: "2021-06-13 14:49:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2010"
-formato: "Catchphrase"
+formato:
+  - "Catchphrase"
 criador: "Desconhecido"
-plataforma: "Twitter"
+plataforma:
+  - "Twitter"
 palavras_chaves:
   - "Imagem"
 featured: false

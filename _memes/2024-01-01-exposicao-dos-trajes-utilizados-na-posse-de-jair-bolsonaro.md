@@ -3,15 +3,18 @@ layout: meme/verbete
 title: "Exposição dos trajes utilizados na posse de Jair Bolsonaro"
 date: "2021-06-08 11:20:00 -0300"
 last_modified: ""
-author: "Lelê a 80km/h"
+author:
+  - "Lelê a 80km/h"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2020 - c. 2020"
-formato: "Exploitable, Look-a-like"
+formato:
+  - "Exploitable"
+  - "Look-alike"
 criador: "Desconhecido (a)"
-plataforma: "Lorem Ipsum is simply dummy text of the printing and typesetting industry."
+plataforma: []
 palavras_chaves:
   - "Imagem"
 featured: false

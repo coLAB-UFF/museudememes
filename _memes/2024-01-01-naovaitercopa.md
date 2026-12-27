@@ -3,15 +3,19 @@ layout: meme/verbete
 title: "#NãoVaiTerCopa"
 date: "2021-06-08 16:47:00 -0300"
 last_modified: ""
-author: "Dandara Bolada"
+author:
+  - "Dandara Bolada"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2013"
-formato: "Catchphrase"
+formato:
+  - "Catchphrase"
 criador: "Desconhecido"
-plataforma: "Twitter, Facebook"
+plataforma:
+  - "Twitter"
+  - "Facebook"
 palavras_chaves:
   - "Imagem"
   - "GIF"

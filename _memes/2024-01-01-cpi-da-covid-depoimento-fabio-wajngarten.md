@@ -3,15 +3,22 @@ layout: meme/verbete
 title: "CPI da Covid- Depoimento Fábio Wajngarten"
 date: "2021-06-07 20:13:00 -0300"
 last_modified: ""
-author: "Lelê a 80km/h"
+author:
+  - "Lelê a 80km/h"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2021"
-formato: "Catchphrase, Exploitable, Hashtag, Reaction Face"
+formato:
+  - "Catchphrase"
+  - "Exploitable"
+  - "Hashtag"
+  - "Reaction face"
 criador: "Desconhecido (a)"
-plataforma: "Twitter e Instagram"
+plataforma:
+  - "Twitter"
+  - "Instagram"
 palavras_chaves:
   - "Imagem e GIF"
 featured: false

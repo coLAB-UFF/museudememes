@@ -3,15 +3,21 @@ layout: meme/verbete
 title: "Giovana do Forninho"
 date: "2021-06-13 15:21:00 -0300"
 last_modified: ""
-author: "Daniel Irônico"
+author:
+  - "Daniel Irônico"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2013"
-formato: "Catchphrase, Exploitable, viral"
+formato:
+  - "Catchphrase"
+  - "Exploitable"
+  - "Viral"
 criador: "Geovanna"
-plataforma: "Blogs, Youtube"
+plataforma:
+  - "Blogs"
+  - "YouTube"
 palavras_chaves:
   - "Imagem e Vídeo"
 featured: false

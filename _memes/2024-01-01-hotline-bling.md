@@ -3,15 +3,24 @@ layout: meme/verbete
 title: "Hotline Bling"
 date: "2021-06-12 11:35:00 -0300"
 last_modified: ""
-author: "Dandara Bolada"
+author:
+  - "Dandara Bolada"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "desde 2015"
-formato: "Image macro, Hashtag, Exploitable, Viral"
+formato:
+  - "Image macro"
+  - "Hashtag"
+  - "Exploitable"
+  - "Viral"
 criador: "Desconhecido (a)"
-plataforma: "Twitter, Instagram Facebook, Tumblr"
+plataforma:
+  - "Twitter"
+  - "Instagram"
+  - "Facebook"
+  - "Tumblr"
 palavras_chaves:
   - "Imagem e Texto"
 featured: false

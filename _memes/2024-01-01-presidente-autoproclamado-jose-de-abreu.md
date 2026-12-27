@@ -3,15 +3,22 @@ layout: meme/verbete
 title: "Presidente Autoproclamado José de Abreu"
 date: "2021-06-10 12:33:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2019"
-formato: "Ação popular, Exploitable, Hashtag, Image macro"
+formato:
+  - "Ação popular"
+  - "Exploitable"
+  - "Hashtag"
+  - "Image macro"
 criador: "José de Abreu"
-plataforma: "Facebook, Instagram, Twitter"
+plataforma:
+  - "Facebook"
+  - "Instagram"
+  - "Twitter"
 palavras_chaves:
   - "Imagem e texto"
 featured: false

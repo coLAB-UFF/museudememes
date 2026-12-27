@@ -3,15 +3,20 @@ layout: meme/verbete
 title: "Eliminação da Karol Conká"
 date: "2021-06-07 21:30:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2021"
-formato: "Ação popular, Catchphrase, Exploitable"
+formato:
+  - "Ação popular"
+  - "Catchphrase"
+  - "Exploitable"
 criador: "Desconhecido (a)"
-plataforma: "Twitter e Instagram"
+plataforma:
+  - "Twitter"
+  - "Instagram"
 palavras_chaves:
   - "Imagem e Texto"
 featured: false

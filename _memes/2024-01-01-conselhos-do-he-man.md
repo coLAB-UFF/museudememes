@@ -3,15 +3,24 @@ layout: meme/verbete
 title: "Conselhos do He-man"
 date: "2021-06-13 14:31:00 -0300"
 last_modified: ""
-author: "Dandara Bolada"
+author:
+  - "Dandara Bolada"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2011"
-formato: "Dual Pane, Exploitable, Meme autoral"
+formato:
+  - "Dual Pane"
+  - "Exploitable"
+  - "Meme autoral"
 criador: "Desconhecido"
-plataforma: "4Chan, Blogs, Facebook, Instagram, Twitter"
+plataforma:
+  - "4chan"
+  - "Blogs"
+  - "Facebook"
+  - "Instagram"
+  - "Twitter"
 palavras_chaves:
   - "Imagem"
 featured: false

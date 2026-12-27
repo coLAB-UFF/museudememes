@@ -3,15 +3,16 @@ layout: meme/verbete
 title: "Olimpíadas ou Pornô Gay?"
 date: "2021-06-18 12:42:00 -0300"
 last_modified: ""
-author: "Dandara Bolada"
+author:
+  - "Dandara Bolada"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2012"
-formato: "Lorem Ipsum is simply dummy text of the printing and typesetting industry."
+formato: []
 criador: "Fulano de Tal"
-plataforma: "Lorem Ipsum is simply dummy text of the printing and typesetting industry."
+plataforma: []
 palavras_chaves:
   - "Imagem"
 featured: false

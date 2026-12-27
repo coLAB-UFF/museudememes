@@ -3,15 +3,20 @@ layout: meme/verbete
 title: "Bolsonaro Batendo Continência"
 date: "2021-06-10 11:29:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2018"
-formato: "Discussão Pública, Exploitable e Reaction Face"
+formato:
+  - "Discussão pública"
+  - "Exploitable"
+  - "Reaction face"
 criador: "Desconhecido (a)"
-plataforma: "Facebook, Twitter"
+plataforma:
+  - "Facebook"
+  - "Twitter"
 palavras_chaves:
   - "Imagem"
 featured: false

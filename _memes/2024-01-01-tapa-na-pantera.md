@@ -3,15 +3,19 @@ layout: meme/verbete
 title: "Tapa na Pantera"
 date: "2024-01-01"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2006"
-formato: "Exploitable, Image macro, Vídeo Autoral"
+formato:
+  - "Exploitable"
+  - "Image macro"
+  - "Vídeo autoral"
 criador: "Esmir Filho, Mariana Bastos e Rafael Gomes"
-plataforma: "YouTube"
+plataforma:
+  - "YouTube"
 palavras_chaves:
   - "Imagem"
   - "Vídeo"

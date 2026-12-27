@@ -3,15 +3,19 @@ layout: meme/verbete
 title: "Scumbag Steve"
 date: "2021-06-13 15:33:00 -0300"
 last_modified: ""
-author: "Dandara Bolada"
+author:
+  - "Dandara Bolada"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2011"
-formato: "Image Macro, Exploitable"
+formato:
+  - "Image macro"
+  - "Exploitable"
 criador: "Desconhecido (a)"
-plataforma: "Reddit"
+plataforma:
+  - "Reddit"
 palavras_chaves:
   - "Imagem"
 featured: false

@@ -3,15 +3,18 @@ layout: meme/verbete
 title: "Sanduíche-iche"
 date: "2021-06-11 17:15:00 -0300"
 last_modified: ""
-author: "Rafael Polêmico"
+author:
+  - "Rafael Polêmico"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2005"
-formato: "Image Macro"
+formato:
+  - "Image macro"
 criador: "Desconhecido (a)"
-plataforma: "YouTube"
+plataforma:
+  - "YouTube"
 palavras_chaves:
   - "Vídeo"
 featured: false

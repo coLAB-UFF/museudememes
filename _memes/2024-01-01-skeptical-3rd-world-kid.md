@@ -3,15 +3,18 @@ layout: meme/verbete
 title: "Garoto Cético do Terceiro Mundo"
 date: "2021-06-12 10:13:00 -0300"
 last_modified: ""
-author: "Dandara Bolada"
+author:
+  - "Dandara Bolada"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2012"
-formato: "Image Macro"
+formato:
+  - "Image macro"
 criador: "Desconhecido"
-plataforma: "Reddit"
+plataforma:
+  - "Reddit"
 palavras_chaves:
   - "Imagem"
 featured: false

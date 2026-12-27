@@ -3,15 +3,25 @@ layout: meme/verbete
 title: "O Feiticeiro do Hexa"
 date: "2021-06-10 15:24:00 -0300"
 last_modified: ""
-author: "Rafael Polêmico"
+author:
+  - "Rafael Polêmico"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2018"
-formato: "Image Macro, Ação popular, Exploitable"
+formato:
+  - "Image macro"
+  - "Ação popular"
+  - "Exploitable"
 criador: "Yury Torsky"
-plataforma: "Buzzfeed, Facebook, Instagram, Twitter, Whatsapp, YouTube"
+plataforma:
+  - "BuzzFeed"
+  - "Facebook"
+  - "Instagram"
+  - "Twitter"
+  - "WhatsApp"
+  - "YouTube"
 palavras_chaves:
   - "Imagem"
 featured: false

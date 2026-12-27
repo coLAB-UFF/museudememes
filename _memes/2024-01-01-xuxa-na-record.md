@@ -3,15 +3,19 @@ layout: meme/verbete
 title: "Xuxa Na Record"
 date: "2021-06-08 17:34:00 -0300"
 last_modified: ""
-author: "Dandara Bolada"
+author:
+  - "Dandara Bolada"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2015"
-formato: "Exploitables, Image macro"
+formato:
+  - "Exploitable"
+  - "Image macro"
 criador: "Desconhecido"
-plataforma: "Twitter"
+plataforma:
+  - "Twitter"
 palavras_chaves:
   - "Imagem"
 featured: false

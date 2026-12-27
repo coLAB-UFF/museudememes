@@ -3,15 +3,22 @@ layout: meme/verbete
 title: "Glória Maria na Jamaica"
 date: "2021-06-11 16:05:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2016"
-formato: "Image Macro, Exploitable, Reaction"
+formato:
+  - "Image macro"
+  - "Exploitable"
+  - "Reaction"
 criador: "Desconhecido (a)"
-plataforma: "Facebook, Twitter, Whatsapp, YouTube"
+plataforma:
+  - "Facebook"
+  - "Twitter"
+  - "WhatsApp"
+  - "YouTube"
 palavras_chaves:
   - "GIF e imagem"
 featured: false

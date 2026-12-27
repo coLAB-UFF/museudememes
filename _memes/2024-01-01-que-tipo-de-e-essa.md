@@ -3,15 +3,18 @@ layout: meme/verbete
 title: "Que Tipo de … é Essa?"
 date: "2021-06-10 15:35:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2011 - c. 2012 - c. 2018"
-formato: "Snowclone"
+formato:
+  - "Snowclone"
 criador: "Indizi dell’avvenuta catastrofe (Perfil no Tumblr)"
-plataforma: "Tumblr, Twitter"
+plataforma:
+  - "Tumblr"
+  - "Twitter"
 palavras_chaves:
   - "Imagem e vídeo"
 featured: false

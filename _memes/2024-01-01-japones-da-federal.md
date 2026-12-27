@@ -3,15 +3,21 @@ layout: meme/verbete
 title: "Japonês da Federal"
 date: "2021-06-12 13:59:00 -0300"
 last_modified: ""
-author: "Rafael Polêmico"
+author:
+  - "Rafael Polêmico"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2016"
-formato: "Image Macro e Exploitable"
+formato:
+  - "Image macro"
+  - "Exploitable"
 criador: "Desconhecido (a)"
-plataforma: "Facebook, Twitter, Whatsapp"
+plataforma:
+  - "Facebook"
+  - "Twitter"
+  - "WhatsApp"
 palavras_chaves:
   - "Imagem"
 featured: false

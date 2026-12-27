@@ -3,15 +3,23 @@ layout: meme/verbete
 title: "#SegundaGuerraMemeal"
 date: "2021-06-12 10:56:00 -0300"
 last_modified: ""
-author: "Rafael Polêmico"
+author:
+  - "Rafael Polêmico"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2016"
-formato: "Discussão Pública, Exploitable, Metameme, Image Macro, Paródias e Hashtag"
+formato:
+  - "Discussão pública"
+  - "Exploitable"
+  - "Metameme"
+  - "Image macro"
+  - "Paródia"
+  - "Hashtag"
 criador: "Desconhecido (a)"
-plataforma: "Twitter"
+plataforma:
+  - "Twitter"
 palavras_chaves:
   - "Imagem"
   - "texto e GIF"

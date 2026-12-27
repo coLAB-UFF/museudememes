@@ -3,15 +3,21 @@ layout: meme/verbete
 title: "Laranjo Bolsonaro"
 date: "2021-07-31 18:12:00 -0300"
 last_modified: ""
-author: "Guilherme Coelho"
+author:
+  - "Guilherme Coelho"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "desde 2018"
-formato: "Catchprhase,"
+formato:
+  - "Catchphrase"
 criador: "Zé"
-plataforma: "Facebook, WhatsApp, Reddit, Twitter"
+plataforma:
+  - "Facebook"
+  - "WhatsApp"
+  - "Reddit"
+  - "Twitter"
 palavras_chaves:
   - "Imagem"
 featured: false

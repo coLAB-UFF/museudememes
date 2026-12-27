@@ -3,15 +3,20 @@ layout: meme/verbete
 title: "Logo da Kelly Key"
 date: "2021-06-08 23:27:00 -0300"
 last_modified: ""
-author: "Dandara Bolada"
+author:
+  - "Dandara Bolada"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2014"
-formato: "Exploitable"
+formato:
+  - "Exploitable"
 criador: "Desconhecido"
-plataforma: "Twitter, Facebook, Tumblr"
+plataforma:
+  - "Twitter"
+  - "Facebook"
+  - "Tumblr"
 palavras_chaves:
   - "Imagem"
 featured: false

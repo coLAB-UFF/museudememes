@@ -3,15 +3,19 @@ layout: meme/verbete
 title: "Criança Viada"
 date: "2021-06-12 15:06:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2012"
-formato: "Ação popular, Comportamento social"
+formato:
+  - "Ação popular"
+  - "Comportamento social"
 criador: "Iran Giusti"
-plataforma: "Buzzfeed, Tumblr"
+plataforma:
+  - "BuzzFeed"
+  - "Tumblr"
 palavras_chaves:
   - "Imagem"
 featured: false

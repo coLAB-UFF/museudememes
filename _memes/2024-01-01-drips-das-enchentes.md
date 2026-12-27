@@ -3,15 +3,18 @@ layout: meme/verbete
 title: "Drips das enchentes"
 date: "2024-06-20 18:20:00 -0300"
 last_modified: ""
-author: "Guilherme Coelho"
+author:
+  - "Guilherme Coelho"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2024"
-formato: "Video Viral"
+formato:
+  - "Vídeo viral"
 criador: "Levi Veleda Darley"
-plataforma: "Tik Tok"
+plataforma:
+  - "TikTok"
 palavras_chaves:
   - "Áudio"
   - "imagem e texto"

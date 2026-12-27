@@ -3,15 +3,25 @@ layout: meme/verbete
 title: "Rolezeiras"
 date: "2021-06-12 12:21:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2014"
-formato: "Catchphrase, Exploitable, GIF Animado, Image Macro, Metameme, Vídeo de Paródia, Viral"
+formato:
+  - "Catchphrase"
+  - "Exploitable"
+  - "GIF animado"
+  - "Image macro"
+  - "Metameme"
+  - "Vídeo de paródia"
+  - "Viral"
 criador: "Desconhecido (a)"
-plataforma: "Facebook, Twitter, YouTube"
+plataforma:
+  - "Facebook"
+  - "Twitter"
+  - "YouTube"
 palavras_chaves:
   - "Imagem"
   - "Vídeo"

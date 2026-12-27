@@ -3,15 +3,23 @@ layout: meme/verbete
 title: "Eu não gosto de ignorância"
 date: "2021-06-08 17:36:00 -0300"
 last_modified: ""
-author: "Popolin Mello"
+author:
+  - "Popolin Mello"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2020"
-formato: "Catchphrase, Image macro, Snowclone"
+formato:
+  - "Catchphrase"
+  - "Image macro"
+  - "Snowclone"
 criador: "Desconhecido (a)"
-plataforma: "Facebook, Instagram, Twitter, Whatsapp"
+plataforma:
+  - "Facebook"
+  - "Instagram"
+  - "Twitter"
+  - "WhatsApp"
 palavras_chaves:
   - "Imagem e texto"
 featured: false

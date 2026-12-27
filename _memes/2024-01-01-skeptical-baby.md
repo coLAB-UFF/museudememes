@@ -3,15 +3,18 @@ layout: meme/verbete
 title: "Bebê Cético"
 date: "2021-06-13 18:06:00 -0300"
 last_modified: ""
-author: "Dandara Bolada"
+author:
+  - "Dandara Bolada"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2012, 2013, 2014, 2015"
-formato: "Image macro"
+formato:
+  - "Image macro"
 criador: "Desconhecido (a)"
-plataforma: "Reddit"
+plataforma:
+  - "Reddit"
 palavras_chaves:
   - "Imagem"
 featured: false

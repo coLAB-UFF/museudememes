@@ -3,15 +3,21 @@ layout: meme/verbete
 title: "Bússola política"
 date: "2021-11-08 14:24:00 -0300"
 last_modified: ""
-author: "Lelê a 80km/h"
+author:
+  - "Lelê a 80km/h"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "desde 2012"
-formato: "Exploitable"
+formato:
+  - "Exploitable"
 criador: "Desconhecido (a)"
-plataforma: "Twitter, Instagram, Reddit e Facebook"
+plataforma:
+  - "Twitter"
+  - "Instagram"
+  - "Reddit"
+  - "Facebook"
 palavras_chaves:
   - "Imagem"
 featured: false

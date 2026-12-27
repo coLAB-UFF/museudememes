@@ -3,15 +3,19 @@ layout: meme/verbete
 title: "#CalaBocaGalvão"
 date: "2021-06-10 16:46:00 -0300"
 last_modified: ""
-author: "Dandara Bolada"
+author:
+  - "Dandara Bolada"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2010"
-formato: "Catchphrase, Hashtag"
+formato:
+  - "Catchphrase"
+  - "Hashtag"
 criador: "Desconhecido"
-plataforma: "Twitter"
+plataforma:
+  - "Twitter"
 palavras_chaves:
   - "Imagem"
 featured: false

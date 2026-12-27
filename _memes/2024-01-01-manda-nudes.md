@@ -3,15 +3,19 @@ layout: meme/verbete
 title: "Manda Nudes"
 date: "2021-06-12 09:54:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2015"
-formato: "Catchphrase,  Exploitable"
+formato:
+  - "Catchphrase"
+  - "Exploitable"
 criador: "Desconhecido"
-plataforma: "Tumblr, Twitter"
+plataforma:
+  - "Tumblr"
+  - "Twitter"
 palavras_chaves:
   - "Imagem e GIFs"
 featured: false

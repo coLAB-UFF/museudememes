@@ -3,15 +3,19 @@ layout: meme/verbete
 title: "Girl from Rio"
 date: "2021-10-14 17:00:00 -0300"
 last_modified: ""
-author: "Lelê a 80km/h"
+author:
+  - "Lelê a 80km/h"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2021"
-formato: "Exploitable"
+formato:
+  - "Exploitable"
 criador: "Desconhecido (a)"
-plataforma: "Twitter e Instagram"
+plataforma:
+  - "Twitter"
+  - "Instagram"
 palavras_chaves:
   - "Imagem e GIF"
 featured: false

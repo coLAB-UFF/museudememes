@@ -3,15 +3,21 @@ layout: meme/verbete
 title: "Garota Desastre (Disaster Girl)"
 date: "2021-06-12 13:24:00 -0300"
 last_modified: ""
-author: "Dandara Bolada"
+author:
+  - "Dandara Bolada"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2004"
-formato: "Exploitable, Image macro"
+formato:
+  - "Exploitable"
+  - "Image macro"
 criador: "Dave Roth"
-plataforma: "Twitter, Facebook, Tumblr"
+plataforma:
+  - "Twitter"
+  - "Facebook"
+  - "Tumblr"
 palavras_chaves:
   - "Imagem"
 featured: false

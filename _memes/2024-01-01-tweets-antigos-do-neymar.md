@@ -3,15 +3,21 @@ layout: meme/verbete
 title: "Tweets Antigos do Neymar"
 date: "2021-06-13 16:12:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2009, 2010, 2011, 2016"
-formato: "Catchphrase, viral"
+formato:
+  - "Catchphrase"
+  - "Viral"
 criador: "Neymar Jr."
-plataforma: "Buzzfeed, Facebook, Twitter, YouTube"
+plataforma:
+  - "BuzzFeed"
+  - "Facebook"
+  - "Twitter"
+  - "YouTube"
 palavras_chaves:
   - "Texto"
 featured: false

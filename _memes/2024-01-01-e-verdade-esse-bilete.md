@@ -3,15 +3,22 @@ layout: meme/verbete
 title: "É Verdade Esse Bilete"
 date: "2021-06-10 14:57:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2018 - c. 2019 - c. 2020 - c. 2021"
-formato: "Catchphrase, Snowclone,"
+formato:
+  - "Catchphrase"
+  - "Snowclone"
 criador: "Gabriel Lucca"
-plataforma: "Buzzfeed, Facebook, Instagram, Twitter, YouTube"
+plataforma:
+  - "BuzzFeed"
+  - "Facebook"
+  - "Instagram"
+  - "Twitter"
+  - "YouTube"
 palavras_chaves:
   - "Imagem e vídeo"
 featured: false

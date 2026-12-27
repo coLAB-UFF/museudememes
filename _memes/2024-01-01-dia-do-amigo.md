@@ -3,15 +3,20 @@ layout: meme/verbete
 title: "Dia do Amigo"
 date: "2021-06-10 17:41:00 -0300"
 last_modified: ""
-author: "Dandara Bolada"
+author:
+  - "Dandara Bolada"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2012"
-formato: "Image macro"
+formato:
+  - "Image macro"
 criador: "Desconhecido"
-plataforma: "Facebook, Twitter, Whatsapp"
+plataforma:
+  - "Facebook"
+  - "Twitter"
+  - "WhatsApp"
 palavras_chaves:
   - "Imagem"
 featured: false

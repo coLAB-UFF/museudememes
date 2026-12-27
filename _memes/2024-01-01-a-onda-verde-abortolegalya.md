@@ -3,15 +3,21 @@ layout: meme/verbete
 title: "A Onda Verde #AbortoLegalYa"
 date: "2021-06-10 16:30:00 -0300"
 last_modified: ""
-author: "Bia Diferentona"
+author:
+  - "Bia Diferentona"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2018"
-formato: "Ação popular"
+formato:
+  - "Ação popular"
 criador: "Coletivos Feministas"
-plataforma: "Twitter, Facebook, Instagram e Blogs"
+plataforma:
+  - "Twitter"
+  - "Facebook"
+  - "Instagram"
+  - "Blogs"
 palavras_chaves:
   - "Imagem e vídeo"
 featured: false

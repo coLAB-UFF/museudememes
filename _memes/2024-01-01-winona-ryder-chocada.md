@@ -3,15 +3,22 @@ layout: meme/verbete
 title: "Winona Ryder Chocada"
 date: "2021-06-12 11:15:00 -0300"
 last_modified: ""
-author: "Dandara Bolada"
+author:
+  - "Dandara Bolada"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "desde 2017"
-formato: "Image macro, Gif, Reaction Face, Viral"
+formato:
+  - "Image macro"
+  - "GIF"
+  - "Reaction face"
+  - "Viral"
 criador: "Desconhecido (a)"
-plataforma: "Twitter, Facebook"
+plataforma:
+  - "Twitter"
+  - "Facebook"
 palavras_chaves:
   - "Imagem"
 featured: false

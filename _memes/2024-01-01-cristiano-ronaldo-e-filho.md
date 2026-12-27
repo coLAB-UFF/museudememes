@@ -3,15 +3,17 @@ layout: meme/verbete
 title: "Cristiano Ronaldo e filho"
 date: "2021-06-10 16:10:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2017 - c. 2018"
-formato: "Snowclone"
+formato:
+  - "Snowclone"
 criador: "@UnSinLetras_ (Twitter)"
-plataforma: "Twitter"
+plataforma:
+  - "Twitter"
 palavras_chaves:
   - "Imagem e texto"
 featured: false

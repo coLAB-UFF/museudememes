@@ -3,15 +3,21 @@ layout: meme/verbete
 title: "Namorada Sinistra (Overly Attached Girlfriend)"
 date: "2021-06-12 10:22:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2012"
-formato: "Image Macro"
+formato:
+  - "Image macro"
 criador: "Desconhecido"
-plataforma: "Facebook, Reddit, Tumblr, Twitter, YouTube"
+plataforma:
+  - "Facebook"
+  - "Reddit"
+  - "Tumblr"
+  - "Twitter"
+  - "YouTube"
 palavras_chaves:
   - "Imagem"
 featured: false

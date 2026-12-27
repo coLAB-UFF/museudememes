@@ -3,15 +3,25 @@ layout: meme/verbete
 title: "Roi… Letícia, né?"
 date: "2021-06-08 17:16:00 -0300"
 last_modified: ""
-author: "Lelê a 80km/h"
+author:
+  - "Lelê a 80km/h"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2020"
-formato: "Catchphrase, Exploitable, Snowclone, VideoFad"
+formato:
+  - "Catchphrase"
+  - "Exploitable"
+  - "Snowclone"
+  - "Video fad"
 criador: "Mário Junior (@Izmaario)"
-plataforma: "Facebook, Instagram, Tik Tok, Twitter, Whatsapp"
+plataforma:
+  - "Facebook"
+  - "Instagram"
+  - "TikTok"
+  - "Twitter"
+  - "WhatsApp"
 palavras_chaves:
   - "Imagem e vídeo"
 featured: false

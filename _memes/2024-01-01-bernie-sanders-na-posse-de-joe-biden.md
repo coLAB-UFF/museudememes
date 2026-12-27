@@ -3,15 +3,18 @@ layout: meme/verbete
 title: "Bernie Sanders na posse de Joe Biden"
 date: "2021-08-03 16:14:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2021"
-formato: "Exploitable"
+formato:
+  - "Exploitable"
 criador: "Desconhecido (a)"
-plataforma: "Twitter e Instagram"
+plataforma:
+  - "Twitter"
+  - "Instagram"
 palavras_chaves:
   - "Imagem e Vídeo"
 featured: false

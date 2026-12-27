@@ -3,15 +3,23 @@ layout: meme/verbete
 title: "Ah shit, here we go again"
 date: "2021-06-08 16:21:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2015 - c. 2017 - c. 2019"
-formato: "Exploitable, Catchphrase e Image macro"
+formato:
+  - "Exploitable"
+  - "Catchphrase"
+  - "Image macro"
 criador: "Desconhecido (a)"
-plataforma: "Buzzfeed, Facebook, Instagram, Twitter, Whatsapp"
+plataforma:
+  - "BuzzFeed"
+  - "Facebook"
+  - "Instagram"
+  - "Twitter"
+  - "WhatsApp"
 palavras_chaves:
   - "Imagem"
   - "GIF e texto"

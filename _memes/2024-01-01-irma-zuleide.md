@@ -3,15 +3,20 @@ layout: meme/verbete
 title: "Irmã Zuleide"
 date: "2021-06-12 13:33:00 -0300"
 last_modified: ""
-author: "Dandara Bolada"
+author:
+  - "Dandara Bolada"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2011"
-formato: "Comportamento social"
+formato:
+  - "Comportamento social"
 criador: "DJ Álvaro Oliveira Rodrigues"
-plataforma: "Twitter, Facebook, Snapchat"
+plataforma:
+  - "Twitter"
+  - "Facebook"
+  - "Snapchat"
 palavras_chaves:
   - "Imagem"
 featured: false

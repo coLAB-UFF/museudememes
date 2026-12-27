@@ -3,15 +3,19 @@ layout: meme/verbete
 title: "Chloe Sincera"
 date: "2021-06-12 10:30:00 -0300"
 last_modified: ""
-author: "Dandara Bolada"
+author:
+  - "Dandara Bolada"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2013"
-formato: "Image macro, Vídeo de reação"
+formato:
+  - "Image macro"
+  - "Vídeo de reação"
 criador: "Desconhecido"
-plataforma: "Youtube"
+plataforma:
+  - "YouTube"
 palavras_chaves:
   - "Imagem e Vídeo"
 featured: false

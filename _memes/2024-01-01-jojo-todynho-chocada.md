@@ -3,15 +3,20 @@ layout: meme/verbete
 title: "Jojo Todynho Chocada"
 date: "2021-06-08 13:33:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2019 - c. 2021"
-formato: "Reaction Face e Reaction GIF"
+formato:
+  - "Reaction face"
+  - "Reaction GIF"
 criador: "Desconhecido (a)"
-plataforma: "Facebook, Instagram e Twitter"
+plataforma:
+  - "Facebook"
+  - "Instagram"
+  - "Twitter"
 palavras_chaves:
   - "GIF e vídeo"
 featured: false

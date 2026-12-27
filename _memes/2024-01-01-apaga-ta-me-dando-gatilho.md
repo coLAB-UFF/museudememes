@@ -3,15 +3,21 @@ layout: meme/verbete
 title: "Apaga, tá me dando gatilho"
 date: "2021-06-08 13:41:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2019 - c. 2021"
-formato: "Catchphrase, Image macro, Snowclone"
+formato:
+  - "Catchphrase"
+  - "Image macro"
+  - "Snowclone"
 criador: "Desconhecido (a)"
-plataforma: "Facebook, Twitter, Whatsapp"
+plataforma:
+  - "Facebook"
+  - "Twitter"
+  - "WhatsApp"
 palavras_chaves:
   - "Imagem e texto"
 featured: false

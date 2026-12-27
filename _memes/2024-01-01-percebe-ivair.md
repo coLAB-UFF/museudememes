@@ -3,15 +3,23 @@ layout: meme/verbete
 title: "Percebe Ivair"
 date: "2021-06-11 20:27:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2016"
-formato: "Catchphrase, Exploitable, Image macro, Snowclone, viral"
+formato:
+  - "Catchphrase"
+  - "Exploitable"
+  - "Image macro"
+  - "Snowclone"
+  - "Viral"
 criador: "Página Barroca, Inovadora e Vanguardista"
-plataforma: "Facebook, Twitter, Whatsapp"
+plataforma:
+  - "Facebook"
+  - "Twitter"
+  - "WhatsApp"
 palavras_chaves:
   - "Imagem e texto"
 featured: false

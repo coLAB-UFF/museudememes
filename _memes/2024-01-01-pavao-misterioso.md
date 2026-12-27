@@ -3,15 +3,19 @@ layout: meme/verbete
 title: "Pavão Misterioso"
 date: "2021-06-09 19:19:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2019"
-formato: "Exploitable, Hashtag, Discussão pública"
+formato:
+  - "Exploitable"
+  - "Hashtag"
+  - "Discussão pública"
 criador: "Desconhecido (a)"
-plataforma: "Twitter"
+plataforma:
+  - "Twitter"
 palavras_chaves:
   - "Imagem e vídeo"
 featured: false

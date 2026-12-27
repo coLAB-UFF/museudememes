@@ -3,15 +3,20 @@ layout: meme/verbete
 title: "Greta Thunberg no Trem"
 date: "2021-06-09 17:54:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2019"
-formato: "Catchphrase, Metameme, Exploitable"
+formato:
+  - "Catchphrase"
+  - "Metameme"
+  - "Exploitable"
 criador: "Desconhecido (a)"
-plataforma: "Twitter, Whatsapp"
+plataforma:
+  - "Twitter"
+  - "WhatsApp"
 palavras_chaves:
   - "Imagem"
 featured: false

@@ -3,15 +3,17 @@ layout: meme/verbete
 title: "Esse post foi tão bom que me deu câncer"
 date: "2021-06-10 17:54:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2009"
-formato: "Image macro"
+formato:
+  - "Image macro"
 criador: "Desconhecido"
-plataforma: "4Chan"
+plataforma:
+  - "4chan"
 palavras_chaves:
   - "Imagem"
 featured: false

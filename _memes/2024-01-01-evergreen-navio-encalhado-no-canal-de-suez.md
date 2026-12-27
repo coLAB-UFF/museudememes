@@ -3,15 +3,21 @@ layout: meme/verbete
 title: "Evergreen, o Navio encalhado no Canal de Suez"
 date: "2021-06-07 20:36:00 -0300"
 last_modified: ""
-author: "Popolin Mello"
+author:
+  - "Popolin Mello"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2021"
-formato: "Exploitable e Image Macro"
+formato:
+  - "Exploitable"
+  - "Image macro"
 criador: "Desconhecido (a)"
-plataforma: "Facebook, Instagram e Twitter"
+plataforma:
+  - "Facebook"
+  - "Instagram"
+  - "Twitter"
 palavras_chaves:
   - "Imagem"
 featured: false

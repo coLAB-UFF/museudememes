@@ -3,15 +3,22 @@ layout: meme/verbete
 title: "O que está acontecendo?"
 date: "2023-01-04 20:14:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "desde 2017"
-formato: "Catchphrase, Reaction"
+formato:
+  - "Catchphrase"
+  - "Reaction"
 criador: "Tirinha da Turma da Mônica, Mauricio de Sousa"
-plataforma: "Twitter, Facebook, Instagram, Pinterest e WhatsApp"
+plataforma:
+  - "Twitter"
+  - "Facebook"
+  - "Instagram"
+  - "Pinterest"
+  - "WhatsApp"
 palavras_chaves:
   - "Texto e imagem"
 featured: false

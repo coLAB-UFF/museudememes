@@ -3,15 +3,21 @@ layout: meme/verbete
 title: "Esquecidos no Churrasco"
 date: "2021-06-08 15:58:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2010 - c. 2019"
-formato: "Catchphrase, Image macro, Snowclone"
+formato:
+  - "Catchphrase"
+  - "Image macro"
+  - "Snowclone"
 criador: "Desconhecido (a)"
-plataforma: "Facebook, Instagram, Twitter"
+plataforma:
+  - "Facebook"
+  - "Instagram"
+  - "Twitter"
 palavras_chaves:
   - "Texto"
 featured: false

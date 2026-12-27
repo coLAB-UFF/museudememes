@@ -3,15 +3,19 @@ layout: meme/verbete
 title: "Chubby Bubble Girl"
 date: "2021-06-12 01:05:00 -0300"
 last_modified: ""
-author: "Dandara Bolada"
+author:
+  - "Dandara Bolada"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2009"
-formato: "Exploitable"
+formato:
+  - "Exploitable"
 criador: "Desconhecido"
-plataforma: "4Chan, Buzzfeed"
+plataforma:
+  - "4chan"
+  - "BuzzFeed"
 palavras_chaves:
   - "Imagem e GIFs"
 featured: false

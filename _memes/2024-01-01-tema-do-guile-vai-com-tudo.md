@@ -3,15 +3,17 @@ layout: meme/verbete
 title: "Tema do Guile Vai com Tudo"
 date: "2021-06-08 17:02:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2010"
-formato: "Musical"
+formato:
+  - "Musical"
 criador: "Desconhecido"
-plataforma: "Youtube"
+plataforma:
+  - "YouTube"
 palavras_chaves:
   - "Vídeo e imagem"
 featured: false

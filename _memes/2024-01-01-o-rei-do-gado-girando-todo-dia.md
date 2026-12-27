@@ -3,15 +3,20 @@ layout: meme/verbete
 title: "O Rei do Gado Girando Todo Dia"
 date: "2021-06-12 14:53:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2015, 2016"
-formato: "Ação Popular, GIF Animado, Tema Musical, Vídeo de Paródia"
+formato:
+  - "Ação popular"
+  - "GIF animado"
+  - "Tema musical"
+  - "Vídeo de paródia"
 criador: "João Vitor Vidal e Matheus Santos"
-plataforma: "Facebook"
+plataforma:
+  - "Facebook"
 palavras_chaves:
   - "Vídeo"
 featured: false

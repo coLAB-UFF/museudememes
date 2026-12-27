@@ -3,15 +3,21 @@ layout: meme/verbete
 title: "Eu sou gado do Bolsonaro"
 date: "2021-06-09 18:13:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2018 - c. 2019 - c. 2020 - c. 2021"
-formato: "Catchphrase,  Hashtag e Ação popular"
+formato:
+  - "Catchphrase"
+  - "Hashtag"
+  - "Ação popular"
 criador: "Desconhecido (a)"
-plataforma: "Blogs, Facebook, Twitter"
+plataforma:
+  - "Blogs"
+  - "Facebook"
+  - "Twitter"
 palavras_chaves:
   - "Texto"
   - "imagem"

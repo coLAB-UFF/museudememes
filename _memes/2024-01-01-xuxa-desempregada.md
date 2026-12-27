@@ -3,15 +3,21 @@ layout: meme/verbete
 title: "Xuxa Desempregada"
 date: "2021-06-08 17:59:00 -0300"
 last_modified: ""
-author: "Dandara Bolada"
+author:
+  - "Dandara Bolada"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2014"
-formato: "Expectativa-Realidade, Exploitable, Image macro, Look-a-like"
+formato:
+  - "Expectativa-realidade"
+  - "Exploitable"
+  - "Image macro"
+  - "Look-alike"
 criador: "Desconhecido"
-plataforma: "Twitter"
+plataforma:
+  - "Twitter"
 palavras_chaves:
   - "Imagem"
 featured: false

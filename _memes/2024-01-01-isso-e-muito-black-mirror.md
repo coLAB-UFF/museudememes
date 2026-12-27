@@ -3,15 +3,19 @@ layout: meme/verbete
 title: "Isso é muito Black Mirror"
 date: "2021-06-11 21:22:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "desde 2016"
-formato: "Catchphrase, Exploitable,"
+formato:
+  - "Catchphrase"
+  - "Exploitable"
 criador: "Desconhecido (a)"
-plataforma: "Twitter e Facebook"
+plataforma:
+  - "Twitter"
+  - "Facebook"
 palavras_chaves:
   - "Imagem e texto"
 featured: false

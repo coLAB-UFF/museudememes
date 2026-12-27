@@ -3,15 +3,20 @@ layout: meme/verbete
 title: "Darude – Sandstorm"
 date: "2021-06-11 15:05:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "desde 2007"
-formato: "Ação popular, Image Macro, Snowclone, Exploitable"
+formato:
+  - "Ação popular"
+  - "Image macro"
+  - "Snowclone"
+  - "Exploitable"
 criador: "Desconhecido (a)"
-plataforma: "Youtube"
+plataforma:
+  - "YouTube"
 palavras_chaves:
   - "Imagem e texto"
 featured: false

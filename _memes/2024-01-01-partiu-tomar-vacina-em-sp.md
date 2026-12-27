@@ -3,15 +3,22 @@ layout: meme/verbete
 title: "Partiu tomar vacina em SP"
 date: "2021-06-07 23:57:00 -0300"
 last_modified: ""
-author: "Lelê a 80km/h"
+author:
+  - "Lelê a 80km/h"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2021"
-formato: "Catchphrase, Exploitable, Image macro, Reaction"
+formato:
+  - "Catchphrase"
+  - "Exploitable"
+  - "Image macro"
+  - "Reaction"
 criador: "Desconhecido (a)"
-plataforma: "Tik Tok, Twitter"
+plataforma:
+  - "TikTok"
+  - "Twitter"
 palavras_chaves:
   - "Imagem"
   - "texto e GIF"

@@ -3,15 +3,20 @@ layout: meme/verbete
 title: "Caindo no “Casos de Família”"
 date: "2021-06-11 17:26:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2017"
-formato: "Paródia e Viral"
+formato:
+  - "Paródia"
+  - "Viral"
 criador: "Desconhecido (a)"
-plataforma: "Facebook, Twitter, YouTube"
+plataforma:
+  - "Facebook"
+  - "Twitter"
+  - "YouTube"
 palavras_chaves:
   - "Vídeo"
 featured: false

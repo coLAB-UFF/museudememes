@@ -3,15 +3,20 @@ layout: meme/verbete
 title: "Willy Wonka Irônico (Condescending Wonka)"
 date: "2021-06-09 21:16:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2011"
-formato: "Image macro, Snowclone"
+formato:
+  - "Image macro"
+  - "Snowclone"
 criador: "Desconhecido"
-plataforma: "Facebook, Quickmeme, Reddit"
+plataforma:
+  - "Facebook"
+  - "Quickmeme"
+  - "Reddit"
 palavras_chaves:
   - "Imagem"
 featured: false

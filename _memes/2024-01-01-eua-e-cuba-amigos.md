@@ -3,15 +3,19 @@ layout: meme/verbete
 title: "EUA e Cuba Amigos"
 date: "2021-06-08 17:44:00 -0300"
 last_modified: ""
-author: "Dandara Bolada"
+author:
+  - "Dandara Bolada"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2014"
-formato: "Exploitable, Image macro"
+formato:
+  - "Exploitable"
+  - "Image macro"
 criador: "Desconhecido"
-plataforma: "Twitter"
+plataforma:
+  - "Twitter"
 palavras_chaves:
   - "Imagem"
 featured: false

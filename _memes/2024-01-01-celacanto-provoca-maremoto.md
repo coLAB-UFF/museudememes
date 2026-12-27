@@ -3,15 +3,20 @@ layout: meme/verbete
 title: "Celacanto Provoca Maremoto"
 date: "2021-06-13 15:49:00 -0300"
 last_modified: ""
-author: "Dandara Bolada"
+author:
+  - "Dandara Bolada"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "1970's"
-formato: "Ação popular, Comportamento social, Meme autoral, Pré internet"
+formato:
+  - "Ação popular"
+  - "Comportamento social"
+  - "Meme autoral"
+  - "Pré-internet"
 criador: "Carlos Alberto Teixeira"
-plataforma: "N/A"
+plataforma: []
 palavras_chaves:
   - "Texto"
 featured: false

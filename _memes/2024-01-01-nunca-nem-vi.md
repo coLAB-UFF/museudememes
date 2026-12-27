@@ -3,15 +3,24 @@ layout: meme/verbete
 title: "Nunca nem vi"
 date: "2021-06-13 16:34:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2017"
-formato: "Catchphrase, Exploitable, Image macro, viral"
+formato:
+  - "Catchphrase"
+  - "Exploitable"
+  - "Image macro"
+  - "Viral"
 criador: "Desconhecido (a)"
-plataforma: "Facebook, Instagram, Twitter, Whatsapp, YouTube"
+plataforma:
+  - "Facebook"
+  - "Instagram"
+  - "Twitter"
+  - "WhatsApp"
+  - "YouTube"
 palavras_chaves:
   - "Imagem"
   - "Vídeo"

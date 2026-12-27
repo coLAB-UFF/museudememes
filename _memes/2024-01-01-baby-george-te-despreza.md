@@ -3,15 +3,21 @@ layout: meme/verbete
 title: "Baby George Te Despreza"
 date: "2021-06-13 17:00:00 -0300"
 last_modified: ""
-author: "Dandara Bolada"
+author:
+  - "Dandara Bolada"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2012 - c. 2015"
-formato: "Image macro"
+formato:
+  - "Image macro"
 criador: "Desconhecido"
-plataforma: "Facebook, Instagram, Tumblr, Twitter"
+plataforma:
+  - "Facebook"
+  - "Instagram"
+  - "Tumblr"
+  - "Twitter"
 palavras_chaves:
   - "Imagem"
 featured: false

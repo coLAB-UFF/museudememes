@@ -3,15 +3,19 @@ layout: meme/verbete
 title: "Grávida de Taubaté"
 date: "2021-06-11 19:58:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "desde 2012"
-formato: "Exploitable e Image Macro"
+formato:
+  - "Exploitable"
+  - "Image macro"
 criador: "Desconhecido (a)"
-plataforma: "Facebook, Twitter"
+plataforma:
+  - "Facebook"
+  - "Twitter"
 palavras_chaves:
   - "Imagem"
 featured: false

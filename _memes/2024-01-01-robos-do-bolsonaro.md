@@ -3,15 +3,21 @@ layout: meme/verbete
 title: "Robôs do Bolsonaro"
 date: "2022-04-07 14:27:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2018 - c. 2019 - c. 2020"
-formato: "Catchphrase, Exploitable e Paródia"
+formato:
+  - "Catchphrase"
+  - "Exploitable"
+  - "Paródia"
 criador: "Desconhecido (a)"
-plataforma: "Facebook, Twitter, Whatsapp"
+plataforma:
+  - "Facebook"
+  - "Twitter"
+  - "WhatsApp"
 palavras_chaves:
   - "Imagem e vídeo"
 featured: false

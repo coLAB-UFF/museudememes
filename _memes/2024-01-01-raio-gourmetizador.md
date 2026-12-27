@@ -3,15 +3,19 @@ layout: meme/verbete
 title: "Raio Gourmetizador"
 date: "2021-06-08 16:07:00 -0300"
 last_modified: ""
-author: "Dandara Bolada"
+author:
+  - "Dandara Bolada"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2014"
-formato: "3 Pane"
+formato:
+  - "3 Pane"
 criador: "Desconhecido"
-plataforma: "Twitter, Facebook"
+plataforma:
+  - "Twitter"
+  - "Facebook"
 palavras_chaves:
   - "Imagem"
 featured: false

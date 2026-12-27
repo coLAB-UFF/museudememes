@@ -3,15 +3,17 @@ layout: meme/verbete
 title: "Bert é Mau (Bert Is Evil)"
 date: "2021-06-10 15:38:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "1997"
-formato: "Exploitable"
+formato:
+  - "Exploitable"
 criador: "Dino Ignacio"
-plataforma: "BertIsEvil.TV"
+plataforma:
+  - "BertIsEvil.TV"
 palavras_chaves:
   - "Imagem"
 featured: false

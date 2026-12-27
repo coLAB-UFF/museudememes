@@ -3,15 +3,18 @@ layout: meme/verbete
 title: "Leave Britney Alone"
 date: "2021-06-13 15:29:00 -0300"
 last_modified: ""
-author: "Dandara Bolada"
+author:
+  - "Dandara Bolada"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2008"
-formato: "Paródia"
+formato:
+  - "Paródia"
 criador: "Chris Crocker"
-plataforma: "Youtube"
+plataforma:
+  - "YouTube"
 palavras_chaves:
   - "Vídeo"
 featured: false

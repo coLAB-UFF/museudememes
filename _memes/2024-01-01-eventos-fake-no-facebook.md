@@ -3,15 +3,18 @@ layout: meme/verbete
 title: "Eventos Fake no Facebook"
 date: "2021-06-10 10:37:00 -0300"
 last_modified: ""
-author: "Dandara Bolada"
+author:
+  - "Dandara Bolada"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2014"
-formato: "Evento"
+formato:
+  - "Evento"
 criador: "Desconhecido"
-plataforma: "Facebook"
+plataforma:
+  - "Facebook"
 palavras_chaves:
   - "Imagem e texto"
 featured: false

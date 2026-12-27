@@ -3,15 +3,24 @@ layout: meme/verbete
 title: "Cocô dia sim, dia não"
 date: "2021-06-09 18:38:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2019"
-formato: "Catchphrase, Exploitable, Image macro"
+formato:
+  - "Catchphrase"
+  - "Exploitable"
+  - "Image macro"
 criador: "Desconhecido (a)"
-plataforma: "Blogs, Buzzfeed, Facebook, Twitter, Whatsapp, YouTube"
+plataforma:
+  - "Blogs"
+  - "BuzzFeed"
+  - "Facebook"
+  - "Twitter"
+  - "WhatsApp"
+  - "YouTube"
 palavras_chaves:
   - "Imagem"
 featured: false

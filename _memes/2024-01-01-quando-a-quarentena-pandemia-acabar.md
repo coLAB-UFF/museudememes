@@ -3,15 +3,22 @@ layout: meme/verbete
 title: "Quando a quarentena/pandemia acabar"
 date: "2021-06-07 22:25:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2020 - c. 2021"
-formato: "Catchphrase, Hashtag, Snowclone"
+formato:
+  - "Catchphrase"
+  - "Hashtag"
+  - "Snowclone"
 criador: "Desconhecido (a)"
-plataforma: "Facebook, Instagram, Twitter, YouTube"
+plataforma:
+  - "Facebook"
+  - "Instagram"
+  - "Twitter"
+  - "YouTube"
 palavras_chaves:
   - "Imagem"
   - "texto e GIF"

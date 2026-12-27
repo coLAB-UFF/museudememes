@@ -3,15 +3,20 @@ layout: meme/verbete
 title: "Aquele salgado é de que?"
 date: "2021-06-10 14:23:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2018"
-formato: "Ação popular, Catchphrase, Metameme, Snowclone"
+formato:
+  - "Ação popular"
+  - "Catchphrase"
+  - "Metameme"
+  - "Snowclone"
 criador: "Desconhecido (a)"
-plataforma: "Twitter"
+plataforma:
+  - "Twitter"
 palavras_chaves:
   - "Imagem"
 featured: false

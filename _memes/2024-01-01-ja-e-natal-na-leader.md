@@ -3,15 +3,22 @@ layout: meme/verbete
 title: "Já é natal na Leader"
 date: "2022-11-25 14:35:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "desde 1990"
-formato: "Catchphrase"
+formato:
+  - "Catchphrase"
 criador: "Leader Magazine e Lula Vieira, publicitário que criou o jingle"
-plataforma: "Twitter, Facebook, Instagram, Tik Tok, blogs e sites de notícia"
+plataforma:
+  - "Twitter"
+  - "Facebook"
+  - "Instagram"
+  - "TikTok"
+  - "Blogs"
+  - "Sites de notícias"
 palavras_chaves:
   - "Texto e imagem"
 featured: false

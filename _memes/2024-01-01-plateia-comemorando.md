@@ -3,15 +3,15 @@ layout: meme/verbete
 title: "Plateia comemorando"
 date: "2022-11-22 10:59:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: ""
-formato: ""
+formato: []
 criador: ""
-plataforma: ""
+plataforma: []
 palavras_chaves: []
 featured: false
 header_style: overlay

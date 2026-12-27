@@ -3,15 +3,19 @@ layout: meme/verbete
 title: "Gato Entrevistado"
 date: "2021-06-11 16:14:00 -0300"
 last_modified: ""
-author: "Dandara Bolada"
+author:
+  - "Dandara Bolada"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2016"
-formato: "Image Macro"
+formato:
+  - "Image macro"
 criador: "Desconhecido (a)"
-plataforma: "Facebook e Twitter"
+plataforma:
+  - "Facebook"
+  - "Twitter"
 palavras_chaves:
   - "Imagem"
 featured: false

@@ -25,9 +25,9 @@ layout: default
         <!-- TÍTULO (esquerda) -->
         <div class="col-lg-7">
           <div class="post-header">
-            {% if page.categoria and page.categoria != "" %}
+            {% if page.categoria and page.categoria.size > 0 %}
             <div class="post-category text-line">
-              <a href="{{ site.baseurl }}/museudememes/acervo/categoria/{{ page.categoria | slugify }}/" class="hover">{{ page.categoria }}</a>
+              {% for cat in page.categoria %}<a href="{{ '/museudememes/acervo/' | relative_url }}?categoria={{ cat | downcase | url_encode }}" class="hover">{{ cat }}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}
             </div>
             {% endif %}
             <h1 class="display-1 mb-3">{{ page.title }}</h1>
@@ -65,6 +65,20 @@ layout: default
             <div class="row gx-lg-8 gx-xl-12">
               <!-- TEXTO DO VERBETE -->
               <div class="col-lg-8">
+                {% assign descricao = page.descricao_geral | strip %}
+                {% if descricao != "" %}
+                <div class="verbete-content mb-6">
+                  <h2>Descrição Geral</h2>
+                  {{ descricao | markdownify }}
+                </div>
+                {% endif %}
+                {% assign por_que = page.por_que_importa | strip %}
+                {% if por_que != "" %}
+                <div class="verbete-callout rounded p-5 mb-8" style="background:#fff8d6;">
+                  <h2 class="h4">Por que este meme importa?</h2>
+                  {{ por_que | markdownify }}
+                </div>
+                {% endif %}
                 <div class="verbete-content">
                   {{ content }}
                 </div>
@@ -80,8 +94,9 @@ layout: default
             <!-- /.row -->
 
             <!-- GALERIA -->
-            {% if page.gallery %}
+            {% if page.gallery and page.gallery.size > 0 %}
             <div class="row mt-8 gx-md-6 gy-6">
+              {% unless content contains "Exemplos Notáveis" %}<div class="col-12"><h2 class="mb-0">Exemplos Notáveis</h2></div>{% endunless %}
               {% for image in page.gallery %}
               <div class="item col-md-6">
                 <figure class="hover-scale rounded cursor-dark">

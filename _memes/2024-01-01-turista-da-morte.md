@@ -3,15 +3,17 @@ layout: meme/verbete
 title: "Turista da Morte (Tourist Guy / Tourist of Death)"
 date: "2021-06-10 15:27:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2001"
-formato: "Exploitable"
+formato:
+  - "Exploitable"
 criador: "Péter Guzli"
-plataforma: "Something Awful"
+plataforma:
+  - "Something Awful"
 palavras_chaves:
   - "Imagem"
 featured: false

@@ -3,15 +3,20 @@ layout: meme/verbete
 title: "Image Macro"
 date: "2021-06-08 16:27:00 -0300"
 last_modified: ""
-author: "Lelê a 80km/h"
+author:
+  - "Lelê a 80km/h"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2006"
-formato: "Image Macros"
+formato:
+  - "Image macro"
 criador: "Desconhecido"
-plataforma: "Twitter, Facebook, Instagram"
+plataforma:
+  - "Twitter"
+  - "Facebook"
+  - "Instagram"
 palavras_chaves:
   - "Imagem"
 featured: false

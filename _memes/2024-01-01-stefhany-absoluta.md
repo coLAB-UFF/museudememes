@@ -3,15 +3,21 @@ layout: meme/verbete
 title: "Stefhany Absoluta"
 date: "2021-06-18 11:12:00 -0300"
 last_modified: ""
-author: "Dandara Bolada"
+author:
+  - "Dandara Bolada"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2009 - c. 2015"
-formato: "Explotaible, Hashtag"
+formato:
+  - "Exploitable"
+  - "Hashtag"
 criador: "Stefhany Absoluta"
-plataforma: "Blogs, Twitter, YouTube"
+plataforma:
+  - "Blogs"
+  - "Twitter"
+  - "YouTube"
 palavras_chaves:
   - "Vídeo"
 featured: false

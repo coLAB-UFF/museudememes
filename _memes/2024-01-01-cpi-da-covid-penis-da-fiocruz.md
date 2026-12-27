@@ -3,15 +3,18 @@ layout: meme/verbete
 title: "CPI da Covid – Pênis da Fiocruz"
 date: "2021-07-16 17:11:00 -0300"
 last_modified: ""
-author: "Lelê a 80km/h"
+author:
+  - "Lelê a 80km/h"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2021"
-formato: "Look Alikes"
+formato:
+  - "Look-alike"
 criador: "Desconhecido (a)"
-plataforma: "Twitter"
+plataforma:
+  - "Twitter"
 palavras_chaves:
   - "Texto e Imagem"
 featured: false

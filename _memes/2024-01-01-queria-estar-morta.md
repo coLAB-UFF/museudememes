@@ -3,15 +3,19 @@ layout: meme/verbete
 title: "Queria estar morta"
 date: "2021-06-12 10:02:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2014"
-formato: "Catchphrase"
+formato:
+  - "Catchphrase"
 criador: "Lana Del Rey"
-plataforma: "Buzzfeed, Facebook, Twitter"
+plataforma:
+  - "BuzzFeed"
+  - "Facebook"
+  - "Twitter"
 palavras_chaves:
   - "Imagem"
 featured: false

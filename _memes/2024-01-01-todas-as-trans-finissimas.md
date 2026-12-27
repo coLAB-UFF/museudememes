@@ -3,15 +3,20 @@ layout: meme/verbete
 title: "TODAS AS TRANS* FINÍSSIMAS"
 date: "2021-06-13 17:53:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2015"
-formato: "Catchphrase, Exploitable, Vídeo de paródia"
+formato:
+  - "Catchphrase"
+  - "Exploitable"
+  - "Vídeo de paródia"
 criador: "Desconhecido (a)"
-plataforma: "Facebook, YouTube"
+plataforma:
+  - "Facebook"
+  - "YouTube"
 palavras_chaves:
   - "Vídeo"
 featured: false

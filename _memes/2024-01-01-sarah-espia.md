@@ -3,15 +3,19 @@ layout: meme/verbete
 title: "Sarah Espiã"
 date: "2021-06-03 00:00:00 -0300"
 last_modified: ""
-author: "Popolin Mello"
+author:
+  - "Popolin Mello"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2021"
-formato: "Exploitable e Image macro"
+formato:
+  - "Exploitable"
+  - "Image macro"
 criador: "Desconhecido (a)"
-plataforma: "Twitter"
+plataforma:
+  - "Twitter"
 palavras_chaves:
   - "Imagem"
 featured: false

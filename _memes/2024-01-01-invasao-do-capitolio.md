@@ -3,15 +3,18 @@ layout: meme/verbete
 title: "Invasão do Capitólio"
 date: "2021-06-07 22:42:00 -0300"
 last_modified: ""
-author: "Popolin Mello"
+author:
+  - "Popolin Mello"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2021"
-formato: "Exploitable e Reaction Face"
+formato:
+  - "Exploitable"
+  - "Reaction face"
 criador: "Desconhecido (a)"
-plataforma: "Lorem Ipsum is simply dummy text of the printing and typesetting industry."
+plataforma: []
 palavras_chaves:
   - "Instagram"
   - "Tik Tok"

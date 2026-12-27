@@ -3,15 +3,23 @@ layout: meme/verbete
 title: "Atrasados do ENEM (#ShowDosAtrasados)"
 date: "2021-06-12 11:47:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2013, 2014, 2015, 2016, 2017"
-formato: "Comportamento social, Image Macro, Vídeo de Paródia, Vídeo de Reação, Viral"
+formato:
+  - "Comportamento social"
+  - "Image macro"
+  - "Vídeo de paródia"
+  - "Vídeo de reação"
+  - "Viral"
 criador: "Desconhecido (a)"
-plataforma: "Facebook, Twitter e YouTube"
+plataforma:
+  - "Facebook"
+  - "Twitter"
+  - "YouTube"
 palavras_chaves:
   - "Imagem"
   - "Vídeo"

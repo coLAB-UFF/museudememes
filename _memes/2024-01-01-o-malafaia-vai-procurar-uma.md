@@ -3,15 +3,20 @@ layout: meme/verbete
 title: "Ô Malafaia, vai procurar uma *#%@"
 date: "2021-06-10 11:14:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2015"
-formato: "Catchphrase, Image macro, Meme autoral"
+formato:
+  - "Catchphrase"
+  - "Image macro"
+  - "Meme autoral"
 criador: "Desconhecido"
-plataforma: "Twitter, Facebook"
+plataforma:
+  - "Twitter"
+  - "Facebook"
 palavras_chaves:
   - "Imagem"
 featured: false

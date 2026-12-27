@@ -3,15 +3,19 @@ layout: meme/verbete
 title: "Occupy em memes"
 date: "2021-06-12 12:28:00 -0300"
 last_modified: ""
-author: "Dandara Bolada"
+author:
+  - "Dandara Bolada"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2011"
-formato: "Ação popular, Catchphrase"
+formato:
+  - "Ação popular"
+  - "Catchphrase"
 criador: "Desconhecido"
-plataforma: "Tumblr"
+plataforma:
+  - "Tumblr"
 palavras_chaves:
   - "Imagem"
 featured: false

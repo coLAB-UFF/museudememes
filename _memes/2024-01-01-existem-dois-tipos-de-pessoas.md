@@ -3,15 +3,23 @@ layout: meme/verbete
 title: "Existem dois tipos de pessoas"
 date: "2021-06-07 21:06:00 -0300"
 last_modified: ""
-author: "Popolin Mello"
+author:
+  - "Popolin Mello"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2015 - c. 2021"
-formato: "Catchphrase, Discussão Pública, Image macro, Snowclone"
+formato:
+  - "Catchphrase"
+  - "Discussão pública"
+  - "Image macro"
+  - "Snowclone"
 criador: "João Rocha"
-plataforma: "Buzzfeed, Tumblr, Twitter"
+plataforma:
+  - "BuzzFeed"
+  - "Tumblr"
+  - "Twitter"
 palavras_chaves:
   - "Imagem e texto"
 featured: false

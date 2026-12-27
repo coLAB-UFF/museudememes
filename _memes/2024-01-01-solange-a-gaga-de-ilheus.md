@@ -3,15 +3,17 @@ layout: meme/verbete
 title: "Solange, A Gaga de Ilhéus"
 date: "2021-06-15 09:14:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2007"
-formato: "Paródia"
+formato:
+  - "Paródia"
 criador: "Desconhecido"
-plataforma: "Youtube"
+plataforma:
+  - "YouTube"
 palavras_chaves:
   - "Vídeo"
 featured: false

@@ -3,15 +3,19 @@ layout: meme/verbete
 title: "Correntinhas de Email sobre Corrupção na Copa"
 date: "2021-06-09 00:16:00 -0300"
 last_modified: ""
-author: "Dandara Bolada"
+author:
+  - "Dandara Bolada"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2014"
-formato: "Corrente"
+formato:
+  - "Corrente"
 criador: "Desconhecido"
-plataforma: "E-maiil, Whatsap"
+plataforma:
+  - "E-mail"
+  - "WhatsApp"
 palavras_chaves:
   - "Imagem"
 featured: false

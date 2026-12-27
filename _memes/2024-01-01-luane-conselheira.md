@@ -3,15 +3,20 @@ layout: meme/verbete
 title: "Luane Conselheira"
 date: "2021-06-12 16:32:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2012"
-formato: "Catchphrase, Image macro"
+formato:
+  - "Catchphrase"
+  - "Image macro"
 criador: "Luane Dias, a Conselheira"
-plataforma: "Facebook, Twitter, YouTube"
+plataforma:
+  - "Facebook"
+  - "Twitter"
+  - "YouTube"
 palavras_chaves:
   - "Imagem"
   - "Vídeo"

@@ -4,11 +4,7 @@
   Exibe cards lado a lado: col-md-6 (≤2 curadores) ou col-md-4 (≥3).
 {% endcomment %}
 {% assign all_members = site.data.team_members.members | concat: site.data.team_board.members %}
-{% if page.author.first %}
-  {% assign author_list = page.author %}
-{% else %}
-  {% assign author_list = page.author | split: "||NEVER||" %}
-{% endif %}
+{% assign author_list = page.author | join: "||" | split: "||" %}
 {% if author_list.size > 2 %}{% assign col_size = "4" %}{% else %}{% assign col_size = "6" %}{% endif %}
 
 <section class="wrapper bg-soft-primary">

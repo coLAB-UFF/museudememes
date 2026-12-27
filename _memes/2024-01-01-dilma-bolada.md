@@ -3,15 +3,21 @@ layout: meme/verbete
 title: "Dilma Bolada"
 date: "2021-06-12 12:23:00 -0300"
 last_modified: ""
-author: "Rafael Polêmico"
+author:
+  - "Rafael Polêmico"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "desde 2011"
-formato: "Exploitable e Image Macro"
+formato:
+  - "Exploitable"
+  - "Image macro"
 criador: "Jeferson Monteiro"
-plataforma: "Facebook, Instagram, Twitter"
+plataforma:
+  - "Facebook"
+  - "Instagram"
+  - "Twitter"
 palavras_chaves:
   - "Imagem"
 featured: false

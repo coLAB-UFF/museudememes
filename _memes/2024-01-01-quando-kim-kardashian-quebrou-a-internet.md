@@ -3,15 +3,20 @@ layout: meme/verbete
 title: "Quando Kim Kardashian quebrou a internet"
 date: "2021-06-08 18:14:00 -0300"
 last_modified: ""
-author: "Dandara Bolada"
+author:
+  - "Dandara Bolada"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2014"
-formato: "Exploitable, Image macro"
+formato:
+  - "Exploitable"
+  - "Image macro"
 criador: "Desconhecido"
-plataforma: "Instagram, Facebook"
+plataforma:
+  - "Instagram"
+  - "Facebook"
 palavras_chaves:
   - "Imagem"
 featured: false

@@ -3,15 +3,19 @@ layout: meme/verbete
 title: "Michelle Obama na posse de Donald Trump"
 date: "2021-06-11 20:53:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2017"
-formato: "Reactions e Image Macro"
+formato:
+  - "Reaction"
+  - "Image macro"
 criador: "Desconhecido (a)"
-plataforma: "Facebook, Twitter"
+plataforma:
+  - "Facebook"
+  - "Twitter"
 palavras_chaves:
   - "Imagem"
   - "texto e GIF"

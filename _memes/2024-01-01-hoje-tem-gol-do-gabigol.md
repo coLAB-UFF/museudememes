@@ -3,15 +3,20 @@ layout: meme/verbete
 title: "Hoje tem gol do Gabigol"
 date: "2021-06-09 17:44:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2019 - c. 2020 - c. 2021"
-formato: "Ação popular, Catchphrase"
+formato:
+  - "Ação popular"
+  - "Catchphrase"
 criador: "Gabriel Barbosa (Gabigol)"
-plataforma: "Twitter, Facebook, WhatsApp"
+plataforma:
+  - "Twitter"
+  - "Facebook"
+  - "WhatsApp"
 palavras_chaves:
   - "Texto"
 featured: false

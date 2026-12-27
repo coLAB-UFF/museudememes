@@ -3,15 +3,23 @@ layout: meme/verbete
 title: "Greve dos Caminhoneiros"
 date: "2021-06-11 14:42:00 -0300"
 last_modified: ""
-author: "Primeiramente Rangel"
+author:
+  - "Primeiramente Rangel"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2018"
-formato: "Image Macro e exploitable"
+formato:
+  - "Image macro"
+  - "Exploitable"
 criador: "Desconhecido (a)"
-plataforma: "Blogs, Facebook, Instagram, Twitter, Whatsapp"
+plataforma:
+  - "Blogs"
+  - "Facebook"
+  - "Instagram"
+  - "Twitter"
+  - "WhatsApp"
 palavras_chaves:
   - "Imagem"
 featured: false

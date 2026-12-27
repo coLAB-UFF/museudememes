@@ -3,15 +3,20 @@ layout: meme/verbete
 title: "Capivara do WhatsApp"
 date: "2023-03-06 17:22:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "desde 2013"
-formato: "Catchphrase"
+formato:
+  - "Catchphrase"
 criador: "Desconhecido"
-plataforma: "WhatsApp, Twitter, Facebook e Pinterest"
+plataforma:
+  - "WhatsApp"
+  - "Twitter"
+  - "Facebook"
+  - "Pinterest"
 palavras_chaves:
   - "Texto"
 featured: false

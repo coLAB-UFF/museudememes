@@ -3,15 +3,21 @@ layout: meme/verbete
 title: "Já acabou, Jéssica?"
 date: "2021-06-13 16:00:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2015"
-formato: "Exploitable, Image macro, Vídeo de paródia, viral"
+formato:
+  - "Exploitable"
+  - "Image macro"
+  - "Vídeo de paródia"
+  - "Viral"
 criador: "Desconhecido"
-plataforma: "Facebook, Twitter"
+plataforma:
+  - "Facebook"
+  - "Twitter"
 palavras_chaves:
   - "Imagem e Vídeo"
 featured: false

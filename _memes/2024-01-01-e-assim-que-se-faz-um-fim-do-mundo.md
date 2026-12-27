@@ -3,15 +3,20 @@ layout: meme/verbete
 title: "É assim que se faz um fim do mundo"
 date: "2021-06-07 23:39:00 -0300"
 last_modified: ""
-author: "Lelê a 80km/h"
+author:
+  - "Lelê a 80km/h"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2020 - c. 2020"
-formato: "Catchphrase, Exploitable e Reactions"
+formato:
+  - "Catchphrase"
+  - "Exploitable"
+  - "Reaction"
 criador: "Desconhecido (a)"
-plataforma: "Twitter"
+plataforma:
+  - "Twitter"
 palavras_chaves:
   - "Imagem e texto"
 featured: false

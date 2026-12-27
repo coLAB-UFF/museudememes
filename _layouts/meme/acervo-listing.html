@@ -71,10 +71,8 @@ custom_color: museudememes
                 </figure>
                 {% endif %}
                 <div class="card-body p-5 flex-grow-1">
-                  {% if meme.categoria and meme.categoria != "" %}
-                  <div class="post-category text-line mb-2">
-                    <a href="/museudememes/acervo/categoria/{{ meme.categoria | slugify }}/" class="hover">{{ meme.categoria }}</a>
-                  </div>
+                  {% if meme.categoria and meme.categoria.size > 0 %}
+                  <div class="post-category text-line mb-2">{{ meme.categoria | join: ", " }}</div>
                   {% endif %}
                   <h3 class="h5 mt-1 mb-2">
                     <a class="link-dark" href="{{ meme.url | relative_url }}"
@@ -92,7 +90,7 @@ custom_color: museudememes
                   <dl class="acervo-meta">
                     {% if meme.ano_origem and meme.ano_origem != "" %}<div><dt>Origem</dt><dd>{{ meme.ano_origem }}</dd></div>{% endif %}
                     {% if ano_inc %}<div><dt>No acervo desde</dt><dd>{{ ano_inc }}</dd></div>{% endif %}
-                    {% if meme.formato and meme.formato != "" %}<div class="acervo-meta-largo"><dt>Formato</dt><dd>{{ meme.formato }}</dd></div>{% endif %}
+                    {% if meme.formato and meme.formato.size > 0 %}<div class="acervo-meta-largo"><dt>Formato</dt><dd>{{ meme.formato | join: ", " }}</dd></div>{% endif %}
                   </dl>
                   {% if meme.palavras_chaves and meme.palavras_chaves.size > 0 %}
                   <ul class="acervo-tags" aria-label="Palavras-chave">

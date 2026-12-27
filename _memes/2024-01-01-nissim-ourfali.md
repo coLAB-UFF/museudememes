@@ -3,15 +3,17 @@ layout: meme/verbete
 title: "Nissim Ourfali"
 date: "2021-06-09 15:24:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2012"
-formato: "Paródia"
+formato:
+  - "Paródia"
 criador: "Nissim Ourfali"
-plataforma: "Youtube"
+plataforma:
+  - "YouTube"
 palavras_chaves:
   - "Vídeo"
 featured: false

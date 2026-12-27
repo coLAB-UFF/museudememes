@@ -3,15 +3,25 @@ layout: meme/verbete
 title: "Bátima Feira da Fruta"
 date: "2024-08-28 16:57:00 -0300"
 last_modified: ""
-author: "Guilherme Coelho"
+author:
+  - "Guilherme Coelho"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "1981 - Dias atuais"
-formato: "Redublagem, catchprase, remix"
+formato:
+  - "Redublagem"
+  - "Catchphrase"
+  - "Remix"
 criador: "Antonio Camano e Fernando Pettinati"
-plataforma: "VHS, YouTube, Facebook, whatsapp, instagram, tik tok"
+plataforma:
+  - "VHS"
+  - "YouTube"
+  - "Facebook"
+  - "WhatsApp"
+  - "Instagram"
+  - "TikTok"
 palavras_chaves:
   - "Video de Redublagem"
   - "Remix"

@@ -3,15 +3,21 @@ layout: meme/verbete
 title: "Ralph Pootawn, o troll do Second Life"
 date: "2021-06-10 15:47:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2010"
-formato: "Catchphrase, Image macro, Metameme, Trolling"
+formato:
+  - "Catchphrase"
+  - "Image macro"
+  - "Metameme"
+  - "Trolling"
 criador: "Desconhecido"
-plataforma: "4Chan, SecondLife"
+plataforma:
+  - "4chan"
+  - "Second Life"
 palavras_chaves:
   - "Imagem"
   - "vídeo e GIF"

@@ -3,15 +3,22 @@ layout: meme/verbete
 title: "Nerdzinho"
 date: "2024-10-31 17:26:00 -0300"
 last_modified: ""
-author: "Guilherme Coelho"
+author:
+  - "Guilherme Coelho"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2015 - Dias atuais"
-formato: "Catchphrase"
+formato:
+  - "Catchphrase"
 criador: "Desconhecido"
-plataforma: "Reddit, Discord, Twitter, Facebook, Instagram"
+plataforma:
+  - "Reddit"
+  - "Discord"
+  - "Twitter"
+  - "Facebook"
+  - "Instagram"
 palavras_chaves:
   - "Fotos"
   - "gifs"

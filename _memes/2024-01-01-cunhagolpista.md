@@ -3,15 +3,20 @@ layout: meme/verbete
 title: "#CunhaGolpista"
 date: "2021-06-10 17:09:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2015"
-formato: "Hashtag, Image macro"
+formato:
+  - "Hashtag"
+  - "Image macro"
 criador: "Desconhecido"
-plataforma: "Buzzfeed, Facebook, Twitter"
+plataforma:
+  - "BuzzFeed"
+  - "Facebook"
+  - "Twitter"
 palavras_chaves:
   - "Imagem"
 featured: false

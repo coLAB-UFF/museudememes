@@ -3,15 +3,22 @@ layout: meme/verbete
 title: "Guerra entre Rússia e Ucrânia"
 date: "2022-11-01 12:15:00 -0300"
 last_modified: ""
-author: "Lelê a 80km/h"
+author:
+  - "Lelê a 80km/h"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "primeiro semestre de 2022"
-formato: "Exploitable"
+formato:
+  - "Exploitable"
 criador: "Desconhecido (a)"
-plataforma: "Twitter, Facebook, WhatsApp, TikTok e Instagram"
+plataforma:
+  - "Twitter"
+  - "Facebook"
+  - "WhatsApp"
+  - "TikTok"
+  - "Instagram"
 palavras_chaves:
   - "Imagem"
 featured: false

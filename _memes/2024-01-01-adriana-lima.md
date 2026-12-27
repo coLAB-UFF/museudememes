@@ -3,15 +3,21 @@ layout: meme/verbete
 title: "Adriana Lima"
 date: "2021-06-11 15:42:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2016 - c. 2017 - c. 2018"
-formato: "Catchphrase, Image Macro e Paródia"
+formato:
+  - "Catchphrase"
+  - "Image macro"
+  - "Paródia"
 criador: "Desconhecido (a)"
-plataforma: "Facebook, Youtube e Twitter"
+plataforma:
+  - "Facebook"
+  - "YouTube"
+  - "Twitter"
 palavras_chaves:
   - "Imagem"
   - "texto"

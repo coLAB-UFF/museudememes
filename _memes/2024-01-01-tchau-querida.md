@@ -3,15 +3,19 @@ layout: meme/verbete
 title: "Tchau, Querida"
 date: "2021-06-09 18:01:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2016"
-formato: "Ação popular e hashtag"
+formato:
+  - "Ação popular"
+  - "Hashtag"
 criador: "Desconhecido (a)"
-plataforma: "Facebook, Twitter"
+plataforma:
+  - "Facebook"
+  - "Twitter"
 palavras_chaves:
   - "Imagem e vídeo"
 featured: false

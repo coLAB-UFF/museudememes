@@ -3,15 +3,18 @@ layout: meme/verbete
 title: "Menos Luiza que está no Canadá"
 date: "2021-06-09 21:55:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2012"
-formato: "Catchphrase"
+formato:
+  - "Catchphrase"
 criador: "Desconhecido"
-plataforma: "Twitter, YouTube"
+plataforma:
+  - "Twitter"
+  - "YouTube"
 palavras_chaves:
   - "Imagem"
 featured: false

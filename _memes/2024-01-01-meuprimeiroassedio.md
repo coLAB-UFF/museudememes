@@ -3,15 +3,19 @@ layout: meme/verbete
 title: "#MeuPrimeiroAssédio"
 date: "2021-06-11 21:42:00 -0300"
 last_modified: ""
-author: "Bia Diferentona"
+author:
+  - "Bia Diferentona"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2015"
-formato: "Hashtag"
+formato:
+  - "Hashtag"
 criador: "ONG Think Olga"
-plataforma: "Facebook, Twitter"
+plataforma:
+  - "Facebook"
+  - "Twitter"
 palavras_chaves:
   - "texto"
 featured: false

@@ -3,15 +3,18 @@ layout: meme/verbete
 title: "Que Tiro Foi Esse?"
 date: "2021-06-13 16:56:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2017"
-formato: "Audiovisual, coreografado"
+formato:
+  - "Audiovisual"
+  - "Coreografado"
 criador: "Jojo Toddynho"
-plataforma: "Youtube"
+plataforma:
+  - "YouTube"
 palavras_chaves:
   - "Vídeo e texto"
 featured: false

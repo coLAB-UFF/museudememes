@@ -3,15 +3,19 @@ layout: meme/verbete
 title: "Newfags Can’t Triforce"
 date: "2021-06-13 16:39:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2008"
-formato: "Catchphrase, Image macro, Snowclone"
+formato:
+  - "Catchphrase"
+  - "Image macro"
+  - "Snowclone"
+  - "Ação popular"
 criador: "Desconhecido"
-plataforma: "Ação Popular"
+plataforma: []
 palavras_chaves:
   - "Imagem"
 featured: false

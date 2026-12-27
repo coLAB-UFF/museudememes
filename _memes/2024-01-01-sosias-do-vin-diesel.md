@@ -3,15 +3,22 @@ layout: meme/verbete
 title: "Sósias do Vin Diesel"
 date: "2021-06-12 11:28:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2016, 2017"
-formato: "Exploitable, GIF Animado, Image Macro e Vídeo de Paródia"
+formato:
+  - "Exploitable"
+  - "GIF animado"
+  - "Image macro"
+  - "Vídeo de paródia"
 criador: "Desconhecido (a)"
-plataforma: "Facebook, Twitter e YouTube"
+plataforma:
+  - "Facebook"
+  - "Twitter"
+  - "YouTube"
 palavras_chaves:
   - "Imagem"
   - "Vídeo"

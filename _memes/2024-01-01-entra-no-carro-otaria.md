@@ -3,15 +3,20 @@ layout: meme/verbete
 title: "Entra no carro, otária"
 date: "2021-06-07 22:13:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2016 - c. 2020"
-formato: "Catchphrase, Exploitable, Snowclone"
+formato:
+  - "Catchphrase"
+  - "Exploitable"
+  - "Snowclone"
 criador: "Desconhecido (a)"
-plataforma: "Facebook e Twitter"
+plataforma:
+  - "Facebook"
+  - "Twitter"
 palavras_chaves:
   - "Imagem e texto"
 featured: false

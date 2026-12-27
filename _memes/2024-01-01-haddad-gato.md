@@ -3,15 +3,18 @@ layout: meme/verbete
 title: "Haddad Gato"
 date: "2021-06-11 15:50:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2014"
-formato: "Image Macro"
+formato:
+  - "Image macro"
 criador: "Gabi Juns"
-plataforma: "Instagram e Facebook"
+plataforma:
+  - "Instagram"
+  - "Facebook"
 palavras_chaves:
   - "Imagem e vídeo"
 featured: false

@@ -3,15 +3,26 @@ layout: meme/verbete
 title: "Caneta Azul, Azul Caneta"
 date: "2024-05-27 13:57:00 -0300"
 last_modified: ""
-author: "Guilherme Coelho"
+author:
+  - "Guilherme Coelho"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "desde 2019"
-formato: "Vídeo musical, Exploitable, Image Macro e Catchphrase"
+formato:
+  - "Vídeo musical"
+  - "Exploitable"
+  - "Image macro"
+  - "Catchphrase"
 criador: "Manoel Gomes"
-plataforma: "WhatsApp, TikTok, YouTube, Twitter, Facebook, Pinterest"
+plataforma:
+  - "WhatsApp"
+  - "TikTok"
+  - "YouTube"
+  - "Twitter"
+  - "Facebook"
+  - "Pinterest"
 palavras_chaves:
   - "Áudio"
   - "imagem e texto"

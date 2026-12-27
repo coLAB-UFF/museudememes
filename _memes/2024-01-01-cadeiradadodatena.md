@@ -3,15 +3,23 @@ layout: meme/verbete
 title: "Cadeirada do Datena"
 date: "2024-10-07 18:10:00 -0300"
 last_modified: ""
-author: "Guilherme Coelho"
+author:
+  - "Guilherme Coelho"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2024"
-formato: "Vídeo viral, parodia,"
+formato:
+  - "Vídeo viral"
+  - "Paródia"
 criador: "José Luiz Datena"
-plataforma: "Televisão aberta, instagram, whatssap, facebook, youtube"
+plataforma:
+  - "Televisão aberta"
+  - "Instagram"
+  - "WhatsApp"
+  - "Facebook"
+  - "YouTube"
 palavras_chaves:
   - "Televisão aberta"
   - "instagram"

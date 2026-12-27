@@ -3,15 +3,22 @@ layout: meme/verbete
 title: "Fecho com Freixo"
 date: "2021-06-13 16:53:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2012, 2014, 2016, 2017"
-formato: "Catchphrase, Hashtag, Snowclone, viral"
+formato:
+  - "Catchphrase"
+  - "Hashtag"
+  - "Snowclone"
+  - "Viral"
 criador: "Marcelo Freixo"
-plataforma: "Facebook, Twitter, YouTube"
+plataforma:
+  - "Facebook"
+  - "Twitter"
+  - "YouTube"
 palavras_chaves:
   - "Imagem"
   - "Texto"

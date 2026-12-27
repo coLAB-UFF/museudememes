@@ -3,15 +3,18 @@ layout: meme/verbete
 title: "Do terceirão pra vida"
 date: "2021-06-08 14:59:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2019 - c. 2020"
-formato: "Catchphrase"
+formato:
+  - "Catchphrase"
 criador: "@Mirielthon"
-plataforma: "Facebook, Twitter"
+plataforma:
+  - "Facebook"
+  - "Twitter"
 palavras_chaves:
   - "Imagem e texto"
 featured: false

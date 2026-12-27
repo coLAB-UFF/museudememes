@@ -3,15 +3,21 @@ layout: meme/verbete
 title: "Please Come to Brazil"
 date: "2021-06-11 21:51:00 -0300"
 last_modified: ""
-author: "Rafael Polêmico"
+author:
+  - "Rafael Polêmico"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2009"
-formato: "Exploitable e Catchphrase"
+formato:
+  - "Exploitable"
+  - "Catchphrase"
 criador: "@cecilab (Twitter)"
-plataforma: "Facebook, Tumblr, Twitter"
+plataforma:
+  - "Facebook"
+  - "Tumblr"
+  - "Twitter"
 palavras_chaves:
   - "Imagem e texto"
 featured: false

@@ -3,15 +3,19 @@ layout: meme/verbete
 title: "Tô cagado de fome"
 date: "2023-08-04 10:56:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "Desde 2012"
-formato: "Catchphrase"
+formato:
+  - "Catchphrase"
 criador: "Desconhecido"
-plataforma: "Twitter, YouTube e Facebook"
+plataforma:
+  - "Twitter"
+  - "YouTube"
+  - "Facebook"
 palavras_chaves:
   - "Imagem"
   - "texto e vídeo"

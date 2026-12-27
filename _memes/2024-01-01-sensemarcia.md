@@ -3,15 +3,18 @@ layout: meme/verbete
 title: "SenseMarcia"
 date: "2021-06-11 22:53:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2016 - c. 2017"
-formato: "Image Macro e Reactions"
+formato:
+  - "Image macro"
+  - "Reaction"
 criador: "Desconhecido (a)"
-plataforma: "Facebook"
+plataforma:
+  - "Facebook"
 palavras_chaves:
   - "Imagem e vídeo"
 featured: false

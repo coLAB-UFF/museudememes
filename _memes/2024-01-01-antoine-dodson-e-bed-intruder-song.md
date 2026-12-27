@@ -3,15 +3,20 @@ layout: meme/verbete
 title: "Antoine Dodson e Bed Intruder Song"
 date: "2021-06-13 15:38:00 -0300"
 last_modified: ""
-author: "Daniel Irônico"
+author:
+  - "Daniel Irônico"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2010"
-formato: "Viral, Paródia"
+formato:
+  - "Viral"
+  - "Paródia"
 criador: "Antoine Dodson"
-plataforma: "Reddit, YouTube"
+plataforma:
+  - "Reddit"
+  - "YouTube"
 palavras_chaves:
   - "Vídeo"
 featured: false

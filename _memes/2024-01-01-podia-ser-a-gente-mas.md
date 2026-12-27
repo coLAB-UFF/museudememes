@@ -3,15 +3,18 @@ layout: meme/verbete
 title: "Podia Ser a Gente, Mas…"
 date: "2021-06-12 15:16:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2014 - c. 2015"
-formato: "Catchphrase e Snowclone"
+formato:
+  - "Catchphrase"
+  - "Snowclone"
 criador: "@blackgalaxshel (Twitter)"
-plataforma: "Twitter"
+plataforma:
+  - "Twitter"
 palavras_chaves:
   - "Imagem e texto"
 featured: false

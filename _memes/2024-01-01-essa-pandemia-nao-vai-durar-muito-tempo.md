@@ -3,15 +3,18 @@ layout: meme/verbete
 title: "Essa pandemia não vai durar muito tempo"
 date: "2021-06-08 13:08:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2020 - c. 2020"
-formato: "Catchphrase e Reaction Face"
+formato:
+  - "Catchphrase"
+  - "Reaction face"
 criador: "Desconhecido (a)"
-plataforma: "Twitter"
+plataforma:
+  - "Twitter"
 palavras_chaves:
   - "Texto e imagem"
 featured: false

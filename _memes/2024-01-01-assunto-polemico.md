@@ -3,15 +3,20 @@ layout: meme/verbete
 title: "Assunto Polêmico!"
 date: "2021-06-18 11:27:00 -0300"
 last_modified: ""
-author: "Dandara Bolada"
+author:
+  - "Dandara Bolada"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2011"
-formato: "Meme autoral, Vídeo Autoral"
+formato:
+  - "Meme autoral"
+  - "Vídeo autoral"
 criador: "Bruno Nicoletti"
-plataforma: "Blogs, YouTube"
+plataforma:
+  - "Blogs"
+  - "YouTube"
 palavras_chaves:
   - "Vídeo"
 featured: false

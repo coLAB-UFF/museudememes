@@ -3,15 +3,22 @@ layout: meme/verbete
 title: "Padre de festa junina e Candidato Padre"
 date: "2022-11-23 18:08:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2022"
-formato: "Catchphrase, Exploitable, Image Macro"
+formato:
+  - "Catchphrase"
+  - "Exploitable"
+  - "Image macro"
 criador: "Soraya Thronicke"
-plataforma: "Facebook, Twitter, WhatsApp e Instagram"
+plataforma:
+  - "Facebook"
+  - "Twitter"
+  - "WhatsApp"
+  - "Instagram"
 palavras_chaves:
   - "Texto e imagem"
 featured: false

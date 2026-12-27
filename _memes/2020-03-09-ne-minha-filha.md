@@ -3,15 +3,15 @@ layout: meme/verbete
 title: "Né, minha filha?"
 date: "2021-06-08 18:46:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: ""
-formato: ""
+formato: []
 criador: ""
-plataforma: ""
+plataforma: []
 palavras_chaves: []
 featured: false
 header_style: overlay

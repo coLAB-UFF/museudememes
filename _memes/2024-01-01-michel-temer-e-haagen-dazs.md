@@ -3,15 +3,19 @@ layout: meme/verbete
 title: "Michel Temer e Häagen-Dazs"
 date: "2021-06-11 22:46:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2016"
-formato: "Image macro, Exploitable, Metameme"
+formato:
+  - "Image macro"
+  - "Exploitable"
+  - "Metameme"
 criador: "Desconhecido (a)"
-plataforma: "Facebook"
+plataforma:
+  - "Facebook"
 palavras_chaves:
   - "Imagem"
 featured: false

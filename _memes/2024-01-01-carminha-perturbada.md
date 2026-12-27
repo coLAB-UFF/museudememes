@@ -3,15 +3,23 @@ layout: meme/verbete
 title: "Carminha Perturbada"
 date: "2021-06-08 18:19:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2012 - c. 2019 - c. 2020"
-formato: "Catchphrase, Exploitable, Image macro"
+formato:
+  - "Catchphrase"
+  - "Exploitable"
+  - "Image macro"
 criador: "Desconhecido (a)"
-plataforma: "Facebook, Instagram, Tik Tok, Twitter, Whatsapp"
+plataforma:
+  - "Facebook"
+  - "Instagram"
+  - "TikTok"
+  - "Twitter"
+  - "WhatsApp"
 palavras_chaves:
   - "GIF e vídeo"
 featured: false

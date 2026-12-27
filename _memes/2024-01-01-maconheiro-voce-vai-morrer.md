@@ -3,15 +3,22 @@ layout: meme/verbete
 title: "Maconheiro, você vai morrer antes do natal"
 date: "2020-12-23 00:20:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "desde 2016"
-formato: "Catchphrase, Image Macro e Viral"
+formato:
+  - "Catchphrase"
+  - "Image macro"
+  - "Viral"
 criador: "Desconhecido"
-plataforma: "Youtube, Twitter, Facebook e Instagram"
+plataforma:
+  - "YouTube"
+  - "Twitter"
+  - "Facebook"
+  - "Instagram"
 palavras_chaves:
   - "Vídeo"
   - "imagem e texto"

@@ -3,15 +3,22 @@ layout: meme/verbete
 title: "Reage, mulher, bota um cropped!"
 date: "2022-02-08 17:00:00 -0300"
 last_modified: ""
-author: "Lelê a 80km/h"
+author:
+  - "Lelê a 80km/h"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2021- atual"
-formato: "Catchphrase e Image Macro"
+formato:
+  - "Catchphrase"
+  - "Image macro"
 criador: "Gabriela Gomes de Souza (@meninadocropped)"
-plataforma: "Twitter, Tik Tok, Instagram e Facebook"
+plataforma:
+  - "Twitter"
+  - "TikTok"
+  - "Instagram"
+  - "Facebook"
 palavras_chaves:
   - "Texto"
   - "imagem e vídeo"

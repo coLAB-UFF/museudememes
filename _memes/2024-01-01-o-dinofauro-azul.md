@@ -3,15 +3,19 @@ layout: meme/verbete
 title: "O Dinofauro Azul & O Dinofauvo Fanho, a fauna dinofáurica da internet"
 date: "2021-06-10 13:16:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2015"
-formato: "Idioleto, Image macro"
+formato:
+  - "Idioleto"
+  - "Image macro"
 criador: "André Crevilaro"
-plataforma: "Twitter, Facebook"
+plataforma:
+  - "Twitter"
+  - "Facebook"
 palavras_chaves:
   - "Imagem"
 featured: false

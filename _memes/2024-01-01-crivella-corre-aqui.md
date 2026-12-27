@@ -3,15 +3,24 @@ layout: meme/verbete
 title: "Crivella, corre aqui"
 date: "2021-06-08 11:42:00 -0300"
 last_modified: ""
-author: "Natalia de Belford Roxo"
+author:
+  - "Natalia de Belford Roxo"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2019 - c. 2019"
-formato: "Ação popular, Catchphrase, Exploitable, hashtag"
+formato:
+  - "Ação popular"
+  - "Catchphrase"
+  - "Exploitable"
+  - "Hashtag"
 criador: "Desconhecido (a)"
-plataforma: "Facebook, Instagram, Twitter, Whatsapp"
+plataforma:
+  - "Facebook"
+  - "Instagram"
+  - "Twitter"
+  - "WhatsApp"
 palavras_chaves:
   - "Imagem e texto"
 featured: false

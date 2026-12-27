@@ -93,14 +93,14 @@
       return valor ? '<div' + (largo ? ' class="acervo-meta-largo"' : '') + '><dt>' + rotulo + '</dt><dd>' + esc(valor) + '</dd></div>' : '';
     }
     var tags = [].concat(m.k || []).filter(Boolean).map(function (k) { return '<li>' + esc(k) + '</li>'; }).join('');
-    var meta = '<dl class="acervo-meta">' + info('Origem', m.a) + info('No acervo desde', m.y) + info('Formato', m.f, true) + '</dl>' +
+    var meta = '<dl class="acervo-meta">' + info('Origem', m.a) + info('No acervo desde', m.y) + info('Formato', [].concat(m.f || []).join(', '), true) + '</dl>' +
       (tags ? '<ul class="acervo-tags" aria-label="Palavras-chave">' + tags + '</ul>' : '');
     return '<div class="col-md-6"><article class="card h-100 border-0 shadow-sm">' +
       (m.i ? '<figure class="card-img-top overlay overlay-1 hover-scale rounded-top mb-0" style="overflow:hidden; aspect-ratio:5/4;">' +
         '<a href="' + esc(m.u) + '"><img src="' + esc(m.i) + '" alt="' + esc(m.t) + '" loading="lazy" style="width:100%; height:100%; object-fit:cover;"></a>' +
         '<figcaption><h5 class="from-top mb-0">Ver Verbete</h5></figcaption></figure>' : '') +
       '<div class="card-body p-5 flex-grow-1">' +
-      (m.g ? '<div class="post-category text-line mb-2"><span class="hover">' + esc(m.g) + '</span></div>' : '') +
+      ([].concat(m.g || []).length ? '<div class="post-category text-line mb-2"><span class="hover">' + esc([].concat(m.g).join(', ')) + '</span></div>' : '') +
       '<h3 class="h5 mt-1 mb-2"><a class="link-dark" href="' + esc(m.u) + '" style="text-decoration:none;">' + esc(m.t) + '</a></h3>' +
       (m.x ? '<p class="fs-sm mb-0">' + esc(m.x) + '</p>' : '') + '</div>' +
       '<div class="card-footer bg-pale-primary border-0 px-5 py-4">' + meta +

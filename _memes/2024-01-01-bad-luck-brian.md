@@ -3,15 +3,22 @@ layout: meme/verbete
 title: "Bad Luck Brian"
 date: "2021-06-12 16:48:00 -0300"
 last_modified: ""
-author: "Dandara Bolada"
+author:
+  - "Dandara Bolada"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2012, 2013, 2014, 2015"
-formato: "Image Macro"
+formato:
+  - "Image macro"
 criador: "Kyle"
-plataforma: "Blogs, Facebook, Reddit, Twitter, YouTube"
+plataforma:
+  - "Blogs"
+  - "Facebook"
+  - "Reddit"
+  - "Twitter"
+  - "YouTube"
 palavras_chaves:
   - "Imagem"
 featured: false

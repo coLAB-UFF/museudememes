@@ -3,15 +3,22 @@ layout: meme/verbete
 title: "Se tomar a vacina vai virar jacaré"
 date: "2021-06-07 23:28:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2020 - c. 2020"
-formato: "Reactions, Image Macro e Exploitable"
+formato:
+  - "Reaction"
+  - "Image macro"
+  - "Exploitable"
 criador: "Desconhecido (a)"
-plataforma: "Facebook, Instagram, Twitter, Whatsapp"
+plataforma:
+  - "Facebook"
+  - "Instagram"
+  - "Twitter"
+  - "WhatsApp"
 palavras_chaves:
   - "Imagem e vídeo"
 featured: false

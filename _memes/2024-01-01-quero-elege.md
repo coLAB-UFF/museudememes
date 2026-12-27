@@ -3,15 +3,22 @@ layout: meme/verbete
 title: "Quero Elegê"
 date: "2021-06-07 18:50:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2018"
-formato: "Ação popular, Exploitable, Snowclone"
+formato:
+  - "Ação popular"
+  - "Exploitable"
+  - "Snowclone"
 criador: "Desconhecido (a)"
-plataforma: "Facebook, Instagram, Twitter, Whatsapp"
+plataforma:
+  - "Facebook"
+  - "Instagram"
+  - "Twitter"
+  - "WhatsApp"
 palavras_chaves:
   - "Imagem e vídeo"
 featured: false

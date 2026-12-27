@@ -3,15 +3,24 @@ layout: meme/verbete
 title: "Pose de Maloqueira"
 date: "2021-06-08 13:00:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2020 - c. 2021"
-formato: "Photo Fads, Reaction Face e Ação popular"
+formato:
+  - "Photo fads"
+  - "Reaction face"
+  - "Ação popular"
 criador: "Matt Sobral"
-plataforma: "Instagram, Twitter, Facebook, Tik Tok, WhatsApp e YouTube"
+plataforma:
+  - "Instagram"
+  - "Twitter"
+  - "Facebook"
+  - "TikTok"
+  - "WhatsApp"
+  - "YouTube"
 palavras_chaves:
   - "Imagem e vídeo"
 featured: false

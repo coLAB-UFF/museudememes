@@ -3,15 +3,20 @@ layout: meme/verbete
 title: "Bíblia em Memes"
 date: "2021-06-08 15:32:00 -0300"
 last_modified: ""
-author: "Lelê a 80km/h"
+author:
+  - "Lelê a 80km/h"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2019 - c. 2020"
-formato: "Reaction Face"
+formato:
+  - "Reaction face"
 criador: "Desconhecido (a)"
-plataforma: "Facebook, Instagram, Twitter"
+plataforma:
+  - "Facebook"
+  - "Instagram"
+  - "Twitter"
 palavras_chaves:
   - "Imagem e texto"
 featured: false

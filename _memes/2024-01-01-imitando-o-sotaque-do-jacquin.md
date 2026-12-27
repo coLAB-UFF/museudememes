@@ -3,15 +3,24 @@ layout: meme/verbete
 title: "Imitando o sotaque do Jacquin"
 date: "2021-11-03 16:07:00 -0300"
 last_modified: ""
-author: "Lelê a 80km/h"
+author:
+  - "Lelê a 80km/h"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "desde 2019"
-formato: "Snowclone, Catchphrase, Reaction"
+formato:
+  - "Snowclone"
+  - "Catchphrase"
+  - "Reaction"
 criador: "Desconhecido (a)"
-plataforma: "Twitter, Instagram, Pinterest, Facebook e WhatsApp"
+plataforma:
+  - "Twitter"
+  - "Instagram"
+  - "Pinterest"
+  - "Facebook"
+  - "WhatsApp"
 palavras_chaves:
   - "Texto e Imagem"
 featured: false

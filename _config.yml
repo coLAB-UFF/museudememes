@@ -143,6 +143,7 @@ exclude:
   - package-lock.json
   - yarn.lock
   - tmp
+  - docs
   - .git
   - .github
   - _lixeira

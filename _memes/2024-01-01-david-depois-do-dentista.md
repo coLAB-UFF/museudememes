@@ -3,15 +3,24 @@ layout: meme/verbete
 title: "David Depois do Dentista"
 date: "2021-06-12 12:10:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2009"
-formato: "Catchphrase, Exploitable, GIF Animado, Image Macro, Metameme, Vídeo de Paródia, Viral"
+formato:
+  - "Catchphrase"
+  - "Exploitable"
+  - "GIF animado"
+  - "Image macro"
+  - "Metameme"
+  - "Vídeo de paródia"
+  - "Viral"
 criador: "Sr. David DeVore"
-plataforma: "Facebook, Twitter"
+plataforma:
+  - "Facebook"
+  - "Twitter"
 palavras_chaves:
   - "Imagem"
   - "Vídeo"

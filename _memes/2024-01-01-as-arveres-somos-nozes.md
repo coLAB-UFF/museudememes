@@ -3,15 +3,21 @@ layout: meme/verbete
 title: "As árveres somos nozes"
 date: "2022-04-18 15:03:00 -0300"
 last_modified: ""
-author: "Lelê a 80km/h"
+author:
+  - "Lelê a 80km/h"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2006"
-formato: "Catchphrase, Image macro e Exploitable"
+formato:
+  - "Catchphrase"
+  - "Image macro"
+  - "Exploitable"
 criador: "Zé Maria"
-plataforma: "YouTube, Facebook"
+plataforma:
+  - "YouTube"
+  - "Facebook"
 palavras_chaves:
   - "Texto"
   - "imagem e vídeo"

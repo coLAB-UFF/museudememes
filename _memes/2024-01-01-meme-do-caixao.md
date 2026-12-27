@@ -3,15 +3,22 @@ layout: meme/verbete
 title: "Meme do Caixão"
 date: "2021-06-08 18:59:00 -0300"
 last_modified: ""
-author: "Dandara Bolada"
+author:
+  - "Dandara Bolada"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2014 - c. 2019 - c. 2020"
-formato: "Exploitable, Reaction"
+formato:
+  - "Exploitable"
+  - "Reaction"
 criador: "Desconhecido (a)"
-plataforma: "Tik Tok, Youtube, WhatsApp, Twitter"
+plataforma:
+  - "TikTok"
+  - "YouTube"
+  - "WhatsApp"
+  - "Twitter"
 palavras_chaves:
   - "Imagem e vídeo"
 featured: false

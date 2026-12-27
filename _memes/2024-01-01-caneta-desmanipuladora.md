@@ -3,15 +3,20 @@ layout: meme/verbete
 title: "Caneta Desmanipuladora"
 date: "2021-06-11 19:48:00 -0300"
 last_modified: ""
-author: "Rafael Polêmico"
+author:
+  - "Rafael Polêmico"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2016"
-formato: "Exploitable"
+formato:
+  - "Exploitable"
 criador: "Ana Karenina Riehl e Rafael Caliari"
-plataforma: "Facebook, Instagram, Twitter"
+plataforma:
+  - "Facebook"
+  - "Instagram"
+  - "Twitter"
 palavras_chaves:
   - "Imagem"
 featured: false

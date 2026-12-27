@@ -3,15 +3,20 @@ layout: meme/verbete
 title: "No céu tem pão?"
 date: "2021-06-10 16:06:00 -0300"
 last_modified: ""
-author: "Dandara Bolada"
+author:
+  - "Dandara Bolada"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2013"
-formato: "Catchphrase, Image macro, Paródia"
+formato:
+  - "Catchphrase"
+  - "Image macro"
+  - "Paródia"
 criador: "Desconhecido"
-plataforma: "Youtube"
+plataforma:
+  - "YouTube"
 palavras_chaves:
   - "Vídeo e Imagem"
 featured: false

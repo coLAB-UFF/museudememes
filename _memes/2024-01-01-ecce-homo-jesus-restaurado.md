@@ -3,15 +3,22 @@ layout: meme/verbete
 title: "Ecce homo / Jesus Restaurado"
 date: "2021-06-13 17:41:00 -0300"
 last_modified: ""
-author: "Rafael Polêmico"
+author:
+  - "Rafael Polêmico"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2012"
-formato: "Exploitable, Image macro"
+formato:
+  - "Exploitable"
+  - "Image macro"
 criador: "Desconhecido(a)"
-plataforma: "4Chan, Blogs, Buzzfeed, Facebook"
+plataforma:
+  - "4chan"
+  - "Blogs"
+  - "BuzzFeed"
+  - "Facebook"
 palavras_chaves:
   - "Imagem"
 featured: false

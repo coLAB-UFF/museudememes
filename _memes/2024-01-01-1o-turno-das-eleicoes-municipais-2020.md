@@ -3,15 +3,23 @@ layout: meme/verbete
 title: "1º Turno das Eleições Municipais 2020"
 date: "2021-06-08 12:34:00 -0300"
 last_modified: ""
-author: "Lelê a 80km/h"
+author:
+  - "Lelê a 80km/h"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2020 - c. 2020"
-formato: "Exploitable, Image macro, Reaction Face"
+formato:
+  - "Exploitable"
+  - "Image macro"
+  - "Reaction face"
 criador: "Desconhecido (a)"
-plataforma: "Facebook, Instagram, Twitter, Whatsapp"
+plataforma:
+  - "Facebook"
+  - "Instagram"
+  - "Twitter"
+  - "WhatsApp"
 palavras_chaves:
   - "Imagem e vídeo"
 featured: false

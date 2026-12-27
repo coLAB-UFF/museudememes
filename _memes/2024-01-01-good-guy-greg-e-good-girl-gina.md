@@ -3,15 +3,24 @@ layout: meme/verbete
 title: "Bom Menino Greg e Boa Menina Gina"
 date: "2021-06-12 16:21:00 -0300"
 last_modified: ""
-author: "Rafael Polêmico"
+author:
+  - "Rafael Polêmico"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2011"
-formato: "Image Macro"
+formato:
+  - "Image macro"
 criador: "Desconhecido (a)"
-plataforma: "4Chan, Buzzfeed, Facebook, Instagram, Reddit, Tumblr, Twitter"
+plataforma:
+  - "4chan"
+  - "BuzzFeed"
+  - "Facebook"
+  - "Instagram"
+  - "Reddit"
+  - "Tumblr"
+  - "Twitter"
 palavras_chaves:
   - "Imagem"
 featured: false

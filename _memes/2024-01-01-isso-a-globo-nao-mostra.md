@@ -3,15 +3,21 @@ layout: meme/verbete
 title: "Isso a Globo não Mostra"
 date: "2021-06-08 14:00:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2019 - c. 2021"
-formato: "Catchphrase, Image macro e Reaction"
+formato:
+  - "Catchphrase"
+  - "Image macro"
+  - "Reaction"
 criador: "Desconhecido (a)"
-plataforma: "Facebook, Twitter e Youtube"
+plataforma:
+  - "Facebook"
+  - "Twitter"
+  - "YouTube"
 palavras_chaves:
   - "Imagem"
   - "texto e vídeo"

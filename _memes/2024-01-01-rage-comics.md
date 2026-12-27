@@ -3,15 +3,19 @@ layout: meme/verbete
 title: "Rage Comics"
 date: "2021-06-10 10:31:00 -0300"
 last_modified: ""
-author: "Dandara Bolada"
+author:
+  - "Dandara Bolada"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2008"
-formato: "Reaction Face"
+formato:
+  - "Reaction face"
 criador: "Desconhecido"
-plataforma: "4Chan, Facebook"
+plataforma:
+  - "4chan"
+  - "Facebook"
 palavras_chaves:
   - "Imagem"
 featured: false

@@ -3,15 +3,23 @@ layout: meme/verbete
 title: "Dado Dolabella Feminista"
 date: "2021-06-11 22:15:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "desde 2015"
-formato: "Image macro, snowclone, catchphrase e exploitable"
+formato:
+  - "Image macro"
+  - "Snowclone"
+  - "Catchphrase"
+  - "Exploitable"
 criador: "Desconhecido (a)"
-plataforma: "Blogs, Buzzfeed, Facebook, Tumblr"
+plataforma:
+  - "Blogs"
+  - "BuzzFeed"
+  - "Facebook"
+  - "Tumblr"
 palavras_chaves:
   - "Imagem e texto"
 featured: false

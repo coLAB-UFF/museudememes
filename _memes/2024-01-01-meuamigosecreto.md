@@ -3,15 +3,23 @@ layout: meme/verbete
 title: "#meuamigosecreto"
 date: "2021-06-13 16:05:00 -0300"
 last_modified: ""
-author: "Dandara Bolada"
+author:
+  - "Dandara Bolada"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2015"
-formato: "Ação Popular"
+formato:
+  - "Ação popular"
 criador: "Desconhecido"
-plataforma: "Blogs, Buzzfeed, Facebook, Instagram, Tumblr, Twitter"
+plataforma:
+  - "Blogs"
+  - "BuzzFeed"
+  - "Facebook"
+  - "Instagram"
+  - "Tumblr"
+  - "Twitter"
 palavras_chaves:
   - "Imagem e Vídeo"
 featured: false

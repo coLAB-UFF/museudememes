@@ -3,15 +3,20 @@ layout: meme/verbete
 title: "Beyoncé Grávida"
 date: "2021-06-12 11:06:00 -0300"
 last_modified: ""
-author: "Dandara Bolada"
+author:
+  - "Dandara Bolada"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "desde 2017"
-formato: "Exploitable"
+formato:
+  - "Exploitable"
 criador: "Desconhecido (a)"
-plataforma: "Instagram, Twitter, Facebook"
+plataforma:
+  - "Instagram"
+  - "Twitter"
+  - "Facebook"
 palavras_chaves:
   - "Imagem"
 featured: false

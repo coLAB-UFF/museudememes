@@ -3,15 +3,21 @@ layout: meme/verbete
 title: "Tag Yourself"
 date: "2021-06-08 17:26:00 -0300"
 last_modified: ""
-author: "Lelê a 80km/h"
+author:
+  - "Lelê a 80km/h"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2016 - c. 2020"
-formato: "Exploitable e Reaction"
+formato:
+  - "Exploitable"
+  - "Reaction"
 criador: "Desconhecido (a)"
-plataforma: "4Chan, Tumblr, Twitter"
+plataforma:
+  - "4chan"
+  - "Tumblr"
+  - "Twitter"
 palavras_chaves:
   - "Imagem"
 featured: false

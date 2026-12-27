@@ -3,15 +3,23 @@ layout: meme/verbete
 title: "#PrimeiraGuerraMemeal"
 date: "2021-06-12 15:18:00 -0300"
 last_modified: ""
-author: "Rafael Polêmico"
+author:
+  - "Rafael Polêmico"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2016"
-formato: "GIF animado, Image macro, Metameme, Vídeo de paródia"
+formato:
+  - "GIF animado"
+  - "Image macro"
+  - "Metameme"
+  - "Vídeo de paródia"
 criador: "Desconhecido (a)"
-plataforma: "Buzzfeed, Facebook, Twitter"
+plataforma:
+  - "BuzzFeed"
+  - "Facebook"
+  - "Twitter"
 palavras_chaves:
   - "Imagem"
   - "Vídeo"

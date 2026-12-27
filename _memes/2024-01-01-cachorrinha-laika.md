@@ -3,15 +3,21 @@ layout: meme/verbete
 title: "Cachorrinha Laika"
 date: "2022-02-24 19:40:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2022"
-formato: "Reaction e Exploitable"
+formato:
+  - "Reaction"
+  - "Exploitable"
 criador: ""
-plataforma: "Twitter, Instagram, Facebook e Tik Tok"
+plataforma:
+  - "Twitter"
+  - "Instagram"
+  - "Facebook"
+  - "TikTok"
 palavras_chaves:
   - "Imagem"
 featured: false

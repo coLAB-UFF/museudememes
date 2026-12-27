@@ -3,15 +3,22 @@ layout: meme/verbete
 title: "Batman Impaciente (My Parents Are Dead)"
 date: "2021-06-09 19:36:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2008 - c. 2012"
-formato: "Catchphrase, Exploitable, Image macro, Meme autoral"
+formato:
+  - "Catchphrase"
+  - "Exploitable"
+  - "Image macro"
+  - "Meme autoral"
 criador: "Desconhecido"
-plataforma: "Facebook, SFWChan, Tumblr"
+plataforma:
+  - "Facebook"
+  - "SFWChan"
+  - "Tumblr"
 palavras_chaves:
   - "Imagem"
 featured: false

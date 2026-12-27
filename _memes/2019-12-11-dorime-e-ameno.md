@@ -3,15 +3,24 @@ layout: meme/verbete
 title: "Dorime e Ameno"
 date: "2021-06-08 14:32:00 -0300"
 last_modified: ""
-author: "Lelê a 80km/h"
+author:
+  - "Lelê a 80km/h"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2014 - c. 2019 - c. 2020"
-formato: "Catchphrase, Exploitable, Image macro"
+formato:
+  - "Catchphrase"
+  - "Exploitable"
+  - "Image macro"
 criador: "Desconhecido (a)"
-plataforma: "Buzzfeed, Facebook, Instagram, Twitter, Whatsapp"
+plataforma:
+  - "BuzzFeed"
+  - "Facebook"
+  - "Instagram"
+  - "Twitter"
+  - "WhatsApp"
 palavras_chaves:
   - "Imagem e vídeo"
 featured: false

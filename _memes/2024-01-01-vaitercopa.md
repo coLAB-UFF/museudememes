@@ -3,15 +3,21 @@ layout: meme/verbete
 title: "#VaiTerCopa"
 date: "2021-06-10 10:57:00 -0300"
 last_modified: ""
-author: "Rafael Polêmico"
+author:
+  - "Rafael Polêmico"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "Desde de 2013"
-formato: "Image Macro, Hashtag"
+formato:
+  - "Image macro"
+  - "Hashtag"
 criador: "Desconhecido"
-plataforma: "Twitter, Facebook, Instagram"
+plataforma:
+  - "Twitter"
+  - "Facebook"
+  - "Instagram"
 palavras_chaves:
   - "Texto"
 featured: false

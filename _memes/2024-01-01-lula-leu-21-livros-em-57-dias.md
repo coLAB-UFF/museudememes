@@ -3,15 +3,19 @@ layout: meme/verbete
 title: "Lula Leu 21 Livros em 57 Dias"
 date: "2021-06-11 14:32:00 -0300"
 last_modified: ""
-author: "Bia Diferentona"
+author:
+  - "Bia Diferentona"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2018"
-formato: "Catchphrase, Snowclone"
+formato:
+  - "Catchphrase"
+  - "Snowclone"
 criador: "Desconhecido (a)"
-plataforma: "Twitter"
+plataforma:
+  - "Twitter"
 palavras_chaves:
   - "Texto"
 featured: false

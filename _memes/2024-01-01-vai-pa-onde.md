@@ -3,15 +3,21 @@ layout: meme/verbete
 title: "Vai pa onde?"
 date: "2021-06-08 18:34:00 -0300"
 last_modified: ""
-author: "Lelê a 80km/h"
+author:
+  - "Lelê a 80km/h"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2019 - c. 2020"
-formato: "Catchphrase, Image macro e Exploitable"
+formato:
+  - "Catchphrase"
+  - "Image macro"
+  - "Exploitable"
 criador: "Desconhecido (a)"
-plataforma: "Twitter, Whatsapp"
+plataforma:
+  - "Twitter"
+  - "WhatsApp"
 palavras_chaves:
   - "Imagem e texto"
 featured: false

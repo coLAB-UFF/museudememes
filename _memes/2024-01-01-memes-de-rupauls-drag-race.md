@@ -3,15 +3,25 @@ layout: meme/verbete
 title: "Memes de RuPaul’s Drag Race"
 date: "2021-06-11 19:40:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "desde 2009"
-formato: "Catchphrase, Image Macro, Reaction, Exploitable"
+formato:
+  - "Catchphrase"
+  - "Image macro"
+  - "Reaction"
+  - "Exploitable"
 criador: "Desconhecido (a)"
-plataforma: "Facebook, Instagram, Reddit, Tumblr, Twitter, YouTube"
+plataforma:
+  - "Facebook"
+  - "Instagram"
+  - "Reddit"
+  - "Tumblr"
+  - "Twitter"
+  - "YouTube"
 palavras_chaves:
   - "Imagem e GIF"
 featured: false

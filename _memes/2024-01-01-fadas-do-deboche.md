@@ -3,15 +3,16 @@ layout: meme/verbete
 title: "Fadas do Deboche"
 date: "2021-06-11 15:12:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2018 - c. 2019 - c. 2020 - c. 2021"
-formato: "Reactions"
+formato:
+  - "Reaction"
 criador: "Desconhecido (a)"
-plataforma: "Lorem Ipsum is simply dummy text of the printing and typesetting industry."
+plataforma: []
 palavras_chaves:
   - "Imagem e GIF"
 featured: false

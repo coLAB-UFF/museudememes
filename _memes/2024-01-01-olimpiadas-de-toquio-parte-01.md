@@ -3,15 +3,23 @@ layout: meme/verbete
 title: "Olimpíadas de Tóquio- Parte 01"
 date: "2021-08-27 18:30:00 -0300"
 last_modified: ""
-author: "Lelê a 80km/h"
+author:
+  - "Lelê a 80km/h"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2021"
-formato: "Exploitable, Reactions, Look-alikes e Catchphrase"
+formato:
+  - "Exploitable"
+  - "Reaction"
+  - "Look-alike"
+  - "Catchphrase"
 criador: "Desconhecido (a)"
-plataforma: "Twitter, Facebook e Instagram"
+plataforma:
+  - "Twitter"
+  - "Facebook"
+  - "Instagram"
 palavras_chaves:
   - "Imagem"
   - "Texto e Vídeo"

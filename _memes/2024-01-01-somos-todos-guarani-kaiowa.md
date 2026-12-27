@@ -3,15 +3,18 @@ layout: meme/verbete
 title: "Somos todos Guarani-Kaiowá"
 date: "2021-06-12 12:04:00 -0300"
 last_modified: ""
-author: "Dandara Bolada"
+author:
+  - "Dandara Bolada"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2012"
-formato: "Hashtag"
+formato:
+  - "Hashtag"
 criador: "Desconhecido"
-plataforma: "Twitter"
+plataforma:
+  - "Twitter"
 palavras_chaves:
   - "Imagem"
 featured: false

@@ -3,15 +3,21 @@ layout: meme/verbete
 title: "Lindomar, o Sub-Zero brasileiro"
 date: "2021-06-12 11:12:00 -0300"
 last_modified: ""
-author: "Rafael Polêmico"
+author:
+  - "Rafael Polêmico"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2002 - c. 2015"
-formato: "Exploitable, Metameme, Paródia"
+formato:
+  - "Exploitable"
+  - "Metameme"
+  - "Paródia"
 criador: "Desconhecido (a)"
-plataforma: "Orkut, YouTube"
+plataforma:
+  - "Orkut"
+  - "YouTube"
 palavras_chaves:
   - "Imagem"
   - "GIF e vídeo"

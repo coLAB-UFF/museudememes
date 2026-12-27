@@ -3,15 +3,21 @@ layout: meme/verbete
 title: "Jacquin Bolado"
 date: "2021-07-14 16:38:00 -0300"
 last_modified: ""
-author: "Dandara Bolada"
+author:
+  - "Dandara Bolada"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2019-2020"
-formato: "Exploitable, Image Macro, Reactions e Catchphrase"
+formato:
+  - "Exploitable"
+  - "Image macro"
+  - "Reaction"
+  - "Catchphrase"
 criador: "Desconhecido (a)"
-plataforma: "Twitter"
+plataforma:
+  - "Twitter"
 palavras_chaves:
   - "Imagem e Vídeo"
 featured: false

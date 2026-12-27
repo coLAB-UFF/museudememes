@@ -3,15 +3,22 @@ layout: meme/verbete
 title: "Com licença, senhor"
 date: "2022-09-14 20:57:00 -0300"
 last_modified: ""
-author: "Lelê a 80km/h"
+author:
+  - "Lelê a 80km/h"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "desde 2019"
-formato: "Image Macro e Snowclone e Exploitable"
+formato:
+  - "Image macro"
+  - "Snowclone"
+  - "Exploitable"
 criador: "Desconhecido (a)"
-plataforma: "Twitter, Instagram e Facebook"
+plataforma:
+  - "Twitter"
+  - "Instagram"
+  - "Facebook"
 palavras_chaves:
   - "Imagem"
 featured: false

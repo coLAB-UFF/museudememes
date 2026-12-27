@@ -3,15 +3,20 @@ layout: meme/verbete
 title: "Joel Santana"
 date: "2021-06-09 08:02:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2013"
-formato: "Idioleto, Reaction Face"
+formato:
+  - "Idioleto"
+  - "Reaction face"
 criador: "Desconhecido"
-plataforma: "Youtube, Twitter, Facebook"
+plataforma:
+  - "YouTube"
+  - "Twitter"
+  - "Facebook"
 palavras_chaves:
   - "Vídeo e Imagem"
 featured: false

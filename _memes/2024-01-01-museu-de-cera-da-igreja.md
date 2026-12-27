@@ -3,15 +3,25 @@ layout: meme/verbete
 title: "Museu de Cera da Igreja"
 date: "2021-06-07 23:07:00 -0300"
 last_modified: ""
-author: "Popolin Mello"
+author:
+  - "Popolin Mello"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2021"
-formato: "Exploitable, Image macro, Look-a-like, Reaction Face"
+formato:
+  - "Exploitable"
+  - "Image macro"
+  - "Look-alike"
+  - "Reaction face"
 criador: "Desconhecido (a)"
-plataforma: "Facebook, Instagram, Tik Tok, Twitter, Whatsapp"
+plataforma:
+  - "Facebook"
+  - "Instagram"
+  - "TikTok"
+  - "Twitter"
+  - "WhatsApp"
 palavras_chaves:
   - "Imagem e vídeo"
 featured: false

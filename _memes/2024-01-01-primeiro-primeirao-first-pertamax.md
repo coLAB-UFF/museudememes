@@ -3,15 +3,18 @@ layout: meme/verbete
 title: "Primeiro / Primeirão! / First / Pertamax"
 date: "2021-06-10 14:39:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "1997"
-formato: "Hashtag, Trolling"
+formato:
+  - "Hashtag"
+  - "Trolling"
 criador: "Slashdot"
-plataforma: "Blog"
+plataforma:
+  - "Blogs"
 palavras_chaves:
   - "Texto"
 featured: false

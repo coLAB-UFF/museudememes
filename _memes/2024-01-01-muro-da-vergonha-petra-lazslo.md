@@ -3,15 +3,22 @@ layout: meme/verbete
 title: "Muro da Vergonha Petra Lazslo"
 date: "2021-06-13 16:24:00 -0300"
 last_modified: ""
-author: "Dandara Bolada"
+author:
+  - "Dandara Bolada"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2015"
-formato: "Exploitable"
+formato:
+  - "Exploitable"
 criador: "Desconhecido (a)"
-plataforma: "4Chan, Facebook, Reddit, Tumblr, Twitter"
+plataforma:
+  - "4chan"
+  - "Facebook"
+  - "Reddit"
+  - "Tumblr"
+  - "Twitter"
 palavras_chaves:
   - "Imagem"
 featured: false

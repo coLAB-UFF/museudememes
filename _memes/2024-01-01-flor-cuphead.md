@@ -3,15 +3,26 @@ layout: meme/verbete
 title: "Flor Cuphead"
 date: "2024-07-18 18:29:00 -0300"
 last_modified: ""
-author: "Guilherme Coelho"
+author:
+  - "Guilherme Coelho"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2017 - dias atuais"
-formato: "exploitable, image macro,4 pane, gifs"
+formato:
+  - "Exploitable"
+  - "Image macro"
+  - "4 Pane"
+  - "GIF"
 criador: "Jared Moldenhauer"
-plataforma: "comunidades online de jogos, twitter, reddit, instagram, imgur, facebook"
+plataforma:
+  - "Comunidades de jogos on-line"
+  - "Twitter"
+  - "Reddit"
+  - "Instagram"
+  - "Imgur"
+  - "Facebook"
 palavras_chaves:
   - "Imagem"
   - "edits"

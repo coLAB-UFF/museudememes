@@ -3,15 +3,18 @@ layout: meme/verbete
 title: "Senhor Incrível Perturbado"
 date: "2022-04-29 16:35:00 -0300"
 last_modified: ""
-author: "Lelê a 80km/h"
+author:
+  - "Lelê a 80km/h"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2021"
-formato: ""
+formato: []
 criador: "Desconhecido"
-plataforma: "TikTok e YouTube"
+plataforma:
+  - "TikTok"
+  - "YouTube"
 palavras_chaves:
   - "Imagem e Vídeo"
 featured: false

@@ -3,15 +3,20 @@ layout: meme/verbete
 title: "O Brasil tá lascado!"
 date: "2022-01-10 15:58:00 -0300"
 last_modified: ""
-author: "Lelê a 80km/h"
+author:
+  - "Lelê a 80km/h"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2021"
-formato: "Reaction e Catchphrase"
+formato:
+  - "Reaction"
+  - "Catchphrase"
 criador: "Gil do Vigor"
-plataforma: "Twitter e Instagram"
+plataforma:
+  - "Twitter"
+  - "Instagram"
 palavras_chaves:
   - "Texto"
 featured: false

@@ -3,15 +3,20 @@ layout: meme/verbete
 title: "Tem um vídeo da República Tcheca…"
 date: "2021-06-07 20:50:00 -0300"
 last_modified: ""
-author: "Natalia de Belford Roxo"
+author:
+  - "Natalia de Belford Roxo"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2020 - c. 2021"
-formato: "Ação popular, Catchphrase, Hashtag"
+formato:
+  - "Ação popular"
+  - "Catchphrase"
+  - "Hashtag"
 criador: "Desconhecido (a)"
-plataforma: "Twitter"
+plataforma:
+  - "Twitter"
 palavras_chaves:
   - "Imagem e vídeo"
 featured: false

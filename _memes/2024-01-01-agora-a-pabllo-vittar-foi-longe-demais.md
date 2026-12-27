@@ -3,15 +3,23 @@ layout: meme/verbete
 title: "Agora a Pabllo Vittar foi longe demais"
 date: "2021-06-10 15:57:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2017 - c. 2018"
-formato: "Ação popular, Catchphrase, Corrente, Exploitable, Snowclone"
+formato:
+  - "Ação popular"
+  - "Catchphrase"
+  - "Corrente"
+  - "Exploitable"
+  - "Snowclone"
 criador: "Gilmar Lopes"
-plataforma: "Facebook, Twitter e WhatsApp"
+plataforma:
+  - "Facebook"
+  - "Twitter"
+  - "WhatsApp"
 palavras_chaves:
   - "Imagem e texto"
 featured: false

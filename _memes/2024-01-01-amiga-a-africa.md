@@ -3,15 +3,20 @@ layout: meme/verbete
 title: "Amiga, a África"
 date: "2021-06-07 23:17:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "c. 2020"
-formato: "Catchphrase, Snowclone"
+formato:
+  - "Catchphrase"
+  - "Snowclone"
 criador: "Desconhecido (a)"
-plataforma: "Facebook, Twitter, Whatsapp"
+plataforma:
+  - "Facebook"
+  - "Twitter"
+  - "WhatsApp"
 palavras_chaves:
   - "Imagem e texto"
 featured: false

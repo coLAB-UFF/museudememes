@@ -3,15 +3,24 @@ layout: meme/verbete
 title: "Bora Bill! Bora Fi do Bill!!"
 date: "2024-05-23 11:56:00 -0300"
 last_modified: ""
-author: "Guilherme Coelho"
+author:
+  - "Guilherme Coelho"
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "2019 - presente"
-formato: "Catchphrase"
+formato:
+  - "Catchphrase"
 criador: "Josiano Morais"
-plataforma: "YouTube, Facebook, Twitter, Instagram, TikTok, Spotify, Reddit"
+plataforma:
+  - "YouTube"
+  - "Facebook"
+  - "Twitter"
+  - "Instagram"
+  - "TikTok"
+  - "Spotify"
+  - "Reddit"
 palavras_chaves:
   - "Vídeo"
   - "áudio"

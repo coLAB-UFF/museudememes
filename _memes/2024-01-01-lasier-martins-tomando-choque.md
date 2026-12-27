@@ -3,15 +3,20 @@ layout: meme/verbete
 title: "Lasier Martins Tomando Choque"
 date: "2021-06-12 09:39:00 -0300"
 last_modified: ""
-author: ""
+author: []
 moldura: ""
 category: ""
-categoria: ""
+categoria: []
 tema: ""
 ano_origem: "desde 2010"
-formato: "Vídeo, Viral"
+formato:
+  - "Vídeo"
+  - "Viral"
 criador: "Desconhecido (a)"
-plataforma: "Youtube, Facebook, Twitter"
+plataforma:
+  - "YouTube"
+  - "Facebook"
+  - "Twitter"
 palavras_chaves:
   - "Vídeo"
 featured: false
