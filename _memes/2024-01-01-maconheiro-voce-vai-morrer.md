@@ -1,50 +1,53 @@
 ---
-layout: meme/verbete
-title: "Maconheiro, você vai morrer antes do natal"
-date: "2020-12-23 00:20:00 -0300"
-last_modified: ""
+title: Maconheiro, você vai morrer antes do natal
+ocultar_home: true
+date: 2020-12-23 00:20:00 -0300
+last_modified: ''
 author: []
-moldura: ""
-category: ""
 categoria: []
-tema: ""
-ano_origem: "desde 2016"
+tema: ''
+ano_origem: desde 2016
 formato:
-  - "Catchphrase"
-  - "Image macro"
-  - "Viral"
-criador: "Desconhecido"
+  - Catchphrase
+  - Image macro
+  - Viral
+criador: Desconhecido
 plataforma:
-  - "YouTube"
-  - "Twitter"
-  - "Facebook"
-  - "Instagram"
+  - YouTube
+  - Twitter
+  - Facebook
+  - Instagram
 palavras_chaves:
-  - "Vídeo"
-  - "imagem e texto"
-featured: false
-header_style: overlay
-sidebar_position: right
-header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/colecoes/maconheiro-voce-vai-morrer/featured.png
+  - Vídeo
+  - imagem e texto
 tags: []
+featured_image: /assets/img/colecoes/maconheiro-voce-vai-morrer/featured.png
+descricao_geral: ''
+por_que_importa: ''
 gallery:
   - url: /assets/img/colecoes/maconheiro-voce-vai-morrer/img-001.png
-    alt: ""
+    alt: ''
   - url: /assets/img/colecoes/maconheiro-voce-vai-morrer/img-002.png
-    alt: ""
+    alt: ''
   - url: /assets/img/colecoes/maconheiro-voce-vai-morrer/img-003.png
-    alt: ""
+    alt: ''
   - url: /assets/img/colecoes/maconheiro-voce-vai-morrer/img-004.png
-    alt: ""
+    alt: ''
   - url: /assets/img/colecoes/maconheiro-voce-vai-morrer/img-005.png
-    alt: ""
+    alt: ''
   - url: /assets/img/colecoes/maconheiro-voce-vai-morrer/img-006.png
-    alt: ""
+    alt: ''
   - url: /assets/img/colecoes/maconheiro-voce-vai-morrer/img-007.png
-    alt: ""
+    alt: ''
   - url: /assets/img/colecoes/maconheiro-voce-vai-morrer/img-008.png
-    alt: ""
+    alt: ''
+layout: meme/verbete
+category: ''
+featured: false
+header_image: /assets/img/photos/bg5.webp
+header_style: overlay
+moldura: ''
+sidebar_position: right
 ---
 
 ***Este verbete foi confeccionado pela alunos de Estudos de Mídia (UFF), Carlos Eduardo de Castro** **e Lara Ribas****, no escopo da disciplina Redes Colaborativas e Produção Cultural.***
