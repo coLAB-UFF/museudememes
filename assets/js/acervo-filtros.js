@@ -101,7 +101,7 @@
       '<figure class="card-img-top overlay overlay-1 hover-scale rounded-top mb-0" style="overflow:hidden; aspect-ratio:5/4;">' +
       '<a href="' + esc(m.u) + '">' + (m.n ? '<span style="display:block; position:relative; width:100%; height:100%; container-type:inline-size;">' : '') +
       '<img src="' + esc(m.i) + '" alt="' + esc(m.t) + '" loading="lazy" style="width:100%; height:100%; object-fit:cover;">' +
-      (m.n ? '<span style="position:absolute; left:0; right:0; bottom:8%; text-align:center; color:#fff; font-weight:700; font-size:7.6cqw; line-height:1.2;">Café com Meme #' + esc(m.n) + '</span></span>' : '') + '</a>' +
+      (m.n ? '<span style="position:absolute; left:37.6%; width:24.8%; top:76%; transform:translateY(-50%); text-align:center; color:#2a2740 !important; -webkit-text-fill-color:#2a2740; font-weight:800; font-size:9cqw; line-height:1;">#' + esc(m.n) + '</span></span>' : '') + '</a>' +
       '<figcaption><h5 class="from-top mb-0">Ver Pack</h5></figcaption></figure>' +
       '<div class="card-body p-5 flex-grow-1"><h3 class="h5 mb-2"><a class="link-dark" href="' + esc(m.u) + '">' + esc(m.t) + '</a></h3>' +
       (m.x ? '<p class="fs-sm mb-0">' + esc(m.x) + '</p>' : '') + '</div>' +

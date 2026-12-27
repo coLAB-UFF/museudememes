@@ -4,18 +4,30 @@
 {% assign outros = recentes | where_exp: "p", "p.destaque != true" %}
 {% assign destaque = destacados | concat: outros %}
 <section class="wrapper bg-soft-primary">
-  <div class="container py-14 py-md-16">
-    <div class="d-flex flex-wrap align-items-end justify-content-between gap-3 mb-8">
-      <div>
-        <h2 class="display-4 mb-2">Café com Meme</h2>
-        <p class="lead fs-lg mb-0">Packs de memes selecionados pela nossa curadoria.</p>
+  <div class="container py-14 py-md-17">
+    <div class="row gx-lg-8 gx-xl-12 gy-10 gy-lg-0">
+      <div class="col-lg-4 mt-lg-2">
+        <h2 class="display-4 mb-3">Café com Meme</h2>
+        <p class="lead fs-lg mb-6 pe-xxl-5">Packs de memes selecionados pela nossa curadoria.</p>
+        <a href="{{ '/museudememes/cafe-com-meme/' | relative_url }}" class="btn btn-primary rounded-pill">Ver Todos os Packs</a>
       </div>
-      <a href="{{ '/museudememes/cafe-com-meme/' | relative_url }}" class="btn btn-primary rounded-pill">Ver Todos os Packs</a>
-    </div>
-    <div class="swiper-container blog grid-view" data-margin="30" data-dots="true" data-items-md="2" data-items-xs="1">
-      <div class="swiper">
-        <div class="swiper-wrapper">
-          {% for pack in destaque limit: 2 %}<div class="swiper-slide">{% include components/packs/card.html pack=pack %}</div>{% endfor %}
+      <div class="col-lg-8">
+        <div class="swiper-container blog grid-view" data-margin="24" data-dots="true" data-items-md="3" data-items-xs="2">
+          <div class="swiper">
+            <div class="swiper-wrapper">
+              {% for pack in destaque limit: 2 %}
+              <div class="swiper-slide">
+                <article>
+                  <figure class="overlay overlay-1 hover-scale rounded mb-3" style="aspect-ratio:5/4;">
+                    <a href="{{ pack.url | relative_url }}" style="display:block; height:100%;">{% include components/packs/capa.html pack=pack %}</a>
+                    <figcaption><h5 class="from-top mb-0">Ver Pack</h5></figcaption>
+                  </figure>
+                  <h3 class="h6 mb-0"><a class="link-dark" href="{{ pack.url | relative_url }}">{{ pack.title }}</a></h3>
+                </article>
+              </div>
+              {% endfor %}
+            </div>
+          </div>
         </div>
       </div>
     </div>

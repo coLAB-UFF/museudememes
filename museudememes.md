@@ -209,8 +209,8 @@ blog2:
   </div>
 </section>
 
-{% include components/sections/museudememes/testimonials.html %}
 {% include components/sections/museudememes/livros.html %}
+{% include components/sections/museudememes/testimonials.html %}
 
 <section class="wrapper bg-light">
   <div class="container pt-0">

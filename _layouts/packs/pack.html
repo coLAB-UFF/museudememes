@@ -56,15 +56,11 @@ layout: default
           {% endif %}
           {% if page.midias and page.midias.size > 0 %}
           {% include components/packs/carousel.html %}
-          <button type="button" id="pack-baixar" class="btn btn-primary rounded-pill btn-icon btn-icon-start" data-nome="{{ page.slug | default: page.title | slugify }}">
-            <i class="uil uil-download-alt"></i> <span>Baixar pack</span>
-          </button>
-          <p id="pack-status" class="fs-sm mt-2 mb-0" aria-live="polite"></p>
-          <p class="fs-xs text-muted mt-4 mb-0">Os direitos autorais das imagens e vídeos não pertencem ao #MUSEUdeMEMES e permanecem com seus respectivos titulares. Disponibilizamos este conteúdo com base na cláusula de uso justo, para fins de caráter científico e extensionista.</p>
           {% endif %}
         </div>
         <aside class="col-lg-4 mt-8 mt-lg-0">
-          <div class="card bg-soft-primary border-0 rounded p-5" style="position:sticky;top:84px;">
+          <div style="position:sticky;top:84px;">
+          <div class="card bg-soft-primary border-0 rounded p-5">
             <h4 class="mb-4">Informações Gerais</h4>
             <ul class="list-unstyled mb-0">
               <li class="mb-4"><h6 class="fs-14 text-uppercase text-muted mb-1">Título do pack</h6><span class="fs-sm">{{ page.title }}</span></li>
@@ -77,6 +73,16 @@ layout: default
               </li>
               {% endif %}
             </ul>
+          </div>
+          {% if page.midias and page.midias.size > 0 %}
+          <div class="d-grid mt-5">
+          <button type="button" id="pack-baixar" class="btn btn-primary rounded-pill btn-icon btn-icon-start" data-nome="{{ page.slug | default: page.title | slugify }}">
+            <i class="uil uil-download-alt"></i> <span>Baixar pack</span>
+          </button>
+          </div>
+          <p id="pack-status" class="fs-sm mt-2 mb-0" aria-live="polite"></p>
+          <p class="fs-xs text-muted mt-4 mb-0">Os direitos autorais das imagens e vídeos não pertencem ao #MUSEUdeMEMES e permanecem com seus respectivos titulares. Disponibilizamos este conteúdo com base na cláusula de uso justo, para fins de caráter científico e extensionista.</p>
+          {% endif %}
           </div>
         </aside>
       </div>

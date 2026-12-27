@@ -5,7 +5,7 @@ permalink: /museudememes/cafe-com-meme/data.json
 [
 {%- for m in site.packs -%}
 {%- assign img = m.featured_image | default: "" -%}
-{%- if img == "" -%}{%- assign img = "/assets/img/packs/capa-padrao.png" -%}{%- endif -%}
+{%- if img == "" -%}{%- assign img = "/assets/img/packs/capa-cafe.png" -%}{%- endif -%}
 {
 "t": {{ m.title | jsonify }},
 "u": {{ m.url | relative_url | jsonify }},
