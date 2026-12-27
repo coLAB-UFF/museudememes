@@ -117,7 +117,7 @@ collections:
       - {label: "Data de criação do pack", name: "date", widget: "datetime", date_format: "YYYY-MM-DD", time_format: false}
       - {label: "Curadores(as)", name: "author", widget: "list", required: false, label_singular: "Curador(a)", field: {label: "Nome", name: "nome", widget: "string"}}
       - {label: "Palavras-Chave", name: "palavras_chaves", widget: "list", required: false}
-      - {label: "Imagem em Destaque", name: "featured_image", widget: "image", required: false, hint: "Em branco, usa a capa padrão violeta com o logo do museu."}
+      - {label: "Imagem em Destaque", name: "featured_image", widget: "image", required: false, hint: "Em branco, usa a capa padrão do Café com Meme (xícara violeta), com o número do pack."}
       - {label: "Descrição Geral", name: "descricao_geral", widget: "markdown", required: false}
       - {label: "Frase motivacional", name: "frase", widget: "text", required: false, hint: "Aparece em destaque, como citação."}
       - label: "Imagens, GIFs e vídeos do pack"
