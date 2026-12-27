@@ -1,53 +1,56 @@
 ---
-layout: meme/verbete
-title: "Cara Muito Chapado (Really High Guy)"
-date: "2021-06-18 11:03:00 -0300"
-last_modified: ""
+title: Cara Muito Chapado (Really High Guy)
+ocultar_home: true
+date: 2021-06-18 11:03:00 -0300
+last_modified: ''
 author:
-  - "Dandara Bolada"
-moldura: ""
-category: ""
+  - Dandara Bolada
 categoria: []
-tema: ""
-ano_origem: "2012"
+tema: ''
+ano_origem: '2012'
 formato:
-  - "Image macro"
-criador: "Desconhecido"
+  - Image macro
+criador: Desconhecido
 plataforma:
-  - "Reddit"
-  - "BuzzFeed"
-  - "Twitter"
+  - Reddit
+  - BuzzFeed
+  - Twitter
 palavras_chaves:
-  - "Imagem e Vídeo"
-featured: false
-header_style: overlay
-sidebar_position: right
-header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/colecoes/cara-muito-chapado-really-high-guy/featured.png
+  - Imagem e Vídeo
 tags: []
+featured_image: /assets/img/colecoes/cara-muito-chapado-really-high-guy/featured.png
+descricao_geral: ''
+por_que_importa: ''
 gallery:
   - url: /assets/img/colecoes/cara-muito-chapado-really-high-guy/img-001.png
-    alt: ""
+    alt: ''
   - url: /assets/img/colecoes/cara-muito-chapado-really-high-guy/img-002.jpg
-    alt: ""
+    alt: ''
   - url: /assets/img/colecoes/cara-muito-chapado-really-high-guy/img-003.jpg
-    alt: ""
+    alt: ''
   - url: /assets/img/colecoes/cara-muito-chapado-really-high-guy/img-004.jpg
-    alt: ""
+    alt: ''
   - url: /assets/img/colecoes/cara-muito-chapado-really-high-guy/img-005.jpg
-    alt: ""
+    alt: ''
   - url: /assets/img/colecoes/cara-muito-chapado-really-high-guy/img-006.jpg
-    alt: ""
+    alt: ''
   - url: /assets/img/colecoes/cara-muito-chapado-really-high-guy/img-007.jpg
-    alt: ""
+    alt: ''
   - url: /assets/img/colecoes/cara-muito-chapado-really-high-guy/img-008.jpg
-    alt: ""
+    alt: ''
   - url: /assets/img/colecoes/cara-muito-chapado-really-high-guy/img-009.jpg
-    alt: ""
+    alt: ''
   - url: /assets/img/colecoes/cara-muito-chapado-really-high-guy/img-010.jpg
-    alt: ""
+    alt: ''
   - url: /assets/img/colecoes/cara-muito-chapado-really-high-guy/img-011.jpg
-    alt: ""
+    alt: ''
+layout: meme/verbete
+category: ''
+featured: false
+header_image: /assets/img/photos/bg5.webp
+header_style: overlay
+moldura: ''
+sidebar_position: right
 ---
 
 # Origem
