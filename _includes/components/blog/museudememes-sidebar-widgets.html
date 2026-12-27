@@ -45,4 +45,4 @@
   #acervo-chips { display: flex; flex-wrap: wrap; gap: .35rem; margin-bottom: 1rem; }
   #acervo-chips .chip { display: inline-flex; align-items: center; gap: .3rem; background: #eee9f6; color: #433f62; border-radius: 1rem; padding: .15rem .6rem; font-size: .72rem; border: 0; cursor: pointer; }
 </style>
-<script src="{{ '/assets/js/acervo-filtros.js' | relative_url }}" defer data-src="{{ '/museudememes/acervo/data.json' | relative_url }}"></script>
+<script src="{{ '/assets/js/acervo-filtros.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer data-src="{{ '/museudememes/acervo/data.json' | relative_url }}?v={{ site.time | date: '%s' }}"></script>

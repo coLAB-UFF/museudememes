@@ -57,7 +57,7 @@ custom_color: museudememes
             {% for meme in paginator.posts %}
             <div class="col-md-6">
               <article class="card h-100 border-0 shadow-sm">
-                {% assign meme_img = meme.featured_image | default: meme.hero_image %}
+                {% assign meme_img = meme.featured_image %}
                 {% if meme_img %}
                 <figure class="card-img-top overlay overlay-1 hover-scale rounded-top mb-0"
                         style="overflow:hidden; aspect-ratio:5/4;">
@@ -81,8 +81,9 @@ custom_color: museudememes
                       {{ meme.title }}
                     </a>
                   </h3>
-                  {% if meme.description %}
-                  <p class="fs-sm mb-0">{{ meme.description | truncatewords: 18 }}</p>
+                  {% assign resumo = meme.descricao_geral | markdownify | strip_html | strip_newlines | strip %}
+                  {% if resumo != "" %}
+                  <p class="fs-sm mb-0">{{ resumo | truncate: 130 }}</p>
                   {% endif %}
                 </div>
                 <div class="card-footer bg-pale-primary border-0 px-5 py-4">

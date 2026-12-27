@@ -21,7 +21,6 @@ header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
 featured_image: /assets/img/colecoes/esse-post-foi-tao-bom-que-me-deu-cancer/featured.jpg
-excerpt: ""
 tags: []
 gallery:
   - url: /assets/img/colecoes/esse-post-foi-tao-bom-que-me-deu-cancer/img-001.jpg

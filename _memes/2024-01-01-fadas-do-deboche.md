@@ -20,7 +20,6 @@ header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
 featured_image: /assets/img/colecoes/fadas-do-deboche/featured.gif
-excerpt: ""
 tags: []
 gallery:
   - url: /assets/img/colecoes/fadas-do-deboche/img-001.gif

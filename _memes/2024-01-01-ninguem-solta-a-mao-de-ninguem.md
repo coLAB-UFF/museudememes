@@ -24,7 +24,6 @@ header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
 featured_image: /assets/img/colecoes/ninguem-solta-a-mao-de-ninguem/featured.jpg
-excerpt: ""
 tags: []
 gallery:
   - url: /assets/img/colecoes/ninguem-solta-a-mao-de-ninguem/img-001.jpg

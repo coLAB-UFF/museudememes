@@ -25,7 +25,6 @@ header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
 featured_image: /assets/img/colecoes/a-onda-verde-abortolegalya/featured.png
-excerpt: ""
 tags: []
 gallery:
   - url: /assets/img/colecoes/a-onda-verde-abortolegalya/img-001.jpg

@@ -1,6 +1,6 @@
 {% comment %}
   Feature image do verbete — com ou sem moldura SVG.
-  Lê: page.feature_meme_image → page.hero_image → page.featured_image
+  Lê: page.feature_meme_image → page.featured_image
   Lê: page.moldura (nome do arquivo SVG em /frames/, sem extensão)
 
   Sem moldura → <img> simples com cantos arredondados.
@@ -17,7 +17,7 @@
   o nome (sem .svg) no front matter. A classe CSS de clip-path é opcional e melhora
   a precisão, mas não é obrigatória para o efeito funcionar.
 {% endcomment %}
-{% assign fmi = page.feature_meme_image | default: page.hero_image | default: page.featured_image %}
+{% assign fmi = page.feature_meme_image | default: page.featured_image %}
 {% assign moldura_nome = page.moldura | default: '' | strip %}
 
 {% if fmi %}

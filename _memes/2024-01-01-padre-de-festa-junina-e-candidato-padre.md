@@ -26,7 +26,6 @@ header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
 featured_image: /assets/img/colecoes/padre-de-festa-junina-e-candidato-padre/featured.jpg
-excerpt: ""
 tags: []
 gallery:
   - url: /assets/img/colecoes/padre-de-festa-junina-e-candidato-padre/img-001.jpg

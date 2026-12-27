@@ -21,7 +21,6 @@ header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
 featured_image: /assets/img/colecoes/muitos-votaram-porque-eu-era-o-candidato-a-vice/featured.jpeg
-excerpt: ""
 tags: []
 gallery:
   - url: /assets/img/colecoes/muitos-votaram-porque-eu-era-o-candidato-a-vice/img-001.png

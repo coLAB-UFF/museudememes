@@ -28,7 +28,6 @@ header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
 featured_image: /assets/img/colecoes/coco-dia-sim-dia-nao/featured.jpeg
-excerpt: ""
 tags: []
 gallery:
   - url: /assets/img/colecoes/coco-dia-sim-dia-nao/img-001.jpg

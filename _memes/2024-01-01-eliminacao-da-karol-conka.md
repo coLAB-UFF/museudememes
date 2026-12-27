@@ -24,7 +24,6 @@ header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
 featured_image: /assets/img/colecoes/eliminacao-da-karol-conka/featured.jpeg
-excerpt: ""
 tags: []
 gallery:
   - url: /assets/img/colecoes/eliminacao-da-karol-conka/img-001.jpg

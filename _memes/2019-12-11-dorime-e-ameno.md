@@ -28,7 +28,6 @@ header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
 featured_image: /assets/img/colecoes/dorime-e-ameno/featured.jpeg
-excerpt: ""
 tags: []
 gallery:
   - url: /assets/img/colecoes/dorime-e-ameno/img-001.jpeg

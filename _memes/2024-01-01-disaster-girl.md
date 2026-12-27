@@ -25,7 +25,6 @@ header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
 featured_image: /assets/img/colecoes/disaster-girl/featured.jpg
-excerpt: ""
 tags: []
 gallery:
   - url: /assets/img/colecoes/disaster-girl/img-001.jpg

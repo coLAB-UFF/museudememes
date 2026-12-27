@@ -8,7 +8,7 @@
   Padrão: retangular
 {% endcomment %}
 {% assign moldura = page.moldura | default: 'retangular' %}
-{% assign frame_src = include.src | default: page.hero_image | default: page.featured_image %}
+{% assign frame_src = include.src | default: page.featured_image %}
 
 <div class="museu-frame moldura-{{ moldura }}">
 

@@ -25,7 +25,6 @@ header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
 featured_image: /assets/img/colecoes/tweets-antigos-do-neymar/featured.jpg
-excerpt: ""
 tags: []
 gallery:
   - url: /assets/img/colecoes/tweets-antigos-do-neymar/img-001.png

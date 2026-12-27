@@ -22,7 +22,6 @@ header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
 featured_image: /assets/img/colecoes/do-the-harlem-shake/featured.gif
-excerpt: ""
 tags: []
 gallery: []
 ---

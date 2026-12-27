@@ -23,7 +23,6 @@ header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
 featured_image: /assets/img/colecoes/spray-de-pimenta-no-olho-dos-outros-e-meme/featured.jpg
-excerpt: ""
 tags: []
 gallery:
   - url: /assets/img/colecoes/spray-de-pimenta-no-olho-dos-outros-e-meme/img-001.jpg

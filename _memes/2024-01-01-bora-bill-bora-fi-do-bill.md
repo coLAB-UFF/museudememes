@@ -30,7 +30,6 @@ header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
 featured_image: /assets/img/colecoes/bora-bill-bora-fi-do-bill/featured.jpg
-excerpt: ""
 tags: []
 gallery:
   - url: /assets/img/colecoes/bora-bill-bora-fi-do-bill/img-001.webp

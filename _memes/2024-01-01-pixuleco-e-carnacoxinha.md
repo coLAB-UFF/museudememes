@@ -23,7 +23,6 @@ header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
 featured_image: /assets/img/colecoes/pixuleco-e-carnacoxinha/featured.jpg
-excerpt: ""
 tags: []
 gallery:
   - url: /assets/img/colecoes/pixuleco-e-carnacoxinha/img-001.jpg

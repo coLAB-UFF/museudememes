@@ -39,7 +39,7 @@ layout: default
         <!-- /col -->
 
         <!-- FEATURE MEME IMAGE (direita) — com ou sem moldura SVG -->
-        {% assign fmi_check = page.feature_meme_image | default: page.hero_image | default: page.featured_image %}
+        {% assign fmi_check = page.feature_meme_image | default: page.featured_image %}
         {% if fmi_check %}
         <div class="col-lg-5 mt-8 mt-lg-0">
           {% include components/meme/feature-image.html %}

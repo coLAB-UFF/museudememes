@@ -55,7 +55,6 @@ collections:
       - {label: "Data de publicação", name: "date", widget: "datetime", date_format: "YYYY-MM-DD", time_format: false}
       - {label: "Última modificação", name: "last_modified", widget: "datetime", date_format: "YYYY-MM-DD", time_format: false, required: false}
       - {label: "Curadores(as)", name: "author", widget: "list", required: false, label_singular: "Curador(a)", field: {label: "Nome", name: "nome", widget: "string"}}
-      - {label: "Excerto", name: "excerpt", widget: "text", required: false, hint: "Frase curta exibida no cartão do verbete no acervo e considerada na busca. Não aparece na página do verbete."}
       - label: "Categorias"
         name: "categoria"
         widget: "select"
@@ -85,8 +84,7 @@ collections:
         name: "tags"
         widget: "list"
         required: false
-      - {label: "Imagem Destacada", name: "featured_image", widget: "image", required: false, hint: "Capa do verbete: aparece nos cartões do acervo, na home e no topo da página do verbete."}
-      - {label: "Imagem Hero (topo da página)", name: "hero_image", widget: "image", required: false, hint: "Opcional. Substitui a Imagem Destacada apenas no topo da página do verbete. Em branco, usa a Destacada."}
+      - {label: "Imagem em Destaque", name: "featured_image", widget: "image", required: false, hint: "Capa do verbete: aparece nos cartões do acervo, na home e no topo da página do verbete."}
       - {label: "Descrição Geral", name: "descricao_geral", widget: "markdown", required: false, hint: "Registre uma descrição geral do meme, incluindo os elementos visuais e a narrativa."}
       - {label: "Por Que Este Meme Importa?", name: "por_que_importa", widget: "markdown", required: false, hint: "Justifique por que este meme integra o acervo do #MUSEUdeMEMES."}
       - {label: "Conteúdo do Verbete", name: "body", widget: "markdown", hint: "Seções sugeridas: ## Origem / ## Disseminação / ## Estética e Linguagem / ## Impacto Social e Cultural"}

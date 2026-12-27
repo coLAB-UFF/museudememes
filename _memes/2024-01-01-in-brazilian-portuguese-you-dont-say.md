@@ -23,7 +23,6 @@ header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
 featured_image: /assets/img/colecoes/in-brazilian-portuguese-you-dont-say/featured.png
-excerpt: ""
 tags: []
 gallery:
   - url: /assets/img/colecoes/in-brazilian-portuguese-you-dont-say/img-001.png

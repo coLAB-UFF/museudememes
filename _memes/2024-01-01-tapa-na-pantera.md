@@ -25,7 +25,6 @@ sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
 featured_image: /assets/img/colecoes/tapa-na-pantera/featured.jpg
 data_incorporacao_pendente: true
-excerpt: ""
 tags: []
 gallery:
   - url: /assets/img/colecoes/tapa-na-pantera/img-001.jpg

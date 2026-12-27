@@ -27,7 +27,6 @@ header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
 featured_image: /assets/img/colecoes/copa-do-mundo-de-2018/featured.jpg
-excerpt: ""
 tags: []
 gallery:
   - url: /assets/img/colecoes/copa-do-mundo-de-2018/img-001.jpg

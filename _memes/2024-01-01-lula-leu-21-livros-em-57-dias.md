@@ -23,7 +23,6 @@ header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
 featured_image: /assets/img/colecoes/lula-leu-21-livros-em-57-dias/featured.jpg
-excerpt: ""
 tags: []
 gallery:
   - url: /assets/img/colecoes/lula-leu-21-livros-em-57-dias/img-001.png

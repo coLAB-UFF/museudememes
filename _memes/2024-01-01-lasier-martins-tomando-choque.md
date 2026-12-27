@@ -24,7 +24,6 @@ header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
 featured_image: /assets/img/colecoes/lasier-martins-tomando-choque/featured.jpeg
-excerpt: ""
 tags: []
 gallery:
   - url: /assets/img/colecoes/lasier-martins-tomando-choque/img-001.jpeg

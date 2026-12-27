@@ -22,7 +22,6 @@ header_style: overlay
 sidebar_position: right
 header_image: /assets/img/photos/bg5.webp
 featured_image: /assets/img/colecoes/stoned-fox/featured.jpg
-excerpt: ""
 tags: []
 gallery:
   - url: /assets/img/colecoes/stoned-fox/img-001.jpeg
