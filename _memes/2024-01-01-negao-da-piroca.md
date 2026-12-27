@@ -1,6 +1,6 @@
 ---
 layout: meme/verbete
-title: "Negão Da Piroca"
+title: "Negão do Zap"
 date: "2020-11-29 11:43:00 -0300"
 last_modified: ""
 author: "Guilherme Coelho"

@@ -12,7 +12,8 @@
         <div class="swiper-container blog grid-view mb-6" data-margin="30" data-dots="true" data-items-md="2" data-items-xs="1">
           <div class="swiper">
             <div class="swiper-wrapper">
-              {% for post in site.memes limit:8 %}
+              {% assign verbetes_home = site.memes | where_exp: "m", "m.ocultar_home != true" %}
+              {% for post in verbetes_home limit:8 %}
               <div class="swiper-slide">
                 <article>
                   <figure class="overlay overlay-1 hover-scale rounded mb-5">

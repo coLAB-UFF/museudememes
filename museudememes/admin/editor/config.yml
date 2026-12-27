@@ -51,6 +51,7 @@ collections:
     preview_path: "/museudememes/colecoes/{{filename}}/"
     fields:
       - {label: "Título", name: "title", widget: "string"}
+      - {label: "Ocultar da home", name: "ocultar_home", widget: "boolean", default: false, required: false, hint: "Marque para que este verbete não apareça na página inicial. Ele continua no acervo."}
       - {label: "Data de publicação", name: "date", widget: "datetime", date_format: "YYYY-MM-DD", time_format: false}
       - {label: "Última modificação", name: "last_modified", widget: "datetime", date_format: "YYYY-MM-DD", time_format: false, required: false}
       - {label: "Curador(a)", name: "author", widget: "string"}
