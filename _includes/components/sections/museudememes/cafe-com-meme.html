@@ -12,17 +12,17 @@
         <a href="{{ '/museudememes/cafe-com-meme/' | relative_url }}" class="btn btn-primary rounded-pill">Ver Todos os Packs</a>
       </div>
       <div class="col-lg-8">
-        <div class="swiper-container blog grid-view" data-margin="24" data-dots="true" data-items-md="3" data-items-xs="2">
+        <div class="swiper-container blog grid-view" data-margin="24" data-dots="true" data-items-md="2" data-items-xs="1">
           <div class="swiper">
             <div class="swiper-wrapper">
               {% for pack in destaque limit: 2 %}
               <div class="swiper-slide">
                 <article>
-                  <figure class="overlay overlay-1 hover-scale rounded mb-3" style="aspect-ratio:5/4;">
+                  <figure class="overlay overlay-1 hover-scale rounded mb-5" style="aspect-ratio:5/4;">
                     <a href="{{ pack.url | relative_url }}" style="display:block; height:100%;">{% include components/packs/capa.html pack=pack %}</a>
                     <figcaption><h5 class="from-top mb-0">Ver Pack</h5></figcaption>
                   </figure>
-                  <h3 class="h6 mb-0"><a class="link-dark" href="{{ pack.url | relative_url }}">{{ pack.title }}</a></h3>
+                  <h3 class="post-title h5 mt-1 mb-3"><a class="link-dark" href="{{ pack.url | relative_url }}">{{ pack.title }}</a></h3>
                 </article>
               </div>
               {% endfor %}
