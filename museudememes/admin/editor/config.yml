@@ -113,7 +113,7 @@ collections:
     fields:
       - {label: "Título do pack", name: "title", widget: "string"}
       - {label: "Número do pack", name: "numero", widget: "number", value_type: "int", required: false, hint: "Aparece sobre a capa padrão (#1, #2…). Em branco, segue a ordem de criação."}
-      - {label: "Destacar na home", name: "destaque", widget: "boolean", default: false, required: false, hint: "A home mostra dois packs: primeiro os destacados, depois os mais recentes."}
+      - {label: "Destacar na home", name: "destaque", widget: "boolean", default: false, required: false, hint: "No carrossel da home, os destacados aparecem primeiro, depois os mais recentes."}
       - {label: "Data de criação do pack", name: "date", widget: "datetime", date_format: "YYYY-MM-DD", time_format: false}
       - {label: "Curadores(as)", name: "author", widget: "list", required: false, label_singular: "Curador(a)", field: {label: "Nome", name: "nome", widget: "string"}}
       - {label: "Palavras-Chave", name: "palavras_chaves", widget: "list", required: false}
