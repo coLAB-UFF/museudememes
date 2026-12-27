@@ -1,0 +1,64 @@
+{% comment %} Carrossel no estilo do Instagram: imagens, GIFs e vídeos curtos (page.midias). {% endcomment %}
+<div class="ig" role="region" aria-roledescription="carrossel" aria-label="Memes do pack {{ page.title }}" tabindex="0">
+  <div class="ig-frame">
+    <div class="ig-track">
+      {% for item in page.midias %}
+      {% assign ext = item | split: "." | last | downcase %}
+      <div class="ig-slide" data-src="{{ item | relative_url }}">
+        {% if ext == "mp4" or ext == "webm" %}
+        <video src="{{ item | relative_url }}" controls muted loop playsinline preload="metadata"></video>
+        {% else %}
+        <img src="{{ item | relative_url }}" alt="{{ page.title }} ({{ forloop.index }} de {{ forloop.length }})" loading="lazy">
+        {% endif %}
+      </div>
+      {% endfor %}
+    </div>
+    <button type="button" class="ig-nav ig-prev" aria-label="Anterior" hidden><i class="uil uil-angle-left"></i></button>
+    <button type="button" class="ig-nav ig-next" aria-label="Próximo"><i class="uil uil-angle-right"></i></button>
+    <span class="ig-count" aria-live="polite">1/{{ page.midias.size }}</span>
+  </div>
+  <div class="ig-dots" aria-hidden="true">{% for item in page.midias %}<span{% if forloop.first %} class="on"{% endif %}></span>{% endfor %}</div>
+</div>
+<style>
+  .ig { max-width: 520px; margin: 0 auto 1.5rem; }
+  .ig-frame { position: relative; border-radius: .75rem; overflow: hidden; background: #2a2740; }
+  .ig-track { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
+  .ig-track::-webkit-scrollbar { display: none; }
+  .ig-slide { flex: 0 0 100%; aspect-ratio: 4/5; scroll-snap-align: start; scroll-snap-stop: always; display: flex; align-items: center; justify-content: center; }
+  .ig-slide img, .ig-slide video { width: 100%; height: 100%; object-fit: contain; }
+  .ig-nav { position: absolute; top: 50%; transform: translateY(-50%); width: 2rem; height: 2rem; border: 0; border-radius: 50%; background: rgba(255,255,255,.88); color: #2a2740; font-size: 1.3rem; line-height: 1; padding: 0; display: flex; align-items: center; justify-content: center; }
+  .ig-nav[hidden] { display: none; }
+  .ig-prev { left: .6rem; } .ig-next { right: .6rem; }
+  .ig-count { position: absolute; top: .6rem; right: .6rem; background: rgba(0,0,0,.6); color: #fff; border-radius: 1rem; padding: .1rem .6rem; font-size: .75rem; }
+  .ig-dots { display: flex; flex-wrap: wrap; justify-content: center; gap: .3rem; margin-top: .75rem; }
+  .ig-dots span { width: .4rem; height: .4rem; border-radius: 50%; background: rgba(67,63,98,.25); }
+  .ig-dots span.on { background: #433f62; }
+</style>
+<script>
+(function () {
+  var root = document.querySelector('.ig'), track = root.querySelector('.ig-track');
+  var slides = track.children, dots = root.querySelectorAll('.ig-dots span');
+  var prev = root.querySelector('.ig-prev'), next = root.querySelector('.ig-next'), count = root.querySelector('.ig-count');
+  var still = window.matchMedia('(prefers-reduced-motion: reduce)').matches, atual = -1;
+  function show(i) {
+    if (i === atual) return;
+    atual = i;
+    prev.hidden = i === 0; next.hidden = i === slides.length - 1;
+    count.textContent = (i + 1) + '/' + slides.length;
+    Array.prototype.forEach.call(dots, function (d, n) { d.classList.toggle('on', n === i); });
+    Array.prototype.forEach.call(slides, function (s, n) {
+      var v = s.querySelector('video'); if (!v) return;
+      if (n === i && !still) v.play().catch(function () {}); else v.pause();
+    });
+  }
+  function go(i) { track.scrollTo({ left: Math.max(0, Math.min(slides.length - 1, i)) * track.clientWidth, behavior: still ? 'auto' : 'smooth' }); }
+  track.addEventListener('scroll', function () { show(Math.round(track.scrollLeft / track.clientWidth)); }, { passive: true });
+  prev.addEventListener('click', function () { go(atual - 1); });
+  next.addEventListener('click', function () { go(atual + 1); });
+  root.addEventListener('keydown', function (e) {
+    if (e.key === 'ArrowLeft') { e.preventDefault(); go(atual - 1); }
+    if (e.key === 'ArrowRight') { e.preventDefault(); go(atual + 1); }
+  });
+  show(0);
+}());
+</script>

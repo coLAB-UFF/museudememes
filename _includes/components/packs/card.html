@@ -1,0 +1,14 @@
+<article class="card h-100 border-0 shadow-sm">
+  <figure class="card-img-top overlay overlay-1 hover-scale rounded-top mb-0" style="overflow:hidden; aspect-ratio:5/4;">
+    <a href="{{ include.pack.url | relative_url }}">{% include components/packs/capa.html pack=include.pack %}</a>
+    <figcaption><h5 class="from-top mb-0">Ver Pack</h5></figcaption>
+  </figure>
+  <div class="card-body p-5 flex-grow-1">
+    <h3 class="h5 mb-2"><a class="link-dark" href="{{ include.pack.url | relative_url }}">{{ include.pack.title }}</a></h3>
+    {% assign resumo = include.pack.descricao_geral | markdownify | strip_html | strip_newlines | strip %}
+    {% if resumo != "" %}<p class="fs-sm mb-0">{{ resumo | truncate: 130 }}</p>{% endif %}
+  </div>
+  <div class="card-footer bg-pale-primary border-0 px-5 py-3 text-end">
+    <a href="{{ include.pack.url | relative_url }}" class="btn btn-sm btn-primary rounded-pill">Ver Pack</a>
+  </div>
+</article>

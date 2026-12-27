@@ -1,0 +1,21 @@
+---
+layout: null
+permalink: /museudememes/cafe-com-meme/data.json
+---
+[
+{%- for m in site.packs -%}
+{%- assign img = m.featured_image | default: "" -%}
+{%- if img == "" -%}{%- assign img = "/assets/img/packs/capa-padrao.png" -%}{%- endif -%}
+{
+"t": {{ m.title | jsonify }},
+"u": {{ m.url | relative_url | jsonify }},
+"i": {{ img | relative_url | jsonify }},
+"d": {{ m.date | date: "%Y-%m-%dT%H:%M" | jsonify }},
+"a": {{ m.date | date: "%Y" | jsonify }},
+"c": {{ m.author | jsonify }},
+"n": {% if m.featured_image and m.featured_image != "" %}""{% else %}"{% include components/packs/numero.html pack=m %}"{% endif %},
+"k": {{ m.palavras_chaves | jsonify }},
+"x": {{ m.descricao_geral | markdownify | strip_html | strip_newlines | strip | truncate: 130 | jsonify }}
+}{% unless forloop.last %},{% endunless %}
+{%- endfor -%}
+]

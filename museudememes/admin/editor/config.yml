@@ -100,6 +100,36 @@ collections:
       - {label: "Layout", name: "layout", widget: "hidden", default: "meme/verbete"}
 
 
+  # ── CAFÉ COM MEME — Packs ────────────────────────────────────────────────
+  - name: "packs"
+    label: "Café com Meme"
+    label_singular: "Pack"
+    folder: "_packs"
+    create: true
+    media_folder: "/assets/img/packs"
+    public_folder: "/assets/img/packs"
+    slug: "{{slug}}"
+    preview_path: "/museudememes/cafe-com-meme/{{slug}}/"
+    fields:
+      - {label: "Título do pack", name: "title", widget: "string"}
+      - {label: "Número do pack", name: "numero", widget: "number", value_type: "int", required: false, hint: "Usado na capa padrão (Café com Meme #N). Em branco, segue a ordem de criação."}
+      - {label: "Destacar na home", name: "destaque", widget: "boolean", default: false, required: false, hint: "A home mostra dois packs: primeiro os destacados, depois os mais recentes."}
+      - {label: "Data de criação do pack", name: "date", widget: "datetime", date_format: "YYYY-MM-DD", time_format: false}
+      - {label: "Curadores(as)", name: "author", widget: "list", required: false, label_singular: "Curador(a)", field: {label: "Nome", name: "nome", widget: "string"}}
+      - {label: "Palavras-Chave", name: "palavras_chaves", widget: "list", required: false}
+      - {label: "Imagem em Destaque", name: "featured_image", widget: "image", required: false, hint: "Em branco, usa a capa padrão violeta com o logo do museu."}
+      - {label: "Descrição Geral", name: "descricao_geral", widget: "markdown", required: false}
+      - {label: "Frase motivacional", name: "frase", widget: "text", required: false, hint: "Aparece em destaque, como citação."}
+      - label: "Imagens, GIFs e vídeos do pack"
+        name: "midias"
+        widget: "file"
+        multiple: true
+        accept: "image/*,video/mp4,video/webm"
+        media_libraries: {default: {config: {max_file_size: 26214400}}}
+        hint: "Selecione ou arraste vários arquivos de uma vez. Eles formam o carrossel, na ordem da lista. Vídeos curtos em MP4 ou WebM, até 25 MB por arquivo."
+      - {label: "Layout", name: "layout", widget: "hidden", default: "packs/pack"}
+
+
   # ── 2. ENSAIOS E ARTIGOS — Blog ──────────────────────────────────────────
   - name: "posts"
     label: "Ensaios e Artigos"

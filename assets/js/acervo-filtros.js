@@ -9,6 +9,8 @@
   if (!DATA_URL || !grid || !facetsEl) return;
 
   var PER_PAGE = 12, WINDOW = 10;
+  var PACKS = script.getAttribute('data-tipo') === 'packs';
+  var NOME = PACKS ? 'pack' : 'verbete';
   var FACETS = [
     { id: 'ano', label: 'Ano de origem', field: 'a', kind: 'year' },
     { id: 'formato', label: 'Formato', field: 'f' },
@@ -16,6 +18,12 @@
     { id: 'criador', label: 'Criador', field: 'c' },
     { id: 'categoria', label: 'Categoria', field: 'g' },
     { id: 'tema', label: 'Tema', field: 'e' },
+    { id: 'palavras', label: 'Palavras-chave', field: 'k' }
+  ];
+
+  if (PACKS) FACETS = [
+    { id: 'ano', label: 'Ano de criação', field: 'a', kind: 'year' },
+    { id: 'curador', label: 'Curador(a)', field: 'c' },
     { id: 'palavras', label: 'Palavras-chave', field: 'k' }
   ];
 
@@ -55,7 +63,7 @@
     state.q = p.get('q') || '';
     FACETS.forEach(function (f) {
       state.sel[f.id] = {};
-      (p.get(f.id) || '').split('|').forEach(function (v) { if (v) state.sel[f.id][v] = 1; });
+      (p.get(f.id) || '').split('|').forEach(function (v) { if (v) state.sel[f.id][key(v)] = 1; });
     });
     state.page = Math.max(1, parseInt(p.get('pagina') || '1', 10) || 1);
   }
@@ -89,6 +97,15 @@
   }
 
   function card(m) {
+    if (PACKS) return '<div class="col-md-6"><article class="card h-100 border-0 shadow-sm">' +
+      '<figure class="card-img-top overlay overlay-1 hover-scale rounded-top mb-0" style="overflow:hidden; aspect-ratio:5/4;">' +
+      '<a href="' + esc(m.u) + '">' + (m.n ? '<span style="display:block; position:relative; width:100%; height:100%; container-type:inline-size;">' : '') +
+      '<img src="' + esc(m.i) + '" alt="' + esc(m.t) + '" loading="lazy" style="width:100%; height:100%; object-fit:cover;">' +
+      (m.n ? '<span style="position:absolute; left:0; right:0; bottom:8%; text-align:center; color:#fff; font-weight:700; font-size:7.6cqw; line-height:1.2;">Café com Meme #' + esc(m.n) + '</span></span>' : '') + '</a>' +
+      '<figcaption><h5 class="from-top mb-0">Ver Pack</h5></figcaption></figure>' +
+      '<div class="card-body p-5 flex-grow-1"><h3 class="h5 mb-2"><a class="link-dark" href="' + esc(m.u) + '">' + esc(m.t) + '</a></h3>' +
+      (m.x ? '<p class="fs-sm mb-0">' + esc(m.x) + '</p>' : '') + '</div>' +
+      '<div class="card-footer bg-pale-primary border-0 px-5 py-3 text-end"><a href="' + esc(m.u) + '" class="btn btn-sm btn-primary rounded-pill">Ver Pack</a></div></article></div>';
     function info(rotulo, valor, largo) {
       return valor ? '<div' + (largo ? ' class="acervo-meta-largo"' : '') + '><dt>' + rotulo + '</dt><dd>' + esc(valor) + '</dd></div>' : '';
     }
@@ -132,10 +149,10 @@
     var total = Math.max(1, Math.ceil(list.length / PER_PAGE));
     if (state.page > total) state.page = total;
     var slice = list.slice((state.page - 1) * PER_PAGE, state.page * PER_PAGE);
-    var head = '<p class="fs-sm text-muted mb-4" id="acervo-contagem">' + list.length + ' verbete' + (list.length === 1 ? '' : 's') + '</p>';
+    var head = '<p class="fs-sm text-muted mb-4" id="acervo-contagem">' + list.length + ' ' + NOME + (list.length === 1 ? '' : 's') + '</p>';
     grid.innerHTML = head + (slice.length
       ? '<div class="row g-6">' + slice.map(card).join('') + '</div>'
-      : '<p class="lead">Nenhum verbete encontrado com esses filtros.</p>');
+      : '<p class="lead">' + (items.length ? 'Nenhum ' + NOME + ' encontrado com esses filtros.' : 'Nenhum ' + NOME + ' publicado ainda. Volte em breve.') + '</p>');
     pagEl.innerHTML = pager(total);
     renderChips();
     var clear = document.getElementById('acervo-limpar');

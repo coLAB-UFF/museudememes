@@ -1,0 +1,124 @@
+---
+layout: default
+---
+
+<div class="content-wrapper">
+  <!-- HEADER -->
+  <header class="wrapper bg-white">
+    {% include components/navbar/navbar.html
+        classList="center-nav navbar-light"
+        centerNav=true
+        otherClassList="w-100 d-flex ms-auto"
+        otherBtn=true
+        otherBtnClassList="btn btn-sm btn-primary rounded"
+        otherBtnText="Área Restrita"
+        otherBtnLink="/museudememes/admin"
+    %}
+  </header>
+  <!-- /header -->
+
+  <!-- HEADER VERBETE: título esquerda + feature image direita -->
+  <section class="wrapper bg-soft-primary">
+    <div class="container pt-10 pb-10 pt-md-14 pb-md-12">
+      <div class="row align-items-center gx-lg-8">
+
+        <!-- TÍTULO (esquerda) -->
+        <div class="col-lg-7">
+          <div class="post-header">
+            <div class="post-category text-line"><a href="{{ '/museudememes/cafe-com-meme/' | relative_url }}" class="hover">Café com Meme</a></div>
+            <h1 class="display-1 mb-3">{{ page.title }}</h1>
+            {% if page.description %}
+            <p class="lead">{{ page.description }}</p>
+            {% endif %}
+          </div>
+        </div>
+        <!-- /col -->
+
+        <div class="col-lg-5 mt-8 mt-lg-0">
+          <div class="rounded overflow-hidden" style="aspect-ratio:5/4;">{% include components/packs/capa.html pack=page %}</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrapper bg-light wrapper-border">
+    <div class="container py-10 pb-14 pb-md-16">
+      <div class="row gx-lg-8 gx-xl-12">
+        <div class="col-lg-8">
+          {% assign descricao = page.descricao_geral | strip %}
+          {% if descricao != "" %}
+          <div class="verbete-content mb-6"><h2>Descrição Geral</h2>{{ descricao | markdownify }}</div>
+          {% endif %}
+          {% if page.frase and page.frase != "" %}
+          <blockquote class="fs-lg my-8 rounded p-5 bg-pale-primary" style="border-left:4px solid #433f62; border-radius:0 !important;">
+            <p class="mb-0 fst-italic">“{{ page.frase }}”</p>
+          </blockquote>
+          {% endif %}
+          {% if page.midias and page.midias.size > 0 %}
+          {% include components/packs/carousel.html %}
+          <button type="button" id="pack-baixar" class="btn btn-primary rounded-pill btn-icon btn-icon-start" data-nome="{{ page.slug | default: page.title | slugify }}">
+            <i class="uil uil-download-alt"></i> <span>Baixar pack</span>
+          </button>
+          <p id="pack-status" class="fs-sm mt-2 mb-0" aria-live="polite"></p>
+          <p class="fs-xs text-muted mt-4 mb-0">Os direitos autorais das imagens e vídeos não pertencem ao #MUSEUdeMEMES e permanecem com seus respectivos titulares. Disponibilizamos este conteúdo com base na cláusula de uso justo, para fins de caráter científico e extensionista.</p>
+          {% endif %}
+        </div>
+        <aside class="col-lg-4 mt-8 mt-lg-0">
+          <div class="card bg-soft-primary border-0 rounded p-5" style="position:sticky;top:84px;">
+            <h4 class="mb-4">Informações Gerais</h4>
+            <ul class="list-unstyled mb-0">
+              <li class="mb-4"><h6 class="fs-14 text-uppercase text-muted mb-1">Título do pack</h6><span class="fs-sm">{{ page.title }}</span></li>
+              {% assign curadores = page.author | join: ", " %}
+              {% if curadores != "" %}<li class="mb-4"><h6 class="fs-14 text-uppercase text-muted mb-1">Curador(a)</h6><span class="fs-sm">{{ curadores }}</span></li>{% endif %}
+              <li class="mb-4"><h6 class="fs-14 text-uppercase text-muted mb-1">Data de criação</h6><span class="fs-sm">{% include components/meme/data-pt.html d=page.date %}</span></li>
+              {% if page.palavras_chaves and page.palavras_chaves.size > 0 %}
+              <li><h6 class="fs-14 text-uppercase text-muted mb-2">Palavras-chave</h6>
+                <div class="d-flex flex-wrap gap-1">{% for tag in page.palavras_chaves %}<a href="{{ '/museudememes/cafe-com-meme/' | relative_url }}?palavras={{ tag | downcase | url_encode }}" class="badge bg-pale-primary text-primary fw-normal text-decoration-none">{{ tag }}</a>{% endfor %}</div>
+              </li>
+              {% endif %}
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  {% if page.midias and page.midias.size > 0 %}
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+  <script>
+  (function () {
+    var btn = document.getElementById('pack-baixar'), status = document.getElementById('pack-status');
+    btn.addEventListener('click', function () {
+      var links = document.querySelectorAll('.ig-slide');
+      btn.disabled = true; status.textContent = 'Preparando o arquivo…';
+      var zip = new JSZip();
+      Promise.all(Array.prototype.map.call(links, function (a, i) {
+        var ext = (a.dataset.src.split('?')[0].match(/\.\w+$/) || ['.jpg'])[0];
+        return fetch(a.dataset.src).then(function (r) { if (!r.ok) throw new Error(r.status); return r.blob(); })
+          .then(function (blob) { zip.file(btn.dataset.nome + '-' + String(i + 1).padStart(2, '0') + ext, blob); });
+      })).then(function () { return zip.generateAsync({ type: 'blob' }); }).then(function (blob) {
+        var link = document.createElement('a');
+        link.href = URL.createObjectURL(blob); link.download = btn.dataset.nome + '.zip';
+        document.body.appendChild(link); link.click(); link.remove();
+        status.textContent = '';
+      }).catch(function () { status.textContent = 'Não foi possível gerar o arquivo. Tente novamente.'; })
+        .then(function () { btn.disabled = false; });
+    });
+  }());
+  </script>
+  {% endif %}
+
+  {% include components/meme/curador.html rotulo_data="Pack criado em" %}
+
+  <!-- FOOTER -->
+  {% include components/footer/footer.html
+    style="default"
+    bg_color="bg-primary"
+    text_color="text-inverse"
+    widget_title_class="text-white"
+    container_padding="pt-14 pb-13 pt-md-16 pb-md-15"
+    cta=false
+  %}
+  <!-- /footer -->
+</div>
+<!-- /.content-wrapper -->

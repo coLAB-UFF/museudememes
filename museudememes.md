@@ -201,6 +201,7 @@ blog2:
 {% include components/sections/museudememes/features-3.html %}
 {% include components/sections/demo5/video.html %}
 {% include components/sections/museudememes/blog-section-2.html %}
+{% include components/sections/museudememes/cafe-com-meme.html %}
 
 <section class="wrapper bg-light">
   <div class="container pt-14 pb-6 pt-md-17">

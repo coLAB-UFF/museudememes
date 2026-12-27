@@ -41,6 +41,8 @@ main:
     items:
       - title: "Nossas Coleções"
         url: /museudememes/acervo/
+      - title: "Café com Meme"
+        url: /museudememes/cafe-com-meme/
       - title: "Enviar Doação"
         url: /museudememes/enviar-doacao/
 

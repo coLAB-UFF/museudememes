@@ -1,0 +1,2 @@
+{%- assign _ordem = site.packs | sort: "date" -%}
+{%- for _p in _ordem -%}{%- if _p.url == include.pack.url -%}{{- include.pack.numero | default: forloop.index -}}{%- endif -%}{%- endfor -%}

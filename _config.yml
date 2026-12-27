@@ -80,6 +80,9 @@ collections:
   memes:
     output: true
     permalink: /museudememes/colecoes/:path/
+  packs:
+    output: true
+    permalink: /museudememes/cafe-com-meme/:path/
   exhibitions:
     output: true
     permalink: /museudememes/exposicoes/:path/
@@ -112,6 +115,13 @@ defaults:
       type: "memes"
     values:
       layout: "meme/verbete"
+      custom_color: museudememes
+      custom_font: space
+  - scope:
+      path: ""
+      type: "packs"
+    values:
+      layout: "packs/pack"
       custom_color: museudememes
       custom_font: space
   - scope:

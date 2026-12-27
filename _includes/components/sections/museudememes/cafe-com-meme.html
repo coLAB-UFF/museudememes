@@ -1,0 +1,24 @@
+{% assign recentes = site.packs | sort: "date" | reverse %}
+{% if recentes.size > 0 %}
+{% assign destacados = recentes | where: "destaque", true %}
+{% assign outros = recentes | where_exp: "p", "p.destaque != true" %}
+{% assign destaque = destacados | concat: outros %}
+<section class="wrapper bg-soft-primary">
+  <div class="container py-14 py-md-16">
+    <div class="d-flex flex-wrap align-items-end justify-content-between gap-3 mb-8">
+      <div>
+        <h2 class="display-4 mb-2">Café com Meme</h2>
+        <p class="lead fs-lg mb-0">Packs de memes selecionados pela nossa curadoria.</p>
+      </div>
+      <a href="{{ '/museudememes/cafe-com-meme/' | relative_url }}" class="btn btn-primary rounded-pill">Ver Todos os Packs</a>
+    </div>
+    <div class="swiper-container blog grid-view" data-margin="30" data-dots="true" data-items-md="2" data-items-xs="1">
+      <div class="swiper">
+        <div class="swiper-wrapper">
+          {% for pack in destaque limit: 2 %}<div class="swiper-slide">{% include components/packs/card.html pack=pack %}</div>{% endfor %}
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+{% endif %}

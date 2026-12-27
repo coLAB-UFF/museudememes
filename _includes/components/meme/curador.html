@@ -18,7 +18,7 @@
       <div class="d-flex flex-wrap align-items-center column-gap-6 row-gap-1 fs-sm" style="color: #6b617f;">
         <p class="mb-0">
           <i class="uil uil-archive me-1"></i>
-          Incorporado ao acervo em: <strong class="text-dark">{% include components/meme/data-pt.html d=data_incorporacao %}</strong>
+          {{ include.rotulo_data | default: 'Incorporado ao acervo em' }}: <strong class="text-dark">{% include components/meme/data-pt.html d=data_incorporacao %}</strong>
         </p>
         <p class="mb-0">
           <i class="uil uil-history me-1"></i>
