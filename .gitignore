@@ -21,3 +21,4 @@ worker/.wrangler
 worker/.dev.vars
 _deploy
 admin-app/*.tsbuildinfo
+__pycache__/
