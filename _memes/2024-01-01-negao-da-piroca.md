@@ -1,63 +1,66 @@
 ---
-layout: meme/verbete
-title: "Negão do Zap"
-date: "2020-11-29 11:43:00 -0300"
-last_modified: ""
+title: Negão do Zap
+ocultar_home: true
+date: 2020-11-29 11:43:00 -0300
+last_modified: ''
 author:
-  - "Guilherme Coelho"
-moldura: ""
-category: ""
+  - Guilherme Coelho
 categoria: []
-tema: ""
-ano_origem: "2012"
+tema: ''
+ano_origem: '2012'
 formato:
-  - "Vídeo viral"
-  - "Paródia"
-criador: "Wardy Joubert III"
+  - Vídeo viral
+  - Paródia
+criador: Wardy Joubert III
 plataforma:
-  - "Reddit"
-  - "4chan"
-  - "WhatsApp"
-  - "Instagram"
-  - "Twitter"
-  - "Facebook"
+  - Reddit
+  - 4chan
+  - WhatsApp
+  - Instagram
+  - Twitter
+  - Facebook
 palavras_chaves:
-  - "instagram"
-  - "facebook"
-  - "twitter"
-featured: false
-header_style: overlay
-sidebar_position: right
-header_image: /assets/img/photos/bg5.webp
-featured_image: /assets/img/colecoes/negao-da-piroca/featured.png
+  - instagram
+  - facebook
+  - twitter
 tags: []
+featured_image: /assets/img/colecoes/negao-da-piroca/featured.png
+descricao_geral: ''
+por_que_importa: ''
 gallery:
   - url: /assets/img/colecoes/negao-da-piroca/img-001.png
-    alt: ""
+    alt: ''
   - url: /assets/img/colecoes/negao-da-piroca/img-002.png
-    alt: ""
+    alt: ''
   - url: /assets/img/colecoes/negao-da-piroca/img-003.png
-    alt: ""
+    alt: ''
   - url: /assets/img/colecoes/negao-da-piroca/img-004.png
-    alt: ""
+    alt: ''
   - url: /assets/img/colecoes/negao-da-piroca/img-005.png
-    alt: ""
+    alt: ''
   - url: /assets/img/colecoes/negao-da-piroca/img-006.png
-    alt: ""
+    alt: ''
   - url: /assets/img/colecoes/negao-da-piroca/img-007.png
-    alt: ""
+    alt: ''
   - url: /assets/img/colecoes/negao-da-piroca/img-008.png
-    alt: ""
+    alt: ''
   - url: /assets/img/colecoes/negao-da-piroca/img-009.png
-    alt: ""
+    alt: ''
   - url: /assets/img/colecoes/negao-da-piroca/img-010.png
-    alt: ""
+    alt: ''
   - url: /assets/img/colecoes/negao-da-piroca/img-011.png
-    alt: ""
+    alt: ''
   - url: /assets/img/colecoes/negao-da-piroca/img-012.png
-    alt: ""
+    alt: ''
   - url: /assets/img/colecoes/negao-da-piroca/img-013.png
-    alt: ""
+    alt: ''
+layout: meme/verbete
+category: ''
+featured: false
+header_image: /assets/img/photos/bg5.webp
+header_style: overlay
+moldura: ''
+sidebar_position: right
 ---
 
 ## Origem
