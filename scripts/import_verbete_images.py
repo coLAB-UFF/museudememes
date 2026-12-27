@@ -123,18 +123,18 @@ def main():
         if not feat: nofeat.append(slug)
         stats["verbetes"] += 1; stats["imgs"] += len(gal) + (1 if feat else 0)
         if "--apply" not in args: continue
-        d = ROOT / ASSETS.lstrip("/") / slug
+        folder = "nao-sufoque-o-artista" if slug == "__trashed-2" else slug  # Jekyll ignora pastas iniciadas por "_"
         txt = f.read_text()
         m = re.match(r"---\n(.*?)\n---\n", txt, re.S)
         fm = m.group(1)
         if feat:
-            rel = f"{ASSETS}/{slug}/featured{ext_of(feat)}"
+            rel = f"{ASSETS}/{folder}/featured{ext_of(feat)}"
             if download(feat, ROOT / rel.lstrip("/")):
                 fm = re.sub(r"^featured_image:.*$", f"featured_image: {rel}", fm, flags=re.M)
             else: stats["fail"] += 1; print("falha featured", slug, feat, flush=True)
         items = []
         for i, g in enumerate(gal, 1):
-            rel = f"{ASSETS}/{slug}/img-{i:03d}{ext_of(g)}"
+            rel = f"{ASSETS}/{folder}/img-{i:03d}{ext_of(g)}"
             if download(g, ROOT / rel.lstrip("/")): items.append(rel)
             else: stats["fail"] += 1; print("falha galeria", slug, g, flush=True)
         if items:
