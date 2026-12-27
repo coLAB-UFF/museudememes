@@ -57,6 +57,8 @@ jobs:
           export -f fix_assets
           # Páginas do museudememes
           find _site/museudememes -name "*.html" -exec bash -c 'fix_assets "$1"' _ {} \;
+          # JSON do acervo: os cartões filtrados são montados no navegador a partir dele
+          fix_assets _site/museudememes/acervo/data.json
           # Página 404 (fica na raiz do _site, fora de museudememes/)
           [ -f _site/404.html ] && fix_assets _site/404.html
 
