@@ -56,5 +56,5 @@ export interface DadosResponse {
 
 export interface SiteStats {
   generated_at: string
-  counts: Record<'verbetes' | 'ensaios' | 'exposicoes' | 'equipe' | 'thesaurus' | 'leituras', number>
+  counts: Record<'verbetes' | 'packs' | 'ensaios' | 'exposicoes' | 'equipe' | 'thesaurus' | 'leituras', number>
 }

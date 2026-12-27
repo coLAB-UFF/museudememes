@@ -1,7 +1,7 @@
 import { useState, type ReactNode } from 'react'
 import clsx from 'clsx'
 import {
-  BookMarked, BookOpen, ExternalLink, FileText, Landmark, LayoutDashboard, Library, LogOut, Menu, Newspaper, ShieldCheck, Users, X,
+  BookMarked, BookOpen, Coffee, ExternalLink, FileText, Landmark, LayoutDashboard, Library, LogOut, Menu, Newspaper, ShieldCheck, Users, X,
   type LucideIcon,
 } from 'lucide-react'
 import { NavLink, useLocation } from 'react-router-dom'
@@ -11,6 +11,7 @@ import { EDITOR_URL } from '@/lib/config'
 const CONTENT: { name: string; label: string; icon: LucideIcon }[] = [
   { name: 'pages', label: 'Páginas Estáticas', icon: FileText },
   { name: 'memes', label: 'Verbetes', icon: BookOpen },
+  { name: 'packs', label: 'Café com Meme', icon: Coffee },
   { name: 'posts', label: 'Ensaios e Artigos', icon: Newspaper },
   { name: 'exhibitions', label: 'Exposições', icon: Landmark },
   { name: 'equipe', label: 'Equipe e Autores', icon: Users },

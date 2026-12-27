@@ -1,6 +1,6 @@
 import { useQuery } from '@tanstack/react-query'
 import {
-  BookOpen, BookMarked, Database, FileSpreadsheet, Landmark, Library, Mail, Newspaper, Quote, Users,
+  BookOpen, Coffee, BookMarked, Database, FileSpreadsheet, Landmark, Library, Mail, Newspaper, Quote, Users,
   type LucideIcon,
 } from 'lucide-react'
 import { Card, Skeleton } from '@/components/ui'
@@ -43,6 +43,7 @@ export function DataWidget() {
 
   const tiles: Tile[] = [
     { label: 'Verbetes', icon: BookOpen, value: s?.verbetes, error: siteErr, loading: site.isLoading },
+    { label: 'Café com Meme', icon: Coffee, value: s?.packs, error: siteErr, loading: site.isLoading },
     { label: 'Ensaios e Artigos', icon: Newspaper, value: s?.ensaios, error: siteErr, loading: site.isLoading },
     { label: 'Exposições', icon: Landmark, value: s?.exposicoes, error: siteErr, loading: site.isLoading },
     { label: 'Equipe e Autores', icon: Users, value: s?.equipe, error: siteErr, loading: site.isLoading },
