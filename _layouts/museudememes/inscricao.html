@@ -1,0 +1,95 @@
+---
+layout: default
+custom_color: museudememes
+custom_font: space
+---
+<div class="content-wrapper">
+
+  <!-- NAVBAR -->
+  <header class="wrapper bg-white">
+    {% include components/navbar/navbar.html
+        classList="center-nav navbar-light"
+        centerNav=true
+        otherClassList="w-100 d-flex ms-auto"
+        otherBtn=true
+        otherBtnClassList="btn btn-sm btn-primary rounded"
+        otherBtnText="Área Restrita"
+        otherBtnLink="/museudememes/admin"
+    %}
+  </header>
+
+  <section style="background-color:#ede7f6;" class="py-12 py-md-14">
+    <div class="container text-center">
+      <div class="post-category text-line mb-3"><a href="{{ '/museudememes/clube/' | relative_url }}">Clube de Leitura</a></div>
+      <h1 class="display-4 mb-0">Participe da Sessão de Debate</h1>
+    </div>
+  </section>
+
+  <section class="wrapper bg-white">
+    <div class="container py-12 py-md-14">
+      <div class="row">
+        <div class="col-md-8 col-lg-6 mx-auto">
+          <p id="live-info" class="lead text-center" aria-live="polite">Carregando…</p>
+          <form id="live-form" hidden>
+            <label class="form-label" for="email">Seu e-mail</label>
+            <input type="email" class="form-control mb-3" id="email" name="email" required maxlength="120" autocomplete="email">
+            <input type="text" name="site" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute; left:-9999px;">
+            <div class="form-check mb-4">
+              <input class="form-check-input" type="checkbox" id="aceite" required>
+              <label class="form-check-label fs-sm" for="aceite">Quero participar desta sessão e receber, neste e-mail, os avisos e o boletim do #MUSEUdeMEMES e do coLAB. Posso sair quando quiser.</label>
+            </div>
+            <button type="submit" class="btn btn-primary rounded-pill w-100">Confirmar interesse</button>
+          </form>
+          <p id="live-status" class="text-center mt-4" role="status"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script>
+  (function () {
+    var SCRIPT = {{ site.data.clube.script_url | jsonify }};
+    var LIVES = '{{ "/museudememes/clube/lives.json" | relative_url }}';
+    var info = document.getElementById('live-info');
+    var form = document.getElementById('live-form');
+    var status = document.getElementById('live-status');
+    var slug = new URLSearchParams(location.search).get('leitura') || '';
+
+    function fechado(msg) { info.textContent = msg || 'Não há sessão com inscrições abertas para esta leitura.'; }
+
+    fetch(LIVES, { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (lives) {
+      var live = Object.prototype.hasOwnProperty.call(lives, slug) ? lives[slug] : null;
+      if (!SCRIPT || !live || Date.now() > Date.parse(live.inicio) + 7200000) return fechado();
+      var quando = new Date(live.inicio).toLocaleString('pt-BR', { timeZone: 'America/Sao_Paulo', dateStyle: 'long', timeStyle: 'short' });
+      info.textContent = live.titulo + ' — ' + quando + ', ' + (live.plataforma === 'instagram' ? 'no Instagram' : 'no Google Meet') + '.';
+      form.hidden = false;
+    }).catch(function () { fechado('Não foi possível carregar a sessão. Tente novamente em instantes.'); });
+
+    form.addEventListener('submit', function (ev) {
+      ev.preventDefault();
+      var botao = form.querySelector('button');
+      botao.disabled = true;
+      status.textContent = 'Enviando…';
+      var corpo = new URLSearchParams({ leitura: slug, email: form.email.value, site: form.site.value });
+      fetch(SCRIPT, { method: 'POST', body: corpo }).then(function (r) { return r.json(); }).then(function (res) {
+        status.textContent = res.mensagem;
+        if (res.ok) form.hidden = true; else botao.disabled = false;
+      }).catch(function () {
+        status.textContent = 'Não foi possível confirmar. Tente novamente.';
+        botao.disabled = false;
+      });
+    });
+  })();
+  </script>
+
+  <!-- FOOTER -->
+  {% include components/footer/footer.html
+      style="default"
+      bg_color="bg-primary"
+      text_color="text-inverse"
+      widget_title_class="text-white"
+      container_padding="pt-14 pb-13 pt-md-16 pb-md-15"
+      cta=false
+  %}
+
+</div>

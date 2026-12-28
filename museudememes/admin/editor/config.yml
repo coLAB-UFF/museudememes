@@ -332,6 +332,21 @@ collections:
         required: false
         hint: "Uma ou mais datas, no formato AAAA-MM-DD"
         field: {label: "Data", name: "data", widget: "string"}
+      - label: "Live da sessão de debate (opcional)"
+        name: "live"
+        widget: "object"
+        required: false
+        hint: "Preencha para exibir o botão “Participe da Sessão de Debate” na página desta leitura."
+        fields:
+          - {label: "Data", name: "data", widget: "datetime", date_format: "YYYY-MM-DD", time_format: false}
+          - {label: "Horário (de Brasília)", name: "hora", widget: "string", hint: "Formato 19:00", pattern: ['^([01]\d|2[0-3]):[0-5]\d$', "Use o formato 19:00"]}
+          - label: "Plataforma"
+            name: "plataforma"
+            widget: "select"
+            options:
+              - {label: "Instagram", value: "instagram"}
+              - {label: "Google Meet", value: "meet"}
+          - {label: "Link da live", name: "url", widget: "string", hint: "Cole o link do Meet ou do Instagram. Se o Instagram ainda não gerou link, use o do perfil.", pattern: ['^https://((www\.)?instagram\.com|meet\.google\.com)/.+', "Cole um link do Instagram ou do Google Meet"]}
       - {label: "Capa (mockup do livro)", name: "featured_image", widget: "image", hint: "Proporção 4:5 (recorte automático no site)"}
       - {label: "Sinopse", name: "sinopse", widget: "text"}
       - {label: "Nota do moderador (primeiro comentário)", name: "body", widget: "markdown"}

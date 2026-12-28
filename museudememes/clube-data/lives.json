@@ -1,0 +1,14 @@
+---
+layout: null
+permalink: /museudememes/clube/lives.json
+sitemap: false
+---
+{ {% assign primeiro = true %}{% for l in site.leituras %}{% if l.live and l.live.url and l.live.url != "" and l.live.data and l.live.hora %}{% unless primeiro %},{% endunless %}{% assign primeiro = false %}
+  {{ l.slug | jsonify }}: {
+    "titulo": {{ l.title | jsonify }},
+    "inicio": "{{ l.live.data | date: '%Y-%m-%d' }}T{{ l.live.hora }}:00-03:00",
+    "plataforma": {{ l.live.plataforma | jsonify }},
+    "url": {{ l.live.url | jsonify }},
+    "pagina": {{ l.url | prepend: "https://colab.meme" | jsonify }}
+  }{% endif %}{% endfor %}
+}

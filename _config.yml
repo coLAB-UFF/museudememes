@@ -161,6 +161,7 @@ exclude:
   - admin-app
   - worker
   - INSTRUCOES-INFRA.md
+  - scripts
 
 # LiveReload settings
 livereload_max_delay: 5
