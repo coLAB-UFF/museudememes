@@ -27,6 +27,7 @@
     id: 'galeria',
     label: 'Galeria de imagens',
     icon: 'photo_library',
+    trigger: 'button', // botão próprio na barra, ao lado do de imagem (sem o menu “Inserir”)
     fields: [
       { label: 'Imagens por linha', name: 'colunas', widget: 'select', default: 3, options: [1, 2, 3, 4, 5, 6, 8], hint: 'Vale para telas grandes.' },
       { label: 'Imagens', name: 'imagens', widget: 'image', multiple: true, hint: 'Pode arrastar várias de uma vez.' },
