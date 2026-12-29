@@ -8,9 +8,11 @@ Antes de começar:
 - entre no navegador com a conta do museu (uma janela anônima evita misturar contas);
 - compartilhe a planilha **coLAB Mailing** com essa conta, como **Editor**.
 
-## 1. Instalar o programa na planilha
-1. Abra a planilha coLAB Mailing.
-2. Menu **Extensões → Apps Script**.
+## 1. Criar o programa
+Crie um projeto **novo e separado**. Se a planilha já tiver um programa em Extensões → Apps Script, não mexa nele.
+
+1. Abra <https://script.google.com> com a conta do museu e clique em **Novo projeto**.
+2. Dê o nome **Clube de Leitura**.
 3. Apague o que estiver no arquivo `Code.gs` e cole todo o conteúdo de `scripts/clube-apps-script/Code.gs`.
 4. Clique em **Salvar** (ícone de disquete).
 

@@ -1,8 +1,9 @@
 /**
  * Inscrições nas sessões de debate do Clube de Leitura do #MUSEUdeMEMES.
- * Vive dentro da planilha coLAB Mailing (Extensões → Apps Script).
+ * Projeto próprio em script.google.com (não mexe nos outros programas da planilha).
  * Passo a passo: docs/clube-inscricoes.md
  */
+var PLANILHA_ID = '1YBVyShWdkpYJ_YCHlJXgkY-jjDtHydx3W5z_Am4k87Q'; // coLAB Mailing
 var LIVES_URL = 'https://colab.meme/museudememes/clube/lives.json';
 var ABA_MAILING = 'Página1';           // colunas: Nome, Instituição, Email, Data
 var ABA_CLUBE = 'Clube de Leitura';
@@ -108,7 +109,7 @@ function sair(email, token) {
   var trava = LockService.getScriptLock();
   trava.waitLock(20000);
   try {
-    [[abaClube_(), 0], [SpreadsheetApp.getActive().getSheetByName(ABA_MAILING), 2]].forEach(function (par) {
+    [[abaClube_(), 0], [planilha_().getSheetByName(ABA_MAILING), 2]].forEach(function (par) {
       var v = par[0].getDataRange().getValues();
       for (var i = v.length - 1; i >= 1; i--) {
         if (String(v[i][par[1]]).trim().toLowerCase() === email) par[0].deleteRow(i + 1);
@@ -135,8 +136,12 @@ function encerrada_(live) {
   return !(Date.now() <= Date.parse(live.inicio) + 7200000);
 }
 
+function planilha_() {
+  return SpreadsheetApp.openById(PLANILHA_ID);
+}
+
 function abaClube_() {
-  var planilha = SpreadsheetApp.getActive();
+  var planilha = planilha_();
   var aba = planilha.getSheetByName(ABA_CLUBE);
   if (!aba) {
     aba = planilha.insertSheet(ABA_CLUBE, planilha.getSheets().length);
@@ -147,7 +152,7 @@ function abaClube_() {
 }
 
 function incluirNoMailing_(email) {
-  var aba = SpreadsheetApp.getActive().getSheetByName(ABA_MAILING);
+  var aba = planilha_().getSheetByName(ABA_MAILING);
   var existe = aba.getDataRange().getValues().some(function (l) {
     return String(l[2]).trim().toLowerCase() === email;
   });
