@@ -6,9 +6,7 @@ last_modified: ""
 authors_line: "Viktor Chagas"
 authors:
   - "Viktor Chagas"
-categoria: "artigos"
 featured_image: /assets/img/blog/pesquisa-com-memes-definindo-o-corpus-atraves-de-clivagens-em-sequencia/featured.jpg
-excerpt: ""
 tags: []
 galeria_imagens: []
 ---

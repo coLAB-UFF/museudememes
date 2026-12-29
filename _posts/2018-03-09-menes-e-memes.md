@@ -6,9 +6,7 @@ last_modified: ""
 authors_line: "Viktor Chagas"
 authors:
   - "Viktor Chagas"
-categoria: "artigos"
 featured_image: /assets/img/blog/menes-e-memes/featured.jpg
-excerpt: ""
 tags:
   - "memes"
   - "menes"
@@ -44,6 +42,8 @@ galeria_imagens:
     alt: ""
   - url: /assets/img/blog/menes-e-memes/img-015.jpg
     alt: ""
+referencias: |-
+  Segev et al. “Families and Networks of Internet Memes: The Relationship Between Cohesiveness, Uniqueness, and Quiddity Concreteness", in: Journal of Computer-Mediated Communication
 ---
 
 Meme é um conceito criado por Richard Dawkins, um etólogo sul-africano, em 1976, para discutir o determinismo genético, em seu livro “O gene egoísta". Essa frase é pule de dez para todos os textos que se propõem a definir a origem dos memes. Mesmo quando sabemos que memes e memes de internet são ideias que correspondem a fenômenos radicalmente distintos, a menção a Dawkins é invariavelmente recorrente, como explicação causal de um sucessivo processo de reapropriações que culmina na transformação do conceito de meme em meme ele mesmo. Sabemos que os memes de internet, diferentemente dos memes de Dawkins, são materializados por uma mídia, e se constituem como uma linguagem comunicacional própria do ambiente social da web. Mas há ainda um outro falso cognato que tem despertado muita atenção. O que são, afinal, os menes? Este *post* é um exercício de reflexão em torno desse terceiro conceito.
@@ -101,9 +101,3 @@ A principal característica dos menes está presente na sua recusa em serem reco
 Dentre essas, porém, talvez a mais importante peculiaridade seja o fato de os menes são um fenômeno tipicamente brasileiro. Não há, até segunda ordem, expressão correspondente em outras culturas; não há, até segunda ordem, sites ou comunidades que procuram emular esta definição ou criar conteúdos similares aos menes brasileiros; não há sequer referência aos menes em enciclopédias e bases de dados internacionais, como o [Know Your Meme](http://knowyourmeme.com/) ou a [Encyclopedia Dramatica](https://encyclopediadramatica.rs/Main_Page). Os menes são, antes de tudo, um patrimônio nacional.
 
 ### *\* Este texto foi inspirado por uma entrevista concedida por mim ao blog Hashtag da Folha de S. Paulo, sobre a diferença entre memes e menes. A matéria resultante da entrevista foi publicada [aqui](http://hashtag.blogfolha.uol.com.br/2018/02/08/afinal-qual-a-diferenca-entre-meme-e-mene/).*
-
-## Referências
-
-### Segev et al. “Families and Networks of Internet Memes: The Relationship Between Cohesiveness, Uniqueness, and Quiddity Concreteness", in: Journal of Computer-Mediated Communication
-
-{% include components/blog/gallery.html id="galeria_imagens" %}

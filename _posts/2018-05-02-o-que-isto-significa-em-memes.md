@@ -7,9 +7,7 @@ authors_line: "Arran Rees & Mohandas Souza"
 authors:
   - "Arran Rees"
   - "Mohandas Souza"
-categoria: "artigos"
 featured_image: /assets/img/blog/o-que-isto-significa-em-memes/featured.png
-excerpt: ""
 tags:
   - "arran rees"
   - "museus virtuais"
@@ -167,5 +165,3 @@ Colecionar conteúdo de mídias sociais como objetos de museu é importante para
 Minha pesquisa de doutorado examina como o padrão existente de gerenciamento dos acervos de museus pode ser aplicado de forma bem sucedida a objetos digitais, usando o conteúdo de mídias sociais como o caso de uso primário. Se você está interessado ou trabalha com estes temas, eu adoraria saber sobre você…
 
 ### *\* Este artigo é baseado numa palestra dada no MCNx London, em fevereiro de 2018, posteriormente [publicada no MuseumID](http://museum-id.com/meme-social-media-becomes-part-museum-collection/), e traduzida, com autorização do autor, para publicação no #MUSEUdeMEMES. A tradução do inglês foi realizada por Mohandas Souza.*
-
-{% include components/blog/gallery.html id="galeria_imagens" %}

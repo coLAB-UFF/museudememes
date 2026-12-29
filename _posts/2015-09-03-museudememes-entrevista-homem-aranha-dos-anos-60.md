@@ -6,9 +6,7 @@ last_modified: ""
 authors_line: "Viktor Chagas"
 authors:
   - "Viktor Chagas"
-categoria: "entrevistas"
 featured_image: /assets/img/blog/museudememes-entrevista-homem-aranha-dos-anos-60/featured.jpg
-excerpt: ""
 tags:
   - "4chan"
   - "homem-aranha dos anos 60"
@@ -138,5 +136,3 @@ Homem-Aranha dos Anos 60 Sempre mantivemos as atividades da página como hobby,
 Homem-Aranha dos Anos 60 Eu diria que nosso maior inimigo, em relação ao futuro, é o próprio Facebook.  
 Posso dizer que, inicialmente alcançamos muita visibilidade, o personagem se tornou muito popular. Mas como é da natureza humana, ele caiu no “comum". Tivemos também alguns probleminhas com o Facebook, que tirou a página do ar por uma semana, nós contestamos, e recuperamos, mas perdemos muito do “potencial viral".  
 De modo geral, sempre gostei muito da reação positiva das pessoas com as postagens, de vê-las sorrindo com os conteúdos. Isso sempre foi uma das minhas maiores motivações como administrador, mas, como acredito que muitos donos de páginas sabem, apenas 10% dos leitores da página veem o conteúdo que você publica. O restante só consegue visualizar seu conteúdo se a página pagar por isso. Na prática, obtemos muito pouco retorno do conteúdo postado, e a frustração vem da constante diminuição dessa visibilidade, do número de pessoas alcançadas. Sempre usamos como slogan da página “Ajude o Homem Aranha a salvar a internet!", pois prezamos pela qualidade do conteúdo, mas o futuro é incerto…
-
-{% include components/blog/gallery.html id="galeria_imagens" %}

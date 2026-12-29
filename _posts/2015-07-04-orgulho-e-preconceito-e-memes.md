@@ -6,9 +6,7 @@ last_modified: ""
 authors_line: "Viktor Chagas"
 authors:
   - "Viktor Chagas"
-categoria: "artigos"
 featured_image: /assets/img/blog/orgulho-e-preconceito-e-memes/featured.jpg
-excerpt: ""
 tags:
   - "casamento homoafetivo"
   - "celebrate pride"
@@ -98,5 +96,3 @@ Note-se, também, que o meme originado pelo aplicativo CelebratePride não se re
 Esta compreensão nos lega uma abordagem sobre o universo dos memes que os enxerga como fruto de manifestações coletivas. Memes como este não são necessariamente divertidos e bem-humorados. São, antes de mais nada, ações populares politicamente orientadas. E, na política, como sabemos, muito embora a ambiguidade seja uma estratégia favorável em cenários *catch-all*, quando o meio nos impõe uma decisão binária, titubear ou não tomar posição é muitas vezes resumido como tomar posição contrária. A “onda" é, nesse sentido, muito menos “onda" em razão da assunção do ponto de vista colonialista, e muito mais em função da racionalização sobre as constrições do meio (social). O meme não é somente fruto da dialética entre imitação e inovação, que já era objeto de investigação de Tarde desde muito antes da noção de meme vir a existir, ou da imitação cooperativa cujo paralelo com comunidades de formigas e abelhas alguns teóricos da cibercultura como Surowiecki e Johnson insistem em traçar ‐ à luz da crítica de outros pesquisadores não menos entusiastas das novas tecnologias, como Lévy ‐, mas de um processo que demanda, na pior das hipóteses, cálculo político e social. As dificuldades em se traçar as variáveis deste cálculo, aquelas que determinam as motivações do indivíduo em adotar tal ou qual comportamento, não podem servir de desculpa para o argumento que encerra todo este processo na pura bestialização do sujeito. Política, afinal de contas, não é apenas aquela que se desenrola a olhos vistos ‐ ok! nem sempre tão a olhos vistos assim! ‐ no ambiente institucional da tomada de decisão. Política é também um acumulado de relações simbólicas, sobre as quais o indivíduo racionaliza, ainda que esta racionalização se dê na base dos afetos e das sensações.
 
 Pesquisar esta política, a que se desenvolve no substrato cultural das nossas relações sociais, é tarefa das mais complicadas. Entendê-la a partir dos memes, é olhar para os elementos que lhe conferem alguma materialidade. A materialidade possível para uma observação sistemática, própria da pesquisa social. Dizer que essas “modas" não levam a nada é enviesar o olhar pelo curto prazo. Um olhar que não combina com a cultura política dos memes de internet.
-
-{% include components/blog/gallery.html id="galeria_imagens" %}

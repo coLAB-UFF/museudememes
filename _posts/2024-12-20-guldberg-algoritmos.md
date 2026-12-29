@@ -6,9 +6,7 @@ last_modified: ""
 authors_line: "Christoffer Guldberg"
 authors:
   - "Christoffer Guldberg"
-categoria: "artigos"
 featured_image: /assets/img/blog/guldberg-algoritmos/featured.png
-excerpt: ""
 tags:
   - "memes e educação"
   - "paulo freire"
@@ -17,6 +15,32 @@ galeria_imagens:
     alt: ""
   - url: /assets/img/blog/guldberg-algoritmos/img-002.jpg
     alt: ""
+referencias: |-
+  Bergson, H. (1998). Creative evolution. 1911. Trans. Arthur Mitchell. New York: Dover.
+
+  Carvalho, M. (2012). A experiência da pacificação em um conjunto de favelas na Tijuca: rupturas e contradições na gestão da ordem pública. Comunicações do ISER, 67, 172-193.
+
+  Freire, P. (1981). Pedagogia do oprimido.
+
+  Guldberg, C. (2022). Using Google Images, Maps and Earth to teach critical thinking: Decolonising the curriculum and beyond. Journal of PGR Pedagogic Practice, 2, 61-78.
+
+  Guldberg, C. Doctoral dissertation, King´s College London, 2022. Pacification and Citizenship – Performances, Enactments and Ruptures
+
+  Isin, E. F., & Nielsen, G. M. (Eds.). (2008). Acts of citizenship. Bloomsbury Publishing.
+
+  Larkins, Erika Robb. 2013. ‘Performances of Police Legitimacy in Rio ’ s Hyper Favela.’ Law & Social Inquiry 38 (3): 553–75.
+
+  Mattar, F., Chequer, J., & Dias, M. (2010). UPP: tecendo discursos. Democracia Viva, 25.
+
+  Pasquale, F. (2015). The Black Box Society: The Secret Algorithms That Control Money and Information. Harvard University Press.
+
+  Pennafort, Roberta, Mentiras sobre Marielle Franco continuam a se espalhar três anos após sua execução, BBC News Brasil, 13 March 2021
+
+  Saad, L. (2019). “Fumo de negro”: a criminalização da maconha no pós-abolição. Edufba.
+
+  Zaccone, O. (2007). Acionistas do nada: quem são os traficantes de drogas. Rio de Janeiro: Revan, 2.
+
+  Zaffaroni, E. R. (2006). El enemigo en el derecho penal. Buenos Aires, 3.
 ---
 
 Este artigo elabora um método de ensino e ativismo ancorado nos métodos freirianos e baseado largamente na experiência dos alunos, com o objetivo principal de promover o pensamento crítico contextualizando, materializando e tematizando a realidade brasileira a partir de sua trajetória histórica colonizada e mistificada, oportunizando assim uma reflexão consciente, capaz de romper com o determinismo social que influencia políticas públicas como a “pacificação" e a “guerra às drogas", além da naturalização da hierarquia e das desigualdades sociais, comumente representadas em discursos online, que alcançam grande visibilidade em função dos algoritmos que aprofundam o racismo e outras formas de dominação colonial.
@@ -44,21 +68,3 @@ Em workshops realizados no King's College, UCL e Paris-Dauphine, tal método tem
 Assim, podemos dizer que, segundo o pensamento de Freire, a produção de memes que interrogam criticamente a uma realidade mistificada serve para humanizar os alunos como sujeitos da sua própria historia (Freire, 1981).
 
 Este segunda etapa cumpre, então, o objetivo de empoderar os alunos e proporcionar reflexões críticas e algum engajamento sobre práticas materiais relacionadas à discriminação algorítmica. Tal exercício reforça a criatividade e autonomia dos alunos como sujeitos da sua realidade e não objetos ou receptáculos, nem do ensino do professor, nem como sujeitos passivos diante dos critérios de seleção impostos por algoritmos frequentemente limitados a falsos binarismos, como “traficante" e “cidadão de bem". Ou seja, entre a ameaça e a incorporação controlada. Ao contrário, este exercício permite a alunos pensarem por si mesmos e sobre si mesmos. Ao propiciar um espaço para criar obras de arte que possam ser circuladas online e offline, permite ainda uma prática política além da atividade intelectual, e que visa abrir um espaço a devir num sentido bergsoniano. Ou seja, um espaço produzido coletivamente e criativamente, abrindo-se a um futuro aberto por via da força da criatividade. Aberto e criativo porque não se limita ao resultado de uma interação entre estado ou mercado e cidadãos divididos em categorias estabelecidas no discurso e pratica hegemônicos (Isin, 2008). Ao contrário abre para a invenção de novas categorias e relações entre seres humanos e sua materialidade tendo a consciência como força produtiva ou elã vital (Bergson, 1911).
-
-### Bibliografia
-
-Bergson, H. (1998). Creative evolution. 1911. Trans. Arthur Mitchell. New York: Dover.  
-Carvalho, M. (2012). A experiência da pacificação em um conjunto de favelas na Tijuca: rupturas e contradições na gestão da ordem pública. Comunicações do ISER, 67, 172-193.  
-Freire, P. (1981). Pedagogia do oprimido.  
-Guldberg, C. (2022). Using Google Images, Maps and Earth to teach critical thinking: Decolonising the curriculum and beyond. Journal of PGR Pedagogic Practice, 2, 61-78.  
-Guldberg, C. Doctoral dissertation, King´s College London, 2022. Pacification and Citizenship – Performances, Enactments and Ruptures  
-Isin, E. F., & Nielsen, G. M. (Eds.). (2008). Acts of citizenship. Bloomsbury Publishing.  
-Larkins, Erika Robb. 2013. ‘Performances of Police Legitimacy in Rio ’ s Hyper Favela.’ Law & Social Inquiry 38 (3): 553–75.  
-Mattar, F., Chequer, J., & Dias, M. (2010). UPP: tecendo discursos. Democracia Viva, 25.  
-Pasquale, F. (2015). The Black Box Society: The Secret Algorithms That Control Money and Information. Harvard University Press.  
-Pennafort, Roberta, Mentiras sobre Marielle Franco continuam a se espalhar três anos após sua execução, BBC News Brasil, 13 March 2021  
-Saad, L. (2019). “Fumo de negro”: a criminalização da maconha no pós-abolição. Edufba.  
-Zaccone, O. (2007). Acionistas do nada: quem são os traficantes de drogas. Rio de Janeiro: Revan, 2.  
-Zaffaroni, E. R. (2006). El enemigo en el derecho penal. Buenos Aires, 3.
-
-{% include components/blog/gallery.html id="galeria_imagens" %}

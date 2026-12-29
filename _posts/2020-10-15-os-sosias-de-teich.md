@@ -6,9 +6,7 @@ last_modified: ""
 authors_line: "Milla Benício"
 authors:
   - "Milla Benício"
-categoria: "artigos"
 featured_image: /assets/img/blog/os-sosias-de-teich/featured.png
-excerpt: ""
 tags:
   - "look-alikes"
 galeria_imagens:
@@ -52,6 +50,10 @@ galeria_imagens:
     alt: ""
   - url: /assets/img/blog/os-sosias-de-teich/img-020.jpg
     alt: ""
+referencias: |-
+  DIAS, Natalia. O *Crowdfunding* a partir das perspectivas sobre a cultura material – o processo comunicacional do Projeto Mola Structural Kit. *Dissertação de Mestrado*. Programa de Pós-Graduação em Comunicação Social, UFF, 2018.
+
+  CHAGAS, Viktor (org.). A cultura dos memes: aspectos sociológicos e dimensões políticas de um fenômeno do mundo digital. Salvador: EDUFBA, 2020.
 ---
 
 Quando Nelson Teich assumiu o Ministério da Saúde após a controversa demissão de Luiz Henrique Mandetta, a [Folha](https://hashtag.blogfolha.uol.com.br/2020/04/17/nelson-teich-novo-ministro-da-saude-tem-sosias-sombrios-e-famosos/) publicou uma matéria sobre os sósias sombrios do novo ministro. Os *doppelgängers* de Teich seriam o mordomo da família Adams, Tropeço; Bento Carneiro, personagem de Chico Anísio; Canceroso, vilão de Arquivo X; o Fantasma do Natal Passado, do filme *Os fantasmas se divertem*; e até o cantor Mick Jagger (admitido no grupo dos sinistros por ser notadamente pé frio).
@@ -77,11 +79,3 @@ Voltando aos nossos memes: agora os *look-alikes* já não parecem tão despre
 Estas são indagações necessárias, considerando-se que o humor tem um amplo histórico de corrosão da autoridade política, como bem nos mostra Robert Darnton, em *O diabo na água benta*. Mesmo discursos longe dos padrões oficiais, como os libelos na Revolução Francesa ou os memes atualmente, podem ter efeitos surpreendentes ‐ da estatura de um novo contrato social.
 
 O ditado diz que toda brincadeira tem um fundo de verdade. Eu, pessoalmente, começo a acreditar no contrário: toda verdade é um pouco zoada.
-
-### Referências
-
-DIAS, Natalia. O *Crowdfunding* a partir das perspectivas sobre a cultura material – o processo comunicacional do Projeto Mola Structural Kit. *Dissertação de Mestrado*. Programa de Pós-Graduação em Comunicação Social, UFF, 2018.
-
-CHAGAS, Viktor (org.). A cultura dos memes: aspectos sociológicos e dimensões políticas de um fenômeno do mundo digital. Salvador: EDUFBA, 2020.
-
-{% include components/blog/gallery.html id="galeria_imagens" %}

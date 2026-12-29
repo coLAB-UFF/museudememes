@@ -6,9 +6,7 @@ last_modified: ""
 authors_line: "Dandara Magalhães"
 authors:
   - "Dandara Magalhães"
-categoria: "entrevistas"
 featured_image: /assets/img/blog/museudememes-entrevista-memenews/featured.png
-excerpt: ""
 tags:
   - "email"
   - "humor"
@@ -84,5 +82,3 @@ Roberto Kaz É da Open Society também [ref]O projeto está em sua segunda etap
 
 #MUSEUdeMEMES Como está sendo a migração da *newsletter* para as redes sociais online? Vocês tem se fortalecido com isso?  
 Afonso Cappelaro Nós começamos com esse foco na *newsletter*. E, como começamos do zero, vimos aí um nicho para nos estabelecermos, desenvolvermos uma rotina e um procedimento diário para mantermos essa operação funcionando normalmente. Nos últimos meses, desenvolvemos outros focos, inclusive com apoio da Bia Diferentona, do #MUSEUdeMEMES, que é super-legal! [ref]Bia Diferentona atua como *social media* do MemeNews desde a primeira fase do projeto.[/ref] Foi uma experiência fantástica, e que também impacta muito. Entramos no Instagram e no Facebook. Antes, a gente fazia, basicamente, uma replicação da nossa *newsletter* no Facebook, e, a partir do momento que a gente começou a pensar no conteúdo desenvolvido especificamente para a plataforma, depois para os *stories* do Instagram, vimos um crescimento muito grande, que se refletiu inclusive no número de assinantes da própria *newsletter*. Então, podemos dizer que temos três focos diferentes aí: números de assinantes na *newsletter*, número de seguidores no Instagram e o engajamento no Facebook. Em cada um, o jeito que as pessoas interagem é diferente, com memes diferentes. Nos *stories*, a gente parte de um meme inicial, e a Bia faz o caminho de sequenciar isso, o que é um caminho super-legal também, porque as pessoas estão “viciadas" (eu, inclusive) em *stories*. Então, acho que é um jeito legal de passar essa informação, ajudou bastante inserir essa linguagem diferente de meme.
-
-{% include components/blog/gallery.html id="galeria_imagens" %}

@@ -6,9 +6,7 @@ last_modified: ""
 authors_line: "Viktor Chagas"
 authors:
   - "Viktor Chagas"
-categoria: "artigos"
 featured_image: /assets/img/blog/dancando-fora-dilma-memes-politicos-e-performance/featured.jpg
-excerpt: ""
 tags:
   - "coreografias"
   - "dancinha"
@@ -57,6 +55,12 @@ galeria_imagens:
     alt: ""
   - url: /assets/img/blog/dancando-fora-dilma-memes-politicos-e-performance/img-021.jpg
     alt: ""
+referencias: |-
+  BENNET, W. L. *When politics becomes play*. 1979.
+
+  GOMES, Wilson. *Transformações da política na era da comunicação de massa*. 2004.
+
+  SANTOS, J.G.B. & CHAGAS, V. A televisão será memetizada: engajamento e ação coletiva nos memes dos debates eleitorais em 2014. 2018.
 ---
 
 Poucas vezes na história recente do Brasil o elemento da performance na cena política ficou tão em evidencia quanto na [Dancinha Fora Dilma](http://brasil.elpais.com/brasil/2015/08/13/politica/1439478775_656174.html). A referida coreografia veio à tona através de um vídeo divulgado pelo jornal cearense *O Povo*, em 11 de agosto, dias antes da fartamente anunciada manifestação de 16, contra Dilma e o [Pixuleco](http://knowyourmeme.com/memes/pixuleco-lulainflado). Tratava-se de um ensaio para o verdadeiro espetáculo, no próprio dia 16, novamente filmado em praça pública. A repercussão foi tão grande que a peça original já passa de 2,5 milhões de visualizações, mas a grande inovação veio mesmo na sequência… Afinal, a Dancinha Fora Dilma é um meme?
@@ -106,13 +110,3 @@ Assistir aos “episódios" da série Dancinha Fora Dilma –  Tumblr [Dançan
 <https://www.tumblr.com/dancandoforadilma/126440354178/dan%C3%A7ando-dan%C3%A7ando-calypso-fora-dilma>
 
 <https://www.tumblr.com/dancandoforadilma/126439272460/dan%C3%A7ando-libera-geral-fora-dilma>
-
-### Referências
-
-BENNET, W. L. *When politics becomes play*. 1979.
-
-GOMES, Wilson. *Transformações da política na era da comunicação de massa*. 2004.
-
-SANTOS, J.G.B. & CHAGAS, V. A televisão será memetizada: engajamento e ação coletiva nos memes dos debates eleitorais em 2014. 2018.
-
-{% include components/blog/gallery.html id="galeria_imagens" %}

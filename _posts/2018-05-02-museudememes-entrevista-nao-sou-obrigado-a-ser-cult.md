@@ -6,9 +6,7 @@ last_modified: ""
 authors_line: "Matheus Quintan"
 authors:
   - "Matheus Quintan"
-categoria: "entrevistas"
 featured_image: /assets/img/blog/museudememes-entrevista-nao-sou-obrigado-a-ser-cult/featured.png
-excerpt: ""
 tags:
   - "adam sandler"
   - "não sou obrigado a ser cult"
@@ -106,5 +104,3 @@ Wesley Andrey Espero que continue crescendo e expanda para outras mídias, como
 
 #MUSEUdeMEMES Será um sucesso. Para encerrarmos, gostaria de deixar alguma mensagem para os amantes da sétima arte?  
 Wesley Andrey Curta nossa página no facebook e goste do filme que quiser, seja ele *cult* ou não, apenas não seja um chato, pois pode acabar virando meme na página. *[rsrs]*
-
-{% include components/blog/gallery.html id="galeria_imagens" %}

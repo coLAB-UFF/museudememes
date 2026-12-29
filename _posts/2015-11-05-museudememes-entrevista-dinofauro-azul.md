@@ -6,9 +6,7 @@ last_modified: ""
 authors_line: "Viktor Chagas"
 authors:
   - "Viktor Chagas"
-categoria: "entrevistas"
 featured_image: /assets/img/blog/museudememes-entrevista-dinofauro-azul/featured.png
-excerpt: ""
 tags:
   - "dinofauro"
   - "dinofauro azul"
@@ -168,5 +166,3 @@ Nós fizemos um post, bem no começo da página, antes dos críticos de plantão
 Dinofauro Azul Nossa equipe tem alguns planos para o futuro, sim, estamos firmando novas parcerias, para conseguir meios de realizá-los. Planejamos continuar com nosso trabalho, divertindo nossos fãs. Enquanto estivermos felizes e nosso público estiver feliz, continuaremos na ativa. O futuro do Dinofauro aos *Dinolofers* pertence! hehehehe
 
 ### *\* Atualização: No dia 28/08/2020, realizamos uma [live com o criador do Dinofauro, André Crevi](https://www.youtube.com/watch?v=TqrkU9IXDcA). A conversa, que contou também com a criadora do meme “O que queremos", Francine Grando, abordou a temática dos direitos autorais e economia criativa no universo dos memes.*
-
-{% include components/blog/gallery.html id="galeria_imagens" %}

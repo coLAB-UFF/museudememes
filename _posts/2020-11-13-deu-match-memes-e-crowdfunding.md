@@ -6,9 +6,7 @@ last_modified: ""
 authors_line: "Natalia Dias"
 authors:
   - "Natalia Dias"
-categoria: "artigos"
 featured_image: /assets/img/blog/deu-match-memes-e-crowdfunding/featured.png
-excerpt: ""
 tags:
   - "crowdfunding"
   - "fãs"
@@ -18,6 +16,10 @@ tags:
 galeria_imagens:
   - url: /assets/img/blog/deu-match-memes-e-crowdfunding/img-001.png
     alt: ""
+referencias: |-
+  DIAS, Natalia. O *Crowdfunding* a partir das perspectivas sobre a cultura material – o processo comunicacional do Projeto Mola Structural Kit. *Dissertação de Mestrado*. Programa de Pós-Graduação em Comunicação Social, UFF, 2018.
+
+  CHAGAS, Viktor (org.). A cultura dos memes: aspectos sociológicos e dimensões políticas de um fenômeno do mundo digital. Salvador: EDUFBA, 2020.
 ---
 
 Sabe o Meme *Success Kid*? Então, [Sammy Griner](https://www.museudememes.com.br/sermons/success-kid/), o “menino-meme”, se viu diante de uma situação delicada em 2015, quando seu pai (Jimmy Griner) precisou de dinheiro para fazer um transplante de rim. Para auxiliar no custeio, sua família solicitou ajuda através de uma campanha de financiamento coletivo. A arrecadação de recursos foi um sucesso e a operação transcorreu muito bem. Mas será que o meme que Sammy ilustra tem relação com esse resultado?
@@ -49,11 +51,3 @@ Em sua maioria, os comentários relacionavam a contribuição monetária à aleg
 Estudos sobre *crowdfunding* demonstram que para atingir a meta solicitada é necessário ter uma rede social pré-definida e bem relacionada (DIAS, 2018). Partindo dessa afirmação, a arrecadação para o transplante de rim do pai do menino seria basicamente oriunda de pessoas que têm alguma relação direta com a família, não fosse a variável concernente à fama do meme.
 
 Isto é, foi possível perceber que o meme se tornou um mediador importante para a arrecadação, pois foi a partir dele que uma interação se construiu. O caso retrata mais um exemplo em que o meme é um aporte fundamental para construir, solidificar ou manter as práticas comunicacionais (CHAGAS, 2020).
-
-### Referências
-
-DIAS, Natalia. O *Crowdfunding* a partir das perspectivas sobre a cultura material – o processo comunicacional do Projeto Mola Structural Kit. *Dissertação de Mestrado*. Programa de Pós-Graduação em Comunicação Social, UFF, 2018.
-
-CHAGAS, Viktor (org.). A cultura dos memes: aspectos sociológicos e dimensões políticas de um fenômeno do mundo digital. Salvador: EDUFBA, 2020.
-
-{% include components/blog/gallery.html id="galeria_imagens" %}

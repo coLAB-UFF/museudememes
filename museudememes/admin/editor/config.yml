@@ -142,33 +142,28 @@ collections:
       - {label: "Título", name: "title", widget: "string"}
       - {label: "Data", name: "date", widget: "datetime", date_format: "YYYY-MM-DD", time_format: false}
       - {label: "Última modificação", name: "last_modified", widget: "datetime", date_format: "YYYY-MM-DD", time_format: false, required: false}
-      - {label: "Linha de autoria (exibida no site)", name: "authors_line", widget: "string", hint: "Ex: Jane Smith e João Souza"}
+      - {label: "Linha de autoria (exibida no site)", name: "authors_line", widget: "string", hint: "Inclua a instituição. Ex.: Jane Smith (University of Somewhere Over the Rainbow) e João Souza (Universidade Federal de Alhures)"}
       - label: "Autores"
         name: "authors"
         widget: "list"
         required: false
-      - label: "Categoria"
-        name: "categoria"
-        widget: "select"
-        required: false
-        options: ["Cultura Digital", "Memética", "Pesquisa", "Crítica", "Análise", "Evento", "Entrevista", "Opinião", "Meme Político", "Meme de Humor", "Meme Técnico", "Meme Estético", "Meme Cultural", "Meme de Marca", "Meme de Nicho", "Meme Viral", "Outro"]
-      - {label: "Excerto", name: "excerpt", widget: "text", required: false}
       - {label: "Imagem Destacada", name: "featured_image", widget: "image", required: false}
       - label: "Tags"
         name: "tags"
         widget: "list"
         required: false
-      - {label: "Imagens por linha na galeria", name: "galeria_colunas", widget: "select", required: false, default: 6, options: [2, 3, 4, 5, 6, 8], hint: "Vale para telas grandes. O padrão é 6."}
+      - {label: "Conteúdo", name: "body", widget: "markdown"}
       - label: "Galeria do Post"
         name: "galeria_imagens"
         widget: "list"
         required: false
         summary: "{{fields.alt}}"
-        hint: "Aparece ao final do texto, em miniaturas."
+        hint: "Aparece logo abaixo do texto, em miniaturas."
         fields:
           - {label: "Imagem", name: "url", widget: "image"}
           - {label: "Legenda / Alt", name: "alt", widget: "string", required: false}
-      - {label: "Conteúdo", name: "body", widget: "markdown"}
+      - {label: "Imagens por linha na galeria", name: "galeria_colunas", widget: "select", required: false, default: 6, options: [2, 3, 4, 5, 6, 8], hint: "Vale para telas grandes. O padrão é 6."}
+      - {label: "Referências bibliográficas", name: "referencias", widget: "markdown", required: false, editor_components: [], hint: "Uma referência por parágrafo. O título “Referências” é incluído automaticamente. Em branco, nada é exibido."}
       - {label: "Layout", name: "layout", widget: "hidden", default: "museudememes/artigo"}
 
 

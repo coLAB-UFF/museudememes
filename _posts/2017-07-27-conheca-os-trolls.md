@@ -7,9 +7,7 @@ authors_line: "Whitney Phillips & Mohandas Souza"
 authors:
   - "Whitney Phillips"
   - "Mohandas Souza"
-categoria: "entrevistas"
 featured_image: /assets/img/blog/conheca-os-trolls/featured.jpg
-excerpt: ""
 tags:
   - "4chan"
   - "paulie socash"

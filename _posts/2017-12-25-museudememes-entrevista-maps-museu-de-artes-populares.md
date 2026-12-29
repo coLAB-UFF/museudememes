@@ -6,9 +6,7 @@ last_modified: ""
 authors_line: "Rodrigo Firmino"
 authors:
   - "Rodrigo Firmino"
-categoria: "entrevistas"
 featured_image: /assets/img/blog/museudememes-entrevista-maps-museu-de-artes-populares/featured.png
-excerpt: ""
 tags:
   - "maps"
   - "museu de artes populares"
@@ -137,5 +135,3 @@ Guilherme Stanko Acredito que toda *[forma de]* preservação de memória sej
 
 #MUSEUdeMEMES O MAPS algum dia pode se tornar ele próprio peça de museu? Vocês temem a possibilidade de esquecimento?  
 Hermes Nichele Lógico que é muito importante pra nós o valor afetivo e de longo prazo que as pessoas têm pela *page*. Mas vai saber se o Facebook mesmo não vai ser superado por outra rede? Pode ser que um dia o MAPS não seja popular como é hoje, mas a gente entende que as coisas da internet são feitas para apreciação momentânea. Você lembra o que curtiu ou compartilhou em maio deste ano? Provavelmente não. Mas naquele dia que você deu um clique fez todo sentido deixar sua reação no que quer que fosse. E assim a rotina cibernética segue. Então procuramos não temer e viver como se não houvesse mais 7×1.
-
-{% include components/blog/gallery.html id="galeria_imagens" %}

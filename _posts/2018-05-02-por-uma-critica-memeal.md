@@ -6,9 +6,7 @@ last_modified: ""
 authors_line: "Rangel Ramiro Ramos"
 authors:
   - "Rangel Ramiro Ramos"
-categoria: "artigos"
 featured_image: /assets/img/blog/por-uma-critica-memeal/featured.png
-excerpt: ""
 tags:
   - "Gilmar Mendes"
   - "Luís Roberto Barroso"
@@ -17,6 +15,13 @@ tags:
 galeria_imagens:
   - url: /assets/img/blog/por-uma-critica-memeal/img-001.png
     alt: ""
+referencias: |-
+  - CHAGAS, Viktor. Não tenho nada a ver com isso. In: Internet e eleições do Brasil. Org:  Cervi, Emerson U; Massuchin, Michele G; Carvalho, Fernanda C de. Curitiba: CPOP (grupo de pesquisa em Comunicação Política e Opinião Pública), 2016.
+  - FRYE, Northrop. Anatomia da Crítica. Trad: Eugênio S. Ramos. São Paulo: Cultrix, 1957.
+  - HUTCHEON, Linda. Uma Teoria da Paródia. Trad: Teresa Louro Péres. Lisboa: Edições 70, 1985.
+  - OSBORNE, Harold. *Estética e Teoria da Arte*. Trad: Octavio Mendes Cajado. São Paulo: Cultrix, 1986
+  - SEARLE, J. R. (2001). Mente, lenguaje y sociedad. Alianza, Madrid.
+  - SHIFMAN, Limor. Memes in digital culture. Massachusetts: MIT Press, 2014.
 ---
 
 <iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="" frameborder="0" height="281" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/UvzGLhWOV7s?feature=oembed" title="Maria Bethania   ministro Barroso" width="500"></iframe>
@@ -78,14 +83,3 @@ Leve-se em consideração, ainda, o contexto do próprio João Cabral de Melo Ne
 O meme é esta imbricação de significados. Traz reflexão tanto quanto recria aquilo que já está consolidado. Mas, também não é definitivo ou absoluto. Abre, por meio da ironia e do humor, uma possibilidade de ver a realidade de outra forma. Ao rir pensamos coisas sérias. Leva-nos a perguntar: como pôde o mais alto escalão da justiça de um país, a suprema corte, ter discussões ácidas com ofensas requintadas, mas tão semelhantes com as do cotidiano do homem comum? Essa provocação causada pelo meme é o que o assemelha à arte.
 
 E, o mais próximo que posso chegar de uma compreensão sobre o estranhamento que o meme provoca é confiar que o riso seja, talvez, uma estratégia de ação política. É, por esta razão, que uma crítica de memes torna-se fundamental, um olhar mais apurado, que revela as nuances da ironia, o não-dito da piada que requer uma contextualização. Esses pormenores, percebidos numa crítica de memes, podem fazer o riso tornar-se em experiência de letramento social.
-
-### Referências
-
-- CHAGAS, Viktor. Não tenho nada a ver com isso. In: Internet e eleições do Brasil. Org:  Cervi, Emerson U; Massuchin, Michele G; Carvalho, Fernanda C de. Curitiba: CPOP (grupo de pesquisa em Comunicação Política e Opinião Pública), 2016.
-- FRYE, Northrop. Anatomia da Crítica. Trad: Eugênio S. Ramos. São Paulo: Cultrix, 1957.
-- HUTCHEON, Linda. Uma Teoria da Paródia. Trad: Teresa Louro Péres. Lisboa: Edições 70, 1985.
-- OSBORNE, Harold. *Estética e Teoria da Arte*. Trad: Octavio Mendes Cajado. São Paulo: Cultrix, 1986
-- SEARLE, J. R. (2001). Mente, lenguaje y sociedad. Alianza, Madrid.
-- SHIFMAN, Limor. Memes in digital culture. Massachusetts: MIT Press, 2014.
-
-{% include components/blog/gallery.html id="galeria_imagens" %}

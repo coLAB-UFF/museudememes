@@ -6,9 +6,7 @@ last_modified: ""
 authors_line: "Jaime de Souza Jr."
 authors:
   - "Jaime de Souza Jr."
-categoria: "artigos"
 featured_image: /assets/img/blog/entre-memes-e-morte-ha-barreiras-representacionais-propagacao-digital-e-geopolitica-na-web/featured.jpg
-excerpt: ""
 tags:
   - "#kiyiyavuraninsanlik"
   - "aylan kurd"
@@ -74,5 +72,3 @@ Ao buscarmos as imagens meméticas que serviram como unidades de análise deste 
 Nesse sentido, percebemos que ainda persiste na mídia tradicional uma concepção equivocada (do ponto de vista epistemológico da Teoria Memética) e um discurso ainda carente de fundamentação sobre essa Teoria. Dessa maneira, revela-se e parece se perpetuar um ideário indicando que memes da internet propagariam unicamente mensagens de cunho humorístico ou de diversão. Na primeira busca, ilustrada acima, as palavras que comumente apareceriam descritas como “memes", se o conteúdo do evento examinado não envolvesse vítimas fatais, são substituídas pelos termos: “ilustrações" e “homenagem". A utilização dos verbos associados à ação de propagar as imagens analisadas se mostrou, também, bastante tátil: “homenagear", “ecoar" e “publicar". Já na segunda busca, os termos de substituição para “memes" foram: “imagem"; “ilustração" e “foto". Os verbos apresentando usos mais comumente associados ao temo “meme" foram: “homenagear"; “viralizar"; “espalhar-se"; “divulgar" e “ecoar".
 
 Por fim, memes da internet, na nossa concepção, são vistos como grupos ou conjuntos de informações que são construídos e propagados em forma de práticas linguístico-midiáticas. Assim sendo, como um composto de semioses, a multimodalidade associada à (multi)midialidade permite que uns projetem e que outros reconheçam o conceito de *morte* no bojo de surgimento do evento digital brevemente analisado aqui. Portanto, se memes da internet podem estar sujeitos a ter em sua composição e em seu processo de difusão, como já mencionamos, acima, princípios linguísticos de evolução, além, naturalmente, daqueles de natureza memética e midiática; nada impede que o tema morte (ou [geo]política, terrorismo, globalização, migração, etc. como temáticas em concorrência de foco) seja abordado nos eventos digitais em que tais fenômenos passam ser desencadeados, possibilitando que seus memes possam ser reconhecidos. As imagens analisadas aqui são construídas, de fato, com base em um grupo de memes. Do ponto de vista científico, o elemento morte (e toda a carga afetiva que este mobiliza) não está fora do alcance representacional e, principalmente, ideológico que a difusão horizontal (conforme Tim Tyler) e pluralista de memes da internet e seus respectivos eventos digitais podem abrigar, ainda que determinada cultura local ou os membros que tenham como papel social registrar os eventos concernentes a esta se mostrem avessos a essa aproximação.
-
-{% include components/blog/gallery.html id="galeria_imagens" %}

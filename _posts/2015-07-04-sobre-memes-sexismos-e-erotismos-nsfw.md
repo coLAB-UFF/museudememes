@@ -6,9 +6,7 @@ last_modified: ""
 authors_line: "Viktor Chagas"
 authors:
   - "Viktor Chagas"
-categoria: "artigos"
 featured_image: /assets/img/blog/sobre-memes-sexismos-e-erotismos-nsfw/featured.jpg
-excerpt: ""
 tags:
   - "adesivo|antipetismo|blogs políticos|Dilma Rousseff|memes políticos|Mercado Livre"
 galeria_imagens:
@@ -38,6 +36,10 @@ galeria_imagens:
     alt: ""
   - url: /assets/img/blog/sobre-memes-sexismos-e-erotismos-nsfw/img-013.jpg
     alt: ""
+referencias: |-
+  Donath, Judith. *Identity and deception in the virtual community*. In: Smith, Marc & Kollock, Peter. Communities in Cyberspace.
+
+  Sosa-Abella, Mireya & Reyes, Ricardo M. *Political humor in comic strips: a comparative analysis between Oriental and Occidental approaches*. In: International Journal of Cultural Studies 18(2), 2015.
 ---
 
 Um espectro ronda a memesfera política brasileira, o espectro do antipetismo. Não é de hoje que sabemos que nem tudo na internet são flores. Se, nos últimos meses, os memes e as mídias sociais se tornaram vitrina para um novo reacionarismo, a [febre dos blogs de política](http://revistaseletronicas.pucrs.br/ojs/index.php/revistafamecos/article/view/3431) no país, que teve seu auge logo no princípio das investigações sobre o Mensalão petista, levantou fortes suspeitas de que a raiz da questão poderia repousar no meio (*medium*). Alguns analistas chegaram, na época, a içar a hipótese de que os blogs favoreciam a adoção de posturas conservadoras, na medida em que anonimizavam os interlocutores, e facilitavam, com isso, um comportamento descompromissado e arrogante, já que sem represálias ‐ ao menos enquanto ancorado no sentimento de “espectralidade" típico da internet. Judith Donath argumenta que, sem o anteparo da corporalidade física e sem nem mesmo a ancoragem dos nomes reais, o ambiente virtual é um ambiente em que as identidades são intencionalmente construídas. Este cenário libertário, capaz de se traduzir em relações equilibradas e paritárias entre os interagentes, é também, portanto, palco de dúvidas e incertezas. Como no cartum famoso de Peter Steiner, [na internet, ninguém sabe se você é um cachorro](https://pt.wikipedia.org/wiki/Na_Internet,_ningu%C3%A9m_sabe_que_voc%C3%AA_%C3%A9_um_cachorro).
@@ -79,11 +81,3 @@ Memes só são memes em razão de seu contexto. Como fenômeno social, o humor s
 A imagem de Levy Fidélix satiriza o político, quebrando a expectativa gerada em torno de seu discurso e traduzindo-o como tolice ou insensatez, e, de mais a mais, posicionando o “órgão excretor" [sic] inesperadamente à altura de sua boca. É uma reação, provocativa sem dúvida, mas distinta do ataque interposto à figura de Dilma Rousseff com os adesivos de carro, porquanto não mira o escárnio pelo escárnio; a chacota pela reafirmação de valores morais (duvidosos, é verdade!) do grupo socialmente dominante ‐ não confundir com o grupo político mandatário. Curiosamente, ao desenvolver sua sátira contra a personagem, a instituição e o sistema político, o meme de Dilma humaniza a Presidenta, torna-a mais próxima do cidadão comum, e por isso, em sua condição, passível de inspirar simpatia. É como fazer piada com uma tragédia pessoal, como a morte do filho do Governador Geraldo Alckmin ou do ex-presidenciável Eduardo Campos.
 
 Há limites para o espectro do antipetismo? Difícil dizer, mas certamente as balizas do humor estão próximas de serem traspassadas. Diferentemente do que ocorre com o meme de Fidélix, o humor na imagem de Dilma ofende porque não desloca sentidos; ao contrário, ele os reafirma, e, ao fazê-lo, oprime, gera desconforto em seu alvo, sua vítima, e em todos aqueles que passam a se identificar com ela. Mas quem foi mesmo que disse que memes são conteúdo frívolo e sempre engraçado?
-
-### Referências
-
-Donath, Judith. *Identity and deception in the virtual community*. In: Smith, Marc & Kollock, Peter. Communities in Cyberspace.
-
-Sosa-Abella, Mireya & Reyes, Ricardo M. *Political humor in comic strips: a comparative analysis between Oriental and Occidental approaches*. In: International Journal of Cultural Studies 18(2), 2015.
-
-{% include components/blog/gallery.html id="galeria_imagens" %}

@@ -6,9 +6,7 @@ last_modified: ""
 authors_line: "Viktor Chagas"
 authors:
   - "Viktor Chagas"
-categoria: "artigos"
 featured_image: /assets/img/blog/problematizando-o-que-e-meme-ii-o-humor/featured.jpg
-excerpt: ""
 tags: []
 galeria_imagens:
   - url: /assets/img/blog/problematizando-o-que-e-meme-ii-o-humor/img-001.png
@@ -17,6 +15,22 @@ galeria_imagens:
     alt: ""
   - url: /assets/img/blog/problematizando-o-que-e-meme-ii-o-humor/img-003.jpg
     alt: ""
+referencias: |-
+  E. Felinto, “Videotrash: o YouTube e a cultura do “spoof" na internet,” Galáxia, iss. 16, 2008.
+
+  F. Lattman-Weltman, “O Rio nas cruzadas: comunicação democratização e usos da internet numa eleição carioca,” Eco-pós, vol. 12, iss. 3, pp. 27-47, 2009.
+
+  G. Tay, “Embracing LOLitics: popular culture online political humor and play,” Dissertação de Mestrado PhD Thesis, Cantuária/Inglaterra, 2012.
+
+  L. F. Miguel. O Kitsch Político. RBCP. 2011.
+
+  L. Shifman, Memes in digital culture, Cambridge/Inglaterra e Londres/Inglaterra: MIT Press, 2014.
+
+  L. Shifman, “An anatomy of a YouTube meme,” New media & society, vol. 14, iss. 2, pp. 187-203, 2011.
+
+  R. Recuero, “Memes em weblogs: proposta de uma taxonomia,” Revista famecos, iss. 32, pp. 23-31, 2007.
+
+  S. P. de Sá, “The Numa Numa Dance e Gangnam Style: vídeos musicais no Youtube em múltiplas mediações,” Galáxia, iss. 28, pp. 159-172, 2014.
 ---
 
 Pode parecer estranho, mas nem todo meme é engraçado… Muito embora o humor seja um artifício muito comum aos memes ‐ [mesmo quando se trata do chamado “humor negro"](http://oglobo.globo.com/sociedade/tecnologia/humor-nego-viraliza-gera-debate-sobre-racismo-nas-redes-sociais-15678813) ‐, nem todos os memes são bem-humorados.
@@ -49,23 +63,3 @@ No primeiro caso, temos um infográfico comparativo entre duas candidaturas. Mem
 No segundo, um tipo de meme peculiarmente difundido durante os debates eleitorais em 2014. Fotos que enquadravam a própria televisão transmitindo o debate. Eram usuários que queriam mostrar a outros que estavam assistindo. Memes se caracterizam por uma construção coletiva de sentido, mobilizando o cidadão comum. Alguns utilizam frases de efeito, como “Eu sou o 1%" ou “Fora PT!" e têm relação com a militância partidária, embora não tenham necessariamente relação com o partido em si. Outros simplesmente apontam para comportamentos coletivos reiterados, como as famosas *selfies*.
 
 A política é plena de memes, desde antes da internet, graças à subversão de *jingles* e bordões dos candidatos. Basta lembrar do *jingle* “Ey-Ey-Eymael" ou do bordão “Meu nome é Enéas", para identificar como os eleitores reproduzem e se reapropriam dessas peças de marketing de forma divertida. Mas nem só da política folclórica vivem os memes. E, pelo que temos observado, tanto mais radicais os ânimos, maior a incidência de memes que se dispõem como peças persuasivas de propaganda política. Compreender estas peças como memes não é reduzi-las em sua significância, mas admiti-las como conteúdos culturalmente e coletivamente elaborados. Do #vemprarua às “Diretas Já"…
-
-### Referências
-
-E. Felinto, “Videotrash: o YouTube e a cultura do “spoof" na internet,” Galáxia, iss. 16, 2008.
-
-F. Lattman-Weltman, “O Rio nas cruzadas: comunicação democratização e usos da internet numa eleição carioca,” Eco-pós, vol. 12, iss. 3, pp. 27-47, 2009.
-
-G. Tay, “Embracing LOLitics: popular culture online political humor and play,” Dissertação de Mestrado PhD Thesis, Cantuária/Inglaterra, 2012.
-
-L. F. Miguel. O Kitsch Político. RBCP. 2011.
-
-L. Shifman, Memes in digital culture, Cambridge/Inglaterra e Londres/Inglaterra: MIT Press, 2014.
-
-L. Shifman, “An anatomy of a YouTube meme,” New media & society, vol. 14, iss. 2, pp. 187-203, 2011.
-
-R. Recuero, “Memes em weblogs: proposta de uma taxonomia,” Revista famecos, iss. 32, pp. 23-31, 2007.
-
-S. P. de Sá, “The Numa Numa Dance e Gangnam Style: vídeos musicais no Youtube em múltiplas mediações,” Galáxia, iss. 28, pp. 159-172, 2014.
-
-{% include components/blog/gallery.html id="galeria_imagens" %}

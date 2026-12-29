@@ -6,14 +6,20 @@ last_modified: ""
 authors_line: "Viktor Chagas"
 authors:
   - "Viktor Chagas"
-categoria: "artigos"
 featured_image: /assets/img/blog/pesquisa-com-memes-serious-business/featured.jpg
-excerpt: ""
 tags:
   - "cala boca galvão"
 galeria_imagens:
   - url: /assets/img/blog/pesquisa-com-memes-serious-business/img-001.jpg
     alt: ""
+referencias: |-
+  C. Lankshear and M. Knobel, “Online memes affinities and cultural production,” in A new literacies sampler, M. Knobel and C. Lankshear, Eds., Nova Iorque/EEUU: Peter Lang, 2007.
+
+  G. Tay, “Embracing LOLitics: popular culture online political humor and play,” Dissertação de Mestrado PhD Thesis, Cantuária/Inglaterra, 2012.
+
+  H. Horst, “Free social and inclusive: appropriation and resistance of new media technologies in Brazil,” International journal of communication, vol. 5, pp. 437-462, 2011.
+
+  K. Miltner, “SRSLY phenomenal: an investigation into the appeal of LOLcats,” Dissertação de Mestrado PhD Thesis, Londres/Inglaterra, 2011.
 ---
 
 Memes são geralmente estudados como um conteúdo raso e despretensioso, simples manifestação de expressão, conteúdo jocoso e superficial. Mas esta percepção parcial é fruto de uma compreensão equivocada sobre o fenômeno, como “cultura inútil" ou “besteirol". Parte desta compreensão se deve à ausência de estudos que se debrucem sobre o universo poliexpressivo e polissêmico dos memes – eminentemente um novo gênero midiático, como argumentam Knobel e Lankshear – a partir de um olhar sobre usos e apropriações dessas produções em contextos reconhecidamente políticos.
@@ -33,15 +39,3 @@ Eu tomei como exemplo a própria Wikipédia, em sua versão inglesa. O [verbete
 Ouço todos os dias estas mesmas perguntas. Muitas vezes de autoridades que estudam a cultura popular. São pesquisadores que investigam o folclore e o patrimônio imaterial, outros que analisam a cultura urbana, o *funk* e o gosto popular.
 
 Estudar memes é compreender que, como peças históricas, estes conteúdos são reveladores de nossos hábitos e nossa cultura. Escolher estudá-los, contudo, é invariavelmente sofrer duas frentes de preconceito: a primeira, de quem não reconhece na cultura popular uma instância da nossa própria cultura; a segunda, de quem a estuda de forma engessada e não percebe que não há limites para a cultura popular.
-
-### Referências
-
-C. Lankshear and M. Knobel, “Online memes affinities and cultural production,” in A new literacies sampler, M. Knobel and C. Lankshear, Eds., Nova Iorque/EEUU: Peter Lang, 2007.
-
-G. Tay, “Embracing LOLitics: popular culture online political humor and play,” Dissertação de Mestrado PhD Thesis, Cantuária/Inglaterra, 2012.
-
-H. Horst, “Free social and inclusive: appropriation and resistance of new media technologies in Brazil,” International journal of communication, vol. 5, pp. 437-462, 2011.
-
-K. Miltner, “SRSLY phenomenal: an investigation into the appeal of LOLcats,” Dissertação de Mestrado PhD Thesis, Londres/Inglaterra, 2011.
-
-{% include components/blog/gallery.html id="galeria_imagens" %}

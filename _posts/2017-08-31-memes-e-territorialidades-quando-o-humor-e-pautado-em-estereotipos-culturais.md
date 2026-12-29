@@ -6,9 +6,7 @@ last_modified: ""
 authors_line: "Dandara Magalhães"
 authors:
   - "Dandara Magalhães"
-categoria: "artigos"
 featured_image: /assets/img/blog/memes-e-territorialidades-quando-o-humor-e-pautado-em-estereotipos-culturais/featured.jpg
-excerpt: ""
 tags:
   - "4chan"
   - "estereótipos nacionais"
@@ -35,6 +33,14 @@ galeria_imagens:
     alt: ""
   - url: /assets/img/blog/memes-e-territorialidades-quando-o-humor-e-pautado-em-estereotipos-culturais/img-011.jpg
     alt: ""
+referencias: |-
+  BAUMAN, Zygmunt. *Identidade: entrevista a Benedetto Vecchi*. Rio de Janeiro: Zahar, 2005.
+
+  BÖRZSEI, Linda. *Political culture on the National Web: the role of political culture in online*,2012.
+
+  KNOBEL, Michele & LANKSHEAR, Colin. *Online memes, affinities, and cultural production*, 2006.
+
+  SHIFMAN, Limor. *When ethnic humor goes digital*. *New Media & Society*.
 ---
 
 Knobel & Lankshear propõem que os memes são um conjunto de experiências que os usuários de sites de redes sociais “vivenciam" e, que para que se compreenda seu significado, é preciso que sejam lidos socialmente e culturalmente. Adotando a perspectiva do “letramento" (ou *literacy*, no original em inglês), os autores argumentam que a pessoa que não está inserida no contexto, não é capaz de entender completamente a piada ou humor empregado em um determinado meme. É esta experiência de letramento que, muitas vezes, nos falta quando não compreendemos uma piada de outro país. O humor é frequentemente atravessado por uma condição territorial.
@@ -58,15 +64,3 @@ A partir deste ponto, é importante atentarmos para as dicotomias que nasceram d
 A facilidade em se criar e compartilhar conteúdos digitais estimula também a propagação de visões reducionistas e preconceituosas de forma mais rápida. Mas as ideias disseminadas por meio da internet ‐ mesmo aquelas camufladas sob a veste do humor ‐ devem ser levadas muito a sério. Os memes cotidianamente nos chamam a atenção para disputas políticas e sociais subterrâneas, propagadas através de conteúdos encarados de forma despretensiosa, como piadas. *Enquanto isso, no* mundo real, a piada nem sempre tem graça…
 
 *\* Esse artigo é uma adaptação do trabalho apresentado para a disciplina de “Mídia, Espaços e Territórios Virtuais", no curso de graduação de Estudos de Mídias, da Universidade Federal Fluminense.*
-
-### Referências
-
-BAUMAN, Zygmunt. *Identidade: entrevista a Benedetto Vecchi*. Rio de Janeiro: Zahar, 2005.
-
-BÖRZSEI, Linda. *Political culture on the National Web: the role of political culture in online*,2012.
-
-KNOBEL, Michele & LANKSHEAR, Colin. *Online memes, affinities, and cultural production*, 2006.
-
-SHIFMAN, Limor. *When ethnic humor goes digital*. *New Media & Society*.
-
-{% include components/blog/gallery.html id="galeria_imagens" %}

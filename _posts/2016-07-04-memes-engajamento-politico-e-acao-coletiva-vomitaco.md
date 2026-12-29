@@ -6,9 +6,7 @@ last_modified: ""
 authors_line: "Viktor Chagas"
 authors:
   - "Viktor Chagas"
-categoria: "artigos"
 featured_image: /assets/img/blog/memes-engajamento-politico-e-acao-coletiva-vomitaco/featured.png
-excerpt: ""
 tags:
   - "ativismo digital"
   - "impeachment"
@@ -51,5 +49,3 @@ De volta ao primeiro “vomitaço”, levado a efeito entre 10 e 12 de maio, tiv
 O volume de comentários expressos no grafo apresentado no princípio deste texto é indício claro de que a ação paralisa os esforços de moderação, tornando difícil até mesmo bloquear os usuários que integram o enxame ou excluir seus comentários. O post mais “vomitado” na fanpage do PMDB, por exemplo, marcado com as hashtags #UnidosComBrasil, #SomosTemer, #OBrasilQuerMudar e #OBrasilVaiMudar, recebeu sozinho mais de 115 mil “vômitos". O internauta que liderou o movimento “vomitou” 768 vezes em diferentes posts. Mas ele não é, definitivamente, caso isolado. Sete outros internautas “vomitaram” pelo menos 300 vezes. E exatos 161 internautas “vomitaram” mais de 100 vezes nos mesmos 29 posts. Na imagem acima, procuramos mapear esta rede, identificando em amarelo os posts da fanpage do PMDB publicados entre 10 e 12 de maio; em verde, os comentários a esses posts; e, em vermelho, os internautas com mais de 100 manifestações. Devemos lembrar, contudo, que a fronteira é absolutamente convencionada, e este é o principal aspecto que distingue uma ação conectiva (cf. Bennett & Segerberg) desenvolvida espontaneamente, de uma ação coletiva, em que um grupo de lideranças conduz e orienta o movimento, estruturado de modo hierárquico. Não há separação clara entre os iniciadores do movimento e seus replicadores. A leitura da curva de potência também não permite identificar a atuação evidente de robôs na ação, já que o comportamento reiterado dos atores é suavemente escalonado: dos manifestantes com atuação mais intensa aos com atuação mais modesta.
 
 Por volta do dia 11, o “Vomitaço” ganhou uma página própria no Facebook, que, atualmente, conta com quase 150 mil seguidores, além de expressões em outras mídias sociais, como o Twitter. O alcance semanal da fanpage chega a mais de 4,5 milhões de usuários. Reconhecidamente, trata-se de um processo de institucionalização por que atravessa o movimento, tornando-se cada vez mais uma dinâmica de ação coletiva tradicional, com direcionamento explícito e coordenado. Resta saber quais os efeitos deste processo em uma ação surgida espontaneamente na rede. Até aqui, os “vomitaços” têm se caracterizado por uma dinâmica subversiva, mas o que será do movimento quando ele se tornar mainstream? Solucionar esta questão talvez seja mais difícil e menos produtivo do que encontrar resposta para a pergunta com que iniciamos a presente reflexão. Afinal, por que estudar memes? Simples. Para entendermos como a interface entre cultura e política tem se reconfigurado e se ressignificado diante da popularização da internet. “Vomitar” agora é algo que nos confere imenso prazer.
-
-{% include components/blog/gallery.html id="galeria_imagens" %}

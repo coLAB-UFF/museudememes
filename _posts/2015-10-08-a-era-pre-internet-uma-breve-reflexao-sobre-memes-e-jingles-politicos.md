@@ -6,9 +6,7 @@ last_modified: ""
 authors_line: "Fernanda Freire"
 authors:
   - "Fernanda Freire"
-categoria: "artigos"
 featured_image: /assets/img/blog/a-era-pre-internet-uma-breve-reflexao-sobre-memes-e-jingles-politicos/featured.png
-excerpt: ""
 tags:
   - "ey-ey-ey-mael"
 galeria_imagens:
@@ -18,6 +16,16 @@ galeria_imagens:
     alt: ""
   - url: /assets/img/blog/a-era-pre-internet-uma-breve-reflexao-sobre-memes-e-jingles-politicos/img-003.png
     alt: ""
+referencias: |-
+  KNOBEL, M.; LANKSHEAR, C. Online memes affinities and cultural production. In: KNOBEL, M.; LANKSHEAR, C. A new literacies sampler. Nova Iorque: Peter Lang, 2007.
+
+  LOURENÇO, Luiz Cláudio. Jingles Políticos: estratégia, cultura e memória nas eleições brasileiras. AURORA: Revista digital de Arte, Mídia e Política, v. v1, p. 203- 216, 2009.
+
+  POPKIN, S. L. The Reasoning Voter: Communication and Persuasion in Presidential Campaigns. Chicago: University of Chicago Press, 1991.
+
+  SHIFMAN, Limor (2014). Memes in a Digital Culture. The MIT Press Essential Knowledge series.
+
+  SIEGEL, Bruce H. (1992) Creative radio prodution. Boston: Focal Press.
 ---
 
 Antes da internet já existiam os memes? Essa é uma dúvida muito comum, principalmente de pessoas que se deparam, cada vez mais, com esse *boom* de conteúdos que circula rotineiramente pela web. Na realidade, antes de dar uma resposta precisa para a pergunta, é necessário entender melhor o que são memes e sob que lógica operam.
@@ -43,17 +51,3 @@ Assim, é possível relacionar a atuação de memes de internet com os *jingles
 Vale ressaltar que embora, o humor seja um artifício muito comum aos memes, nem todos os memes são engraçados. No entanto, argumentamos que o humor cumpre um papel fundamental na relação entre memes e *jingles*. Afinal, ainda que o humor possa ser visto como elemento de crítica, ele, muitas vezes, é utilizado como instrumento para atingir outros objetivos, como, por exemplo, a propaganda política. É o caso de vários memes estrategicamente construídos e reproduzidos por militantes ou pelo próprio comando de campanha dos candidatos, mas que utilizam o humor para ganhar a adesão de outros eleitores, sem declarar, muitas vezes, que estão fazendo campanha política.
 
 Seguindo a analogia entre memes e *jingles*, podemos encontrar outras características semelhantes como a capacidade de se espalhar com facilidade, linguagem apelativa ‐ seja ela de humor, drama ou outros gêneros ‐, além da capacidade de apropriação e re-apropriação pelos usuários. Compreender *jingles* e bordões como tipos de memes na era pré-internet não é reduzir sua importância, mas reconhecer que eles são fenômenos pertencentes à cultura popular e que por seu potencial viral, acabam atingindo muitas pessoas e sendo (re)construídos de forma coletiva.
-
-### Referências
-
-KNOBEL, M.; LANKSHEAR, C. Online memes affinities and cultural production. In: KNOBEL, M.; LANKSHEAR, C. A new literacies sampler. Nova Iorque: Peter Lang, 2007.
-
-LOURENÇO, Luiz Cláudio. Jingles Políticos: estratégia, cultura e memória nas eleições brasileiras. AURORA: Revista digital de Arte, Mídia e Política, v. v1, p. 203- 216, 2009.
-
-POPKIN, S. L. The Reasoning Voter: Communication and Persuasion in Presidential Campaigns. Chicago: University of Chicago Press, 1991.
-
-SHIFMAN, Limor (2014). Memes in a Digital Culture. The MIT Press Essential Knowledge series.
-
-SIEGEL, Bruce H. (1992) Creative radio prodution. Boston: Focal Press.
-
-{% include components/blog/gallery.html id="galeria_imagens" %}

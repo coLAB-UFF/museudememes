@@ -6,9 +6,7 @@ last_modified: ""
 authors_line: "Dandara Magalhães"
 authors:
   - "Dandara Magalhães"
-categoria: "artigos"
 featured_image: /assets/img/blog/videomemes-podem-ser-politizados/featured.png
-excerpt: ""
 tags:
   - "childish gambino"
   - "donald glover"
@@ -24,6 +22,18 @@ galeria_imagens:
     alt: ""
   - url: /assets/img/blog/videomemes-podem-ser-politizados/img-004.jpg
     alt: ""
+referencias: |-
+  BENNETT, W.; SEGERBERG, A. The logic of connective action: Digital media and the personalization of contentious politics. Cambridge University Press, Nova Iorque, 2013.
+
+  CHAGAS, Viktor, FREIRE, Fernanda A., RIOS, Daniel, e MAGALHÃES, Dandara. A política dos memes e os memes da política: proposta metodológica de análise de conteúdo de memes dos debates eleitorais de 2014. Intexto, (38), 2017, 173–196. https://doi.org/10.19132/1807-8583201738.173-196
+
+  CHAGAS, V. A febre dos memes de política. In: CHAGAS, V. A cultura dos memes: aspectos sociológicos e dimensões políticas de um fenômeno do mundo digital. Salvador: EdUFBA, 2020.
+
+  PEDELTY, M, KEEFE, L. “Political Pop, Political Fans? A Content Analysis of Music Fan Blogs”. Music & Politics 4, Number 1 (Winter 2010), ISSN 1938-7687. Article DOI: http://dx.doi.org/10.3998/mp.9460447.0004.103.
+
+  SHIFMAN, Limor. (2012). An anatomy of a youtube meme. New Media and Society, 14(2), 187–203. https://doi.org/10.1177/1461444811412160
+
+  SHIFMAN, Limor. Memes In Digital Culture, 2014.
 ---
 
 Em maio de 2018 o rapper Childish Gambino (o nome real do artista é Donald Glover) lançou o seu single *This is America*, no programa de TV estadunidense *Saturday Night Live*. Em poucos dias o videoclipe atingiria milhões de visualizações no Youtube e alcançaria o topo dos assuntos mais comentados na ocasião, sendo eleito o vídeo do ano pelo [El País](https://brasil.elpais.com/brasil/2018/05/08/cultura/1525772706_935369.html). Muitas foram as interpretações sobre os significados estético e cultural do clipe. Foram publicadas inúmeras resenhas e listas de curiosidades que se detinham sobre as críticas levantadas por Gambino, tanto na letra, quanto no videoclipe, que denunciava a espetacularização de chacinas e massacres, e a aparente falta de reação por parte de segmentos da cultura pop. A crítica destinava-se especialmente a artistas que se mantinham passivos, em um país em que, só no ano de 2020, [22% da população morta pela polícia é negra](https://www.statista.com/statistics/585152/people-shot-to-death-by-us-police-by-race/), uma proporção altíssima, e que torna evidente a discriminação racial em países como os Estados Unidos.
@@ -77,19 +87,3 @@ Em maio de 2020, *This is America* ganhou novo fôlego, durante os intensos pr
 Your browser does not support the video tag. ](https://museudememes.com.br/wp-content/uploads/2020/05/U4ff4hCeTYEc2_Ho.mp4)
 
 Compreendendo que os memes criados a partir de *This is America* têm múltiplos sentidos e intenções, podemos concluir que distintas formas de participação dessas comunidades vão gerar diferentes percepções a respeito do próprio conteúdo criado, circulado e ressignificado dentro dos sites de redes sociais. Entretanto, todos os formatos exemplificados neste artigo se entrelaçam e, de forma direta ou não, são participações políticas de grupos de fãs.
-
-### Referências
-
-BENNETT, W.; SEGERBERG, A. The logic of connective action: Digital media and the personalization of contentious politics. Cambridge University Press, Nova Iorque, 2013.
-
-CHAGAS, Viktor, FREIRE, Fernanda A., RIOS, Daniel, e MAGALHÃES, Dandara. A política dos memes e os memes da política: proposta metodológica de análise de conteúdo de memes dos debates eleitorais de 2014. Intexto, (38), 2017, 173–196. https://doi.org/10.19132/1807-8583201738.173-196
-
-CHAGAS, V. A febre dos memes de política. In: CHAGAS, V. A cultura dos memes: aspectos sociológicos e dimensões políticas de um fenômeno do mundo digital. Salvador: EdUFBA, 2020.
-
-PEDELTY, M, KEEFE, L. “Political Pop, Political Fans? A Content Analysis of Music Fan Blogs”. Music & Politics 4, Number 1 (Winter 2010), ISSN 1938-7687. Article DOI: http://dx.doi.org/10.3998/mp.9460447.0004.103.
-
-SHIFMAN, Limor. (2012). An anatomy of a youtube meme. New Media and Society, 14(2), 187–203. https://doi.org/10.1177/1461444811412160
-
-SHIFMAN, Limor. Memes In Digital Culture, 2014.
-
-{% include components/blog/gallery.html id="galeria_imagens" %}

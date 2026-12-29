@@ -6,9 +6,7 @@ last_modified: ""
 authors_line: "Rodrigo Firmino"
 authors:
   - "Rodrigo Firmino"
-categoria: "entrevistas"
 featured_image: /assets/img/blog/museudememes-entrevista-chapolin-sincero/featured.png
-excerpt: ""
 tags:
   - "chapolin sincero"
 galeria_imagens:
@@ -134,5 +132,3 @@ Renan Schwarz A gente vem trabalhando o crescimento da página, mas sempre de m
 Renan Schwarz Então, lá no começo eu via muito a [9GAG](https://9gag.com/), que inclusive acho que é maior página de humor do mundo, com mais de 30 milhões de seguidores no Instagram. Eles me influenciaram bastante, porque eu meio que tirei umas sacadas de como usar as imagens, as frases etc. *[de lá]*. Não que seja o mesmo conteúdo, porque acho que as pessoas *[os públicos]* são bem diferentes. Mas eu consegui aproveitar bastante dessa referência.
 
 ### *\* Agradecemos publicamente a Luiza Bittencourt e Daniel Domingues pelo contato inicial, que resultou na participação de Schwarz como convidado em palestra proferida na universidade, e possibilitou a entrevista na sequência.*
-
-{% include components/blog/gallery.html id="galeria_imagens" %}

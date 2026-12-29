@@ -4,20 +4,9 @@ custom_color: museudememes
 ---
 
 {%- comment -%}
-  Coletamos categorias e tags de site.posts uma única vez —
+  Coletamos as tags de site.posts uma única vez —
   usadas tanto pelo <datalist> quanto pelo JS de roteamento.
 {%- endcomment -%}
-
-{% assign blog_cats = "" | split: "" %}
-{% for post in site.posts %}
-  {% assign pc = post.categoria | default: post.category %}
-  {% if pc and pc != "" %}
-    {% unless blog_cats contains pc %}
-      {% assign blog_cats = blog_cats | push: pc %}
-    {% endunless %}
-  {% endif %}
-{% endfor %}
-{% assign blog_cats = blog_cats | sort %}
 
 {% assign blog_tags = "" | split: "" %}
 {% for post in site.posts %}
@@ -61,7 +50,7 @@ custom_color: museudememes
               <input id="blog-search-input"
                      type="text" name="query"
                      class="form-control border-0 ps-4"
-                     placeholder="Buscar por título, categoria ou tag…"
+                     placeholder="Buscar por título ou tag…"
                      autocomplete="off"
                      spellcheck="false"
                      aria-label="Buscar artigos">
@@ -108,15 +97,6 @@ custom_color: museudememes
             <!-- Conteúdo -->
             <div class="card-body p-5 pb-3">
 
-              <!-- Categoria -->
-              <div class="post-category text-line mb-2">
-                {% assign display_cat = post.categoria | default: post.category %}
-                {% if display_cat %}
-                <a href="/museudememes/blog/category/{{ display_cat | slugify }}/"
-                   class="hover" rel="category">{{ display_cat }}</a>
-                {% endif %}
-              </div>
-
               <!-- Título -->
               <h2 class="h4 mt-1 mb-2 lh-sm">
                 <a class="link-dark" href="{{ post.url | relative_url }}"
@@ -126,11 +106,6 @@ custom_color: museudememes
                   {{ post.title }}
                 </a>
               </h2>
-
-              <!-- Excerto -->
-              <p class="fs-sm mb-0 text-muted lh-base">
-                {{ post.excerpt | strip_html | truncatewords: 25 }}
-              </p>
 
             </div>
 
@@ -180,7 +155,7 @@ custom_color: museudememes
 
 </div>
 
-<!-- JS: autocomplete inline (type-ahead) + roteamento categoria/tag -->
+<!-- JS: autocomplete inline (type-ahead) + roteamento por tag -->
 <script>
 (function () {
   var form  = document.getElementById('blog-search-form');
@@ -189,10 +164,6 @@ custom_color: museudememes
 
   /* ── Sugestões geradas pelo Liquid ── */
   var suggestions = [
-    {% for cat in blog_cats %}
-    { label: "{{ cat }}", url: "/museudememes/blog/category/{{ cat | slugify }}/" }{% unless forloop.last %},{% endunless %}
-    {% endfor %}
-    {% if blog_cats.size > 0 and blog_tags.size > 0 %},{% endif %}
     {% for tag in blog_tags %}
     { label: "{{ tag }}", url: "/museudememes/blog/tag/{{ tag | slugify }}/" }{% unless forloop.last %},{% endunless %}
     {% endfor %}
@@ -233,7 +204,7 @@ custom_color: museudememes
     }
   });
 
-  /* ── Submit: se o valor bater com categoria/tag, redireciona direto ── */
+  /* ── Submit: se o valor bater com uma tag, redireciona direto ── */
   form.addEventListener('submit', function (e) {
     var val = input.value.toLowerCase().trim();
     for (var i = 0; i < suggestions.length; i++) {

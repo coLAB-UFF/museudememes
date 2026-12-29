@@ -6,9 +6,7 @@ last_modified: ""
 authors_line: "Guilherme Popolin"
 authors:
   - "Guilherme Popolin"
-categoria: "artigos"
 featured_image: /assets/img/blog/o-messias-chegou-mas-qual/featured.jpg
-excerpt: ""
 tags: []
 galeria_imagens:
   - url: /assets/img/blog/o-messias-chegou-mas-qual/img-001.jpg
@@ -83,6 +81,22 @@ galeria_imagens:
     alt: ""
   - url: /assets/img/blog/o-messias-chegou-mas-qual/img-036.jpg
     alt: ""
+referencias: |-
+  CAMPBELL, Joseph. O Poder do Mito. São Paulo: Palas Athena, 2016.
+
+  CHAGAS, Viktor. “NÃO TENHO NADA A VER COM ISSO”: cultura política, humor e intertextualidade nos memes das Eleições 2014. In: Cervi, Emerson U; Massuchin, Michele G; Carvalho, Fernanda C de (org.) Internet e Eleições no Brasil. Curitiba: CPOP (grupo de pesquisa em Comunicação Política e Opinião Pública), 2016. 430 p. 1ª edição. E-book versão PDF.
+
+  CHAGAS, Viktor; FREIRE, Fernanda; RIOS, Daniel; MAGALHÃES, Dandara. A política dos memes e os memes da política: proposta metodológica de análise de conteúdo de memes dos debates eleitorais de 2014. In: Intexto, 38, 2017.
+
+  CHAGAS, Viktor; TOTH, Janderson Pereira. Monitorando memes em mídias sociais. In: SILVA, Tarcízio; STABILE, Max (orgs.) Monitoramento e pesquisa em mídias sociais: metodologias, aplicações e inovações. São Paulo: Uva Limão, 2016.
+
+  GIRARDET, Raoul. Mitos e mitologias políticas / Raoul Girardet; tradução de Maria Lucia Machado. São Paulo: Companhia das Letras, 1987.
+
+  MIGUEL, Luís Felipe. Mito político. In: RUBIM, Antonio Albino Canelas (Org.). Comunicação e política: conceitos e abordagens. Salvador: Edufba, 2004.
+
+  POPOLIN, G. Intervenção militar já: os memes da internet e o imaginário da nova direita brasileira sobre a ditadura civil-militar In: Fluxos em redes sociotécnicas: das micronarrativas ao big data.São Paulo: Intercom, 2019, p. 283-307.
+
+  SHIFMAN, Limor. Memes in Digital Culture. London: MIT Press, 2014.
 ---
 
 > “ele coitado, não aguentou a pressão dos vagabundos, tem muita gente… prefeito, governador, juízes, o STF, Cãmara.estamos lutando contra o mundo pro bem prevalecer.
@@ -122,23 +136,3 @@ Os exemplos são muitos e reforçam o entendimento do caráter ambivalente dos m
 Os meios, os suportes e as tecnologias se transformam, mas a irracionalidade acompanha e avança ao lado das mudanças. De acordo com Miguel (2004), elementos racionais e irracionais, assim como toda a vida social, fazem parte do campo político. Para ele o “jogo político não trata só ‐ ou mesmo prioritariamente ‐ de questões ‘técnicas’ ou de interesses que podem ou não ser acomodados, mas põe em questão disputas de valores” (p. 403). Não se trata de eliminar a irracionalidade ou a racionalidade do jogo político, pois isso seria “empobrecer nossa visão da política e obnubilar a compreensão de seus mecanismos” (p. 404), mas compreender as paixões e os afetos que tomam conta das discussões nas quais os memes da internet são utilizados como recurso argumentativo e, assim, fomentam a produção do imaginário e dos mitos.
 
 De modo geral, a partir dos memes políticos que ilustram este artigo é possível depreender que o Herói é visto por determinados grupos como aquele que vai romper com velhas proibições; inverter regras comumente admitidas pelo grupo oposto ao seu; levar a luz para onde há escuridão; o bem para onde há o mal; e conduzir o povo em direção a um tempo de paz e harmonia na tão imaginada Terra Prometida. Quando todo mundo tem um messias para chamar de seu, quem poderá nos salvar?
-
-### Referências
-
-CAMPBELL, Joseph. O Poder do Mito. São Paulo: Palas Athena, 2016.
-
-CHAGAS, Viktor. “NÃO TENHO NADA A VER COM ISSO”: cultura política, humor e intertextualidade nos memes das Eleições 2014. In: Cervi, Emerson U; Massuchin, Michele G; Carvalho, Fernanda C de (org.) Internet e Eleições no Brasil. Curitiba: CPOP (grupo de pesquisa em Comunicação Política e Opinião Pública), 2016. 430 p. 1ª edição. E-book versão PDF.
-
-CHAGAS, Viktor; FREIRE, Fernanda; RIOS, Daniel; MAGALHÃES, Dandara. A política dos memes e os memes da política: proposta metodológica de análise de conteúdo de memes dos debates eleitorais de 2014. In: Intexto, 38, 2017.
-
-CHAGAS, Viktor; TOTH, Janderson Pereira. Monitorando memes em mídias sociais. In: SILVA, Tarcízio; STABILE, Max (orgs.) Monitoramento e pesquisa em mídias sociais: metodologias, aplicações e inovações. São Paulo: Uva Limão, 2016.
-
-GIRARDET, Raoul. Mitos e mitologias políticas / Raoul Girardet; tradução de Maria Lucia Machado. São Paulo: Companhia das Letras, 1987.
-
-MIGUEL, Luís Felipe. Mito político. In: RUBIM, Antonio Albino Canelas (Org.). Comunicação e política: conceitos e abordagens. Salvador: Edufba, 2004.
-
-POPOLIN, G. Intervenção militar já: os memes da internet e o imaginário da nova direita brasileira sobre a ditadura civil-militar In: Fluxos em redes sociotécnicas: das micronarrativas ao big data.São Paulo: Intercom, 2019, p. 283-307.
-
-SHIFMAN, Limor. Memes in Digital Culture. London: MIT Press, 2014.
-
-{% include components/blog/gallery.html id="galeria_imagens" %}

@@ -6,9 +6,7 @@ last_modified: ""
 authors_line: "Tsai Yi Jing"
 authors:
   - "Tsai Yi Jing"
-categoria: "artigos"
 featured_image: /assets/img/blog/os-memes-como-campanha-negativa-apocrifa-na-politica/featured.png
-excerpt: ""
 tags:
   - "campanha negativa"
   - "eleições 2018"
@@ -51,5 +49,3 @@ Assim, memes podem atuar como um mecanismo de campanha negativa apócrifa durant
 Outro ponto a ser levado em conta é o teor do ataque. Geer (2006) aponta que a ofensa pode abordar um tema pessoal ou político. O primeiro, por exemplo, engloba ofensas à conduta do candidato e assuntos familiares do oponente, e costumam ser mais rejeitados pelo eleitor. O segundo tipo de ataque, por sua vez, refere-se a críticas ao programa de governo e ponto de vista político e costumam ser mais bem aceitos, pois os cidadãos julgam ser justos quando os candidatos são atacados ao serem questionados sobre gastos em áreas como Educação e Segurança Pública, como também sobre sua atuação política em cargos anteriores.
 
 De um modo ou de outro, justamente por ocultar o autor do ataque, os memes políticos, utilizados como campanha negativa apócrifa, conseguem abordar temas pessoais, que seriam menos aceitos pelo eleitorado se o ataque fosse realizado de forma oficial ‐ tornando o jogo político ainda mais acirrado e polarizado. E você aí achando que meme era sempre uma imagem fofinha?
-
-{% include components/blog/gallery.html id="galeria_imagens" %}

@@ -6,9 +6,7 @@ last_modified: ""
 authors_line: "Fernanda Freire"
 authors:
   - "Fernanda Freire"
-categoria: "entrevistas"
 featured_image: /assets/img/blog/museudememes-entrevista-eduardo-jorge/featured.png
-excerpt: ""
 tags:
   - "debates eleitorais"
   - "eduardo jorge"
@@ -153,5 +151,3 @@ Eduardo Jorge Eu tenho plano de não ser candidato profissional. Não sou candi
 
 #MUSEUdeMEMES Para finalizar, no seu Twitter, ainda em 2014, o senhor disse finalmente ter entendido o que é um meme. Conte para nós, o que é um meme na sua concepção?  
 Eduardo Jorge Um meme, para mim, é um recurso de humor que é usado, assim como uma caricatura, uma charge. Desde que não seja algo agressivo ou violento, o meme é positivo, ajuda a difundir a imagem. Eu levei a brincadeira numa boa e quando não concordava com alguma coisa, simplesmente ignorava.
-
-{% include components/blog/gallery.html id="galeria_imagens" %}

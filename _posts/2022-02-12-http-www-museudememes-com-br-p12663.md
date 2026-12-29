@@ -6,9 +6,7 @@ last_modified: ""
 authors_line: "Dandara Bolada"
 authors:
   - "Dandara Bolada"
-categoria: "artigos"
 featured_image: /assets/img/blog/http-www-museudememes-com-br-p12663/featured.png
-excerpt: "A imagem pública de um governante é alvo constante de disputas de enquadramentos. De um lado, o poder público procura construir uma política de opinião e fabricar uma imagem de sua liderança, de outro, a opinião pública reformula ativamente essa representação e propõe sua própria leitura sobre a figura pública e os acontecimentos, muitas vezes"
 tags:
   - "charges|charges políticas|estereótipos|imagem pública|memes|memes políticos|michel temer|representação"
 galeria_imagens:
@@ -57,5 +55,3 @@ Em última instância, memes integram o repertório da discussão política na i
 As charges, assim como os memes, são impregnadas de intertextualidade, intencionalidade e calcadas em elementos que são facilmente apreendidos pela cultura popular. Entretanto, respeitadas as semelhanças entre ambas as linguagens, é preciso reconhecer que memes e charges guardam diferenças importantes entre si. Se as charges são, na maior parte das vezes, ilustrações que atendem a um estilo autoral, e integram, quando publicadas por grandes jornais, uma voz editorial previamente constituída, os memes se caracterizam como conteúdos criados generativamente, através de uma expressão da criatividade vernacular, e circulam simultaneamente pelo que Patrick Davison chamaria de uma web irrestrita, aquela em que não se é possível identificar a autoria dos emissores, e uma web restrita, aquela em que os conteúdos publicados estão associados a uma identidade individual. Esta liberdade conferida pela ausência de uma associação explícita a um autor, tal como na avaliação de Davison estimula não apenas novas plasticidades, mas também e sobretudo uma ausência de constrangimentos na crítica social e política a que o meme dá vazão.
 
 Para refutar ou sustentar as discussões aqui elencadas, em artigo recentemente publicado pela Revista Logos (Vol. 27, Nº01) estruturamos uma metodologia de análise de enquadramentos que compara os memes e charges do governo Temer procurando identificar as similaridades e divergências nos conteúdos circulados no período. [Leia o artigo na íntegra!](https://www.e-publicacoes.uerj.br/index.php/logos/article/view/49278)
-
-{% include components/blog/gallery.html id="galeria_imagens" %}

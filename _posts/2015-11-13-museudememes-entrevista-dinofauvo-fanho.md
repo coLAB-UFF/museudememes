@@ -6,9 +6,7 @@ last_modified: ""
 authors_line: "Viktor Chagas"
 authors:
   - "Viktor Chagas"
-categoria: "entrevistas"
 featured_image: /assets/img/blog/museudememes-entrevista-dinofauvo-fanho/featured.png
-excerpt: ""
 tags:
   - "dinofauro"
   - "dinofauro azul"
@@ -96,5 +94,3 @@ Dinofauvo Fanho O Dinofauvo adora responder os *haters* com mensagens de debo
 
 #MUSEUdeMEMES Qual a sua opinião sobre o futuro dos dinossauros nas mídias sociais?  
 Dinofauvo Fanho Toda piada é efêmera, portanto, que seja boa enquanto dure!
-
-{% include components/blog/gallery.html id="galeria_imagens" %}

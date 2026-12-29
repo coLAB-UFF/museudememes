@@ -1,6 +1,6 @@
 {% comment %}
   Posts relacionados — "Você Pode Curtir Também"
-  Busca em site.posts por tags e categoria em comum com o post atual.
+  Busca em site.posts por tags em comum com o post atual (completa com os mais recentes).
   Exibe autor (não data). Grid 2x2 desktop, 1 coluna mobile.
   Máximo 4 posts.
 {% endcomment %}
@@ -17,8 +17,7 @@
 
 {% assign still_needed = 4 | minus: related_by_tags.size %}
 {% if still_needed > 0 %}
-  {% assign related_by_cat = related_pool | where: "category", page.category | limit: still_needed %}
-  {% assign final_related = related_by_tags | concat: related_by_cat %}
+  {% assign final_related = related_by_tags | concat: related_pool %}
 {% else %}
   {% assign final_related = related_by_tags %}
 {% endif %}
@@ -48,11 +47,6 @@
               </figure>
               {% endif %}
               <div class="post-header">
-                {% if rpost.category %}
-                <div class="post-category text-line mb-2">
-                  <a href="{{ site.baseurl }}/blog/category/{{ rpost.category | slugify }}/" class="hover">{{ rpost.category }}</a>
-                </div>
-                {% endif %}
                 <h4 class="post-title mb-2">
                   <a class="link-dark" href="{{ rpost.url | relative_url }}">{{ rpost.title }}</a>
                 </h4>

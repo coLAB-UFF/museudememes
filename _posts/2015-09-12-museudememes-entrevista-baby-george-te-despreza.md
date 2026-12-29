@@ -6,9 +6,7 @@ last_modified: ""
 authors_line: "Viktor Chagas"
 authors:
   - "Viktor Chagas"
-categoria: "entrevistas"
 featured_image: /assets/img/blog/museudememes-entrevista-baby-george-te-despreza/featured.jpg
-excerpt: ""
 tags:
   - "baby george te despreza"
 galeria_imagens:
@@ -124,5 +122,3 @@ Baby George Te Despreza Acho que as pessoas não encaram como algo ruim ou a se
 
 #MUSEUdeMEMES O Baby George será um grande monarca? Quais são os seus planos para o futuro?  
 Baby George Te Despreza O Baby George certamente tem planos para o futuro. Ele não pensa pequeno, né? Ele quer ser rei, fazer sucesso, ser o membro da família real mais querido *[risos]*.
-
-{% include components/blog/gallery.html id="galeria_imagens" %}

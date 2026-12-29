@@ -6,9 +6,7 @@ last_modified: ""
 authors_line: "Mario Matheus"
 authors:
   - "Mario Matheus"
-categoria: "artigos"
 featured_image: /assets/img/blog/bernie-ou-hillary-uma-eleicao-meme-meme/featured.png
-excerpt: ""
 tags:
   - "bernie or hillary"
   - "bernie sanders"
@@ -45,6 +43,10 @@ galeria_imagens:
     alt: ""
   - url: /assets/img/blog/bernie-ou-hillary-uma-eleicao-meme-meme/img-015.jpg
     alt: ""
+referencias: |-
+  HERRERA, J. “Influyendo en el ciberespacio con humor: imemes y otros fenómenos”, Versión. Estudios de Comunicación y Política, núm. 35, marzoabril, pp. 130-146, 2015 en .
+
+  SHIFMAN, L. Memes in digital culture. Cambridge, MA: The MIT Press, 2013.
 ---
 
 No país que se auto-declara a maior democracia do mundo, os tradicionais veículos de mídia previam uma eleição sem grandes novidades: dois representantes das famílias que têm governado a nação nos últimos vinte anos, Jed Bush e Hillary Clinton, protagonizariam mais uma disputa eleitoral. Entretanto, a [insatisfação com o velho jogo político-partidário tem crescido a olhos vistos nos Estados Unidos](http://blogdosakamoto.blogosfera.uol.com.br/2016/02/18/voce-se-cansou-dos-politicos-tradicionais-muita-gente-nos-eua-tambem/), o que abre espaço para novos atores na corrida para suceder Barack Obama. O desgaste causado pela crise econômica de 2008, associado à escalada da guerra contra o terror, que consumiu milhões de dólares em ações militares no Oriente Médio, e o ganho de consciência da classe média estadunidense em relação à desigualdade social no país ‐ o movimento *Occupy* é uma das faces visíveis desta tendência ‐ criaram um vácuo de representação que tenta ser preenchido pelos extremos nas figuras do socialista Bernie Sanders e do bilionário Donald Trump.
@@ -82,11 +84,3 @@ No que concerne à linguagem empregada no campo “comentário", observamos uma 
 # Disputa meme a meme
 
 A partir das primeiras postagens do comediante Jeff Wysaski em seu blog no tumblr Obvious Plant com imagens dos cartazes que aparentemente revelavam a opinião dos candidatos pelo Partido Democrata em Los Angeles, eles rapidamente foram apropriados por usuários da rede social e ganharam diversas versões. Ao se espalhar para o Twitter, o meme ganhou outras variações onde Bernie e Hillary apresentavam opiniões sobre mais e mais assuntos. Diante de todo este acirramento na disputa eleitoral, impulsionado pela radicalização e pelo desencanto da população com a política tal como ela se apresenta, os memes têm contribuído para esquentar o debate. Há [quem arrisque dizer](http://www.ocafezinho.com/2016/04/07/se-vencer-a-primaria-de-nova-iorque-bernie-sanders-sera-o-proximo-presidente-dos-estados-unidos/) que estas eleições nos Estados Unidos serão decididas por um meme de diferença…
-
-### Referências
-
-HERRERA, J. “Influyendo en el ciberespacio con humor: imemes y otros fenómenos”, Versión. Estudios de Comunicación y Política, núm. 35, marzoabril, pp. 130-146, 2015 en .
-
-SHIFMAN, L. Memes in digital culture. Cambridge, MA: The MIT Press, 2013.
-
-{% include components/blog/gallery.html id="galeria_imagens" %}

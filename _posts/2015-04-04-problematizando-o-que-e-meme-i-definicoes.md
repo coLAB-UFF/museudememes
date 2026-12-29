@@ -6,9 +6,7 @@ last_modified: ""
 authors_line: "Viktor Chagas"
 authors:
   - "Viktor Chagas"
-categoria: "artigos"
 featured_image: /assets/img/blog/problematizando-o-que-e-meme-i-definicoes/featured.jpg
-excerpt: ""
 tags: []
 galeria_imagens:
   - url: /assets/img/blog/problematizando-o-que-e-meme-i-definicoes/img-001.jpg
@@ -60,5 +58,3 @@ Mesmo que a análise desconsidere o texto que eventualmente teria complementado 
 Se consideramos que um meme é todo e qualquer conteúdo replicado por outros usuários, caímos de volta na lógica de diferenciação entre memes e virais, o que nos parece contraproducente. Em contrapartida, se consideramos que a imagem em questão não é um meme mas poderia vir a se tornar um, compondo com outras imagens ou elementos textuais um conjunto memético harmonizado, deixamos de responder à pergunta que segue: quando um meme se torna um meme?
 
 A resposta a estas duas questões não é fácil. Antes de mais nada, é preciso reforçamos o entendimento de Shifman sobre a necessidade de avaliarmos os memes não como unidades de conteúdo isoladamente apreensíveis, mas como conjunto semântico, coleção, sem o que não é possível alcançar seu significado. Depois, é preciso entender que o estudo dos memes obedece às dificuldades impostas por qualquer análise de conjuntura. Muito embora, eles se apresentem como peças fluidas, que circulam em grande velocidade pela rede, é simplesmente impossível caracterizar os memes como tal em tempo real. O olhar do pesquisador se dá sempre em retrospecto, porque é assim que o conjunto ganha sentido. O que faz de um meme um meme? Simples. É a construção compartilhada de significados. Em outras palavras, os memes são uma experiência de memória social.
-
-{% include components/blog/gallery.html id="galeria_imagens" %}

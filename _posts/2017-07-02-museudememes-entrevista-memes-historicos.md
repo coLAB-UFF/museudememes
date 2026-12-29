@@ -6,9 +6,7 @@ last_modified: ""
 authors_line: "Rodrigo Firmino"
 authors:
   - "Rodrigo Firmino"
-categoria: "entrevistas"
 featured_image: /assets/img/blog/museudememes-entrevista-memes-historicos/featured.jpg
-excerpt: ""
 tags:
   - "ensino de história"
   - "memes históricos"
@@ -159,5 +157,3 @@ Memes Históricos Não só é possível, como já acontece. A gente tem, na cai
 
 #MUSEUdeMEMES Na opinião de vocês, quem consome memes sabe menos ou mais sobre História?  
 Memes Históricos Então, nós acreditamos que “meme" nunca é a palavra absoluta em nenhum assunto. Como recurso didático, tentamos fazer como se fosse o primeiro contato com certo assunto. E quando fazemos piadas “obscuras" *[com referências pouco conhecidas]*, sempre colocamos *links* para aprofundar o tema. O meme serve como uma provocação. Se a pessoa já sabe do tema, ela pode aprender algo diferente sobre aquilo. Se a pessoa não sabe, o meme pode funcionar como um propulsor do ensino.
-
-{% include components/blog/gallery.html id="galeria_imagens" %}

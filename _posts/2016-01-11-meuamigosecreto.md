@@ -6,9 +6,7 @@ last_modified: ""
 authors_line: "Fernanda Freire"
 authors:
   - "Fernanda Freire"
-categoria: "artigos"
 featured_image: /assets/img/blog/meuamigosecreto/featured.jpg
-excerpt: ""
 tags:
   - "memes feministas"
   - "meu amigo secreto"
@@ -30,6 +28,14 @@ galeria_imagens:
     alt: ""
   - url: /assets/img/blog/meuamigosecreto/img-008.jpg
     alt: ""
+referencias: |-
+  ALDÉ, Alessandra e BORGES, Juliano. *Internet, imprensa e as eleições de 2002: pautando notícias em tempo real*. Logos – Revista da Pós-Graduação da Faculdade de Comunicação Social da UERJ, Rio de Janeiro, n. 21, 2004.
+
+  LIPPMANN, W. *Opinião pública*. Petrópolis (Rio de Janeiro): Vozes, 2008 [1922].
+
+  SHIFMAN, Limor. *Memes in a Digital Culture*. The MIT Press Essential Knowledge series.
+
+  TRAQUINA, N. *O paradigma do agenda-setting: redescoberta do poder jornalístico*. Revista de Comunicação e Linguagens, n. 21/22.
 ---
 
 *“#meuamigosecreto‬ é contra o aborto, mas só quer transar sem camisinha, mal olha na cara do filho que fez, deixou a mãe criar sozinho e ainda por cima se recusa a pagar pensão", “#meuamigosecreto adora cantar e fazer piadinhas com as meninas na rua, mas fica extremamente ofendido se um homossexual lança olhares para ele", “#meuamigosecreto‬ acha vulgar e pouco feminino mulher falar palavrão. Só digo uma coisa: fod\*-\*\*."*
@@ -65,15 +71,3 @@ Diante de toda essa mobilização, é possível falar então em resultados? Não
 Entender a campanha como meme e admitir sua importância enquanto elemento de uma nova forma de consumir e gerar mídia é reconhecer que, na era digital, “fazer política” está cada vez mais atrelado a estar atento a essas trocas interpessoais tecidas nas redes sociais e suas consequências.
 
 Negar essas condutas, muitas vezes consideradas banais, é reduzir parte da cultura política dos dias atuais. Afinal, política não é só o mandato, as eleições ou o que se vê o noticiário dos grandes jornais. Política também está relacionada, às demandas de diferentes grupos de interesse por representatividade, isto é, ao acumulado de relações simbólicas, advindas dos procedimentos relativos a articulações de entidades privadas na esfera pública, e seus efeitos.
-
-### Referências
-
-ALDÉ, Alessandra e BORGES, Juliano. *Internet, imprensa e as eleições de 2002: pautando notícias em tempo real*. Logos – Revista da Pós-Graduação da Faculdade de Comunicação Social da UERJ, Rio de Janeiro, n. 21, 2004.
-
-LIPPMANN, W. *Opinião pública*. Petrópolis (Rio de Janeiro): Vozes, 2008 [1922].
-
-SHIFMAN, Limor. *Memes in a Digital Culture*. The MIT Press Essential Knowledge series.
-
-TRAQUINA, N. *O paradigma do agenda-setting: redescoberta do poder jornalístico*. Revista de Comunicação e Linguagens, n. 21/22.
-
-{% include components/blog/gallery.html id="galeria_imagens" %}

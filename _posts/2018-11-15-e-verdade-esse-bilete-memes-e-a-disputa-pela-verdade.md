@@ -6,9 +6,7 @@ last_modified: ""
 authors_line: "Rangel Ramiro Ramos"
 authors:
   - "Rangel Ramiro Ramos"
-categoria: "artigos"
 featured_image: /assets/img/blog/e-verdade-esse-bilete-memes-e-a-disputa-pela-verdade/featured.jpg
-excerpt: ""
 tags:
   - "fake news"
   - "verdade"
@@ -19,6 +17,25 @@ galeria_imagens:
     alt: ""
   - url: /assets/img/blog/e-verdade-esse-bilete-memes-e-a-disputa-pela-verdade/img-003.jpeg
     alt: ""
+referencias: |-
+  BENNETT, W. L. When politics becomes play. Political Behavior, v. 1, n. 4, 1979.
+
+  CHAGAS, Viktor. “Não tenho nada a ver com isso”: cultura política, humor e inter- textualidade nos memes das eleições 2014. In: CERVI, Emerson U.; MASSUCHIN, Michele G.; CARVALHO, Fernanda C. de (Org.). Internet e eleições no Brasil. Curitiba: CPOP, 2016
+
+  CHAGAS, Viktor. Sobre vaias: considerações acerca do jogo político (political game) e da brincadeira política (political play). In: Memória das Olímpiadas no Brasil [recurso eletrônico]. Organizadores: Lia Calabre… [et al.]. – Rio de Janeiro: Fundação Casa de Rui Barbosa, 2017.
+
+  CORRÊA, D. Do problema do social ao social como problema: elementos para uma leitura da sociologia pragmática francesa. In: Revista de Ciências Sociais, n. 40, abril/2014, p. 35-62.
+
+  FOUCAULT, Michel. O Governo de si e dos outros. Trad: Eduardo Brandão. São Paulo: Martins Fontes, 2010.
+
+  LATOUR, Bruno. Ciência em ação: como seguir cientistas e engenheiros sociedade afora. Trad: Ivone C. Benedetti – São Paulo: Ed. UNESP, 2000.
+
+  LATOUR, Bruno. Reesamblar lo social: una introducción a la teoría del actor-rede. 1ª ed. Buenos Aires: Manantial, 2008.
+
+  MANSBRIDGE, J. A conversação cotidiana no sistema deliberativo. In: MARQUES, A. C. S. A deliberação pública. Belo Horizonte: Autêntica, 2009.
+
+  WARDLE, Claire. Fake news. It’s complicated. First Draft News. Harvard Kennedy School. Shorenstein Center on media, politics and public policy. Disponível em:
+  [<https://firstdraftnews.com/fake-news-complicated/>]. Acesso em 30 de set. 2018.
 ---
 
 A fim de ficar em casa e assistir sua série preferida, Gabriel Lucca, de 5 anos, escreveu um bilhete passando-se por sua professora e o entregou à sua mãe. Nele, o recado era de que não haveria aula no dia seguinte, e, para finalizar sua “arte", Gabriel pós-escreveu: “é verdade esse bilete". A mãe de Gabriel não se conteve e publicou, no dia 21 de agosto, uma foto do bilhete no Facebook.
@@ -69,26 +86,3 @@ Quando uma declaração não pode ser questionada, Latour a chama de caixa-preta
 A verdade sempre foi um conceito perseguido pela filosofia. A “parresía", por exemplo, conceito grego resgatado por Foucault (2010) para tratar do “falar a verdade" na concepção do governo de si e governo dos outros é tratada como uma virtude que algumas pessoas têm e outras não. Para Foucault (2010, p. 42), parresía “é uma técnica, é um procedimento: há pessoas que sabem se servir da parresía e outras que não sabem se servir da parresía".
 
 Acredito que o meme é capaz de expor verdades que venham a desestabilizar discursos enrijecidos. Contudo, ele ainda é uma linguagem e, sendo assim, há pessoas que sabem usar e outras não, como na parresía. Para mim, o meme “é verdade esse bilete" é também uma provocação em relação ao discurso religioso conservador e enrijecido, que se posiciona como guardião da verdade única. Quando a imagem de Bolsonaro é justaposta ao *post-scriptum* de Gabriel Lucca, a ambiguidade criada em torno da retórica bolsonarista se torna provocativamente evidente.
-
-### Referências
-
-BENNETT, W. L. When politics becomes play. Political Behavior, v. 1, n. 4, 1979.
-
-CHAGAS, Viktor. “Não tenho nada a ver com isso”: cultura política, humor e inter- textualidade nos memes das eleições 2014. In: CERVI, Emerson U.; MASSUCHIN, Michele G.; CARVALHO, Fernanda C. de (Org.). Internet e eleições no Brasil. Curitiba: CPOP, 2016
-
-CHAGAS, Viktor. Sobre vaias: considerações acerca do jogo político (political game) e da brincadeira política (political play). In: Memória das Olímpiadas no Brasil [recurso eletrônico]. Organizadores: Lia Calabre… [et al.]. – Rio de Janeiro: Fundação Casa de Rui Barbosa, 2017.
-
-CORRÊA, D. Do problema do social ao social como problema: elementos para uma leitura da sociologia pragmática francesa. In: Revista de Ciências Sociais, n. 40, abril/2014, p. 35-62.
-
-FOUCAULT, Michel. O Governo de si e dos outros. Trad: Eduardo Brandão. São Paulo: Martins Fontes, 2010.
-
-LATOUR, Bruno. Ciência em ação: como seguir cientistas e engenheiros sociedade afora. Trad: Ivone C. Benedetti – São Paulo: Ed. UNESP, 2000.
-
-LATOUR, Bruno. Reesamblar lo social: una introducción a la teoría del actor-rede. 1ª ed. Buenos Aires: Manantial, 2008.
-
-MANSBRIDGE, J. A conversação cotidiana no sistema deliberativo. In: MARQUES, A. C. S. A deliberação pública. Belo Horizonte: Autêntica, 2009.
-
-WARDLE, Claire. Fake news. It’s complicated. First Draft News. Harvard Kennedy School. Shorenstein Center on media, politics and public policy. Disponível em:  
-[<https://firstdraftnews.com/fake-news-complicated/>]. Acesso em 30 de set. 2018.
-
-{% include components/blog/gallery.html id="galeria_imagens" %}

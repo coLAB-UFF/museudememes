@@ -6,9 +6,7 @@ last_modified: ""
 authors_line: "Dandara Magalhães"
 authors:
   - "Dandara Magalhães"
-categoria: "artigos"
 featured_image: /assets/img/blog/elenao-elenunca/featured.jpg
-excerpt: ""
 tags:
   - "Bolsonaro"
   - "elenão"
@@ -20,6 +18,14 @@ galeria_imagens:
     alt: ""
   - url: /assets/img/blog/elenao-elenunca/img-003.jpg
     alt: ""
+referencias: |-
+  GAL, Noam; SHIFMAN, Limor; KAMPF, Zohar. “It Gets Better”: Internet memes and the construction of collective identity. New Media & Society. v. 18, n. 8, p. 1698-1714, 2016.
+
+  HONNETH, Axel. Luta por reconhecimento: a gramática moral dos conflitos sociais (2003).
+
+  SHIFMAN, Limor. Memes In Digital Culture. MIT Press, 2014.
+
+  TAYLOR, Charles. A política do reconhecimento. Argumentos filosóficos. São Paulo: Edições Loyola, p. 241-274, 2000.
 ---
 
 O vídeo abaixo apresenta uma paródia da música Bella Ciao, famosa canção popular que se tornou um hino da resistência italiana contra o fascismo de Mussolini e das tropas nazistas. De lá pra cá, a canção circulou por manifestações de trabalhadores e estudantes na Itália, Buenos Aires, Istambul e Grécia, reforçando sua popularidade ao tornar-se o hino dos protagonistas da série La Casa de Papel, distribuída pela rede de streaming Netflix. Sua popularidade, aqui no Brasil cresceu junto com o movimento Mulheres Contra Bolsonaro, que surge como uma ação coletiva conectada, envolta por memes que mobilizam uma ação popular. A luta das mulheres brasileiras foi um marco das Eleições de 2018, levando milhares de simpatizantes da causa #EleNão para as ruas, que entoavam a canção em uma tentativa de alertar sobre os perigos da candidatura de Jair Bolsonaro (PSL).
@@ -60,15 +66,3 @@ Apoiadores de Bolsonaro relacionam o movimento Mulheres Contra Bolsonaro a um cr
 O meme, nesse sentido, tem sua eficácia evidenciada, independentemente do resultado final das eleições, pois demonstra como o engajamento popular se estende para o modos de expressão da vida cotidiana, e, ao mesmo tempo, funciona como crítica diante da injustiça social de gênero, operando como forma de transgressão do sujeito político. Um meme de ação popular pode, dessa forma, agir e ter impactos positivos – como a abertura de diálogos entre grupos, mesmo que não gere resultado imediato no cenário político-eleitoral.
 
 O movimento Mulheres Contra Bolsonaro, mais do que se colocar contra um candidato por meio de manifestações públicas, gerou um ambiente de circulação informacional e constituiu uma rede de sujeitos políticos que se mantém ativa, fazendo oposição ao governo, por exemplo, disseminando memes informativos com o objetivo de combater a disseminação de *fake news*, levantar debates, e compartilhar seus relatos pessoais de forma a lutar contra a opressão e o não-reconhecimento do Estado.
-
-### Referências
-
-GAL, Noam; SHIFMAN, Limor; KAMPF, Zohar. “It Gets Better”: Internet memes and the construction of collective identity. New Media & Society. v. 18, n. 8, p. 1698-1714, 2016.
-
-HONNETH, Axel. Luta por reconhecimento: a gramática moral dos conflitos sociais (2003).
-
-SHIFMAN, Limor. Memes In Digital Culture. MIT Press, 2014.
-
-TAYLOR, Charles. A política do reconhecimento. Argumentos filosóficos. São Paulo: Edições Loyola, p. 241-274, 2000.
-
-{% include components/blog/gallery.html id="galeria_imagens" %}

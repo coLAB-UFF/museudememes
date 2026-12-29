@@ -6,9 +6,7 @@ last_modified: ""
 authors_line: "Beatrice Melo"
 authors:
   - "Beatrice Melo"
-categoria: "artigos"
 featured_image: /assets/img/blog/brincar-de-rinhas/featured.png
-excerpt: ""
 tags:
   - "rinhas"
 galeria_imagens:
@@ -42,6 +40,16 @@ galeria_imagens:
     alt: ""
   - url: /assets/img/blog/brincar-de-rinhas/img-015.jpg
     alt: ""
+referencias: |-
+  SHIFMAN, L. & BOXMAN-SHABTAI, L. When ethnic humor goes digital.
+
+  SHIFMAN, L. & KATZ, E. “Just Call Me Adonai”: A Case Study of Ethnic Humor and Immigrant Assimilation.
+
+  SHIFMAN, L., LEVY, H. & THELWALL, M. Internet Jokes: The Secret Agentsof Globalization?
+
+  SOSA-ABELLA, M. & REYES, R. Political humor in comic strips: A comparative analysis between Oriental and Occidental approaches
+
+  BÖRZSEI, L. Political culture on the National Web: the role of political culture in online political activity and the case of hungarian politics on Facebook.
 ---
 
 Rinha de Universidades Públicas é um grupo fechado do Facebook criado em Junho de 2019, que atualmente conta com mais de 99 mil membros, e no qual 64 Universidades disputam diariamente entre si a primazia de um campeonato universitário da zuera. A disputa é feita por meio de posts publicados pelos administradores do grupo, e as universidades que irão competir são escolhidas por meio de uma chave de torneio, criada antes de todas as disputas começarem, em modelo de “mata-mata". Os universitários votam por meio dos botões de reação do Facebook, e quem tiver mais votos, ganha. Enquanto a disputa está acontecendo, os participantes do grupo postam diversos memes apoiando ou desmerecendo as faculdades que estão participando da rinha em questão.
@@ -63,17 +71,3 @@ No grupo de rinhas, diversas postagens demonstram certo grau de familiaridade co
 Segundo Bergson, o efeito cômico do humor incongruente de algumas piadas pode ser encontrado devido a uma tensão entre o humano e o mecânico. Quando uma pessoa age de maneira robótica, ela evoca a risada voltada para corrigir esse comportamento. No grupo de Rinha de Universidades Públicas, há muitos memes que podem ser entendidos como corretivos por estarem questionando a habilidade do outro grupo de produzir memes e criticar a falta de produção de piadas em disputas deste tipo. Alguns membros agem de maneira robótica ao apenas participar das disputas por meio do voto em si. Outros grupos, então, introduzem uma quebra de expectativa ao fazer piada sobre esse comportamento e assim obrigar outros a também fazerem piadas e a participarem mais ativamente do grupo. Em todas as disputas houve certo grau de incidência desse tipo de comportamento. Na rinha entre a UFRGS e a UFPI, por exemplo, houve diversos memes em que se alegava que a UFPI não fazia nenhum tipo de piada e só estava recebendo mais votos por causa do antissulismo.
 
 Apesar de o humor relacionado a regionalismo por vezes não ser imbuído intencionalmente de preconceito, em muitas ocasiões a reprodução desses estereótipos está ligada à hostilidade, pois evidencia aspectos humilhantes para outros sujeitos e que promovem discriminação. O grupo do Facebook da Rinha, apesar de promover a rivalidade saudável, foi desativado duas vezes por motivos de desavenças e discursos preconceituosos nas publicações e em seus comentários. Ainda assim, o humor relacionado às disputas territoriais entre os universitários pode ser utilizado como uma maneira de reduzir a tensão e de construir uma sociedade pluralista. No grupo de rinhas não há apenas ofensas e rivalidade, mas também há muitas publicações divulgando notícias e pesquisas cientificas produzidas pela universidade pública brasileira. Afinal, disputas identitárias à parte, os membros do grupo certamente reconhecem o papel que a universidade desempenha junto à sociedade.
-
-### Referências
-
-SHIFMAN, L. & BOXMAN-SHABTAI, L. When ethnic humor goes digital.
-
-SHIFMAN, L. & KATZ, E. “Just Call Me Adonai”: A Case Study of Ethnic Humor and Immigrant Assimilation.
-
-SHIFMAN, L., LEVY, H. & THELWALL, M. Internet Jokes: The Secret Agentsof Globalization?
-
-SOSA-ABELLA, M. & REYES, R. Political humor in comic strips: A comparative analysis between Oriental and Occidental approaches
-
-BÖRZSEI, L. Political culture on the National Web: the role of political culture in online political activity and the case of hungarian politics on Facebook.
-
-{% include components/blog/gallery.html id="galeria_imagens" %}

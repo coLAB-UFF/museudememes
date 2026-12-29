@@ -6,9 +6,7 @@ last_modified: ""
 authors_line: "Rangel Ramiro Ramos"
 authors:
   - "Rangel Ramiro Ramos"
-categoria: "Sem categoria"
 featured_image: /assets/img/blog/lovewins-ou-por-que-o-facebook-colorido-importa/featured.jpg
-excerpt: ""
 tags:
   - "Bolsonaro|celebrate pride|diversidade sexual|Facebook|Feliciano|LGBTT|Malafaia"
 galeria_imagens:
@@ -45,5 +43,3 @@ Cada ação com grande visibilidade e boa repercussão é um ganho que não pode
 Nada como um arco-íris depois de tantos dias chuvosos na política brasileira.
 
 ### \* O texto acima foi originalmente publicado no site [Comunicação & Política](http://comunicacaoepolitica.com.br/) e reproduzido no #MUSEUdeMEMES com autorização do pesquisador.
-
-{% include components/blog/gallery.html id="galeria_imagens" %}

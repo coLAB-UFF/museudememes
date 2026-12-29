@@ -6,9 +6,7 @@ last_modified: ""
 authors_line: "Daniel Rios"
 authors:
   - "Daniel Rios"
-categoria: "artigos"
 featured_image: /assets/img/blog/sinceros-indelicados-e-venenosos-o-que-podemos-aprender-com-as-paginas-de-personagens-de-telenovelas/featured.jpg
-excerpt: ""
 tags:
   - "carminha perturbada"
   - "felix bicha má"
@@ -138,5 +136,3 @@ Ao combinar os personagens das novelas com a estética dos image macros, esses i
 24 Fonte: Martino, L. M. S. & Grohmann, R. (2016). A longa duração dos memes no ambiente digital: um estudo a partir de quatro geradores de imagens online. Fronteiras-estudos midiáticos, 19(1), 94-101. DOI: http://doi.org/10.4013/fem.2017.191.09.
 
 25 Fonte: Castellano, M.; Rios, D. (2019). Os Memes da Netflix: construção de marca e comunicação nos sites de redes sociais. Trabalho apresentado no Simpósio #MUSEUdeMEMES: a política dos memes e os memes da política. Disponível em: https://simposio.museudememes.com.br/anais/anais-simposio-memes.pdf.
-
-{% include components/blog/gallery.html id="galeria_imagens" %}

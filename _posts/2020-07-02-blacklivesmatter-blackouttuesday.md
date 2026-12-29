@@ -6,9 +6,7 @@ last_modified: ""
 authors_line: "Natalia Dias"
 authors:
   - "Natalia Dias"
-categoria: "artigos"
 featured_image: /assets/img/blog/blacklivesmatter-blackouttuesday/featured.jpeg
-excerpt: ""
 tags:
   - "BalckOutTuesday"
   - "BlackLivesMatter"
@@ -21,6 +19,14 @@ galeria_imagens:
     alt: ""
   - url: /assets/img/blog/blacklivesmatter-blackouttuesday/img-003.png
     alt: ""
+referencias: |-
+  PRUDENCIO, Kelly. Micromobilizações, alinhamento de quadros e comunicação política. Revista Compolítica. Volume, 2, 2014.
+
+  RIZZOTTO, C., SARAIVA, A.; NASCIMENTO, L. #Elenão: conversação política em rede e trama discursiva do movimento contra Bolsonaro no Twitter. In: Encontro Anual da Associação Nacional dos Programas de Pós-Graduação em Comunicação, 27, 2019. Anais do 27º Encontro Anual da Associação Nacional dos Programas de Pós-Graduação em Comunicação. Porto Alegre: Compós, 2019.
+
+  SANTOS, J. G. (2016). Turbulência política: pluralismo caótico, mídias sociais e novas dinâmicas de ação coletiva. Compolítica, 6(1), 187-215.
+
+  SOARES, A. A. (2020). A Espiral do Silêncio. Compolítica, 10(1), 161-178.
 ---
 
 Sabendo que um meme, em linhas gerais, é a apropriação de uma peça-matriz aplicada iteradamente a um determinado contexto, pode-se dizer que a hashtag [#BlackLivesMatter](https://en.wikipedia.org/wiki/Black_Lives_Matter) tornou-se um meme de ação coletiva e deu origem a um dos movimentos sociais mais efervescentes dos últimos anos. Tornada proeminente nos idos de 2013, a expressão #BlackLivesMatter (ou às vezes simplesmente BLM) foi usada para identificar manifestações contra a absolvição de Geroge Zimmerman, durante um tiroteio que matou o jovem Negro, Trayvon Martin (em 2012). Em 2014, as reivindicações ganham ainda adesão de diferentes segmentos e tornam-se manifestações que ocupam as ruas nos Estados Unidos, após mais duas mortes de negros em diferentes cidades.
@@ -54,15 +60,3 @@ Quando [artistas como Rihanna, Elton John, Taylor Swift, Justin Bieber, Cardi B
 Esse episódio demonstra como o ativismo na rede, mediado por hashtags, apresenta questões que são, de certo modo, inerentes às plataformas, e a não-observância desses aspectos pode até mesmo prejudicar a sincronia entre os protestos online e nas ruas. Ainda que o movimento #BlackOutTuesday tenha sido criado com a intensão de ampliar a luta, a ação resultou uma desarmonia dentro da própria rede ativista. O comportamento mimético que levou diversos usuários a adotarem imagens pretas nas mídias sociais precisou ser contestado a partir de uma ação pedagógica, que procurava explicar os problemas decorrentes da utilização das duas hashtags em conjunto e pedia que postagens indexadas com a hashtag #BlackLivesMatter que não tinham relação com os relatos das manifestações nas ruas fossem apagadas.
 
 Conhecer as *affordances* das plataformas e saber empregá-las taticamente em manifestações políticas é um fator de letramento midiático importante para o ativismo contemporâneo. O movimento #BlackLivesMatter é um bom exemplo para demonstrar o quão complexo tem se tornado o ativismo digital.
-
-### Referências
-
-PRUDENCIO, Kelly. Micromobilizações, alinhamento de quadros e comunicação política. Revista Compolítica. Volume, 2, 2014.
-
-RIZZOTTO, C., SARAIVA, A.; NASCIMENTO, L. #Elenão: conversação política em rede e trama discursiva do movimento contra Bolsonaro no Twitter. In: Encontro Anual da Associação Nacional dos Programas de Pós-Graduação em Comunicação, 27, 2019. Anais do 27º Encontro Anual da Associação Nacional dos Programas de Pós-Graduação em Comunicação. Porto Alegre: Compós, 2019.
-
-SANTOS, J. G. (2016). Turbulência política: pluralismo caótico, mídias sociais e novas dinâmicas de ação coletiva. Compolítica, 6(1), 187-215.
-
-SOARES, A. A. (2020). A Espiral do Silêncio. Compolítica, 10(1), 161-178.
-
-{% include components/blog/gallery.html id="galeria_imagens" %}

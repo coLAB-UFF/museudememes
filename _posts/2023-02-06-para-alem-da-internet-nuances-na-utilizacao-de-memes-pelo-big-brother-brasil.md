@@ -6,9 +6,7 @@ last_modified: ""
 authors_line: "As 30 Personalidades de Lelê a 80km/h"
 authors:
   - "As 30 Personalidades de Lelê a 80km/h"
-categoria: "artigos"
 featured_image: /assets/img/blog/para-alem-da-internet-nuances-na-utilizacao-de-memes-pelo-big-brother-brasil/featured.png
-excerpt: ""
 tags:
   - "#RedeBBB"
   - "BBB"
@@ -34,6 +32,20 @@ galeria_imagens:
     alt: ""
   - url: /assets/img/blog/para-alem-da-internet-nuances-na-utilizacao-de-memes-pelo-big-brother-brasil/img-009.png
     alt: ""
+referencias: |-
+  CAMPANELLA, B. Os olhos do Grande Irmão: Uma etnografia dos fãs do Big Brother Brasil. Porto Alegre: Sulina, 2012.
+
+  DOUGLAS, N. It’s Supposed to Look Like Shit: The Internet Ugly Aesthetic. **Journal Of Visual Culture**, v. 13, n. 3, 2014.
+
+  KNOBEL, M.; LANKSHEAR, C. Online memes, affinities, and cultural production. In: LANG, P. **A New Literacies Sampler**. 2007. 199p- 227p.
+
+  LUNARDI, G.; BURGESS, J. “É zoeira”: as dinâmicas culturais do humor brasileiro na internet. In: CHAGAS, V. (org.) **A cultura dos memes:** aspectos sociológicos e dimensões políticas de um fenômeno do mundo digital, p. 427-458-12620. Salvador, BA: Editora da UFBA, 2020.
+
+  STEFANO, L. **CONECTIVIDADE TV E WEB**: a construção do fluxo e da dinâmica comunicacional do BBB18 a partir do engajamento dos fãs. Dissertação (mestrado).  Universidade Federal de Juiz de Fora, Juiz de Fora, 2019.
+
+  STEFANO, L. **Convergência Midiática e Segunda Tela**: uma análise das plataformas online do Big Brother Brasil. Monografia – Faculdade de Comunicação Social, Universidade Federal de Juiz de Fora, Juiz de Fora, 2016.
+
+  STEFANO, L.; VIEIRA, S. Práticas de consumo dos fãs de Big Brother Brasil e a cultura de memes. **Animus**: Revista Interamericana de Comunicação Midiática, v. 20 n. 44, 2021.
 ---
 
 Mais uma temporada do Big Brother Brasil no ar e, com ela, uma enxurrada de memes pipocando nas plataformas digitais. Mas não somente nelas. O *reality show* de maior sucesso da TV aberta brasileira abriu os olhos para essa forma de participação da sua audiência e vem apostando em um conteúdo que se ancora na linguagem dos memes para driblar os desafios impostos pela nova fase dos meios de comunicação em massa.
@@ -81,21 +93,3 @@ Outro destaque da temporada é o quadro da artista Rafaella Tuma. Com ilustraç�
 O *Big Brother Brasil* serve como exemplo de produto que aponta para a superação da falsa dicotomia entre televisão e internet. Segue na faixa nobre de programação da Rede Globo incorporando a linguagem típica das plataformas digitais sem deixar de manter o acabamento profissional demandado do “Padrão Globo de Qualidade”.
 
 Como um dos programas mais longevos da programação da Globo, parece que os tempos de crises já passaram e Boninho e sua equipe encontram o tom exato para manter o programa no ar por mais alguns bons anos. Entre inúmeras mudanças no formato, na apresentação, no elenco, entre famosos e anônimos, patrocínios milionários, a chave é seguir em movimento, mesclando o paradigma da televisão tradicional com uma maior abertura às experiências de consumo midiático contemporâneas.
-
-**Referências bibliográficas**
-
-CAMPANELLA, B. Os olhos do Grande Irmão: Uma etnografia dos fãs do Big Brother Brasil. Porto Alegre: Sulina, 2012.
-
-DOUGLAS, N. It’s Supposed to Look Like Shit: The Internet Ugly Aesthetic. **Journal Of Visual Culture**, v. 13, n. 3, 2014.
-
-KNOBEL, M.; LANKSHEAR, C. Online memes, affinities, and cultural production. In: LANG, P. **A New Literacies Sampler**. 2007. 199p- 227p. 
-
-LUNARDI, G.; BURGESS, J. “É zoeira”: as dinâmicas culturais do humor brasileiro na internet. In: CHAGAS, V. (org.) **A cultura dos memes:** aspectos sociológicos e dimensões políticas de um fenômeno do mundo digital, p. 427-458-12620. Salvador, BA: Editora da UFBA, 2020.
-
-STEFANO, L. **CONECTIVIDADE TV E WEB**: a construção do fluxo e da dinâmica comunicacional do BBB18 a partir do engajamento dos fãs. Dissertação (mestrado).  Universidade Federal de Juiz de Fora, Juiz de Fora, 2019. 
-
-STEFANO, L. **Convergência Midiática e Segunda Tela**: uma análise das plataformas online do Big Brother Brasil. Monografia – Faculdade de Comunicação Social, Universidade Federal de Juiz de Fora, Juiz de Fora, 2016.
-
-STEFANO, L.; VIEIRA, S. Práticas de consumo dos fãs de Big Brother Brasil e a cultura de memes. **Animus**: Revista Interamericana de Comunicação Midiática, v. 20 n. 44, 2021.
-
-{% include components/blog/gallery.html id="galeria_imagens" %}

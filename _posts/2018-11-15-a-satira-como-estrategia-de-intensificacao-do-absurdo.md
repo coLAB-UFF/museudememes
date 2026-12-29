@@ -6,9 +6,7 @@ last_modified: ""
 authors_line: "Dandara Magalhães"
 authors:
   - "Dandara Magalhães"
-categoria: "artigos"
 featured_image: /assets/img/blog/a-satira-como-estrategia-de-intensificacao-do-absurdo/featured.png
-excerpt: ""
 tags:
   - "bad advices"
   - "humor e discurso de ódio"
@@ -26,6 +24,12 @@ galeria_imagens:
     alt: ""
   - url: /assets/img/blog/a-satira-como-estrategia-de-intensificacao-do-absurdo/img-006.jpg
     alt: ""
+referencias: |-
+  Davies, C. Cartuns, Caricaturas e Piadas: Roteiros e Estereótipos, do livro Imprensa, humor e caricatura: A questão dos estereótipos culturais. In: Lustosa, I. (org.). Humor e imprensa, 2011.
+
+  Ricoeur, P. A memória, a história, o esquecimento. Campinas: Unicamp, 2018.
+
+  Rosenfeld, G. D. Hi Hitler! How the Nazi past is being normalized in contemporary culture. Cambridge: Cambridge University Press, 2015.
 ---
 
 Os memes de internet funcionam, segundo a definição de Limor Shifman (2014), como grupos de itens digitais que compartilham características em comum, tomando como base uma mídia, seja ela uma imagem, vídeo, frase ou *hashtag*, e geralmente são um fenômeno efêmero mas de rápida viralização em sites de redes sociais.
@@ -75,13 +79,3 @@ No caso dos cartunistas, é comum a utilização de recursos visuais que são re
 No caso dos memes, os trocadilhos e o chiste linguístico nem sempre é um recurso acessível e evidente a todos, de forma que muitas vezes piadas proferidas pela internet são encaradas com máxima seriedade como se fossem efetivamente indício de verdade ‐ a ampla disseminação recente de *fake news* em diversos circuitos das mídias sociais durante as eleições brasileiras que o diga! Como então escapar dos efeitos da normalização sem deixar de lado a perspectiva crítica?
 
 Não há ‐ ou pelo menos não temos ainda ‐ fórmula pronta para isso. O que não podemos perder de vista é que o humor é uma arma importante na luta pela construção de uma saída democrática. Através dele, é possível alertar para desigualdades sociais, e apontar para leituras históricas carregadas de um princípio de dever de memória. Empregando uma retórica que intensifica o absurdo para ilustrar a excepcionalidade e provocar uma reflexão junto ao público, o humor pode, sem dúvida, nos colocar em posição desconfortável. A pergunta seguinte é: afinal, do que estamos rindo?
-
-### Referências
-
-Davies, C. Cartuns, Caricaturas e Piadas: Roteiros e Estereótipos, do livro Imprensa, humor e caricatura: A questão dos estereótipos culturais. In: Lustosa, I. (org.). Humor e imprensa, 2011.
-
-Ricoeur, P. A memória, a história, o esquecimento. Campinas: Unicamp, 2018.
-
-Rosenfeld, G. D. Hi Hitler! How the Nazi past is being normalized in contemporary culture. Cambridge: Cambridge University Press, 2015.
-
-{% include components/blog/gallery.html id="galeria_imagens" %}

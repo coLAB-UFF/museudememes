@@ -6,12 +6,18 @@ last_modified: ""
 authors_line: "Fernanda Freire"
 authors:
   - "Fernanda Freire"
-categoria: "artigos"
 featured_image: /assets/img/blog/difusao-e-reapropriacao-comentarios-sobre-a-diferenca-entre-memes-e-virais/featured.jpg
-excerpt: ""
 tags:
   - "memes e virais"
 galeria_imagens: []
+referencias: |-
+  MAIA, Alessandra & ESCALANTE, Pollyana (2015). Consumo de Memes: Imagens Técnicas, Criatividade e Viralização, dezembro de 2014. Documento Eletrônico. Disponível em: <<http://www.abciber.org.br/simposio2014/anais/GTs/alessandra_maia_37.pdf>> Acessado em: janeiro de 2015.
+
+  MARTINO, Luis (2014). Teoria das Mídias Digitais. Editora Vozes.
+
+  SHIFMAN, Limor (2011). An anatomy of a Youtube Meme. New Media & Society, vol. 14 no. 2, pp.1-29.
+
+  SHIFMAN, Limor (2014). Memes in a Digital Culture. The MIT Press Essential Knowledge series.
 ---
 
 A expansão da web e das novas tecnologias de comunicação (TICs) como banco de dados tem favorecido a preservação e propagação de informação rapidamente. Praticamente qualquer pessoa é capaz de produzir, reproduzir e/ou se reapropriar de conteúdos no meio digital. Vídeos pessoais, fotografias e produções independentes constituem apenas alguns exemplos do tipo de material que começa a multiplicar-se no espaço da rede. E, com essa grande difusão, alguns conteúdos acabam se espalhando e alcançando um maior número de pessoas de forma rápida. É o que chamamos de memes e virais da internet. Os termos são usados indistintamente, mas eles não são a mesma coisa. Você sabe qual a diferença entre um meme e um viral?
@@ -46,13 +52,3 @@ A autora oferece ainda duas explicações para o sucesso dos memes na internet. 
 A segunda explicação se dá por conta dos laços criados através da criação ou reapropriação dos memes. Ainda que difusos, esses laços existem. Criar ou recriar um meme é fazer parte de uma comunidade que pode até ser anônima, mas não menos forte. Memes são compartilhados em redes sociais pelo mesmo motivo que as pessoas contam piadas, por exemplo (MARTINO, 2014). Já os virais não se enquadram nessa proposição. Quando um viral gera muitos derivados, esses passam a ser descritos como memes.
 
 Nesse viés, o que procuramos salientar aqui é que tanto memes quanto virais apresentam características em comum, mas constituem formas diferentes de produção e engajamento. Virais, em geral, envolvem a replicação do conteúdo original, utilizando muitas vezes meta-comentários acerca da percepção sobre o que está posto. Estes comentários podem ir, desde o totalmente consciente e explícito, a algo completamente inconsciente e implícito, mas não produzirão um novo conteúdo sobre o tema. Já os memes são denominados desta forma justamente por se configurarem como uma espécie de “pacote de informações" (em nível semântico mas também cultural) que são largamente difundidos, imitados e recriados. Mesmo trazendo elementos repetidos, os memes sempre trazem algo novo, tanto para aquele que o modifica, como para quem o contempla.
-
-### Referências
-
-MAIA, Alessandra & ESCALANTE, Pollyana (2015). Consumo de Memes: Imagens Técnicas, Criatividade e Viralização, dezembro de 2014. Documento Eletrônico. Disponível em: <<http://www.abciber.org.br/simposio2014/anais/GTs/alessandra_maia_37.pdf>> Acessado em: janeiro de 2015.
-
-MARTINO, Luis (2014). Teoria das Mídias Digitais. Editora Vozes.
-
-SHIFMAN, Limor (2011). An anatomy of a Youtube Meme. New Media & Society, vol. 14 no. 2, pp.1-29.
-
-SHIFMAN, Limor (2014). Memes in a Digital Culture. The MIT Press Essential Knowledge series.

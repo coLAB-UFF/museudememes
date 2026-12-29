@@ -6,9 +6,7 @@ last_modified: ""
 authors_line: "Michelle Modesto"
 authors:
   - "Michelle Modesto"
-categoria: "artigos"
 featured_image: /assets/img/blog/quando-o-viral-vira-meme/featured.jpg
-excerpt: ""
 tags:
   - "coronavírus"
   - "pandemia de covid-19"
@@ -130,5 +128,3 @@ Um outro aspecto interessante do riso, apontado por Bergson, é o distanciamento
 Felizmente, aprendemos com a ajuda dos memes que o isolamento social é importante para conter a curva de disseminação. Conseguimos explicar isso até aos nossos relutantes idosos, adaptando a mensagem aos formatos que eles respeitam. A capacidade pedagógica dos memes de internet pode até ser limitada em sua profundidade, mas é inquestionável em termos de eficácia. Rir da nossa própria tragédia tem seu valor social. Pelo menos enquanto não somos atingidos. Os memes fazem parte dessa história, conectando-nos em nossos isolamentos, reforçando o nosso senso de comunidade, concedendo pequenos intervalos catárticos à angústia e pressionando os indivíduos mais resistentes a adotar as medidas de segurança necessárias.
 
 Enquanto o próximo meme não vem, façamos o possível para que a crise seja atenuada e para que os melhores memes vençam. Permita-se rir, mas com responsabilidade. A propagação on-line não é muito diferente da que temos nas ruas. Por isso, fique em casa, use máscaras, lave as mãos… e compartilhe memes!
-
-{% include components/blog/gallery.html id="galeria_imagens" %}

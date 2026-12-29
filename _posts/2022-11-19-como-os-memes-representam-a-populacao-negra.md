@@ -6,9 +6,7 @@ last_modified: ""
 authors_line: "Gabriella da Costa"
 authors:
   - "Gabriella da Costa"
-categoria: "artigos"
 featured_image: /assets/img/blog/como-os-memes-representam-a-populacao-negra/featured.png
-excerpt: ""
 tags:
   - "dia da consciência negra"
   - "memes de internet"
@@ -78,5 +76,3 @@ E ainda, podemos ver pessoas negras sendo reconhecidas por seus trabalhos e leva
 *Pra você que fica assim ao ver pessoas negras lutando e* *ganhando dinheiro com memes e não sendo estereotipadas*
 
 *Só digo uma coisa:*
-
-{% include components/blog/gallery.html id="galeria_imagens" %}

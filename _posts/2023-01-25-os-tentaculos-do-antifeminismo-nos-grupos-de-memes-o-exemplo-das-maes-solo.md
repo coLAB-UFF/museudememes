@@ -6,9 +6,7 @@ last_modified: ""
 authors_line: "As 30 Personalidades de Lelê a 80km/h"
 authors:
   - "As 30 Personalidades de Lelê a 80km/h"
-categoria: "artigos"
 featured_image: /assets/img/blog/os-tentaculos-do-antifeminismo-nos-grupos-de-memes-o-exemplo-das-maes-solo/featured.png
-excerpt: ""
 tags:
   - "Facebook"
   - "grupos de memes"
@@ -94,5 +92,3 @@ A tese que “determinado grupo está competindo pelos seus recursos e você vai
 Falar em memes e comentários nas redes sociais é também falar de segurança pública. É, também, falar do isolamento simbólico de alguns sujeitos sociais, como as mães solo, e do aprofundamento da desigualdade de renda entre homens e mulheres devido a questões moralistas. Estamos falando de sujeitos sociais que não podem nem ser identificados em espaços públicos sem serem atacados pelas teorias da conspiração produzidas nos grupos de extrema direita. 
 
 Estamos falando, acima de tudo, de violência.
-
-{% include components/blog/gallery.html id="galeria_imagens" %}

@@ -69,9 +69,9 @@ layout: default
                     </div>
                     <div class="post-footer-meta border-top mt-5">
                       {% if page.last_modified %}
-                        <p class="text-muted small">Last updated on {{ page.last_modified | date: "%d %B %Y" }}</p>
+                        <p class="text-muted small">Atualizado em {{ page.last_modified | date: "%-d de %B de %Y" }}</p>
                       {% else %}
-                        <p class="text-muted small">Published on {{ page.date | date: "%d %B %Y" }}</p>
+                        <p class="text-muted small">Publicado em {{ page.date | date: "%-d de %B de %Y" }}</p>
                       {% endif %}
                     </div>
                     

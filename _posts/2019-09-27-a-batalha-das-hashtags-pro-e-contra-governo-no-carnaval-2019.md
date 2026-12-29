@@ -6,15 +6,19 @@ last_modified: ""
 authors_line: "Rangel Ramiro Ramos"
 authors:
   - "Rangel Ramiro Ramos"
-categoria: "artigos"
 featured_image: /assets/img/blog/a-batalha-das-hashtags-pro-e-contra-governo-no-carnaval-2019/featured.png
-excerpt: ""
 tags:
   - "hashtags"
   - "Twitter"
 galeria_imagens:
   - url: /assets/img/blog/a-batalha-das-hashtags-pro-e-contra-governo-no-carnaval-2019/img-001.png
     alt: ""
+referencias: |-
+  KIES, R. Deliberação Online. In: Democracia Digital: publicidade, instituições e confronto político. Org: Ricardo Fabrino Mendonça, Marcus Abílio Pereira, Fernando Filgueiras. Belo Horizonte: Ed. UFMG, 2016.
+
+  MALINI, F. A internet e a rua: ciberativismo e mobilização nas redes sociais. Org: Fábio Malini e Henrique Antoun. Porto Alegre: Sulina, 2013.
+
+  RIZZOTTO, C., SARAIVA, A.; NASCIMENTO, L. #Elenão: conversação política em rede e trama discursiva do movimento contra Bolsonaro no Twitter. In: Encontro Anual da Associação Nacional dos Programas de Pós-Graduação em Comunicação, 27, 2019. Anais do 27º Encontro Anual da Associação Nacional dos Programas de Pós-Graduação em Comunicação. Porto Alegre: Compós, 2019.
 ---
 
 No dia 3 de março de 2019, domingo de Carnaval, entre 15h e 20h, a *hashtag* #EiBolsonaroVaiTomarNoCu chegou e permaneceu no topo dos *trending topics* do Twitter. Em seguida, ocupando o segundo lugar do *ranking*, foi identificada a *hashtag* #BolsonaroTMJ, que em algumas horas caiu para o quarto lugar.  
@@ -36,13 +40,3 @@ Analisar o comportamento social por meio de *hashtags* é uma forma de mostrar
 Para Rizzotto, Saraiva e Nascimento (2019), a partir do ativismo digital proporcionado às lutas sociais pela internet, o Twitter tornou-se o centro do “ativismo de *hashtag*“, que, segundo as autoras, é “derivado do ciberativismo" e “acontece quando um grande número de postagens aparece nas mídias sociais apresentando alguma reivindicação social ou política agrupadas pela mesma hashtag". Ao analisar a *hashtag* #EleNão, Rizzotto, Saraiva e Nascimento (2019, p. 5) dizem que “o Twitter foi utilizado antes como forma de convocação às ruas; e durante como forma de apoio a elas, ou seja, para além do seu uso informativo, os ativistas utilizam a rede como registro de sua participação – e, portanto, de pertencimento – em uma ação coletiva de tal magnitude".  
    
 Enfim, *hashtags* funcionam como arenas de disputa *online*, como um espaço aberto ao público em que controvérsias como ideologia de gênero, aborto, religião na política, presença das mulheres em lugares de poder, debate ideológico nas escolas, etc. Podem ser retomadas por ativistas políticos, tuiteiros comuns, instituições, celebridades do mundo virtual, entre outros, quase sempre na tentativa de provocar o que Kies (2016) chama de deliberação *online* ou web-deliberação. Até mesmo porque o próprio Twitter tem sido uma plataforma utilizada por certa elite política com fins bem específicos na direção de uma mobilização interessada.
-
-### Referências
-
-KIES, R. Deliberação Online. In: Democracia Digital: publicidade, instituições e confronto político. Org: Ricardo Fabrino Mendonça, Marcus Abílio Pereira, Fernando Filgueiras. Belo Horizonte: Ed. UFMG, 2016.  
-   
-MALINI, F. A internet e a rua: ciberativismo e mobilização nas redes sociais. Org: Fábio Malini e Henrique Antoun. Porto Alegre: Sulina, 2013.  
-   
-RIZZOTTO, C., SARAIVA, A.; NASCIMENTO, L. #Elenão: conversação política em rede e trama discursiva do movimento contra Bolsonaro no Twitter. In: Encontro Anual da Associação Nacional dos Programas de Pós-Graduação em Comunicação, 27, 2019. Anais do 27º Encontro Anual da Associação Nacional dos Programas de Pós-Graduação em Comunicação. Porto Alegre: Compós, 2019.
-
-{% include components/blog/gallery.html id="galeria_imagens" %}
