@@ -1,6 +1,7 @@
 ---
 layout: museudememes/artigo
 title: "#MUSEUdeMEMES Entrevista: Dinofauro Azul"
+tipo_texto: "entrevista"
 date: "2015-11-05"
 last_modified: ""
 authors_line: "Viktor Chagas"

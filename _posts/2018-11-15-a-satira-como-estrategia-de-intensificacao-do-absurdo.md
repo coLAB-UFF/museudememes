@@ -1,6 +1,7 @@
 ---
 layout: museudememes/artigo
 title: "A sátira como estratégia de intensificação do absurdo"
+tipo_texto: "artigo"
 date: "2018-11-15"
 last_modified: ""
 authors_line: "Dandara Magalhães"

@@ -1,6 +1,7 @@
 ---
 layout: museudememes/artigo
 title: "#MUSEUdeMEMES Entrevista: Atena Irônica"
+tipo_texto: "entrevista"
 date: "2016-01-18"
 last_modified: ""
 authors_line: "Viktor Chagas"

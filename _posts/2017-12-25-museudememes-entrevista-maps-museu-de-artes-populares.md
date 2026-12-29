@@ -1,6 +1,7 @@
 ---
 layout: museudememes/artigo
 title: "#MUSEUdeMEMES Entrevista: MAPS – Museu de Artes Populares"
+tipo_texto: "entrevista"
 date: "2017-12-25"
 last_modified: ""
 authors_line: "Rodrigo Firmino"

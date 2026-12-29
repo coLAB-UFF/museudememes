@@ -1,6 +1,7 @@
 ---
 layout: museudememes/artigo
 title: "Menes e memes"
+tipo_texto: "artigo"
 date: "2018-03-09"
 last_modified: ""
 authors_line: "Viktor Chagas"

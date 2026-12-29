@@ -1,6 +1,7 @@
 ---
 layout: museudememes/artigo
 title: "Quando o viral vira meme: a propagação do coronavírus na internet"
+tipo_texto: "artigo"
 date: "2020-04-11"
 last_modified: ""
 authors_line: "Michelle Modesto"

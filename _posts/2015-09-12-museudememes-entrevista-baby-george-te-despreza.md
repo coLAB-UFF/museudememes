@@ -1,6 +1,7 @@
 ---
 layout: museudememes/artigo
 title: "#MUSEUdeMEMES Entrevista: Baby George Te Despreza"
+tipo_texto: "entrevista"
 date: "2015-09-12"
 last_modified: ""
 authors_line: "Viktor Chagas"

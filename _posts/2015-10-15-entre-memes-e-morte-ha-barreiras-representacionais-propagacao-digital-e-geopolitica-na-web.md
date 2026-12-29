@@ -1,6 +1,7 @@
 ---
 layout: museudememes/artigo
 title: "Entre memes e morte, há barreiras representacionais? Propagação digital e (geo)política na web"
+tipo_texto: "artigo"
 date: "2015-10-15"
 last_modified: ""
 authors_line: "Jaime de Souza Jr."

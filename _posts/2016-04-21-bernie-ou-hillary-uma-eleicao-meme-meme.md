@@ -1,6 +1,7 @@
 ---
 layout: museudememes/artigo
 title: "Bernie ou Hillary? Uma eleição meme a meme"
+tipo_texto: "artigo"
 date: "2016-04-21"
 last_modified: ""
 authors_line: "Mario Matheus"

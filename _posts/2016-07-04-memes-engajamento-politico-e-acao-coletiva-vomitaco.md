@@ -1,6 +1,7 @@
 ---
 layout: museudememes/artigo
 title: "Memes, engajamento político e ação coletiva, ou Por que o “vomitaço” importa?"
+tipo_texto: "artigo"
 date: "2016-07-04"
 last_modified: ""
 authors_line: "Viktor Chagas"

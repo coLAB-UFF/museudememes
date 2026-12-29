@@ -97,6 +97,9 @@ custom_color: museudememes
             <!-- Conteúdo -->
             <div class="card-body p-5 pb-3">
 
+              {% if post.tipo_texto == "entrevista" %}{% assign rotulo = "Entrevista" %}{% else %}{% assign rotulo = "Ensaio / Artigo" %}{% endif %}
+              <div class="post-category text-line text-primary mb-2">{{ rotulo }}</div>
+
               <!-- Título -->
               <h2 class="h4 mt-1 mb-2 lh-sm">
                 <a class="link-dark" href="{{ post.url | relative_url }}"
@@ -106,6 +109,9 @@ custom_color: museudememes
                   {{ post.title }}
                 </a>
               </h2>
+
+              <!-- Resumo: início do texto -->
+              <p class="fs-sm mb-0 text-muted lh-base">{{ post.content | resumo }}</p>
 
             </div>
 

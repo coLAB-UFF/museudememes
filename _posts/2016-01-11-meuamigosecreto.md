@@ -1,6 +1,7 @@
 ---
 layout: museudememes/artigo
 title: "#meuamigosecreto: sobre feminismo, memes e o poder das redes sociais"
+tipo_texto: "artigo"
 date: "2016-01-11"
 last_modified: ""
 authors_line: "Fernanda Freire"

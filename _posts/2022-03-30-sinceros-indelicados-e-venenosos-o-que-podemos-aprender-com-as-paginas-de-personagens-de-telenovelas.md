@@ -1,6 +1,7 @@
 ---
 layout: museudememes/artigo
 title: "Sinceros, Indelicados e Venenosos: o que podemos aprender com as páginas de personagens de telenovelas?"
+tipo_texto: "artigo"
 date: "2022-03-30"
 last_modified: ""
 authors_line: "Daniel Rios"

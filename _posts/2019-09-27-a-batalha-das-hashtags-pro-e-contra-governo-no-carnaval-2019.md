@@ -1,6 +1,7 @@
 ---
 layout: museudememes/artigo
 title: "A batalha das hashtags pró e contra o governo no carnaval 2019"
+tipo_texto: "artigo"
 date: "2019-09-27"
 last_modified: ""
 authors_line: "Rangel Ramiro Ramos"

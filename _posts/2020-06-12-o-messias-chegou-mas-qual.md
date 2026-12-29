@@ -1,6 +1,7 @@
 ---
 layout: museudememes/artigo
 title: "O messias chegou, mas qual? O papel dos memes na construção de mitos"
+tipo_texto: "artigo"
 date: "2020-06-12"
 last_modified: ""
 authors_line: "Guilherme Popolin"

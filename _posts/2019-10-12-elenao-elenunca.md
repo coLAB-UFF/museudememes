@@ -1,6 +1,7 @@
 ---
 layout: museudememes/artigo
 title: "#ELENÃO, #ELENUNCA: memes e reconhecimento"
+tipo_texto: "artigo"
 date: "2019-10-12"
 last_modified: ""
 authors_line: "Dandara Magalhães"

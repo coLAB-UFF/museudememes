@@ -1,6 +1,7 @@
 ---
 layout: museudememes/artigo
 title: "Videomemes podem ser politizados?"
+tipo_texto: "artigo"
 date: "2020-05-30"
 last_modified: ""
 authors_line: "Dandara Magalhães"

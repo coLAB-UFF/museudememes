@@ -1,6 +1,7 @@
 ---
 layout: museudememes/artigo
 title: "Os sósias de Teich: uma reflexão sobre analogias políticas em memes"
+tipo_texto: "artigo"
 date: "2020-10-15"
 last_modified: ""
 authors_line: "Milla Benício"

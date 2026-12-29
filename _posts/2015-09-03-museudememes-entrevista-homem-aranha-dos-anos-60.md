@@ -1,6 +1,7 @@
 ---
 layout: museudememes/artigo
 title: "#MUSEUdeMEMES Entrevista: Homem-Aranha dos Anos 60"
+tipo_texto: "entrevista"
 date: "2015-09-03"
 last_modified: ""
 authors_line: "Viktor Chagas"

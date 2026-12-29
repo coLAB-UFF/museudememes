@@ -1,6 +1,7 @@
 ---
 layout: museudememes/artigo
 title: "#MUSEUdeMEMES Entrevista: Eduardo Jorge"
+tipo_texto: "entrevista"
 date: "2016-05-19"
 last_modified: ""
 authors_line: "Fernanda Freire"

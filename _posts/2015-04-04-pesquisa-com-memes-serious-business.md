@@ -1,6 +1,7 @@
 ---
 layout: museudememes/artigo
 title: "Pesquisa com memes: serious business"
+tipo_texto: "artigo"
 date: "2015-04-04"
 last_modified: ""
 authors_line: "Viktor Chagas"

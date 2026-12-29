@@ -1,6 +1,7 @@
 ---
 layout: museudememes/artigo
 title: "Conheça os trolls"
+tipo_texto: "entrevista"
 date: "2017-07-27"
 last_modified: ""
 authors_line: "Whitney Phillips & Mohandas Souza"

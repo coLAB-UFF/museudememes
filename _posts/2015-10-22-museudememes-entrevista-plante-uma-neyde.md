@@ -1,6 +1,7 @@
 ---
 layout: museudememes/artigo
 title: "#MUSEUdeMEMES Entrevista: Plante Uma Neyde"
+tipo_texto: "entrevista"
 date: "2015-10-22"
 last_modified: ""
 authors_line: "Viktor Chagas"

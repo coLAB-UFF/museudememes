@@ -1,6 +1,7 @@
 ---
 layout: museudememes/artigo
 title: "A Era Pré-Internet: uma breve reflexão sobre memes e jingles políticos"
+tipo_texto: "artigo"
 date: "2015-10-08"
 last_modified: ""
 authors_line: "Fernanda Freire"

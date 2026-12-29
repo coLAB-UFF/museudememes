@@ -1,6 +1,7 @@
 ---
 layout: museudememes/artigo
 title: "É verdade esse bilete: memes e a disputa pela verdade"
+tipo_texto: "artigo"
 date: "2018-11-15"
 last_modified: ""
 authors_line: "Rangel Ramiro Ramos"

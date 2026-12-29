@@ -47,6 +47,8 @@
               </figure>
               {% endif %}
               <div class="post-header">
+                {% if rpost.tipo_texto == "entrevista" %}{% assign rotulo = "Entrevista" %}{% else %}{% assign rotulo = "Ensaio / Artigo" %}{% endif %}
+                <div class="post-category text-line text-primary mb-2">{{ rotulo }}</div>
                 <h4 class="post-title mb-2">
                   <a class="link-dark" href="{{ rpost.url | relative_url }}">{{ rpost.title }}</a>
                 </h4>

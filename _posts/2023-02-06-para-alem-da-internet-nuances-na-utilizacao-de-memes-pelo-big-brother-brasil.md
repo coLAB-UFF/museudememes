@@ -1,6 +1,7 @@
 ---
 layout: museudememes/artigo
 title: "Para além da internet: nuances na utilização de memes pelo Big Brother Brasil"
+tipo_texto: "artigo"
 date: "2023-02-06"
 last_modified: ""
 authors_line: "As 30 Personalidades de Lelê a 80km/h"

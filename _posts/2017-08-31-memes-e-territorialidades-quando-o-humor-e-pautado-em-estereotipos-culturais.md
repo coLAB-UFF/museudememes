@@ -1,6 +1,7 @@
 ---
 layout: museudememes/artigo
 title: "Memes e territorialidades: quando o humor é pautado em estereótipos culturais"
+tipo_texto: "artigo"
 date: "2017-08-31"
 last_modified: ""
 authors_line: "Dandara Magalhães"

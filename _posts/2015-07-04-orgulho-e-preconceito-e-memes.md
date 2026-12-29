@@ -1,6 +1,7 @@
 ---
 layout: museudememes/artigo
 title: "Orgulho e Preconceito e Memes"
+tipo_texto: "artigo"
 date: "2015-07-04"
 last_modified: ""
 authors_line: "Viktor Chagas"

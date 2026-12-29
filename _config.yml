@@ -1,5 +1,6 @@
 baseurl: ""
 url: ""
+lang: "pt-BR"
 
 # Reserva Técnica — preencher após configurar reCAPTCHA e Apps Script
 recaptcha_site_key: "6LfYv8osAAAAAPNOcqHpn-EvMvT0Q8ub5yAzajCe"          # Chave pública do Google reCAPTCHA v2

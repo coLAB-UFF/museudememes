@@ -1,6 +1,7 @@
 ---
 layout: museudememes/artigo
 title: "Brincar de Rinhas: os memes e as rinhas universitárias"
+tipo_texto: "artigo"
 date: "2020-05-30"
 last_modified: ""
 authors_line: "Beatrice Melo"

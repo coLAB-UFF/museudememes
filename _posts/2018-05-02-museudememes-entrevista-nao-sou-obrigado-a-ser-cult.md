@@ -1,6 +1,7 @@
 ---
 layout: museudememes/artigo
 title: "#MUSEUdeMEMES Entrevista: Não sou obrigado a ser cult"
+tipo_texto: "entrevista"
 date: "2018-05-02"
 last_modified: ""
 authors_line: "Matheus Quintan"

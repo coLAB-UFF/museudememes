@@ -1,6 +1,7 @@
 ---
 layout: museudememes/artigo
 title: "Como os memes representam a população negra?"
+tipo_texto: "artigo"
 date: "2022-11-19"
 last_modified: ""
 authors_line: "Gabriella da Costa"

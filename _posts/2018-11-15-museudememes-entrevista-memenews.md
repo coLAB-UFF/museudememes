@@ -1,6 +1,7 @@
 ---
 layout: museudememes/artigo
 title: "#MUSEUdeMEMES Entrevista: MemeNews"
+tipo_texto: "entrevista"
 date: "2018-11-15"
 last_modified: ""
 authors_line: "Dandara Magalhães"

@@ -1,6 +1,7 @@
 ---
 layout: museudememes/artigo
 title: "Por uma crítica memeal"
+tipo_texto: "artigo"
 date: "2018-05-02"
 last_modified: ""
 authors_line: "Rangel Ramiro Ramos"

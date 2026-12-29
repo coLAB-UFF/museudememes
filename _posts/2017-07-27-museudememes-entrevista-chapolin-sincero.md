@@ -1,6 +1,7 @@
 ---
 layout: museudememes/artigo
 title: "#MUSEUdeMEMES Entrevista: Chapolin Sincero"
+tipo_texto: "entrevista"
 date: "2017-07-27"
 last_modified: ""
 authors_line: "Rodrigo Firmino"

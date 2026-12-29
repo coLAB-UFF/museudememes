@@ -17,11 +17,13 @@ custom_color: museudememes
     %}
   </header>
 
-  <!-- HEADER: título + nome do(s) autor(es) -->
+  <!-- HEADER: tipo + título + nome do(s) autor(es) -->
   <section class="wrapper bg-soft-primary">
     <div class="container pt-10 pb-12 pt-md-14 pb-md-14">
       <div class="row">
         <div class="col-lg-8 mx-auto text-center">
+          {% if page.tipo_texto == "entrevista" %}{% assign rotulo = "Entrevista" %}{% else %}{% assign rotulo = "Ensaio / Artigo" %}{% endif %}
+          <div class="post-category text-line text-primary mb-4">{{ rotulo }}</div>
           <h1 class="display-1 mb-4">{{ page.title }}</h1>
           {% if page.authors_line %}
           <p class="lead mb-0" style="color:#6b617f;">{{ page.authors_line }}</p>

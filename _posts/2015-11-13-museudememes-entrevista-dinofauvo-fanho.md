@@ -1,6 +1,7 @@
 ---
 layout: museudememes/artigo
 title: "#MUSEUdeMEMES Entrevista: Dinofauvo Fanho"
+tipo_texto: "entrevista"
 date: "2015-11-13"
 last_modified: ""
 authors_line: "Viktor Chagas"

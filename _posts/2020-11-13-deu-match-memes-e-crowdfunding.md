@@ -1,6 +1,7 @@
 ---
 layout: museudememes/artigo
 title: "Deu Match! Memes e crowdfunding"
+tipo_texto: "artigo"
 date: "2020-11-13"
 last_modified: ""
 authors_line: "Natalia Dias"

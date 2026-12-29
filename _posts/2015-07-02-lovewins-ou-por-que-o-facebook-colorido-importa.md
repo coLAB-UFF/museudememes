@@ -1,6 +1,7 @@
 ---
 layout: museudememes/artigo
 title: "#lovewins! Ou, por que o Facebook colorido importa?"
+tipo_texto: "artigo"
 date: "2015-07-02"
 last_modified: ""
 authors_line: "Rangel Ramiro Ramos"

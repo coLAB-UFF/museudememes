@@ -1,6 +1,7 @@
 ---
 layout: museudememes/artigo
 title: "Dançando Fora Dilma: memes políticos e performance"
+tipo_texto: "artigo"
 date: "2015-10-29"
 last_modified: ""
 authors_line: "Viktor Chagas"

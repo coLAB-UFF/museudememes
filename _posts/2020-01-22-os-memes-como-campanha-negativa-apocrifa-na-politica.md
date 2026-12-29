@@ -1,6 +1,7 @@
 ---
 layout: museudememes/artigo
 title: "Os memes como recurso de campanha negativa apócrifa na política"
+tipo_texto: "artigo"
 date: "2020-01-22"
 last_modified: ""
 authors_line: "Tsai Yi Jing"

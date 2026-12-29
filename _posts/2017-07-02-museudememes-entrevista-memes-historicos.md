@@ -1,6 +1,7 @@
 ---
 layout: museudememes/artigo
 title: "#MUSEUdeMEMES Entrevista: Memes Históricos"
+tipo_texto: "entrevista"
 date: "2017-07-02"
 last_modified: ""
 authors_line: "Rodrigo Firmino"

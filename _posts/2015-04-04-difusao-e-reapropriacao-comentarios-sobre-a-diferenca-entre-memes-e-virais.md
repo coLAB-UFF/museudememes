@@ -1,6 +1,7 @@
 ---
 layout: museudememes/artigo
 title: "Difusão e reapropriação: comentários sobre a diferença entre memes e virais"
+tipo_texto: "artigo"
 date: "2015-04-04"
 last_modified: ""
 authors_line: "Fernanda Freire"

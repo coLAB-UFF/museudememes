@@ -1,6 +1,7 @@
 ---
 layout: museudememes/artigo
 title: "#MUSEUdeMEMES Entrevista: Visky Poderosa"
+tipo_texto: "entrevista"
 date: "2017-07-01"
 last_modified: ""
 authors_line: "Luiz Filipe Paz"

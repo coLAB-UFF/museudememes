@@ -1,6 +1,7 @@
 ---
 layout: museudememes/artigo
 title: "#MUSEUdeMEMES Entrevista: Tonho da Lua"
+tipo_texto: "entrevista"
 date: "2016-05-17"
 last_modified: ""
 authors_line: "Luiz Filipe Paz"

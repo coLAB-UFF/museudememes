@@ -1,6 +1,7 @@
 ---
 layout: museudememes/artigo
 title: "Algoritmos, memes e cidadania: um método de pedagogia crítica"
+tipo_texto: "artigo"
 date: "2024-12-20"
 last_modified: ""
 authors_line: "Christoffer Guldberg"

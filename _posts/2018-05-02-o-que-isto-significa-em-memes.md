@@ -1,6 +1,7 @@
 ---
 layout: museudememes/artigo
 title: "O que isto significa em memes? Quando a mídia social se torna parte do acervo do museu"
+tipo_texto: "artigo"
 date: "2018-05-02"
 last_modified: ""
 authors_line: "Arran Rees & Mohandas Souza"

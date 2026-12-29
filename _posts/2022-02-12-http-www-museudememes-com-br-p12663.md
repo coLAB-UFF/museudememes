@@ -1,6 +1,7 @@
 ---
 layout: museudememes/artigo
 title: "Chutando cachorro morto: a construção da imagem pública de Michel Temer em charges e memes"
+tipo_texto: "artigo"
 date: "2022-02-12"
 last_modified: ""
 authors_line: "Dandara Bolada"

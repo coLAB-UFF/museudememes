@@ -1,6 +1,7 @@
 ---
 layout: museudememes/artigo
 title: "Os tentáculos do antifeminismo nos grupos de memes: O exemplo das mães solo"
+tipo_texto: "artigo"
 date: "2023-01-25"
 last_modified: ""
 authors_line: "As 30 Personalidades de Lelê a 80km/h"

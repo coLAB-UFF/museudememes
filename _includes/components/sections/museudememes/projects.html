@@ -42,11 +42,14 @@
   <!-- /column -->
   <div class="col-lg-4 ms-auto">
   {% endif %}
+    {% if post.tipo_texto == "entrevista" %}{% assign rotulo = "Entrevista" %}{% else %}{% assign rotulo = "Ensaio / Artigo" %}{% endif %}
+    <div class="post-category text-line text-primary mb-2">{{ rotulo }}</div>
     <h3 class="h1 post-title ls-sm mb-2">{{ post.title }}</h3>
     {% assign author_display = post.authors_line | default: post.author %}
     {% if author_display %}
-    <p class="mb-6 fs-sm" style="color:#6b617f;"><i class="uil uil-user me-1"></i>{{ author_display }}</p>
+    <p class="mb-2 fs-sm" style="color:#6b617f;"><i class="uil uil-user me-1"></i>{{ author_display }}</p>
     {% endif %}
+    <p class="mb-6">{{ post.content | resumo }}</p>
     <a href="{{ post.url | relative_url }}" class="btn btn-sm btn-primary">Ler Artigo</a>
   </div>
   <!-- /column -->

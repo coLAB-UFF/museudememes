@@ -1,10 +1,9 @@
 # General Settings
 site_name: Sandbox
-title: "Sandbox - Modern & Multipurpose Jekyll Theme"
+title: "#MUSEUdeMEMES"
 company_name: "#MUSEUdeMEMES"
-description: >- # this means to ignore newlines until "baseurl:"
-  An impressive and flawless site template that includes various UI elements and countless features, attractive
-   ready-made blocks and rich pages, basically everything you need to create a unique and professional website.
+description: >-
+  O #MUSEUdeMEMES é um projeto dedicado à pesquisa, preservação e difusão da cultura de internet e dos memes como patrimônio imaterial da era digital.
 favicon: "/assets/img/favicon.webp"
 
 # Seo Meta Settings

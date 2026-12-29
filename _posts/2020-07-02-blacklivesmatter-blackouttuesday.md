@@ -1,6 +1,7 @@
 ---
 layout: museudememes/artigo
 title: "#BlackLivesMatter + #BlackOutTuesday: quando o ativismo colide com o ativismo"
+tipo_texto: "artigo"
 date: "2020-07-02"
 last_modified: ""
 authors_line: "Natalia Dias"

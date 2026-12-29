@@ -140,6 +140,7 @@ collections:
     preview_path: "/museudememes/blog/{{slug}}/"
     fields:
       - {label: "Título", name: "title", widget: "string"}
+      - {label: "Tipo de texto", name: "tipo_texto", widget: "select", default: "artigo", options: [{label: "Ensaio ou artigo", value: "artigo"}, {label: "Entrevista", value: "entrevista"}]}
       - {label: "Data", name: "date", widget: "datetime", date_format: "YYYY-MM-DD", time_format: false}
       - {label: "Última modificação", name: "last_modified", widget: "datetime", date_format: "YYYY-MM-DD", time_format: false, required: false}
       - {label: "Linha de autoria (exibida no site)", name: "authors_line", widget: "string", hint: "Inclua a instituição. Ex.: Jane Smith (University of Somewhere Over the Rainbow) e João Souza (Universidade Federal de Alhures)"}
