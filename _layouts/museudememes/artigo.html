@@ -55,7 +55,7 @@ custom_color: museudememes
           <!-- TEXTO -->
           <div class="post-content">
             {{ content }}
-            {% unless content contains "blog-gallery" %}{% include components/blog/gallery.html id="galeria_imagens" %}{% endunless %}
+            {% unless content contains 'data-gallery="galeria_imagens"' %}{% include components/blog/gallery.html id="galeria_imagens" %}{% endunless %}
           </div>
 
           <!-- TAGS (pílulas coloridas — ao fim do texto) -->
