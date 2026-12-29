@@ -1,4 +1,5 @@
 ---
+redirect_from: /museudememes/clube/arquivo-do-efemero/
 title: O Arquivo do Efêmero
 autor: Pedro Henrique Moura
 ano: '2022'

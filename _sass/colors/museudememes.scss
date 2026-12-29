@@ -33,3 +33,24 @@ $yellow: #FFb351;
   --bs-soft-yellow:             #fff8ec;
   --bs-pale-yellow:             #fff2d4;
 }
+
+// Formulários no violeta do site (o styles.css global os deixa azuis)
+.form-check-input:checked { background-color: $primary; border-color: $primary; }
+.form-check-input:focus,
+.form-control:focus { border-color: rgba($primary, .5); }
+.btn-primary,
+.btn-primary:hover,
+.btn-primary:active,
+.btn-primary:disabled {
+  --bs-btn-bg: #{$primary};
+  --bs-btn-border-color: #{$primary};
+  --bs-btn-hover-bg: #{$primary};
+  --bs-btn-hover-border-color: #{$primary};
+  --bs-btn-active-bg: #{$primary};
+  --bs-btn-active-border-color: #{$primary};
+  --bs-btn-disabled-bg: #{$primary};
+  --bs-btn-disabled-border-color: #{$primary};
+  background-color: $primary;
+  border-color: $primary;
+  color: #fff;
+}

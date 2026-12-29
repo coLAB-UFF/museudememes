@@ -300,14 +300,14 @@ collections:
                   - {label: "Legenda / Alt", name: "alt", widget: "string", required: false}
 
   # ── 6. LEITURAS — Clube de Leitura (_leituras) ─────────────────────────────
-  #  Alimenta /museudememes/clube/ e o módulo "O que estamos lendo" da home.
+  #  Alimenta /museudememes/leituras/ e o módulo "O que estamos lendo" da home.
   - name: "leituras"
     label: "Leituras"
     label_singular: "Leitura"
     folder: "_leituras"
     create: true
     slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
-    preview_path: "/museudememes/clube/{{slug}}/"
+    preview_path: "/museudememes/leituras/{{slug}}/"
     summary: "{{title}} — {{autor}} ({{status}})"
     media_folder: "assets/img/livros"
     public_folder: "/assets/img/livros"
@@ -332,6 +332,15 @@ collections:
         required: false
         hint: "Uma ou mais datas, no formato AAAA-MM-DD"
         field: {label: "Data", name: "data", widget: "string"}
+      - {label: "Facilitador(a) do debate", name: "facilitador", widget: "string", required: false}
+      - label: "Acesso à leitura (opcional)"
+        name: "acesso"
+        widget: "object"
+        required: false
+        hint: "Cria o botão “Acessar a leitura”, que some quando o status passa a “anterior”. O arquivo enviado fica público: só envie o que puder ser distribuído."
+        fields:
+          - {label: "Arquivo (PDF, DOCX, EPUB…)", name: "arquivo", widget: "file", required: false, media_folder: "/assets/files/leituras", public_folder: "/assets/files/leituras"}
+          - {label: "ou Link", name: "link", widget: "string", required: false, pattern: ['^https?://.+', "Comece com https://"]}
       - label: "Live da sessão de debate (opcional)"
         name: "live"
         widget: "object"

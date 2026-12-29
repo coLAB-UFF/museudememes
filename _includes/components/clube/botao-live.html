@@ -2,7 +2,7 @@
 <div id="live-chamada" class="rounded p-5 mt-8" style="background:#ede7f6;" data-inicio="{{ page.live.data | date: '%Y-%m-%d' }}T{{ page.live.hora }}:00-03:00">
   <p class="mb-3" style="color:#4527a0;"><strong>Sessão de debate ao vivo</strong><br>
     {{ page.live.data | date: "%d/%m/%Y" }}, às {{ page.live.hora }} (horário de Brasília), {% if page.live.plataforma == "instagram" %}no Instagram{% else %}no Google Meet{% endif %}.</p>
-  <a class="btn btn-primary rounded-pill" href="{{ '/museudememes/clube/inscricao/' | relative_url }}?leitura={{ page.slug | url_encode }}">Participe da Sessão de Debate</a>
+  <a class="btn btn-primary rounded-pill" href="{{ '/museudememes/leituras/inscricao/' | relative_url }}?leitura={{ page.slug | url_encode }}">Participe da Sessão de Debate</a>
 </div>
 <script>
 // Esconde a chamada duas horas depois do início.

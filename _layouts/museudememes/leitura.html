@@ -23,7 +23,7 @@ custom_color: museudememes
       <div class="row">
         <div class="col-lg-9 mx-auto text-center">
           <div class="post-category text-line mb-4">
-            <a href="{{ '/museudememes/clube/' | relative_url }}" style="color:#7e57c2;">Clube de Leitura</a>
+            <a href="{{ '/museudememes/leituras/' | relative_url }}" style="color:#7e57c2;">Clube de Leitura</a>
           </div>
           <h1 class="display-1 mb-3" style="color:#311b92;">{{ page.title }}</h1>
           <p class="lead mb-2" style="color:#4527a0;">{{ page.autor }}
@@ -52,10 +52,29 @@ custom_color: museudememes
         <!-- CAPA -->
         <div class="col-lg-3 mb-8 mb-lg-0">
           {% if page.featured_image %}
-          <div style="width:100%; max-width:220px; aspect-ratio:4/5; overflow:hidden; border-radius:3px 6px 6px 3px; box-shadow:6px 6px 18px rgba(0,0,0,0.22), -2px 0 6px rgba(0,0,0,0.12); margin:0 auto;">
+          <div style="width:100%; max-width:220px; overflow:hidden; border-radius:3px 6px 6px 3px; box-shadow:6px 6px 18px rgba(0,0,0,0.22), -2px 0 6px rgba(0,0,0,0.12); margin:0 auto;">
             <img src="{{ page.featured_image | relative_url }}"
                  alt="Capa: {{ page.title }}"
-                 style="width:100%; height:100%; object-fit:cover; display:block;">
+                 style="width:100%; height:auto; display:block;">
+          </div>
+          {% endif %}
+
+          {% if page.status != "anterior" %}
+          {% assign arquivo = page.acesso.arquivo | default: "" %}
+          {% assign link = page.acesso.link | default: "" %}
+          {% if arquivo != "" or link != "" %}
+          <div class="mt-5 text-center">
+            <a href="{% if arquivo != "" %}{{ arquivo | relative_url }}{% else %}{{ link }}{% endif %}" class="btn btn-primary rounded-pill btn-sm" target="_blank" rel="noopener">
+              <i class="uil uil-book-open me-1"></i>Acessar a leitura
+            </a>
+          </div>
+          {% endif %}
+          {% endif %}
+
+          {% if page.facilitador and page.facilitador != "" %}
+          <div class="mt-5">
+            <p class="mb-1" style="font-size:.72rem; letter-spacing:.1em; text-transform:uppercase; color:#aaa; font-weight:600;">Facilitador(a) do debate:</p>
+            <p class="mb-0" style="font-size:.9rem; color:#555;">{{ page.facilitador }}</p>
           </div>
           {% endif %}
 
@@ -115,7 +134,7 @@ custom_color: museudememes
             <script>
             var disqus_config = function () {
               this.page.url  = '{{ page.url | absolute_url }}';
-              this.page.identifier = '{{ page.url }}';
+              this.page.identifier = '{{ page.url | replace: '/leituras/', '/clube/' }}';
               this.page.title = '{{ page.title | escape }} — Clube de Leitura';
             };
             (function() {
@@ -145,7 +164,7 @@ custom_color: museudememes
           <script>
           var disqus_config = function () {
             this.page.url  = '{{ page.url | absolute_url }}';
-            this.page.identifier = '{{ page.url }}';
+            this.page.identifier = '{{ page.url | replace: '/leituras/', '/clube/' }}';
             this.page.title = '{{ page.title | escape }} — Clube de Leitura';
           };
           (function() {

@@ -47,7 +47,7 @@ const routes: [RegExp, () => unknown][] = [
     { label: 'colab.meme (todo o site)', site_id: 'colab.meme', aggregate: { visitors: 5421, pageviews: 14210, bounce_rate: 61, visit_duration: 94 }, timeseries: series(30, 150),
       top_pages: [{ page: '/museudememes/', visitors: 1820, pageviews: 2400 }, { page: '/', visitors: 940, pageviews: 1100 }, { page: '/museudememes/acervo/', visitors: 610, pageviews: 900 }] },
     { label: '#MUSEUdeMEMES', site_id: 'colab.meme', aggregate: { visitors: 3105, pageviews: 8230, bounce_rate: 54, visit_duration: 121 }, timeseries: series(30, 95),
-      top_pages: [{ page: '/museudememes/', visitors: 1820, pageviews: 2400 }, { page: '/museudememes/acervo/', visitors: 610, pageviews: 900 }, { page: '/museudememes/clube/', visitors: 188, pageviews: 240 }] },
+      top_pages: [{ page: '/museudememes/', visitors: 1820, pageviews: 2400 }, { page: '/museudememes/acervo/', visitors: 610, pageviews: 900 }, { page: '/museudememes/leituras/', visitors: 188, pageviews: 240 }] },
   ] })],
 ]
 

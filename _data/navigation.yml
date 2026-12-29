@@ -58,7 +58,7 @@ main:
       - title: "Nossas Produções"
         url: /museudememes/producoes/
       - title: "Clube de Leitura"
-        url: /museudememes/clube/
+        url: /museudememes/leituras/
 
 # One-page navigation configuration
 onepage:

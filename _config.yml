@@ -91,7 +91,7 @@ collections:
     permalink: /authors/:path/
   leituras:
     output: true
-    permalink: /museudememes/clube/:title/
+    permalink: /museudememes/leituras/:title/
 
 # Defaults
 defaults:

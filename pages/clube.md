@@ -1,7 +1,8 @@
 ---
 layout: museudememes/clube
 title: Clube de Leitura
-permalink: /museudememes/clube/
+permalink: /museudememes/leituras/
+redirect_from: /museudememes/clube/
 custom_color: museudememes
 custom_font: space
 hero:

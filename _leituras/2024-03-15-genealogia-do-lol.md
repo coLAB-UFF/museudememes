@@ -1,4 +1,5 @@
 ---
+redirect_from: /museudememes/clube/genealogia-do-lol/
 title: "Genealogia do Lol"
 autor: "Ana Claudia Ferreira"
 ano: "2019"

@@ -1,4 +1,5 @@
 ---
+redirect_from: /museudememes/clube/estetica-da-difusao/
 title: "Estética da Difusão"
 autor: "Mariana Couto"
 ano: "2025"

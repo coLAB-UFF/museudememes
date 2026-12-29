@@ -1,4 +1,5 @@
 ---
+redirect_from: /museudememes/clube/virais-variacoes-vernaculos/
 title: "Virais, Variações e Vernáculos"
 autor: "Juliana Santos · Rodrigo Melo"
 ano: "2024"
