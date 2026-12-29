@@ -1,4 +1,4 @@
 # Endereço do programa (Google Apps Script) que recebe as inscrições nas lives.
 # Enquanto estiver vazio, o botão "Participe da Sessão de Debate" não aparece.
 # Passo a passo: docs/clube-inscricoes.md
-script_url: ""
+script_url: "https://script.google.com/macros/s/AKfycbwiRNw79IIVDKYy41dDtN7fI5DQ1Fzj8lf_JIr6WL2fRfoQjzlh6fbl3FOVX7Ksv60pkQ/exec"
