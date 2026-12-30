@@ -4,7 +4,7 @@ title: "Caneta Azul, Azul Caneta"
 date: "2024-05-27 13:57:00 -0300"
 last_modified: ""
 author:
-  - "Guilherme Coelho"
+  - "Gui Bunny Room"
 moldura: ""
 category: ""
 categoria: []

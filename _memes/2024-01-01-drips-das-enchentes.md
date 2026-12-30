@@ -4,7 +4,7 @@ title: "Drips das enchentes"
 date: "2024-06-20 18:20:00 -0300"
 last_modified: ""
 author:
-  - "Guilherme Coelho"
+  - "Gui Bunny Room"
 moldura: ""
 category: ""
 categoria: []

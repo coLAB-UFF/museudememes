@@ -4,7 +4,7 @@ title: "Diabo aconselhando"
 date: "2024-12-13 13:37:00 -0300"
 last_modified: ""
 author:
-  - "Guilherme Coelho"
+  - "Gui Bunny Room"
 moldura: ""
 category: ""
 categoria: []

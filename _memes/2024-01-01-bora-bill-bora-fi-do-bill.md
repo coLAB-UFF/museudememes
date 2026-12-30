@@ -4,7 +4,7 @@ title: "Bora Bill! Bora Fi do Bill!!"
 date: "2024-05-23 11:56:00 -0300"
 last_modified: ""
 author:
-  - "Guilherme Coelho"
+  - "Gui Bunny Room"
 moldura: ""
 category: ""
 categoria: []

@@ -54,7 +54,7 @@ collections:
       - {label: "Ocultar da home", name: "ocultar_home", widget: "boolean", default: false, required: false, hint: "Marque para que este verbete não apareça na página inicial. Ele continua no acervo."}
       - {label: "Data de publicação", name: "date", widget: "datetime", date_format: "YYYY-MM-DD", time_format: false}
       - {label: "Última modificação", name: "last_modified", widget: "datetime", date_format: "YYYY-MM-DD", time_format: false, required: false}
-      - {label: "Curadores(as)", name: "author", widget: "list", required: false, label_singular: "Curador(a)", field: {label: "Nome", name: "nome", widget: "string"}}
+      - {label: "Curadores(as)", name: "author", widget: "relation", multiple: true, required: false, label_singular: "Curador(a)", collection: "equipe", file: "autores", value_field: "autores.*.apelido", display_fields: ["autores.*.apelido"], search_fields: ["autores.*.nome", "autores.*.apelido"], hint: "Busque na lista. Quem ainda não estiver nela deve ser cadastrado antes em Equipe & Autores → Autores."}
       - label: "Categorias"
         name: "categoria"
         widget: "select"
@@ -115,7 +115,7 @@ collections:
       - {label: "Número do pack", name: "numero", widget: "number", value_type: "int", required: false, hint: "Aparece sobre a capa padrão (#1, #2…). Em branco, segue a ordem de criação."}
       - {label: "Destacar na home", name: "destaque", widget: "boolean", default: false, required: false, hint: "No carrossel da home, os destacados aparecem primeiro, depois os mais recentes."}
       - {label: "Data de criação do pack", name: "date", widget: "datetime", date_format: "YYYY-MM-DD", time_format: false}
-      - {label: "Curadores(as)", name: "author", widget: "list", required: false, label_singular: "Curador(a)", field: {label: "Nome", name: "nome", widget: "string"}}
+      - {label: "Curadores(as)", name: "author", widget: "relation", multiple: true, required: false, label_singular: "Curador(a)", collection: "equipe", file: "autores", value_field: "autores.*.apelido", display_fields: ["autores.*.apelido"], search_fields: ["autores.*.nome", "autores.*.apelido"], hint: "Busque na lista. Quem ainda não estiver nela deve ser cadastrado antes em Equipe & Autores → Autores."}
       - {label: "Palavras-Chave", name: "palavras_chaves", widget: "list", required: false}
       - {label: "Imagem em Destaque", name: "featured_image", widget: "image", required: false, hint: "Em branco, usa a capa padrão do Café com Meme (xícara violeta), com o número do pack."}
       - {label: "Descrição Geral", name: "descricao_geral", widget: "markdown", required: false}
@@ -144,10 +144,7 @@ collections:
       - {label: "Data", name: "date", widget: "datetime", date_format: "YYYY-MM-DD", time_format: false}
       - {label: "Última modificação", name: "last_modified", widget: "datetime", date_format: "YYYY-MM-DD", time_format: false, required: false}
       - {label: "Linha de autoria (exibida no site)", name: "authors_line", widget: "string", hint: "Inclua a instituição. Ex.: Jane Smith (University of Somewhere Over the Rainbow) e João Souza (Universidade Federal de Alhures)"}
-      - label: "Autores"
-        name: "authors"
-        widget: "list"
-        required: false
+      - {label: "Autores", name: "authors", widget: "relation", multiple: true, required: false, label_singular: "Autor(a)", collection: "equipe", file: "autores", value_field: "autores.*.nome", display_fields: ["autores.*.nome"], search_fields: ["autores.*.nome", "autores.*.apelido"], hint: "Busque na lista. Quem ainda não estiver nela deve ser cadastrado antes em Equipe & Autores → Autores."}
       - {label: "Imagem Destacada", name: "featured_image", widget: "image", required: false}
       - label: "Tags"
         name: "tags"
@@ -232,6 +229,98 @@ collections:
               - {label: "Bio", name: "bio", widget: "text", hint: "Texto exibido no card da equipe"}
               - {label: "Avatar (1x)", name: "avatar_image", widget: "image", required: false, hint: "Ex: /assets/img/avatars/te1.webp"}
               - {label: "Avatar (2x / Retina)", name: "avatar_image2x", widget: "image", required: false, hint: "Ex: /assets/img/avatars/te1@2x.webp"}
+              - name: "social"
+                label: "Redes Sociais"
+                widget: "list"
+                required: false
+                summary: "{{fields.icon}}"
+                fields:
+                  - {label: "URL", name: "url", widget: "string", hint: "Ex: https://instagram.com/usuario"}
+                  - label: "Ícone"
+                    name: "icon"
+                    widget: "select"
+                    hint: "Classe CSS do ícone (Unicons ou Font Awesome). Ex: uil uil-instagram"
+                    options:
+                      - {label: "Instagram", value: "uil uil-instagram"}
+                      - {label: "Twitter / X", value: "uil uil-twitter"}
+                      - {label: "LinkedIn", value: "uil uil-linkedin"}
+                      - {label: "Facebook", value: "uil uil-facebook-f"}
+                      - {label: "YouTube", value: "uil uil-youtube"}
+                      - {label: "GitHub", value: "uil uil-github"}
+                      - {label: "Bluesky", value: "fa-brands fa-bluesky"}
+                      - {label: "Mastodon", value: "fa-brands fa-mastodon"}
+                      - {label: "TikTok", value: "fa-brands fa-tiktok"}
+                      - {label: "ORCID", value: "fa-brands fa-orcid"}
+                      - {label: "ResearchGate", value: "fa-brands fa-researchgate"}
+                      - {label: "Academia.edu", value: "fa-solid fa-a"}
+                      - {label: "Google Scholar", value: "fa-brands fa-google-scholar"}
+                      - {label: "Lattes (CNPq)", value: "uil uil-graduation-cap"}
+                      - {label: "Site / Blog", value: "uil uil-globe"}
+                      - {label: "E-mail", value: "uil uil-envelope"}
+
+      # ── 4b. Equipe ─────────────────────────────────────────────────────────
+      - name: "equipe"
+        label: "Equipe"
+        file: "_data/team_members.yml"
+        fields:
+          - name: "members"
+            label: "Integrantes da Equipe"
+            label_singular: "Integrante"
+            widget: "list"
+            summary: "{{fields.name}} — {{fields.role}}"
+            fields:
+              - {label: "Nome", name: "name", widget: "string"}
+              - {label: "Cargo / Posição", name: "role", widget: "string", hint: "Ex: Bolsista de extensão (Estudos de Mídia, UFF)"}
+              - {label: "Ativo no site", name: "active", widget: "boolean", default: true}
+              - {label: "Bio", name: "bio", widget: "text", hint: "Texto exibido no card da equipe"}
+              - {label: "Avatar (1x)", name: "avatar_image", widget: "image", required: false, hint: "Ex: /assets/img/avatars/te1.webp"}
+              - {label: "Avatar (2x / Retina)", name: "avatar_image2x", widget: "image", required: false, hint: "Ex: /assets/img/avatars/te1@2x.webp"}
+              - name: "social"
+                label: "Redes Sociais"
+                widget: "list"
+                required: false
+                summary: "{{fields.icon}}"
+                fields:
+                  - {label: "URL", name: "url", widget: "string", hint: "Ex: https://instagram.com/usuario"}
+                  - label: "Ícone"
+                    name: "icon"
+                    widget: "select"
+                    hint: "Classe CSS do ícone (Unicons ou Font Awesome). Ex: uil uil-instagram"
+                    options:
+                      - {label: "Instagram", value: "uil uil-instagram"}
+                      - {label: "Twitter / X", value: "uil uil-twitter"}
+                      - {label: "LinkedIn", value: "uil uil-linkedin"}
+                      - {label: "Facebook", value: "uil uil-facebook-f"}
+                      - {label: "YouTube", value: "uil uil-youtube"}
+                      - {label: "GitHub", value: "uil uil-github"}
+                      - {label: "Bluesky", value: "fa-brands fa-bluesky"}
+                      - {label: "Mastodon", value: "fa-brands fa-mastodon"}
+                      - {label: "TikTok", value: "fa-brands fa-tiktok"}
+                      - {label: "ORCID", value: "fa-brands fa-orcid"}
+                      - {label: "ResearchGate", value: "fa-brands fa-researchgate"}
+                      - {label: "Academia.edu", value: "fa-solid fa-a"}
+                      - {label: "Google Scholar", value: "fa-brands fa-google-scholar"}
+                      - {label: "Lattes (CNPq)", value: "uil uil-graduation-cap"}
+                      - {label: "Site / Blog", value: "uil uil-globe"}
+                      - {label: "E-mail", value: "uil uil-envelope"}
+
+      # ── 4c. Autores (cadastro único de quem assina artigos e verbetes) ──────
+      - name: "autores"
+        label: "Autores"
+        file: "_data/autores.yml"
+        fields:
+          - name: "autores"
+            label: "Autores"
+            label_singular: "Autor(a)"
+            widget: "list"
+            summary: "{{fields.nome}} · {{fields.apelido}}"
+            collapsed: true
+            fields:
+              - {label: "Nome real", name: "nome", widget: "string", required: false, hint: "Usado nos ensaios e artigos."}
+              - {label: "Apelido (pseudônimo)", name: "apelido", widget: "string", required: false, hint: "Usado nos verbetes e no Café com Meme. Na ficha aparece como “aka”."}
+              - {label: "Instituição ou função", name: "funcao", widget: "string", required: false}
+              - {label: "Minibio", name: "bio", widget: "text", required: false}
+              - {label: "Foto", name: "foto", widget: "image", required: false, hint: "De preferência quadrada."}
               - name: "social"
                 label: "Redes Sociais"
                 widget: "list"

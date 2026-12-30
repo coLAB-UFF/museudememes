@@ -4,7 +4,7 @@ title: "Memes de captcha"
 date: "2024-11-15 17:05:00 -0300"
 last_modified: ""
 author:
-  - "Guilherme Coelho"
+  - "Gui Bunny Room"
 moldura: ""
 category: ""
 categoria: []

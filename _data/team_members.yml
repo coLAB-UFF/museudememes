@@ -1,59 +1,73 @@
 members:
-  - name: John Doe
-    role: Pesquisador de Memética
+  - name: "Mavi Braga"
+    role: "Bolsista PIBITI (Estudos de Mídia, UFF)"
     active: true
-    bio: Mestrando em Comunicação Social. Pesquisa memes políticos e sua circulação em redes sociais.
-    avatar_image: /assets/img/avatars/te5.webp
-    avatar_image2x: /assets/img/avatars/te5@2x.webp
-    social:
-      - url: '#'
-        icon: uil uil-twitter
-  - name: Camila Farias
-    role: Catalogadora Digital
+    bio: "Primeiro nome: Maria, sobrenome: Braga; não é a Ana, mas é apreciadora da confeitaria, faz doces por hobby e para melhorar o humor dos coleguinhas. Nos momentos de passatempo é graduanda de Estudos de Mídia na UFF, bolsista de Iniciação à Inovação (PIBINOVA) e diretora de Combate às Opressões no Diretório Acadêmico de Estudos de Mídia. Uma virginiana paranoica, embora grande parte dos virginianos sejam ditados como indivíduos perfeccionistas e objetivos, mas também é prática e tá tudo bem. Ama um bom entretenimento e memes humoristicos, principalmente por ser custoso se entreter com conteúdos diversificados."
+    avatar_image: "/assets/img/autores/mavi-braga.jpg"
+    social: []
+  - name: "Guilherme Coelho Sala"
+    role: "Bolsista PIBIC (Ciências Sociais, UFF)"
     active: true
-    bio: Especialista em arquivística digital. Responsável pela indexação e descrição dos itens do acervo.
-    avatar_image: /assets/img/avatars/te6.webp
-    avatar_image2x: /assets/img/avatars/te6@2x.webp
-    social:
-      - url: '#'
-        icon: uil uil-instagram
-  - name: Bruno Castro
-    role: Designer e Desenvolvedor
+    bio: "Uma vida de apostas sempre vem com riscos, e uma vida sem riscos é uma vida vazia. Isso resume nosso grande Guilherme Coelho (de 1.62) sonhador e resiliste que sempre está procurando meios de arranjar um jackpot. Entusiasta das artes marciais milenares onde uma hora eu apanho da vida, e na outra hora a vida me bate. Muito mais um coelho do que um tigre, porém nunca deixe de apostar em mim."
+    avatar_image: "/assets/img/autores/guilherme-coelho-sala.jpg"
+    social: []
+  - name: "Laisa Xavier"
+    role: "Bolsista de extensão (Estudos de Mídia, UFF)"
     active: true
-    bio: Responsável pela identidade visual do museu e pelo desenvolvimento das plataformas digitais.
-    avatar_image: /assets/img/avatars/te11.webp
-    avatar_image2x: /assets/img/avatars/te11@2x.webp
-    social:
-      - url: '#'
-        icon: uil uil-instagram
-      - url: '#'
-        icon: uil uil-linkedin
-  - name: Juliana Rocha
-    role: Pesquisadora de Alfabetização Midiática
+    bio: "Laisa Balerinna Cappucinna. I’m just a girl tentando equilibrar o caos da vida adulta com uma agulha de crochê numa mão e um meme na outra. Me chamo Laisa Xavier, bolsista de extensão do #MUSEUdeMEMES e entusiasta dessa grande colcha de retalhos que é a internet. Já vivi o “acho que dá tempo” e acabei no “era pra ontem” mais vezes do que gostaria. Se você me vir online às 3h, é porque ou estou crochetando ou caí num buraco sem fim de séries e livros. Sou movida a referências aleatórias e aquela sensação de “isso daria um ótimo post no #MUSEU”. Não sou protagonista de novela mexicana, mas às vezes ajo como se fosse. Se der errado, a culpa é do Mercúrio retrógrado. Se der certo, foi meu toque artesanal de caos mesmo."
+    avatar_image: "/assets/img/autores/laisa-xavier.jpg"
+    social: []
+  - name: "Letícia Sabbatini"
+    role: "Coordenadora de Acervo; doutoranda (Comunicação, UFF)"
     active: true
-    bio: Doutoranda em Educação. Desenvolve kits educativos e guias de alfabetização midiática sobre cultura de internet.
-    avatar_image: /assets/img/avatars/te8.webp
-    avatar_image2x: /assets/img/avatars/te8@2x.webp
-    social:
-      - url: '#'
-        icon: uil uil-linkedin
-  - name: Thiago Lima Silva
-    role: Pesquisador de Acervo
+    bio: "Lelê a 80km/h já foi aspirante a pedreira, médica, chefe de cozinha e bailarina. Acabou caindo no jornalismo por escolha de suas outras 26 personalidades (viva la democracia!). Doutoranda e Mestre em Comunicação pela UFF e jornalista pela UFRRJ, Letícia se dedica a pesquisar tecnologias com recortes de gênero, mas também é obcecada por Masterchef, filmes da Disney e séries de investigação criminal."
+    avatar_image: "/assets/img/autores/leticia-sabbatini.jpg"
+    social: []
+  - name: "Luiza Mello"
+    role: "Doutora (Comunicação, UFF)"
     active: true
-    bio: Historiador com foco em memória digital. Coordena o levantamento e tratamento de coleções históricas de memes.
-    avatar_image: /assets/img/avatars/te9.webp
-    avatar_image2x: /assets/img/avatars/te9@2x.webp
-    social:
-      - url: '#'
-        icon: uil uil-twitter
-  - name: Isabela Nunes
-    role: Comunicação e Mídias Sociais
+    bio: "A carioca exilada em Juiz de Fora é doutoranda em Comunicação pela Universidade Federal Fluminense (UFF), jornalista e mestre em Comunicação pela UFJF. É a intrusa do grupo que estuda memes, televisão e renega a política. O mundinho Luiza Mello™ é composto de zoeira, deboche, crises de riso, séries adolescentes e muuuuito BBB!"
+    avatar_image: "/assets/img/autores/luiza-mello.jpg"
+    social: []
+  - name: "Daniel Rios"
+    role: "Doutor (Comunicação, UFF)"
     active: true
-    bio: Jornalista especializada em cultura digital. Gerencia a presença do museu nas redes sociais e a produção de conteúdo editorial.
-    avatar_image: /assets/img/avatars/te10.webp
-    avatar_image2x: /assets/img/avatars/te10@2x.webp
-    social:
-      - url: '#'
-        icon: uil uil-instagram
-      - url: '#'
-        icon: uil uil-twitter
+    bio: "Daniel Irônico é mestrando em Comunicação pela Universidade Federal Fluminense e bacharel em Estudos de Mídia/UFF. Foi também bolsista de iniciação científica do projeto “A política dos memes e os memes da política” (PIBIC/CNPq). Ou, pelo menos teria sido, se não estivesse morto. Envie essa corrente para mais dez pessoas ou algum meme horrível aparecerá pra você esta noite…"
+    avatar_image: "/assets/img/autores/daniel-rios.jpg"
+    social: []
+  - name: "Tsai Yi Jing"
+    role: "Mestre (Comunicação, UFF)"
+    active: true
+    bio: "Iti Malia, que nome diferente! Yi Jing Malia (lê-se Iti Malia) é graduada em Estudos de Mídias pela Universidade Federal Fluminense e mestranda no Programa de Pós-Graduação em Comunicação, também na UFF. Sempre teve apreço por besteiras na internet e um dia resolveu pesquisar memes. Aí, boom! Fez seu TCC sobre LOLcats, em 2011. Atualmente pesquisa sobre memes e campanha negativa na política. E sempre tem que explicar como se escreve, pronuncia e qual o significado do seu nome. Iti Malia!"
+    avatar_image: "/assets/img/autores/tsai-yi-jing.jpg"
+    social: []
+  - name: "Carlos Bonifácio"
+    role: "Mestrando (Comunicação, UFF)"
+    active: true
+    bio: "Achou que eu não ia cagar regra hoje? Achou errado, otário! Carlinhos do Ingá é aluno de graduação em Estudos de Mídia e bolsista PIBINOVA/UFF no projeto “A política dos memes e os memes na política”. Tem interesses diversos entre eles passar raiva com páginas de reaças na internet e destilar ódio à musica pop no twitter… #RockWins"
+    avatar_image: "/assets/img/autores/carlos-bonifacio.jpg"
+    social: []
+  - name: "Vinicius Machado Miguel"
+    role: "Doutorando (Comunicação, UFF)"
+    active: true
+    bio: "Fazendo Doutorado em Comunicação porque, quando tentei fazer dancinha no TikTok, jogaram lixo na minha casa."
+    avatar_image: "/assets/img/autores/vinicius-machado-miguel.jpg"
+    social: []
+  - name: "Giovanni Pastore"
+    role: "Mestrando (Comunicação, UFF)"
+    active: true
+    bio: "Afrontos@ você… Acha que pode no x1 comigo? Mestrando em comunicação na UFF, nem um pouco surpreso com a próxima febre da net. Pesquiso no coLAB os memes mais nefastos e sem graça da direita – e alguns sem graça da esquerda também."
+    avatar_image: "/assets/img/autores/giovanni-pastore.jpg"
+    social: []
+  - name: "Mariana Rocha"
+    role: "Ex-bolsista de extensão (Estudos de Mídia, UFF)"
+    active: true
+    bio: "De uma adolescente natureba e adepta da macrobiótica para uma jovem adulta que substitui uma xícara de café por macarrão e farinha no café da manhã, eu sou Mariana Rocha, graduanda do curso de Estudos de Mídia, na Universidade Federal Fluminense."
+    avatar_image: "/assets/img/autores/mariana-rocha.jpg"
+    social: []
+  - name: "Valentina Bomfim"
+    role: "Voluntária (Estudos de Mídia, UFF)"
+    active: true
+    bio: "Assim como Carrie, Valentina é loira, irresponsável financeiramente e sempre se mete em furada. Além das contradições, as duas gostam de escrever e servir lookinhos."
+    avatar_image: "/assets/img/autores/valentina-bomfim.jpg"
+    social: []

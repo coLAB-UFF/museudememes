@@ -4,7 +4,7 @@ title: "Sigma da Bahia IA"
 date: "2024-06-28 14:46:00 -0300"
 last_modified: ""
 author:
-  - "Guilherme Coelho"
+  - "Gui Bunny Room"
 moldura: ""
 category: ""
 categoria: []

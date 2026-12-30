@@ -4,7 +4,7 @@ title: "Reage, mulher, bota um cropped!"
 date: "2022-02-08 17:00:00 -0300"
 last_modified: ""
 author:
-  - "Lelê a 80km/h"
+  - "As 30 Personalidades de Lelê a 80km/h"
 moldura: ""
 category: ""
 categoria: []

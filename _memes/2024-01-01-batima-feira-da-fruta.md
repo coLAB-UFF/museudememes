@@ -4,7 +4,7 @@ title: "Bátima Feira da Fruta"
 date: "2024-08-28 16:57:00 -0300"
 last_modified: ""
 author:
-  - "Guilherme Coelho"
+  - "Gui Bunny Room"
 moldura: ""
 category: ""
 categoria: []

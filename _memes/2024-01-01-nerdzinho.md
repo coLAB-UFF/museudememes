@@ -4,7 +4,7 @@ title: "Nerdzinho"
 date: "2024-10-31 17:26:00 -0300"
 last_modified: ""
 author:
-  - "Guilherme Coelho"
+  - "Gui Bunny Room"
 moldura: ""
 category: ""
 categoria: []

@@ -4,7 +4,7 @@ ocultar_home: true
 date: 2020-11-29 11:43:00 -0300
 last_modified: ''
 author:
-  - Guilherme Coelho
+  - "Gui Bunny Room"
 categoria: []
 tema: ''
 ano_origem: '2012'

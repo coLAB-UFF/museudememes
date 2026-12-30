@@ -1,0 +1,40 @@
+{%- comment -%}
+  Ficha de autor(a) ou curador(a), a partir de _data/autores.yml.
+  include.nome pode ser o nome real (artigos) ou o apelido (verbetes).
+{%- endcomment -%}
+{%- assign autor = site.data.autores.autores | where: "nome", include.nome | first -%}
+{%- unless autor -%}{%- assign autor = site.data.autores.autores | where: "apelido", include.nome | first -%}{%- endunless -%}
+{%- assign titulo = include.nome -%}
+{%- assign aka = "" -%}
+{%- if autor -%}
+  {%- if autor.nome and autor.nome != "" -%}
+    {%- assign titulo = autor.nome -%}
+    {%- if autor.apelido != autor.nome -%}{%- assign aka = autor.apelido -%}{%- endif -%}
+  {%- else -%}
+    {%- assign titulo = autor.apelido -%}
+  {%- endif -%}
+{%- endif %}
+<div class="bg-white rounded shadow-sm p-4 h-100">
+  <div class="d-flex align-items-center gap-3{% if autor.bio and autor.bio != "" %} mb-3{% endif %}">
+    {% if autor.foto and autor.foto != "" %}
+    <img src="{{ autor.foto | relative_url }}" class="rounded-circle" width="68" height="68" alt="{{ titulo }}" loading="lazy"
+         style="object-fit:cover; border:3px solid var(--bs-primary,#433f62); flex-shrink:0;">
+    {% else %}
+    <div class="rounded-circle bg-pale-primary d-flex align-items-center justify-content-center"
+         style="width:68px;height:68px;flex-shrink:0;border:3px solid var(--bs-primary,#433f62);">
+      <i class="uil uil-user fs-20 text-primary"></i>
+    </div>
+    {% endif %}
+    <div>
+      <h5 class="mb-0">{{ titulo }}</h5>
+      {% if aka and aka != "" %}<p class="mb-0 fs-sm fst-italic" style="color:#6b617f;">aka {{ aka }}</p>{% endif %}
+      {% if autor.funcao and autor.funcao != "" %}<p class="mb-0 fs-sm" style="color:#6b617f;">{{ autor.funcao }}</p>{% endif %}
+    </div>
+  </div>
+  {% if autor.bio and autor.bio != "" %}<p class="fs-sm mb-0" style="color:#4a4560;">{{ autor.bio }}</p>{% endif %}
+  {% if autor.social and autor.social.size > 0 %}
+  <nav class="nav social mt-3 mb-0">
+    {% for s in autor.social %}<a href="{{ s.url }}" target="_blank" rel="noopener"><i class="{{ s.icon }}"></i></a>{% endfor %}
+  </nav>
+  {% endif %}
+</div>

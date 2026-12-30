@@ -4,9 +4,9 @@ title: "Os tentáculos do antifeminismo nos grupos de memes: O exemplo das mães
 tipo_texto: "artigo"
 date: "2023-01-25"
 last_modified: ""
-authors_line: "As 30 Personalidades de Lelê a 80km/h"
+authors_line: "Letícia Sabbatini"
 authors:
-  - "As 30 Personalidades de Lelê a 80km/h"
+  - "Letícia Sabbatini"
 featured_image: /assets/img/blog/os-tentaculos-do-antifeminismo-nos-grupos-de-memes-o-exemplo-das-maes-solo/featured.png
 tags:
   - "Facebook"

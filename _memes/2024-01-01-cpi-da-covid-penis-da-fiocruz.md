@@ -4,7 +4,7 @@ title: "CPI da Covid – Pênis da Fiocruz"
 date: "2021-07-16 17:11:00 -0300"
 last_modified: ""
 author:
-  - "Lelê a 80km/h"
+  - "As 30 Personalidades de Lelê a 80km/h"
 moldura: ""
 category: ""
 categoria: []

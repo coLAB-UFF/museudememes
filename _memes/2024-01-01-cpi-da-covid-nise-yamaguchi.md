@@ -4,7 +4,7 @@ title: "CPI da Covid- Nise Yamaguchi"
 date: "2021-10-08 16:19:00 -0300"
 last_modified: ""
 author:
-  - "Lelê a 80km/h"
+  - "As 30 Personalidades de Lelê a 80km/h"
 moldura: ""
 category: ""
 categoria: []

@@ -4,7 +4,7 @@ title: "Cavalo Caramelo RS"
 date: "2024-06-17 11:38:00 -0300"
 last_modified: ""
 author:
-  - "Guilherme Coelho"
+  - "Gui Bunny Room"
 moldura: ""
 category: ""
 categoria: []

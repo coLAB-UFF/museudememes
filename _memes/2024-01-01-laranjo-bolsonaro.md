@@ -4,7 +4,7 @@ title: "Laranjo Bolsonaro"
 date: "2021-07-31 18:12:00 -0300"
 last_modified: ""
 author:
-  - "Guilherme Coelho"
+  - "Gui Bunny Room"
 moldura: ""
 category: ""
 categoria: []

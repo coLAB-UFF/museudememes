@@ -4,7 +4,7 @@ title: "Cadeirada do Datena"
 date: "2024-10-07 18:10:00 -0300"
 last_modified: ""
 author:
-  - "Guilherme Coelho"
+  - "Gui Bunny Room"
 moldura: ""
 category: ""
 categoria: []

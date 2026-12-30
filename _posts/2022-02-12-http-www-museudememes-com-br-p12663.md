@@ -4,9 +4,9 @@ title: "Chutando cachorro morto: a construção da imagem pública de Michel Tem
 tipo_texto: "artigo"
 date: "2022-02-12"
 last_modified: ""
-authors_line: "Dandara Bolada"
+authors_line: "Dandara Magalhães"
 authors:
-  - "Dandara Bolada"
+  - "Dandara Magalhães"
 featured_image: /assets/img/blog/http-www-museudememes-com-br-p12663/featured.png
 tags:
   - "charges|charges políticas|estereótipos|imagem pública|memes|memes políticos|michel temer|representação"

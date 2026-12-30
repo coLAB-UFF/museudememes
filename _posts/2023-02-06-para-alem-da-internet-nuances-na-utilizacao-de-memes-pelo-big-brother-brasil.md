@@ -4,9 +4,9 @@ title: "Para além da internet: nuances na utilização de memes pelo Big Brothe
 tipo_texto: "artigo"
 date: "2023-02-06"
 last_modified: ""
-authors_line: "As 30 Personalidades de Lelê a 80km/h"
+authors_line: "Letícia Sabbatini"
 authors:
-  - "As 30 Personalidades de Lelê a 80km/h"
+  - "Letícia Sabbatini"
 featured_image: /assets/img/blog/para-alem-da-internet-nuances-na-utilizacao-de-memes-pelo-big-brother-brasil/featured.png
 tags:
   - "#RedeBBB"

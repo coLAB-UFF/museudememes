@@ -4,7 +4,7 @@ title: "Exposição dos trajes utilizados na posse de Jair Bolsonaro"
 date: "2021-06-08 11:20:00 -0300"
 last_modified: ""
 author:
-  - "Lelê a 80km/h"
+  - "As 30 Personalidades de Lelê a 80km/h"
 moldura: ""
 category: ""
 categoria: []

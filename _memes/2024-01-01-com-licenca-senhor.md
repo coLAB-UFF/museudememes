@@ -4,7 +4,7 @@ title: "Com licença, senhor"
 date: "2022-09-14 20:57:00 -0300"
 last_modified: ""
 author:
-  - "Lelê a 80km/h"
+  - "As 30 Personalidades de Lelê a 80km/h"
 moldura: ""
 category: ""
 categoria: []

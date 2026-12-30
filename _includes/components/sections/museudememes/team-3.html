@@ -19,7 +19,7 @@
               <div class="item-inner">
                 <div class="card">
                   <div class="card-body">
-                    <img class="rounded-circle w-15 mb-4" src="{{ member.avatar_image }}" srcset="{{ member.avatar_image2x }} 2x" alt="{{ member.name }}" />
+                    {% if member.avatar_image and member.avatar_image != "" %}<img class="rounded-circle w-15 mb-4" src="{{ member.avatar_image }}"{% if member.avatar_image2x and member.avatar_image2x != "" %} srcset="{{ member.avatar_image2x }} 2x"{% endif %} alt="{{ member.name }}" />{% endif %}
                     <h4 class="mb-1">{{ member.name }}</h4>
                     <div class="meta mb-2">{{ member.role }}</div>
                     <p class="mb-2">{{ member.bio }}</p>
