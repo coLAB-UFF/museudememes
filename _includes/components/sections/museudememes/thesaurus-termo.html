@@ -1,0 +1,4 @@
+{%- comment -%} Se o termo for o título de outro item do tesauro, vira link para ele. {%- endcomment -%}
+{%- assign alvo = site.data.thesaurus.entries | where: "title", include.termo | first -%}
+{%- if alvo -%}{%- assign alvo_id = alvo.id | default: alvo.title | slugify -%}{%- endif -%}
+{%- if alvo and alvo_id != include.atual -%}<a href="#{{ alvo_id }}"><strong>{{ include.termo }}</strong></a>{%- else -%}<strong>{{ include.termo }}</strong>{%- endif -%}

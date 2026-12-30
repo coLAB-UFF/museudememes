@@ -365,25 +365,51 @@ collections:
         fields:
           - label: "Verbetes"
             name: "entries"
+            label_singular: "Termo"
             widget: "list"
-            summary: "{{fields.title}} — {{fields.category}}"
+            summary: "{{fields.title}}"
+            collapsed: true
             fields:
-              - {label: "ID (slug)", name: "id", widget: "string", hint: "Identificador único sem espaços nem acentos. Ex: meme-politico"}
+              - {label: "ID (slug)", name: "id", widget: "string", required: false, hint: "Identificador único sem espaços nem acentos. Ex: meme-politico. Em branco, usa o título."}
               - {label: "Título", name: "title", widget: "string"}
-              - {label: "Descrição", name: "description", widget: "text"}
-              - label: "Categoria"
-                name: "category"
-                widget: "select"
-                options: ["Memética", "Semiótica", "Cultura Digital", "Comunicação", "Humor Digital"]
-              - label: "Tags"
-                name: "tags"
+              - {label: "Descrição sucinta", name: "description", widget: "text"}
+              - {label: "Tags", name: "tags", widget: "list", required: false}
+              - {label: "TG · Termo geral", name: "tg_termo", widget: "string", required: false, hint: "Conceito mais amplo."}
+              - {label: "TG · Descrição em uma linha", name: "tg_nota", widget: "string", required: false}
+              - label: "TE · Termos específicos"
+                label_singular: "Termo específico"
+                name: "te"
                 widget: "list"
                 required: false
-              - {label: "Imagem Principal", name: "image", widget: "image", required: false}
+                summary: "{{fields.termo}}"
+                fields:
+                  - {label: "Termo", name: "termo", widget: "string"}
+                  - {label: "Descrição em uma linha", name: "nota", widget: "string", required: false}
+              - label: "TR · Termos relacionados"
+                label_singular: "Termo relacionado"
+                name: "tr"
+                widget: "list"
+                required: false
+                summary: "{{fields.termo}}"
+                fields:
+                  - {label: "Termo", name: "termo", widget: "string"}
+                  - {label: "Descrição em uma linha", name: "nota", widget: "string", required: false}
+              - label: "UP · Usar preferencialmente"
+                label_singular: "Remissiva"
+                name: "up"
+                widget: "list"
+                required: false
+                summary: "{{fields.em_vez_de}} → {{fields.usar}}"
+                fields:
+                  - {label: "Em vez de", name: "em_vez_de", widget: "string", required: false, hint: "Termo não preferido. Em branco, é o título deste verbete."}
+                  - {label: "Usar", name: "usar", widget: "string", required: false, hint: "Termo preferido. Em branco, é o título deste verbete."}
               - label: "Galeria"
+                label_singular: "Imagem"
                 name: "gallery"
                 widget: "list"
                 required: false
+                max: 4
+                hint: "Uma, duas ou quatro imagens. Com três, o site mostra só as duas primeiras."
                 summary: "{{fields.alt}}"
                 fields:
                   - {label: "Imagem", name: "url", widget: "image"}
