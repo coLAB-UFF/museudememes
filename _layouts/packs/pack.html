@@ -55,6 +55,7 @@ layout: default
           </blockquote>
           {% endif %}
           {% if page.midias and page.midias.size > 0 %}
+          {% if page.trilha_url and page.trilha_url != "" %}{% include components/packs/trilha.html %}{% endif %}
           {% include components/packs/carousel.html %}
           {% endif %}
         </div>
@@ -81,7 +82,7 @@ layout: default
           </button>
           </div>
           <p id="pack-status" class="fs-sm mt-2 mb-0" aria-live="polite"></p>
-          <p class="fs-xs text-muted mt-4 mb-0">Os direitos autorais das imagens e vídeos não pertencem ao #MUSEUdeMEMES e permanecem com seus respectivos titulares. Disponibilizamos este conteúdo com base na cláusula de uso justo, para fins de caráter científico e extensionista.</p>
+          <p class="text-muted mt-4 mb-0" style="font-size:.65rem;line-height:1.5;">Os direitos autorais das imagens e vídeos não pertencem ao #MUSEUdeMEMES e permanecem com seus respectivos titulares. Disponibilizamos este conteúdo com base na cláusula de uso justo, para fins de caráter científico e extensionista.</p>
           {% endif %}
           </div>
         </aside>

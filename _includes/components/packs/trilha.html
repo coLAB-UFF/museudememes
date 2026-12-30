@@ -1,0 +1,104 @@
+{% comment %}
+  Trilha sonora do pack: player oficial do YouTube (sem chave de API).
+  Regras do YouTube: o player fica visível, com no mínimo 200 x 200 px, sem nada por cima,
+  e só começa sozinho quando mais da metade dele está na tela.
+{% endcomment %}
+<div class="trilha" data-url="{{ page.trilha_url | strip | escape }}" data-nome="{{ page.trilha_nome | strip | escape }}" data-artista="{{ page.trilha_artista | strip | escape }}" hidden>
+  <div class="trilha-faixa">
+    <i class="uil uil-music" aria-hidden="true"></i>
+    <div class="trilha-texto"><span>Trilha sonora</span></div>
+    <button type="button" class="trilha-botao" aria-label="Tocar trilha" hidden><i class="uil uil-play"></i></button>
+  </div>
+  <div class="trilha-player"><div id="trilha-yt"></div></div>
+  <p class="trilha-link" hidden><a href="{{ page.trilha_url | strip | escape }}" target="_blank" rel="noopener">Ouvir no YouTube Music</a></p>
+</div>
+<style>
+  .trilha { max-width: 520px; margin: 0 auto .75rem; }
+  .trilha[hidden], .trilha [hidden] { display: none; }
+  .trilha-faixa { display: flex; align-items: center; gap: .5rem; margin-bottom: .5rem; font-size: .75rem; font-weight: 700; color: #2a2740; }
+  .trilha-texto { flex: 1; min-width: 0; overflow: hidden; white-space: nowrap; }
+  .trilha-texto span { display: inline-block; }
+  .trilha-texto.rola span { animation: trilha-rola 12s linear infinite; }
+  @keyframes trilha-rola { 0%, 15% { transform: translateX(0); } 85%, 100% { transform: translateX(var(--sobra)); } }
+  @media (prefers-reduced-motion: reduce) { .trilha-texto.rola span { animation: none; } }
+  .trilha-botao { flex: none; width: 2rem; height: 2rem; padding: 0; border: 0; border-radius: 50%; background: #433f62; color: #fff; font-size: 1.1rem; line-height: 1; }
+  .trilha-player { width: 200px; height: 200px; margin: 0 auto; }
+  .trilha-player iframe { display: block; width: 200px; height: 200px; border: 0; }
+  .trilha-link { text-align: center; font-size: .7rem; margin: .25rem 0 0; }
+</style>
+<script>
+(function () {
+  var raiz = document.querySelector('.trilha');
+  var id = '';
+  try {
+    var u = new URL(raiz.dataset.url);
+    var site = u.hostname.replace(/^(www|music|m)\./, '');
+    if (site === 'youtu.be') id = u.pathname.slice(1);
+    else if (site === 'youtube.com') id = u.searchParams.get('v') || (u.pathname.match(/^\/(?:shorts|embed)\/([^\/]+)/) || [])[1] || '';
+  } catch (e) {}
+  if (!/^[\w-]{11}$/.test(id)) return;
+  raiz.hidden = false;
+
+  var texto = raiz.querySelector('.trilha-texto'), rotulo = texto.firstElementChild;
+  var botao = raiz.querySelector('.trilha-botao'), link = raiz.querySelector('.trilha-link');
+  var player, pronto = false, visivel = false, jaTocou = false, parou = false, pausadoPorVideo = false;
+
+  function escrever(nome, artista) {
+    rotulo.textContent = [nome, artista].filter(Boolean).join(' · ') || 'Trilha sonora';
+    texto.classList.remove('rola');
+    var sobra = rotulo.offsetWidth - texto.clientWidth;
+    if (sobra > 0) { texto.style.setProperty('--sobra', -sobra + 'px'); texto.classList.add('rola'); }
+  }
+  function nomear() {
+    var dados = player.getVideoData ? player.getVideoData() : {};
+    escrever(raiz.dataset.nome || dados.title, raiz.dataset.artista || (dados.author || '').replace(/ - (Topic|Tópico)$/, ''));
+  }
+  function tocando() { return pronto && (player.getPlayerState() === 1 || player.getPlayerState() === 3); }
+  function tentar() { if (pronto && visivel && !jaTocou && !parou) player.playVideo(); }
+  function falhou() { raiz.querySelector('.trilha-player').hidden = true; botao.hidden = true; link.hidden = false; }
+  escrever(raiz.dataset.nome, raiz.dataset.artista);
+
+  new IntersectionObserver(function (e) { visivel = e[0].intersectionRatio > 0.5; tentar(); }, { threshold: [0, 0.51] })
+    .observe(raiz.querySelector('.trilha-player'));
+
+  // Se o navegador bloquear o som automático, a trilha começa no primeiro toque, clique ou tecla.
+  ['click', 'touchend', 'keydown'].forEach(function (tipo) {
+    document.addEventListener(tipo, function (e) { if (!e.target.closest('.trilha-botao')) tentar(); });
+  });
+
+  botao.addEventListener('click', function () {
+    if (tocando()) { parou = true; player.pauseVideo(); } else { parou = false; player.playVideo(); }
+  });
+
+  // Vídeo do carrossel com som: a trilha pausa e volta depois.
+  function conferirVideos() {
+    var comSom = Array.prototype.some.call(document.querySelectorAll('.ig video'), function (v) { return !v.paused && !v.muted && v.volume > 0; });
+    if (comSom && tocando()) { pausadoPorVideo = true; player.pauseVideo(); }
+    else if (!comSom && pausadoPorVideo) { pausadoPorVideo = false; if (!parou) player.playVideo(); }
+  }
+  ['play', 'pause', 'volumechange'].forEach(function (tipo) { document.addEventListener(tipo, conferirVideos, true); });
+
+  window.onYouTubeIframeAPIReady = function () {
+    player = new YT.Player('trilha-yt', {
+      width: 200, height: 200, videoId: id, host: 'https://www.youtube-nocookie.com',
+      playerVars: { playsinline: 1, rel: 0 },
+      events: {
+        onReady: function () { pronto = true; botao.hidden = false; nomear(); tentar(); },
+        onStateChange: function (e) {
+          var toca = e.data === 1;
+          if (toca) { jaTocou = true; parou = false; nomear(); }
+          else if (e.data === 2 && !pausadoPorVideo) { jaTocou = true; parou = true; }
+          else if (e.data === 0) { player.seekTo(0); player.playVideo(); }
+          botao.innerHTML = '<i class="uil uil-' + (toca ? 'pause' : 'play') + '"></i>';
+          botao.setAttribute('aria-label', toca ? 'Pausar trilha' : 'Tocar trilha');
+        },
+        onError: falhou
+      }
+    });
+  };
+  var s = document.createElement('script');
+  s.src = 'https://www.youtube.com/iframe_api';
+  s.onerror = falhou;
+  document.head.appendChild(s);
+}());
+</script>

@@ -127,6 +127,9 @@ collections:
         accept: "image/*,video/mp4,video/webm"
         media_libraries: {default: {config: {max_file_size: 26214400}}}
         hint: "Selecione ou arraste vários arquivos de uma vez. Eles formam o carrossel, na ordem da lista. Vídeos curtos em MP4 ou WebM, até 25 MB por arquivo."
+      - {label: "Trilha sonora (link do YouTube Music)", name: "trilha_url", widget: "string", required: false, hint: "Cole o link de uma música (Compartilhar → Copiar link). Toca junto com o carrossel. Link de playlist não funciona."}
+      - {label: "Nome da música", name: "trilha_nome", widget: "string", required: false, hint: "Opcional. Em branco, usa o nome que vem do YouTube."}
+      - {label: "Artista", name: "trilha_artista", widget: "string", required: false, hint: "Opcional. Em branco, usa o que vem do YouTube."}
       - {label: "Layout", name: "layout", widget: "hidden", default: "packs/pack"}
 
 
