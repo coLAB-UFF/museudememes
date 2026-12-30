@@ -1,176 +1,169 @@
-# Cadastro único de autores — editável no CMS (Equipe & Autores → Autores).
 autores:
-  - nome: "Arran Rees"
-    apelido: ""
-    funcao: ""
-    bio: ""
-    foto: ""
+  - nome: Arran Rees
+    apelido: ''
+    funcao: ''
+    bio: ''
+    foto: ''
     social: []
-  - nome: "Beatrice Melo"
-    apelido: "Confused Bea"
-    funcao: ""
-    bio: "Confused Bea nunca sabe o que está acontecendo nem o que está fazendo. Entrou no #MUSEUdeMEMES por acaso e resolveu ficar. Atualmente é bolsista PIBIC/CNPq do projeto, faz graduação em Estudos de Mídia, então pode ser encontrada vagando pela UFF ou por qualquer outro lugar. Você quem sabe."
-    foto: ""
+  - nome: Beatrice Melo
+    apelido: Confused Bea
+    funcao: ''
+    bio: 'Confused Bea nunca sabe o que está acontecendo nem o que está fazendo. Entrou no #MUSEUdeMEMES por acaso e resolveu ficar. Atualmente é bolsista PIBIC/CNPq do projeto, faz graduação em Estudos de Mídia, então pode ser encontrada vagando pela UFF ou por qualquer outro lugar. Você quem sabe.'
+    foto: ''
     social: []
-  - nome: ""
-    apelido: "Bia Diferentona"
-    funcao: ""
-    bio: "Enquanto espera o fim da era de Saturno, Bia Diferentona é mestre pelo Programa de Pós-graduação em Comunicação da UFF. Típica aquariana, seu principal interesse de pesquisa são os movimentos políticos em redes sociais e, é claro, mamilos! (Mamilos são polêmicos, oras…)"
-    foto: ""
+  - nome: Ana Beatriz Bretas
+    apelido: Bia Diferentona
+    funcao: ''
+    bio: Enquanto espera o fim da era de Saturno, Bia Diferentona é mestre pelo Programa de Pós-graduação em Comunicação da UFF. Típica aquariana, seu principal interesse de pesquisa são os movimentos políticos em redes sociais e, é claro, mamilos! (Mamilos são polêmicos, oras…)
+    foto: ''
     social: []
-  - nome: "Carlos Bonifácio"
-    apelido: "Carlinhos do Ingá"
-    funcao: "Mestrando (Comunicação, UFF)"
-    bio: "Achou que eu não ia cagar regra hoje? Achou errado, otário! Carlinhos do Ingá é aluno de graduação em Estudos de Mídia e bolsista PIBINOVA/UFF no projeto “A política dos memes e os memes na política”. Tem interesses diversos entre eles passar raiva com páginas de reaças na internet e destilar ódio à musica pop no twitter… #RockWins"
-    foto: "/assets/img/autores/carlos-bonifacio.jpg"
+  - nome: Carlos Bonifácio
+    apelido: Carlinhos do Ingá
+    funcao: Mestrando (Comunicação, UFF)
+    bio: 'Achou que eu não ia cagar regra hoje? Achou errado, otário! Carlinhos do Ingá é aluno de graduação em Estudos de Mídia e bolsista PIBINOVA/UFF no projeto “A política dos memes e os memes na política”. Tem interesses diversos entre eles passar raiva com páginas de reaças na internet e destilar ódio à musica pop no twitter… #RockWins'
+    foto: /assets/img/autores/carlos-bonifacio.jpg
     social: []
-  - nome: "Christoffer Guldberg"
-    apelido: ""
-    funcao: ""
-    bio: ""
-    foto: ""
+  - nome: Christoffer Guldberg
+    apelido: ''
+    funcao: ''
+    bio: ''
+    foto: ''
     social: []
-  - nome: "Dandara Magalhães"
-    apelido: "Dandara Bolada"
-    funcao: ""
-    bio: "Dandara Bolada é mestre e doutoranda do Programa de Pós-graduação em Comunicação da UFF (PPGCOM-UFF), pesquisadora associada do coLAB-UFF e membro do #MUSEUdeMEMES desde sua graduação, quando foi bolsista de extensão do projeto. Como bondosa presidenta dessa nação memética, pesquisa de que forma atores políticos de regimes conservadores censuram a produção de humor em plataformas de mídias digitais. Soberana e poderosa, a Bolada é rainha o resto nadinha. VLWS FLWS"
-    foto: ""
+  - nome: Dandara Magalhães
+    apelido: Dandara Bolada
+    funcao: ''
+    bio: 'Dandara Bolada é mestre e doutoranda do Programa de Pós-graduação em Comunicação da UFF (PPGCOM-UFF), pesquisadora associada do coLAB-UFF e membro do #MUSEUdeMEMES desde sua graduação, quando foi bolsista de extensão do projeto. Como bondosa presidenta dessa nação memética, pesquisa de que forma atores políticos de regimes conservadores censuram a produção de humor em plataformas de mídias digitais. Soberana e poderosa, a Bolada é rainha o resto nadinha. VLWS FLWS'
+    foto: ''
     social: []
-  - nome: "Daniel Rios"
-    apelido: "Daniel Irônico"
-    funcao: "Doutor (Comunicação, UFF)"
-    bio: "Daniel Irônico é mestrando em Comunicação pela Universidade Federal Fluminense e bacharel em Estudos de Mídia/UFF. Foi também bolsista de iniciação científica do projeto “A política dos memes e os memes da política” (PIBIC/CNPq). Ou, pelo menos teria sido, se não estivesse morto. Envie essa corrente para mais dez pessoas ou algum meme horrível aparecerá pra você esta noite…"
-    foto: "/assets/img/autores/daniel-rios.jpg"
+  - nome: Daniel Rios
+    apelido: Daniel Irônico
+    funcao: Doutor (Comunicação, UFF)
+    bio: Daniel Irônico é mestrando em Comunicação pela Universidade Federal Fluminense e bacharel em Estudos de Mídia/UFF. Foi também bolsista de iniciação científica do projeto “A política dos memes e os memes da política” (PIBIC/CNPq). Ou, pelo menos teria sido, se não estivesse morto. Envie essa corrente para mais dez pessoas ou algum meme horrível aparecerá pra você esta noite…
+    foto: /assets/img/autores/daniel-rios.jpg
     social: []
-  - nome: ""
-    apelido: "Equipe #MUSEUdeMEMES"
-    funcao: ""
-    bio: ""
-    foto: ""
+  - nome: ''
+    apelido: 'Equipe #MUSEUdeMEMES'
+    funcao: ''
+    bio: ''
+    foto: ''
     social: []
-  - nome: "Fernanda Freire"
-    apelido: ""
-    funcao: ""
-    bio: ""
-    foto: ""
+  - nome: Fernanda Freire
+    apelido: ''
+    funcao: ''
+    bio: ''
+    foto: ''
     social: []
-  - nome: ""
-    apelido: "Forget?"
-    funcao: ""
-    bio: ""
-    foto: ""
+  - nome: Gabriella da Costa
+    apelido: ''
+    funcao: ''
+    bio: ''
+    foto: ''
     social: []
-  - nome: "Gabriella da Costa"
-    apelido: ""
-    funcao: ""
-    bio: ""
-    foto: ""
+  - nome: Guilherme Coelho Sala
+    apelido: Gui Bunny Room
+    funcao: Bolsista PIBIC (Ciências Sociais, UFF)
+    bio: Uma vida de apostas sempre vem com riscos, e uma vida sem riscos é uma vida vazia. Isso resume nosso grande Guilherme Coelho (de 1.62) sonhador e resiliste que sempre está procurando meios de arranjar um jackpot. Entusiasta das artes marciais milenares onde uma hora eu apanho da vida, e na outra hora a vida me bate. Muito mais um coelho do que um tigre, porém nunca deixe de apostar em mim.
+    foto: /assets/img/autores/guilherme-coelho-sala.jpg
     social: []
-  - nome: "Guilherme Coelho Sala"
-    apelido: "Gui Bunny Room"
-    funcao: "Bolsista PIBIC (Ciências Sociais, UFF)"
-    bio: "Uma vida de apostas sempre vem com riscos, e uma vida sem riscos é uma vida vazia. Isso resume nosso grande Guilherme Coelho (de 1.62) sonhador e resiliste que sempre está procurando meios de arranjar um jackpot. Entusiasta das artes marciais milenares onde uma hora eu apanho da vida, e na outra hora a vida me bate. Muito mais um coelho do que um tigre, porém nunca deixe de apostar em mim."
-    foto: "/assets/img/autores/guilherme-coelho-sala.jpg"
+  - nome: Guilherme Popolin
+    apelido: Popolin Mello
+    funcao: ''
+    bio: ''
+    foto: ''
     social: []
-  - nome: "Guilherme Popolin"
-    apelido: "Popolin Mello"
-    funcao: ""
-    bio: ""
-    foto: ""
+  - nome: Helana Sandy
+    apelido: ''
+    funcao: ''
+    bio: ''
+    foto: ''
     social: []
-  - nome: "Helana Sandy"
-    apelido: ""
-    funcao: ""
-    bio: ""
-    foto: ""
+  - nome: Jaime de Souza Jr.
+    apelido: ''
+    funcao: ''
+    bio: ''
+    foto: ''
     social: []
-  - nome: "Jaime de Souza Jr."
-    apelido: ""
-    funcao: ""
-    bio: ""
-    foto: ""
+  - nome: Letícia Sabbatini
+    apelido: As 30 Personalidades de Lelê a 80km/h
+    funcao: Coordenadora de Acervo; doutoranda (Comunicação, UFF)
+    bio: Lelê a 80km/h já foi aspirante a pedreira, médica, chefe de cozinha e bailarina. Acabou caindo no jornalismo por escolha de suas outras 26 personalidades (viva la democracia!). Doutoranda e Mestre em Comunicação pela UFF e jornalista pela UFRRJ, Letícia se dedica a pesquisar tecnologias com recortes de gênero, mas também é obcecada por Masterchef, filmes da Disney e séries de investigação criminal.
+    foto: /assets/img/autores/leticia-sabbatini.jpg
     social: []
-  - nome: "Letícia Sabbatini"
-    apelido: "As 30 Personalidades de Lelê a 80km/h"
-    funcao: "Coordenadora de Acervo; doutoranda (Comunicação, UFF)"
-    bio: "Lelê a 80km/h já foi aspirante a pedreira, médica, chefe de cozinha e bailarina. Acabou caindo no jornalismo por escolha de suas outras 26 personalidades (viva la democracia!). Doutoranda e Mestre em Comunicação pela UFF e jornalista pela UFRRJ, Letícia se dedica a pesquisar tecnologias com recortes de gênero, mas também é obcecada por Masterchef, filmes da Disney e séries de investigação criminal."
-    foto: "/assets/img/autores/leticia-sabbatini.jpg"
+  - nome: Luiz Filipe Paz
+    apelido: ''
+    funcao: ''
+    bio: ''
+    foto: ''
     social: []
-  - nome: "Luiz Filipe Paz"
-    apelido: ""
-    funcao: ""
-    bio: ""
-    foto: ""
+  - nome: Mario Matheus
+    apelido: ''
+    funcao: ''
+    bio: ''
+    foto: ''
     social: []
-  - nome: "Mario Matheus"
-    apelido: ""
-    funcao: ""
-    bio: ""
-    foto: ""
+  - nome: Matheus Quintan
+    apelido: ''
+    funcao: ''
+    bio: ''
+    foto: ''
     social: []
-  - nome: "Matheus Quintan"
-    apelido: ""
-    funcao: ""
-    bio: ""
-    foto: ""
+  - nome: Michelle Modesto
+    apelido: ''
+    funcao: ''
+    bio: ''
+    foto: ''
     social: []
-  - nome: "Michelle Modesto"
-    apelido: ""
-    funcao: ""
-    bio: ""
-    foto: ""
+  - nome: Milla Benício
+    apelido: Milla Recatada e do Lar
+    funcao: ''
+    bio: Como boa representante da família tradicional brasileira, Milla recatada e do lar está sempre com o filho a tiracolo. Além de mãe, é, nas horas vagas, professora de Marketing e coordenadora de Pesquisa, Pós-graduação e Inovação do IFRJ campus Niterói, onde conquistou grande popularidade com seus modos, digamos, distintos. Quando ainda não tinha filho, ela chegou até a fazer pós em Francês (UFF), mestrado em Letras (UFRJ) e doutorado em Comunicação e Cultura (UFRJ). Agora, só o que lhe resta é estudar memes com um pessoal estranho da UFF.
+    foto: ''
     social: []
-  - nome: "Milla Benício"
-    apelido: "Milla Recatada e do Lar"
-    funcao: ""
-    bio: "Como boa representante da família tradicional brasileira, Milla recatada e do lar está sempre com o filho a tiracolo. Além de mãe, é, nas horas vagas, professora de Marketing e coordenadora de Pesquisa, Pós-graduação e Inovação do IFRJ campus Niterói, onde conquistou grande popularidade com seus modos, digamos, distintos. Quando ainda não tinha filho, ela chegou até a fazer pós em Francês (UFF), mestrado em Letras (UFRJ) e doutorado em Comunicação e Cultura (UFRJ). Agora, só o que lhe resta é estudar memes com um pessoal estranho da UFF."
-    foto: ""
+  - nome: Mohandas Souza
+    apelido: Mohandas Garoto Cético do Terceiro Mundo
+    funcao: ''
+    bio: Iniciado nos mistérios filosóficos, mestre na arte da dúvida, Mohandas Garoto Cético Do Terceiro Mundo despertou de seu sonho dogmático ao conhecer David Depois Do Dentista e seu estranhamento da vida real na internet. Igual a São Tomé, preferiu ver para crer e buscou contato com estudos da cultura digital na graduação em Estudos de Mídia na UFF. Suspeita (sem ter certeza, é óbvio) que os memes são mais do que uma simples brincadeira digital. Ou não.
+    foto: ''
     social: []
-  - nome: "Mohandas Souza"
-    apelido: "Mohandas Garoto Cético do Terceiro Mundo"
-    funcao: ""
-    bio: "Iniciado nos mistérios filosóficos, mestre na arte da dúvida, Mohandas Garoto Cético Do Terceiro Mundo despertou de seu sonho dogmático ao conhecer David Depois Do Dentista e seu estranhamento da vida real na internet. Igual a São Tomé, preferiu ver para crer e buscou contato com estudos da cultura digital na graduação em Estudos de Mídia na UFF. Suspeita (sem ter certeza, é óbvio) que os memes são mais do que uma simples brincadeira digital. Ou não."
-    foto: ""
+  - nome: Natalia Dias
+    apelido: Natalia de Belford Roxo
+    funcao: ''
+    bio: Natalia de Belford Roxo é doutoranda e mestre em Comunicação pela Universidade Federal Fluminense, bacharel em Estudos de Mídia. Ela pesquisa a interface entre financiamento coletivo e política, odeia memes, e está desde as 5h45 da manhã mandando foto, vídeo, no privado, mostrando a real situação por que não foi trabalhar. O senhor conhece Belford Roxo quando chove, Seu Armando? Aí o senhor vai no grupo e fala para todo mundo ouvir que ela é uma funcionária preguiçosa, que tem medo de pegar chuvinha?
+    foto: ''
     social: []
-  - nome: "Natalia Dias"
-    apelido: "Natalia de Belford Roxo"
-    funcao: ""
-    bio: "Natalia de Belford Roxo é doutoranda e mestre em Comunicação pela Universidade Federal Fluminense, bacharel em Estudos de Mídia. Ela pesquisa a interface entre financiamento coletivo e política, odeia memes, e está desde as 5h45 da manhã mandando foto, vídeo, no privado, mostrando a real situação por que não foi trabalhar. O senhor conhece Belford Roxo quando chove, Seu Armando? Aí o senhor vai no grupo e fala para todo mundo ouvir que ela é uma funcionária preguiçosa, que tem medo de pegar chuvinha?"
-    foto: ""
+  - nome: ''
+    apelido: Rafael Polêmico
+    funcao: ''
+    bio: ''
+    foto: ''
     social: []
-  - nome: ""
-    apelido: "Rafael Polêmico"
-    funcao: ""
-    bio: ""
-    foto: ""
+  - nome: Rangel Ramiro Ramos
+    apelido: Primeiramente Rangel
+    funcao: ''
+    bio: Normalmente acha graça até do que não deve. Por incrível que pareça, Primeiramente Rangel é formado em Teologia, mas já faz um tempo que trocou a batina pelo curso de Comunicação e por estudos em Linguística e Análise do Discurso. Atualmente é mestrando em Comunicação na UFF e pesquisa sobre memes de Michel Temer, então, pufavô, não faz meme comigo, não.
+    foto: ''
     social: []
-  - nome: "Rangel Ramiro Ramos"
-    apelido: "Primeiramente Rangel"
-    funcao: ""
-    bio: "Normalmente acha graça até do que não deve. Por incrível que pareça, Primeiramente Rangel é formado em Teologia, mas já faz um tempo que trocou a batina pelo curso de Comunicação e por estudos em Linguística e Análise do Discurso. Atualmente é mestrando em Comunicação na UFF e pesquisa sobre memes de Michel Temer, então, pufavô, não faz meme comigo, não."
-    foto: ""
+  - nome: Rodrigo Firmino
+    apelido: ''
+    funcao: ''
+    bio: ''
+    foto: ''
     social: []
-  - nome: "Rodrigo Firmino"
-    apelido: ""
-    funcao: ""
-    bio: ""
-    foto: ""
+  - nome: Tsai Yi Jing
+    apelido: Iti Malia
+    funcao: Mestre (Comunicação, UFF)
+    bio: Iti Malia, que nome diferente! Yi Jing Malia (lê-se Iti Malia) é graduada em Estudos de Mídias pela Universidade Federal Fluminense e mestranda no Programa de Pós-Graduação em Comunicação, também na UFF. Sempre teve apreço por besteiras na internet e um dia resolveu pesquisar memes. Aí, boom! Fez seu TCC sobre LOLcats, em 2011. Atualmente pesquisa sobre memes e campanha negativa na política. E sempre tem que explicar como se escreve, pronuncia e qual o significado do seu nome. Iti Malia!
+    foto: /assets/img/autores/tsai-yi-jing.jpg
     social: []
-  - nome: "Tsai Yi Jing"
-    apelido: "Iti Malia"
-    funcao: "Mestre (Comunicação, UFF)"
-    bio: "Iti Malia, que nome diferente! Yi Jing Malia (lê-se Iti Malia) é graduada em Estudos de Mídias pela Universidade Federal Fluminense e mestranda no Programa de Pós-Graduação em Comunicação, também na UFF. Sempre teve apreço por besteiras na internet e um dia resolveu pesquisar memes. Aí, boom! Fez seu TCC sobre LOLcats, em 2011. Atualmente pesquisa sobre memes e campanha negativa na política. E sempre tem que explicar como se escreve, pronuncia e qual o significado do seu nome. Iti Malia!"
-    foto: "/assets/img/autores/tsai-yi-jing.jpg"
+  - nome: Viktor Chagas
+    apelido: Success Viktor
+    funcao: Professor Doutor (UFF); diretor e coordenador geral
+    bio: Success Viktor é um jovem professor da Universidade Federal Fluminense que trabalha arduamente para motivar sua equipe. Membro associado do Instituto Nacional de Ciência e Tecnologia em Democracia Digital, é doutor em História, Política e Bens Culturais/Cpdoc-FGV, mas, pela carinha de novinho, é invariavelmente confundido com o menino Sam Griner, ou por vezes com um aluno. Ainda assim, tem procurado desenvolver pesquisas sérias e maduras relacionadas à economia política da informação e ao universo das culturas políticas na internet e do ativismo digital. E até aqui tem obtido resultados positivos. YES! VICTORY!
+    foto: /assets/img/autores/viktor-chagas.jpg
     social: []
-  - nome: "Viktor Chagas"
-    apelido: "Success Viktor"
-    funcao: "Professor Doutor (UFF); diretor e coordenador geral"
-    bio: "Success Viktor é um jovem professor da Universidade Federal Fluminense que trabalha arduamente para motivar sua equipe. Membro associado do Instituto Nacional de Ciência e Tecnologia em Democracia Digital, é doutor em História, Política e Bens Culturais/Cpdoc-FGV, mas, pela carinha de novinho, é invariavelmente confundido com o menino Sam Griner, ou por vezes com um aluno. Ainda assim, tem procurado desenvolver pesquisas sérias e maduras relacionadas à economia política da informação e ao universo das culturas políticas na internet e do ativismo digital. E até aqui tem obtido resultados positivos. YES! VICTORY!"
-    foto: "/assets/img/autores/viktor-chagas.jpg"
-    social: []
-  - nome: "Whitney Phillips"
-    apelido: ""
-    funcao: ""
-    bio: ""
-    foto: ""
+  - nome: Whitney Phillips
+    apelido: ''
+    funcao: ''
+    bio: ''
+    foto: ''
     social: []
