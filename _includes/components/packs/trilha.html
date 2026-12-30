@@ -81,7 +81,7 @@
   window.onYouTubeIframeAPIReady = function () {
     player = new YT.Player('trilha-yt', {
       width: 200, height: 200, videoId: id, host: 'https://www.youtube-nocookie.com',
-      playerVars: { playsinline: 1, rel: 0 },
+      playerVars: { playsinline: 1, rel: 0, controls: 0 },
       events: {
         onReady: function () { pronto = true; botao.hidden = false; nomear(); tentar(); },
         onStateChange: function (e) {

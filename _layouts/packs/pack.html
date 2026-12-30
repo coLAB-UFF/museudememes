@@ -55,8 +55,8 @@ layout: default
           </blockquote>
           {% endif %}
           {% if page.midias and page.midias.size > 0 %}
-          {% if page.trilha_url and page.trilha_url != "" %}{% include components/packs/trilha.html %}{% endif %}
           {% include components/packs/carousel.html %}
+          {% if page.trilha_url and page.trilha_url != "" %}{% include components/packs/trilha.html %}{% endif %}
           {% endif %}
         </div>
         <aside class="col-lg-4 mt-8 mt-lg-0">
