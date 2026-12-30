@@ -59,11 +59,24 @@
     nomeEl.textContent = raiz.dataset.nome || dados.title || '';
     artistaEl.textContent = raiz.dataset.artista || (dados.author || '').replace(/ - (Topic|Tópico)$/, '');
   }
+  function copiarAntigo(texto) {
+    var campo = document.createElement('textarea');
+    campo.value = texto; campo.setAttribute('readonly', ''); campo.style.cssText = 'position:fixed;opacity:0';
+    document.body.appendChild(campo); campo.select();
+    var ok = false;
+    try { ok = document.execCommand('copy'); } catch (e) {}
+    campo.remove();
+    return ok;
+  }
   copiar.addEventListener('click', function () {
-    var aviso = copiar.querySelector('span');
-    navigator.clipboard.writeText(raiz.dataset.url)
-      .then(function () { aviso.textContent = 'Link copiado'; }, function () { aviso.textContent = 'Não foi possível copiar'; })
-      .then(function () { setTimeout(function () { aviso.textContent = 'Copiar link'; }, 2000); });
+    var aviso = copiar.querySelector('span'), url = raiz.dataset.url;
+    function avisar(ok) {
+      aviso.textContent = ok ? 'Link copiado' : 'Não foi possível copiar';
+      setTimeout(function () { aviso.textContent = 'Copiar link'; }, 2000);
+    }
+    // Alguns navegadores embutidos bloqueiam a área de transferência nova.
+    if (!navigator.clipboard) return avisar(copiarAntigo(url));
+    navigator.clipboard.writeText(url).then(function () { avisar(true); }, function () { avisar(copiarAntigo(url)); });
   });
   function tocando() { return pronto && (player.getPlayerState() === 1 || player.getPlayerState() === 3); }
   function tentar() { if (pronto && visivel && !jaTocou && !parou) player.playVideo(); }
