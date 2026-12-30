@@ -271,7 +271,7 @@ collections:
             fields:
               - {label: "Nome", name: "name", widget: "string"}
               - {label: "Cargo / Posição", name: "role", widget: "string", hint: "Ex: Bolsista de extensão (Estudos de Mídia, UFF)"}
-              - {label: "Ativo no site", name: "active", widget: "boolean", default: true}
+              - {label: "Membro ativo", name: "active", widget: "boolean", default: true, hint: "Desligado: vai para “Integrantes anteriores”, com foto em preto e branco e sem minibio nem redes."}
               - {label: "Bio", name: "bio", widget: "text", hint: "Texto exibido no card da equipe"}
               - {label: "Avatar (1x)", name: "avatar_image", widget: "image", required: false, hint: "Ex: /assets/img/avatars/te1.webp"}
               - {label: "Avatar (2x / Retina)", name: "avatar_image2x", widget: "image", required: false, hint: "Ex: /assets/img/avatars/te1@2x.webp"}

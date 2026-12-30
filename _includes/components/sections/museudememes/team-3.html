@@ -1,3 +1,5 @@
+{% assign active_members = site.data.team_members.members | where_exp: "m", "m.active != false" %}
+{% assign former_members = site.data.team_members.members | where_exp: "m", "m.active == false" %}
 <section class="wrapper bg-light">
   <div class="container py-14 py-md-17">
     <div class="row mb-3">
@@ -7,35 +9,147 @@
         {% if page.team3.description %}<p class="lead fs-lg px-xl-8 mb-0">{{ page.team3.description }}</p>{% endif %}
       </div>
     </div>
-    <div class="position-relative mt-10">
-      <div class="shape rounded-circle bg-soft-yellow rellax w-16 h-16" data-rellax-speed="1" style="bottom: 0.5rem; right: -1.7rem;"></div>
-      <div class="shape rounded-circle bg-line red rellax w-16 h-16" data-rellax-speed="1" style="top: 0.5rem; left: -1.7rem;"></div>
-      <div class="swiper-container dots-closer mb-6" data-margin="0" data-dots="true" data-items-xxl="4" data-items-xl="3" data-items-lg="3" data-items-md="2" data-items-xs="1">
-        <div class="swiper">
-          <div class="swiper-wrapper">
-            {% assign active_members = site.data.team_members.members | where_exp: "m", "m.active != false" %}
-            {% for member in active_members %}
-            <div class="swiper-slide">
-              <div class="item-inner">
-                <div class="card">
-                  <div class="card-body">
-                    {% if member.avatar_image and member.avatar_image != "" %}<img class="rounded-circle w-15 mb-4" src="{{ member.avatar_image }}"{% if member.avatar_image2x and member.avatar_image2x != "" %} srcset="{{ member.avatar_image2x }} 2x"{% endif %} alt="{{ member.name }}" />{% endif %}
-                    <h4 class="mb-1">{{ member.name }}</h4>
-                    <div class="meta mb-2">{{ member.role }}</div>
-                    <p class="mb-2">{{ member.bio }}</p>
-                    <nav class="nav social mb-0">
-                      {% for social in member.social %}
-                      <a href="{{ social.url }}"><i class="{{ social.icon }}"></i></a>
-                      {% endfor %}
-                    </nav>
-                  </div>
-                </div>
-              </div>
+
+    <div class="equipe-carrossel mt-10">
+      <div class="equipe-grade">
+        {% for member in active_members %}
+        <div class="equipe-item">
+          <div class="card h-100">
+            <div class="card-body p-5">
+              {% if member.avatar_image and member.avatar_image != "" %}<img class="rounded-circle w-15 mb-4" src="{{ member.avatar_image }}"{% if member.avatar_image2x and member.avatar_image2x != "" %} srcset="{{ member.avatar_image2x }} 2x"{% endif %} alt="{{ member.name }}" loading="lazy" />{% endif %}
+              <h4 class="mb-1">{{ member.name }}</h4>
+              <div class="meta mb-2">{{ member.role }}</div>
+              {% if member.bio and member.bio != "" %}
+              <p class="equipe-bio mb-2" id="equipe-bio-{{ forloop.index }}">{{ member.bio }}</p>
+              <button type="button" class="equipe-mais" aria-expanded="false" aria-controls="equipe-bio-{{ forloop.index }}" hidden>Ler mais</button>
+              {% endif %}
+              <nav class="nav social mb-0">
+                {% for social in member.social %}
+                <a href="{{ social.url }}"><i class="{{ social.icon }}"></i></a>
+                {% endfor %}
+              </nav>
             </div>
-            {% endfor %}
           </div>
         </div>
+        {% endfor %}
       </div>
+      <nav class="equipe-paginacao" aria-label="Páginas da equipe" hidden>
+        <button type="button" class="equipe-seta" data-passo="-1" aria-label="Página anterior"><i class="uil uil-arrow-left"></i></button>
+        <div class="equipe-pontos"></div>
+        <button type="button" class="equipe-seta" data-passo="1" aria-label="Próxima página"><i class="uil uil-arrow-right"></i></button>
+      </nav>
     </div>
+
+    {% comment %} Membros inativos: só foto em preto e branco, nome e função. Minibio e redes não vão para a página. {% endcomment %}
+    {% if former_members.size > 0 %}
+    <details class="equipe-anteriores mt-10">
+      <summary>Integrantes anteriores ({{ former_members.size }})</summary>
+      <ul>
+        {% for member in former_members %}
+        <li>
+          {% if member.avatar_image and member.avatar_image != "" %}<img class="rounded-circle" src="{{ member.avatar_image }}" alt="" loading="lazy" />{% else %}<span class="equipe-sem-foto"><i class="uil uil-user"></i></span>{% endif %}
+          <div><strong>{{ member.name }}</strong><small>{{ member.role }}</small></div>
+        </li>
+        {% endfor %}
+      </ul>
+    </details>
+    {% endif %}
   </div>
 </section>
+
+<style>
+  .equipe-grade { display: grid; grid-template-columns: repeat(1, minmax(0, 1fr)); gap: 1.25rem; }
+  @media (min-width: 576px) { .equipe-grade { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (min-width: 992px) { .equipe-grade { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+  .equipe-item[hidden] { display: none; }
+  .equipe-bio.recolhida { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 4; overflow: hidden; }
+  .equipe-mais { background: none; border: 0; padding: 0; margin-bottom: .5rem; font-size: .75rem; font-weight: 700; text-decoration: underline; color: inherit; }
+  .equipe-paginacao { display: flex; justify-content: center; align-items: center; gap: 1rem; margin-top: 2rem; }
+  .equipe-paginacao[hidden] { display: none; }
+  .equipe-pontos { display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem; }
+  .equipe-ponto { width: .65rem; height: .65rem; padding: 0; border: 0; border-radius: 50%; background: #c9ccd3; }
+  .equipe-ponto[aria-current="true"] { background: #343f52; }
+  .equipe-seta { width: 2.25rem; height: 2.25rem; border: 1px solid #c9ccd3; border-radius: 50%; background: #fff; }
+  .equipe-seta:disabled { opacity: .35; }
+  .equipe-anteriores summary { cursor: pointer; text-align: center; font-weight: 700; }
+  .equipe-anteriores ul { list-style: none; padding: 0; margin: 2rem 0 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); gap: 1rem; }
+  .equipe-anteriores li { display: flex; align-items: center; gap: .75rem; line-height: 1.3; }
+  .equipe-anteriores img, .equipe-sem-foto { width: 3rem; height: 3rem; flex: none; object-fit: cover; }
+  .equipe-anteriores img { filter: grayscale(1); }
+  .equipe-sem-foto { display: flex; align-items: center; justify-content: center; border-radius: 50%; background: #e5e7eb; }
+  .equipe-anteriores small { display: block; color: #60697b; }
+</style>
+
+<script>
+(function () {
+  var caixa = document.querySelector('.equipe-carrossel');
+  if (!caixa) return;
+  var itens = caixa.querySelectorAll('.equipe-item');
+  var barra = caixa.querySelector('.equipe-paginacao');
+  var pontos = caixa.querySelector('.equipe-pontos');
+  var setas = caixa.querySelectorAll('.equipe-seta');
+  var pagina = 0, porPagina = 0, toqueX = null, toqueY = null;
+
+  // Computador: 8 por tela (4x2). Tablet: 4. Celular: 2.
+  function tamanho() { return window.innerWidth >= 992 ? 8 : window.innerWidth >= 576 ? 4 : 2; }
+  function total() { return Math.ceil(itens.length / porPagina); }
+
+  // O botão só aparece quando o texto realmente não cabe em 4 linhas.
+  function medir() {
+    itens.forEach(function (item) {
+      var bio = item.querySelector('.equipe-bio'), botao = item.querySelector('.equipe-mais');
+      if (!bio || item.hidden || botao.getAttribute('aria-expanded') === 'true') return;
+      bio.classList.add('recolhida');
+      botao.hidden = bio.scrollHeight <= bio.clientHeight + 1;
+    });
+  }
+
+  function mostrar(n) {
+    pagina = Math.max(0, Math.min(n, total() - 1));
+    itens.forEach(function (item, i) { item.hidden = Math.floor(i / porPagina) !== pagina; });
+    pontos.querySelectorAll('button').forEach(function (p, i) { p.setAttribute('aria-current', i === pagina); });
+    setas[0].disabled = pagina === 0;
+    setas[1].disabled = pagina === total() - 1;
+    medir();
+  }
+
+  function montar() {
+    var novo = tamanho();
+    if (novo === porPagina) { medir(); return; }
+    var primeiro = pagina * porPagina;
+    porPagina = novo;
+    pontos.innerHTML = '';
+    for (var i = 0; i < total(); i++) {
+      var p = document.createElement('button');
+      p.type = 'button';
+      p.className = 'equipe-ponto';
+      p.setAttribute('aria-label', 'Página ' + (i + 1));
+      p.addEventListener('click', mostrar.bind(null, i));
+      pontos.appendChild(p);
+    }
+    barra.hidden = total() < 2;
+    mostrar(Math.floor(primeiro / porPagina));
+  }
+
+  setas.forEach(function (seta) {
+    seta.addEventListener('click', function () { mostrar(pagina + Number(seta.dataset.passo)); });
+  });
+  caixa.addEventListener('click', function (e) {
+    var botao = e.target.closest('.equipe-mais');
+    if (!botao) return;
+    var abrir = botao.getAttribute('aria-expanded') !== 'true';
+    botao.setAttribute('aria-expanded', abrir);
+    botao.textContent = abrir ? 'Mostrar menos' : 'Ler mais';
+    document.getElementById(botao.getAttribute('aria-controls')).classList.toggle('recolhida', !abrir);
+  });
+  caixa.addEventListener('touchstart', function (e) { toqueX = e.touches[0].clientX; toqueY = e.touches[0].clientY; }, { passive: true });
+  caixa.addEventListener('touchend', function (e) {
+    var dx = e.changedTouches[0].clientX - toqueX, dy = e.changedTouches[0].clientY - toqueY;
+    if (Math.abs(dx) > 60 && Math.abs(dx) > Math.abs(dy)) mostrar(pagina + (dx < 0 ? 1 : -1));
+  }, { passive: true });
+
+  window.addEventListener('resize', montar);
+  window.addEventListener('load', medir);
+  montar();
+})();
+</script>
