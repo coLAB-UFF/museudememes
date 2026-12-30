@@ -130,6 +130,8 @@ collections:
       - {label: "Trilha sonora (link do YouTube Music)", name: "trilha_url", widget: "string", required: false, hint: "Cole o link de uma música (Compartilhar → Copiar link). Toca junto com o carrossel. Link de playlist não funciona."}
       - {label: "Nome da música", name: "trilha_nome", widget: "string", required: false, hint: "Opcional. Em branco, usa o nome que vem do YouTube."}
       - {label: "Artista", name: "trilha_artista", widget: "string", required: false, hint: "Opcional. Em branco, usa o que vem do YouTube."}
+      - {label: "Álbum", name: "trilha_album", widget: "string", required: false, hint: "Opcional. O YouTube não informa; preencha se quiser exibir."}
+      - {label: "Ano", name: "trilha_ano", widget: "string", required: false, hint: "Opcional. Ano de lançamento."}
       - {label: "Layout", name: "layout", widget: "hidden", default: "packs/pack"}
 
 

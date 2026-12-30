@@ -4,27 +4,36 @@
   e só começa sozinho quando mais da metade dele está na tela.
 {% endcomment %}
 <div class="trilha" data-url="{{ page.trilha_url | strip | escape }}" data-nome="{{ page.trilha_nome | strip | escape }}" data-artista="{{ page.trilha_artista | strip | escape }}" hidden>
-  <div class="trilha-faixa">
-    <i class="uil uil-music" aria-hidden="true"></i>
-    <div class="trilha-texto"><span>Trilha sonora</span></div>
-    <button type="button" class="trilha-botao" aria-label="Tocar trilha" hidden><i class="uil uil-play"></i></button>
-  </div>
   <div class="trilha-player"><div id="trilha-yt"></div></div>
-  <p class="trilha-link" hidden><a href="{{ page.trilha_url | strip | escape }}" target="_blank" rel="noopener">Ouvir no YouTube Music</a></p>
+  <div class="trilha-info">
+    <p class="trilha-rotulo"><i class="uil uil-music" aria-hidden="true"></i> Trilha sonora</p>
+    <p class="trilha-nome">{{ page.trilha_nome | strip | escape }}</p>
+    <p class="trilha-artista">{{ page.trilha_artista | strip | escape }}</p>
+    {% assign album = page.trilha_album | strip %}{% assign ano = page.trilha_ano | append: "" | strip %}
+    {% if album != "" or ano != "" %}<p class="trilha-disco">{{ album | escape }}{% if album != "" and ano != "" %} · {% endif %}{{ ano | escape }}</p>{% endif %}
+    <div class="trilha-acoes">
+      <button type="button" class="trilha-botao" aria-label="Tocar trilha" hidden><i class="uil uil-play"></i></button>
+      <button type="button" class="trilha-copiar"><i class="uil uil-copy" aria-hidden="true"></i> <span aria-live="polite">Copiar link</span></button>
+    </div>
+    <p class="trilha-link" hidden><a href="{{ page.trilha_url | strip | escape }}" target="_blank" rel="noopener">Ouvir no YouTube Music</a></p>
+  </div>
 </div>
 <style>
-  .trilha { max-width: 520px; margin: 0 auto .75rem; }
+  .trilha { display: flex; align-items: center; gap: 1rem; max-width: 520px; margin: 1rem auto 1.5rem; padding: .75rem; border: 1px solid rgba(67,63,98,.18); border-radius: .75rem; }
   .trilha[hidden], .trilha [hidden] { display: none; }
-  .trilha-faixa { display: flex; align-items: center; gap: .5rem; margin-bottom: .5rem; font-size: .75rem; font-weight: 700; color: #2a2740; }
-  .trilha-texto { flex: 1; min-width: 0; overflow: hidden; white-space: nowrap; }
-  .trilha-texto span { display: inline-block; }
-  .trilha-texto.rola span { animation: trilha-rola 12s linear infinite; }
-  @keyframes trilha-rola { 0%, 15% { transform: translateX(0); } 85%, 100% { transform: translateX(var(--sobra)); } }
-  @media (prefers-reduced-motion: reduce) { .trilha-texto.rola span { animation: none; } }
-  .trilha-botao { flex: none; width: 2rem; height: 2rem; padding: 0; border: 0; border-radius: 50%; background: #433f62; color: #fff; font-size: 1.1rem; line-height: 1; }
-  .trilha-player { width: 200px; height: 200px; margin: 0 auto; }
+  .trilha-player { flex: none; width: 200px; height: 200px; }
   .trilha-player iframe { display: block; width: 200px; height: 200px; border: 0; }
-  .trilha-link { text-align: center; font-size: .7rem; margin: .25rem 0 0; }
+  .trilha-info { flex: 1; min-width: 0; line-height: 1.35; overflow-wrap: anywhere; }
+  .trilha-info p { margin: 0 0 .2rem; }
+  .trilha-rotulo { font-size: .6rem; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; color: #60697b; }
+  .trilha-nome { font-size: .85rem; font-weight: 700; color: #2a2740; }
+  .trilha-artista { font-size: .75rem; color: #2a2740; }
+  .trilha-disco { font-size: .65rem; color: #60697b; }
+  .trilha-acoes { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; margin-top: .6rem; }
+  .trilha-botao { flex: none; width: 2rem; height: 2rem; padding: 0; border: 0; border-radius: 50%; background: #433f62; color: #fff; font-size: 1.1rem; line-height: 1; }
+  .trilha-copiar { background: none; border: 1px solid rgba(67,63,98,.3); border-radius: 2rem; padding: .25rem .7rem; font-size: .65rem; font-weight: 700; color: #433f62; }
+  .trilha-link { font-size: .7rem; margin-top: .4rem !important; }
+  @media (max-width: 479px) { .trilha { flex-direction: column; align-items: flex-start; } .trilha-player { align-self: center; } }
 </style>
 <script>
 (function () {
@@ -39,31 +48,33 @@
   if (!/^[\w-]{11}$/.test(id)) return;
   raiz.hidden = false;
 
-  var texto = raiz.querySelector('.trilha-texto'), rotulo = texto.firstElementChild;
+  var nomeEl = raiz.querySelector('.trilha-nome'), artistaEl = raiz.querySelector('.trilha-artista');
   var botao = raiz.querySelector('.trilha-botao'), link = raiz.querySelector('.trilha-link');
+  var copiar = raiz.querySelector('.trilha-copiar');
   var player, pronto = false, visivel = false, jaTocou = false, parou = false, pausadoPorVideo = false;
 
-  function escrever(nome, artista) {
-    rotulo.textContent = [nome, artista].filter(Boolean).join(' · ') || 'Trilha sonora';
-    texto.classList.remove('rola');
-    var sobra = rotulo.offsetWidth - texto.clientWidth;
-    if (sobra > 0) { texto.style.setProperty('--sobra', -sobra + 'px'); texto.classList.add('rola'); }
-  }
+  // Álbum e ano não vêm do player: são preenchidos no editor.
   function nomear() {
     var dados = player.getVideoData ? player.getVideoData() : {};
-    escrever(raiz.dataset.nome || dados.title, raiz.dataset.artista || (dados.author || '').replace(/ - (Topic|Tópico)$/, ''));
+    nomeEl.textContent = raiz.dataset.nome || dados.title || '';
+    artistaEl.textContent = raiz.dataset.artista || (dados.author || '').replace(/ - (Topic|Tópico)$/, '');
   }
+  copiar.addEventListener('click', function () {
+    var aviso = copiar.querySelector('span');
+    navigator.clipboard.writeText(raiz.dataset.url)
+      .then(function () { aviso.textContent = 'Link copiado'; }, function () { aviso.textContent = 'Não foi possível copiar'; })
+      .then(function () { setTimeout(function () { aviso.textContent = 'Copiar link'; }, 2000); });
+  });
   function tocando() { return pronto && (player.getPlayerState() === 1 || player.getPlayerState() === 3); }
   function tentar() { if (pronto && visivel && !jaTocou && !parou) player.playVideo(); }
   function falhou() { raiz.querySelector('.trilha-player').hidden = true; botao.hidden = true; link.hidden = false; }
-  escrever(raiz.dataset.nome, raiz.dataset.artista);
 
   new IntersectionObserver(function (e) { visivel = e[0].intersectionRatio > 0.5; tentar(); }, { threshold: [0, 0.51] })
     .observe(raiz.querySelector('.trilha-player'));
 
   // Se o navegador bloquear o som automático, a trilha começa no primeiro toque, clique ou tecla.
   ['click', 'touchend', 'keydown'].forEach(function (tipo) {
-    document.addEventListener(tipo, function (e) { if (!e.target.closest('.trilha-botao')) tentar(); });
+    document.addEventListener(tipo, function (e) { if (!e.target.closest('.trilha-botao, .trilha-copiar')) tentar(); });
   });
 
   botao.addEventListener('click', function () {
