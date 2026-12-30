@@ -90,8 +90,8 @@
   var setas = caixa.querySelectorAll('.equipe-seta');
   var pagina = 0, porPagina = 0, toqueX = null, toqueY = null;
 
-  // Computador: 8 por tela (4x2). Tablet: 4. Celular: 2.
-  function tamanho() { return window.innerWidth >= 992 ? 8 : window.innerWidth >= 576 ? 4 : 2; }
+  // Computador: 16 por tela (4x4). Tablet: 8. Celular: 4.
+  function tamanho() { return window.innerWidth >= 992 ? 16 : window.innerWidth >= 576 ? 8 : 4; }
   function total() { return Math.ceil(itens.length / porPagina); }
 
   // O botão só aparece quando o texto realmente não cabe em 4 linhas.
