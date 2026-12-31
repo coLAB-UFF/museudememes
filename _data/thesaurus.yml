@@ -13,6 +13,19 @@ entries:
     alt: Meme clássico do formato image macro
   - url: "/assets/img/photos/about12.webp"
     alt: Meme derivado com variação textual
+  tg_termo: Artefato cultural
+  tg_nota: Produto simbólico criado e partilhado por um grupo.
+  te:
+  - termo: Image macros
+    nota: Imagem com texto sobreposto.
+  - termo: Exploitables
+    nota: Imagem-base editável.
+  tr:
+  - termo: Viralidade
+    nota: Propagação acelerada de um conteúdo.
+  up:
+  - em_vez_de: Memes de internet
+    usar: Meme
 - id: remix-cultural
   title: Remix Cultural
   description: Prática de reconfigurar, recombinar e ressignificar produtos culturais preexistentes para gerar novos artefatos simbólicos. Na esfera digital, o remix constitui a gramática fundamental da criatividade participativa, dissolindo fronteiras entre autoria e recepção. A cultura do remix coloca em tensão os regimes de propriedade intelectual e os fluxos colaborativos de produção cultural.
@@ -31,6 +44,19 @@ entries:
     alt: Paródia como forma de remix crítico
   - url: "/assets/img/photos/about20.webp"
     alt: Remix audiovisual de conteúdo televisivo
+  tg_termo: Cultura Digital
+  tg_nota: Práticas culturais mediadas por redes.
+  te:
+  - termo: Mashup
+    nota: Fusão de duas ou mais obras em uma nova.
+  - termo: Paródia
+    nota: Releitura humorística de uma obra.
+  tr:
+  - termo: Cultura Participativa
+    nota: Produção aberta a não profissionais.
+  up:
+  - em_vez_de: Remistura
+    usar: Remix Cultural
 - id: viralidade
   title: Viralidade
   description: Fenômeno de propagação acelerada de conteúdos digitais por meio de redes sociais, impulsionado por mecanismos de compartilhamento e engajamento afetivo. A viralidade não é propriedade intrínseca de um objeto cultural, mas emerge da interação entre características do conteúdo, arquiteturas algorítmicas de plataformas e disposições emocionais de comunidades específicas de usuários.
@@ -41,6 +67,17 @@ entries:
   - redes sociais
   - propagação
   gallery: []
+  tg_termo: Circulação digital
+  tg_nota: Modos de difusão de conteúdos em rede.
+  te:
+  - termo: Viral
+    nota: Conteúdo que se espalha sem grandes alterações.
+  tr:
+  - termo: Affordances Digitais
+    nota: Recursos de plataforma que favorecem a partilha.
+  up:
+  - em_vez_de: Viralização
+    usar: Viralidade
 - id: template-de-meme
   title: Template de Meme
   description: Estrutura formal recorrente — visual, textual ou multimodal — que funciona como matriz para a produção de variações meméticas. O template opera como convenção semiótica partilhada por uma comunidade interpretativa, estabelecendo expectativas de forma e conteúdo que podem ser confirmadas, subvertidas ou ironizadas. Sua estabilidade estrutural coexiste com alta plasticidade semântica.
@@ -59,6 +96,19 @@ entries:
     alt: Template de texto com fonte Impact
   - url: "/assets/img/photos/about26.webp"
     alt: Template de reação em múltiplos painéis
+  tg_termo: Meme
+  tg_nota: Unidade cultural que se replica e se transforma.
+  te:
+  - termo: Template de reação
+    nota: Imagem usada como resposta a uma situação.
+  - termo: Template em painéis
+    nota: Sequência de quadros com espaços para texto.
+  tr:
+  - termo: Exploitables
+    nota: Imagens com áreas substituíveis.
+  up:
+  - em_vez_de: Molde de meme
+    usar: Template de Meme
 - id: intertextualidade-digital
   title: Intertextualidade Digital
   description: Rede de relações explícitas ou implícitas entre textos, imagens e outros artefatos culturais que constitui o substrato semiótico da comunicação em rede. Na cultura digital, a intertextualidade é operacionalizada por hiperlinks, citações, referências cruzadas e remixagens que pressupõem um leitor enciclopédico capaz de ativar repertórios compartilhados. O meme é um dos seus produtos mais condensados e eficazes.
@@ -69,6 +119,19 @@ entries:
   - palimpsesto
   - leitura enciclopédica
   gallery: []
+  tg_termo: Intertextualidade
+  tg_nota: Relação entre textos de diferentes origens.
+  te:
+  - termo: Citação visual
+    nota: Retomada de uma imagem conhecida em outro contexto.
+  - termo: Crossover
+    nota: Encontro de referências de universos distintos.
+  tr:
+  - termo: Remix Cultural
+    nota: Recombinação de produtos culturais.
+  up:
+  - em_vez_de: Intertexto em rede
+    usar: Intertextualidade Digital
 - id: cultura-participativa
   title: Cultura Participativa
   description: Configuração cultural caracterizada pela baixa barreira à expressão artística, pelo suporte a criação e partilha, por mentorias informais e pela crença no valor social das contribuições individuais, conforme teorização de Henry Jenkins. Nas plataformas digitais, a cultura participativa estrutura práticas de fandom, produção de memes e colaboração criativa, ainda que mediadas por infraestruturas comerciais que capturam valor desta participação.
@@ -87,6 +150,19 @@ entries:
     alt: Wikia colaborativa de cultura popular
   - url: "/assets/img/photos/about6.webp"
     alt: Thread de co-criação em rede social
+  tg_termo: Cultura Digital
+  tg_nota: Práticas culturais mediadas por redes.
+  te:
+  - termo: Fandom
+    nota: Comunidade organizada em torno de um interesse.
+  - termo: Fan art
+    nota: Criação visual feita por fãs.
+  tr:
+  - termo: Remix Cultural
+    nota: Recombinação de produtos culturais.
+  up:
+  - em_vez_de: Cultura de participação
+    usar: Cultura Participativa
 - id: mimese-digital
   title: Mimese Digital
   description: 'Processo de imitação, adaptação e replicação de padrões expressivos em ambientes digitais, que opera tanto na dimensão estética quanto na pragmática da comunicação. A mimese digital vai além da mera cópia: implica uma transformação que negocia entre fidelidade ao modelo e originalidade situacional. Constitui mecanismo central de socialização em comunidades online e de transmissão de competências comunicativas informais.'
@@ -97,6 +173,17 @@ entries:
   - competência comunicativa
   - replicação
   gallery: []
+  tg_termo: Memética
+  tg_nota: Estudo da transmissão de unidades culturais.
+  te:
+  - termo: Desafio viral
+    nota: Ação repetida e gravada por muitos usuários.
+  tr:
+  - termo: Template de Meme
+    nota: Matriz para produzir variações.
+  up:
+  - em_vez_de: Imitação online
+    usar: Mimese Digital
 - id: hiperironia
   title: Hiperironia
   description: Modalidade discursiva característica da comunicação online em que múltiplas camadas de ironia se sobrepõem de modo a tornar indistinguível o sincero do irônico, o sério do paródico. A hiperironia é um modo de proteção enunciativa que permite a expressão de posições afetivas ou políticas sob o escudo do humor, operando como válvula de negação plausível. Constitui um desafio metodológico central para a análise da comunicação em memes.
@@ -115,6 +202,19 @@ entries:
     alt: Absurdo como recurso de distanciamento irônico
   - url: "/assets/img/photos/about30.webp"
     alt: Shitposting como prática hiperirônica
+  tg_termo: Humor Digital
+  tg_nota: Formas de humor próprias das redes.
+  te:
+  - termo: Pós-ironia
+    nota: Mistura indistinta de sinceridade e ironia.
+  - termo: Shitposting
+    nota: Publicação propositalmente tosca ou sem sentido.
+  tr:
+  - termo: Intertextualidade Digital
+    nota: Rede de referências compartilhadas.
+  up:
+  - em_vez_de: Ironia extrema
+    usar: Hiperironia
 - id: affordances-digitais
   title: Affordances Digitais
   description: 'Conjunto de possibilidades de ação e expressão oferecidas por plataformas e interfaces digitais aos seus usuários, que moldam as práticas comunicativas sem determiná-las completamente. As affordances — botão de curtida, retweet, campo de comentário, formato de story — não são neutras: configuram ritmos de atenção, padrões de engajamento e hierarquias de visibilidade que condicionam a produção e circulação de memes.'
@@ -125,6 +225,19 @@ entries:
   - interação
   - Gibson
   gallery: []
+  tg_termo: Plataforma digital
+  tg_nota: Infraestrutura que organiza a interação em rede.
+  te:
+  - termo: Botão de compartilhar
+    nota: Recurso que replica um conteúdo com um toque.
+  - termo: Hashtag
+    nota: Marcador que agrupa publicações.
+  tr:
+  - termo: Viralidade
+    nota: Propagação acelerada de um conteúdo.
+  up:
+  - em_vez_de: Potencialidades da interface
+    usar: Affordances Digitais
 - id: memoria-coletiva-digital
   title: Memória Coletiva Digital
   description: Conjunto de representações, narrativas e artefatos culturais compartilhados por grupos online que constroem e mantêm identidades coletivas e sensos de continuidade histórica. Os memes funcionam como nós de memória coletiva que condensam eventos, figuras e sentimentos em formas altamente comprimidas e afetivamente carregadas, participando ativamente da construção do arquivo cultural informal de uma época.
@@ -143,6 +256,19 @@ entries:
     alt: Meme de nostalgia de cultura pop dos anos 2000
   - url: "/assets/img/photos/about14.webp"
     alt: Arquivo digital de memes políticos
+  tg_termo: Memória coletiva
+  tg_nota: Lembranças partilhadas por um grupo social.
+  te:
+  - termo: Arquivo de memes
+    nota: Acervo organizado de memes.
+  - termo: Nostalgia digital
+    nota: Retomada afetiva de referências do passado.
+  tr:
+  - termo: Meme
+    nota: Unidade cultural que se replica e se transforma.
+  up:
+  - em_vez_de: Memória de rede
+    usar: Memória Coletiva Digital
 - id: image-macros
   title: Image macros
   description: Imagem acompanhada de texto sobreposto, em geral uma frase no topo e outra na base, escrita em fonte de alto contraste.
@@ -163,7 +289,15 @@ entries:
   up:
   - em_vez_de: Macro de imagem
     usar: Image macro
-  gallery: []
+  gallery:
+  - url: "/assets/img/photos/about2.webp"
+    alt: Imagem provisória de Image macros
+  - url: "/assets/img/photos/about3.webp"
+    alt: Imagem provisória de Image macros
+  - url: "/assets/img/photos/about4.webp"
+    alt: Imagem provisória de Image macros
+  - url: "/assets/img/photos/about5.webp"
+    alt: Imagem provisória de Image macros
 - id: exploitables
   title: Exploitables
   description: Imagens com áreas que podem ser recortadas, preenchidas ou substituídas para criar novas versões.
@@ -184,4 +318,8 @@ entries:
   up:
   - em_vez_de: Meme de template
     usar: Exploitable
-  gallery: []
+  gallery:
+  - url: "/assets/img/photos/about7.webp"
+    alt: Imagem provisória de Exploitables
+  - url: "/assets/img/photos/about8.webp"
+    alt: Imagem provisória de Exploitables
