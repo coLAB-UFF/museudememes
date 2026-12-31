@@ -1,17 +1,17 @@
 ---
 layout: default
-title: "Escritório Modelo de Memes"
+title: "MemeLAB"
 permalink: /museudememes/escritorio-modelo/
 custom_color: museudememes
 custom_font: space
 
 facts7:
   subtitle: "Em Números"
-  title: "O Escritório Modelo"
+  title: "O MemeLAB"
   highlight: "produz e pesquisa"
   title_end: "cultura de internet."
   description:
-    - "O Escritório Modelo de Memes é o laboratório criativo do #MUSEUdeMEMES — um espaço de pesquisa aplicada, formação profissional e produção de conhecimento sobre memética digital."
+    - "O MemeLAB é o laboratório criativo do #MUSEUdeMEMES — um espaço de pesquisa aplicada, formação profissional e produção de conhecimento sobre memética digital."
     - "Aqui desenvolvemos metodologias originais, formamos pesquisadores e produzimos publicações que alimentam tanto o acervo do museu quanto o debate acadêmico sobre cultura de internet."
   items:
     - value: 85
@@ -30,14 +30,14 @@ facts7:
 features5:
   shape_color: "primary"
   title: "Onde a pesquisa encontra a criação"
-  description: "O Escritório reúne pesquisadores, criadores de conteúdo e profissionais de comunicação para produzir conhecimento sobre memética digital de forma colaborativa e aberta."
+  description: "O MemeLAB reúne pesquisadores, criadores de conteúdo e profissionais de comunicação para produzir conhecimento sobre memética digital de forma colaborativa e aberta."
   list_color: "primary"
   list_icon: "uil uil-check"
   image_columns:
     - images:
         - src: "/images_static/page_escritorio02.png"
           srcset: ""
-          alt: "Escritório Modelo"
+          alt: "MemeLAB"
           classes: "mb-5"
         - src: "/images_static/meme_ata.png"
           srcset: ""
@@ -66,7 +66,7 @@ features6:
   image:
     src: "/images_static/page_escritorio01.png"
     srcset: ""
-    alt: "Ferramentas do Escritório Modelo"
+    alt: "Ferramentas do MemeLAB"
   title: "Metodologias abertas para a memética digital"
   description: "Desenvolvemos e aplicamos protocolos originais para coleta, análise e catalogação de memes — todos disponíveis abertamente para uso por outros pesquisadores e instituições."
   list_color: "yellow"
@@ -83,7 +83,7 @@ features6:
 
 cta4:
   bg_class: "bg-primary"
-  subtitle: "Colabore com o Escritório"
+  subtitle: "Colabore com o MemeLAB"
   title: "Junte-se à"
   title_highlight: "pesquisa"
   highlight_style: "underline-3 style-2 yellow"
@@ -96,7 +96,7 @@ cta4:
 escritorio_final:
   subtitle: "O que fazemos"
   title: "Pesquisa, formação e produção em memética digital"
-  description: "Do levantamento de acervos à publicação de pesquisas, o Escritório Modelo de Memes cobre todo o ciclo de conhecimento sobre cultura de internet — com rigor acadêmico e abertura colaborativa."
+  description: "Do levantamento de acervos à publicação de pesquisas, o MemeLAB cobre todo o ciclo de conhecimento sobre cultura de internet — com rigor acadêmico e abertura colaborativa."
   button:
     label: "Conheça o Acervo"
     url: "/museudememes/acervo/"
@@ -128,7 +128,7 @@ escritorio_final:
     <div class="container pt-10 pb-14 pt-md-14 pb-md-17 text-center">
       <div class="row">
         <div class="col-lg-9 col-xxl-8 mx-auto">
-          <h1 class="display-1 mb-3">Escritório <span class="underline-3 style-1 primary"><em>Modelo</em></span> de Memes</h1>
+          <h1 class="display-1 mb-3">Meme<span class="underline-3 style-1 primary"><em>LAB</em></span></h1>
           <p class="lead fs-lg px-md-12">Laboratório de pesquisa aplicada, formação e produção de conhecimento sobre memética digital e cultura de internet.</p>
         </div>
       </div>

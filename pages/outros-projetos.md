@@ -13,7 +13,7 @@ features18:
       icon: /assets/img/icons/lineal/rocket.svg
       icon_bg: bg-pale-primary
       icon_color: icon-svg-primary
-      title: "Escritório Modelo de Memes"
+      title: "MemeLAB"
       description: "Laboratório de pesquisa aplicada que reúne bolsistas, pesquisadores e projetos financiados em torno de questões emergentes da memética digital."
       list_items:
         - "Projetos com financiamento CNPq e FAPEMIG"

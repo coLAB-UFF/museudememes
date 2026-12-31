@@ -795,7 +795,7 @@ collections:
         output_code_only: true
         required: false
     - name: escritorio-modelo
-      label: Escritório Modelo de Memes
+      label: MemeLAB
       file: pages/escritorio-modelo.md
       format: frontmatter
       fields:
