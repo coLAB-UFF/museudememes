@@ -195,8 +195,10 @@ collections:
         required: false
         summary: "{{fields.title}}"
         fields:
-          - {label: "ID do SlideShare", name: "id", widget: "string", hint: "Ex: iNiTf2eM7sl9NO"}
+          - {label: "ID do SlideShare", name: "id", widget: "string", hint: "O código que aparece depois de embed_code/key/ (ou o número depois de embed_code/) no link de incorporação."}
           - {label: "Título", name: "title", widget: "string", required: false}
+      - {label: "Vídeo do YouTube — ID", name: "youtube", widget: "string", required: false, hint: "Só o código do vídeo. Ex: rqKujaSDvDE"}
+      - {label: "Exposição online — endereço", name: "minisite", widget: "string", required: false, hint: "Endereço completo de um minisite (https://…)."}
       - {label: "Trilha Sonora — ID da playlist Spotify", name: "spotify", widget: "string", required: false, hint: "Ex: 37i9dQZF1DXcBWIGoYBM5M"}
       - {label: "Imagens por linha na galeria", name: "galeria_colunas", widget: "select", required: false, default: 6, options: [2, 3, 4, 5, 6, 8], hint: "Vale para telas grandes. O padrão é 6."}
       - label: "Galeria da Vernissage"

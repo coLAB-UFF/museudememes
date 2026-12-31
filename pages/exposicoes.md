@@ -39,13 +39,13 @@ hero34:
       image2x: "/assets/img/demos/vc8@2x.webp"
 
 counter:
-  number: 4
+  number: 16
   title: "Exposições temáticas sobre memes e cultura digital"
-  subtitle: "Em destaque"
+  subtitle: "No acervo"
 
 portfolio11:
   subtitle: "Curadoria Temática"
-  title: "Exposições em destaque"
+  title: "Nossas exposições"
 ---
 <div class="content-wrapper">
   {% include components/navbar/navbar.html

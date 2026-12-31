@@ -8,9 +8,9 @@
     </div>
     <!-- /.row -->
     {% assign expo_projects = site.exhibitions | sort: 'date' | reverse %}
-    {% for project in expo_projects limit: 4 %}
+    {% for project in expo_projects %}
     {% assign pcolors = "primary,leaf,violet,fuchsia" | split: "," %}
-    {% assign pcolor = pcolors[forloop.index0] %}
+    {% assign resto = forloop.index0 | modulo: 4 %}{% assign pcolor = pcolors[resto] %}
     <div class="project {% unless forloop.last %}mb-10{% endunless %}">
       <div class="card bg-soft-{{ project.color | default: pcolor }}">
         <div class="card-body ps-xl-12 py-0 overflow-hidden">

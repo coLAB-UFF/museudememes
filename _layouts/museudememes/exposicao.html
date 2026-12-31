@@ -80,7 +80,7 @@ custom_color: museudememes
           <figure class="rounded-4 overflow-hidden shadow-lg mb-0 sticky-lg-top" style="top:2rem;">
             <img src="{{ page.portrait_image | relative_url }}"
                  alt="{{ page.title }}"
-                 style="width:100%; display:block; object-fit:cover; aspect-ratio:3/4;">
+                 style="width:100%; display:block; height:auto;">
           </figure>
         </div>
         {% endif %}
@@ -93,7 +93,7 @@ custom_color: museudememes
   <!-- ============================================================
        CATÁLOGO DA EXPOSIÇÃO — embeds SlideShare (opcional)
   ============================================================ -->
-  {% if page.slideshare %}
+  {% if page.slideshare or page.youtube or page.minisite %}
   <section class="wrapper" style="background:#f9f7fe;">
     <div class="container py-14 py-md-16">
       <div class="row mb-10">
@@ -103,6 +103,25 @@ custom_color: museudememes
           </h2>
         </div>
       </div>
+      {% if page.youtube %}
+      <div class="row justify-content-center mb-10">
+        <div class="col-lg-10">
+          <div class="ratio ratio-16x9 rounded-4 overflow-hidden shadow">
+            <iframe src="https://www.youtube-nocookie.com/embed/{{ page.youtube }}" title="{{ page.title | escape }}" frameborder="0" allow="encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+          </div>
+        </div>
+      </div>
+      {% endif %}
+      {% if page.minisite %}
+      <div class="row justify-content-center mb-10">
+        <div class="col-lg-10 text-center">
+          <div class="ratio ratio-16x9 rounded-4 overflow-hidden shadow mb-4">
+            <iframe src="{{ page.minisite | relative_url }}" title="{{ page.title | escape }}" loading="lazy"></iframe>
+          </div>
+          <a href="{{ page.minisite | relative_url }}" target="_blank" rel="noopener" class="btn btn-primary rounded-pill">Abrir a exposição online</a>
+        </div>
+      </div>
+      {% endif %}
       {% for item in page.slideshare %}
       <div class="row justify-content-center {% unless forloop.last %}mb-10{% endunless %}">
         <div class="col-lg-10">
@@ -110,7 +129,8 @@ custom_color: museudememes
           <h5 class="mb-4 text-center" style="color:#433f62;">{{ item.title }}</h5>
           {% endif %}
           <div class="ratio ratio-16x9 rounded-4 overflow-hidden shadow">
-            <iframe src="https://www.slideshare.net/slideshow/embed_code/key/{{ item.id }}"
+            {% assign digitos = item.id | plus: 0 | append: "" %}
+            <iframe src="https://www.slideshare.net/slideshow/embed_code/{% if digitos != item.id %}key/{% endif %}{{ item.id }}"
                     frameborder="0" marginwidth="0" marginheight="0"
                     scrolling="no" allowfullscreen loading="lazy"></iframe>
           </div>
