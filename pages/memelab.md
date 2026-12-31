@@ -138,8 +138,8 @@ escritorio_final:
   {% include components/sections/museudememes/facts-7.html %}
   {% include components/sections/museudememes/features-6.html %}
   {% include components/sections/museudememes/features-5.html %}
-  {% include components/sections/museudememes/conjuntura.html %}
-  {% include components/sections/museudememes/cta-4.html %}
+  {% include components/sections/museudememes/conjuntura.html linhas=2 %}
+  {% include components/sections/museudememes/cta-4.html topo="pt-14 pt-md-17" %}
   {% include components/sections/museudememes/escritorio-final.html %}
   {% include components/sections/demo34/screenshots.html %}
 
