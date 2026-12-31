@@ -6,7 +6,11 @@
       <div class="col-lg-4 mt-lg-2">
         <h2 class="display-4 mb-3">Análise de Conjuntura Memética</h2>
         <p class="lead fs-lg mb-6 pe-xxl-5">Boletins sobre os memes que marcam a conjuntura política.</p>
+        {% if include.botao_texto %}
+        <a href="{{ include.botao_url | relative_url }}" class="btn btn-primary rounded-pill">{{ include.botao_texto }}</a>
+        {% else %}
         <a href="{{ '/museudememes/conjuntura/' | relative_url }}" class="btn btn-primary rounded-pill">Ver Todos os Relatórios</a>
+        {% endif %}
       </div>
       <div class="col-lg-8">
         <div class="swiper-container blog grid-view" data-margin="24" data-dots="true" data-items-md="2" data-items-xs="1">

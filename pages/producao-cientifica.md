@@ -133,7 +133,7 @@ scroll_top_btn:
           <h2 class="fs-16 text-uppercase text-muted mb-3">Projetos Ativos</h2>
           <h3 class="display-4 mb-5">Pesquisa aplicada sobre memética e cultura digital</h3>
           <p>Nossos projetos de pesquisa articulam teoria e prática, reunindo pesquisadores de diferentes formações em torno de questões contemporâneas sobre comunicação digital, desinformação, humor político e preservação da memória da internet.</p>
-          <a href="/museudememes/escritorio-modelo/" class="btn btn-primary rounded-pill mt-3">Ver projetos</a>
+          <a href="/museudememes/memelab/" class="btn btn-primary rounded-pill mt-3">Ver projetos</a>
         </div>
       </div>
     </div>

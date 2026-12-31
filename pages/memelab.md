@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "MemeLAB"
-permalink: /museudememes/escritorio-modelo/
+permalink: /museudememes/memelab/
 custom_color: museudememes
 custom_font: space
 

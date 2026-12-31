@@ -820,9 +820,9 @@ collections:
         default_language: markdown
         output_code_only: true
         required: false
-    - name: escritorio-modelo
+    - name: memelab
       label: MemeLAB
-      file: pages/escritorio-modelo.md
+      file: pages/memelab.md
       format: frontmatter
       fields:
       - label: Layout (técnico)

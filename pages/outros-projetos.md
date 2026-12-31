@@ -20,7 +20,7 @@ features18:
         - "Parcerias com grupos nacionais e internacionais"
         - "Produção científica em acesso aberto"
       button:
-        url: "/museudememes/escritorio-modelo/"
+        url: "/museudememes/memelab/"
         text: "Saiba mais"
         class: "primary"
     - image: /images_static/outros_memeclubes.png
