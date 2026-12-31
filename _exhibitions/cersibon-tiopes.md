@@ -8,8 +8,7 @@ data_realizacao: "dezembro de 2012"
 local: "Universidade Federal Fluminense, Campus Gragoatá, Bloco A, sala 305"
 equipe_curatorial:
   - "Anthony Ravoni, Isabella Lupatini, Mayara Caetano e Viktor Chagas."
-portrait_image: "/assets/img/exposicoes/cersibon-tiopes/capa.jpg"
-thumbnail: "/assets/img/exposicoes/cersibon-tiopes/thumb.jpg"
+image: "/assets/img/exposicoes/cersibon-tiopes/capa.jpg"
 slideshare:
   - id: "tT20Oz5Piznpmg"
 galeria_colunas: 6

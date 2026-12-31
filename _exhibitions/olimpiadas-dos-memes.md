@@ -8,8 +8,7 @@ data_realizacao: "julho de 2016"
 local: "Universidade Federal Fluminense, Campus Gragoatá, Bloco A, sala 305"
 equipe_curatorial:
   - "Dandara Magalhães, Daniel Rios, Janderson Santa Clara, e Viktor Chagas, com apoio de Carolina Brandão, Ana Clara Pinheiro, Júlia Freiman e Thays Pereira."
-portrait_image: "/assets/img/exposicoes/olimpiadas-dos-memes/capa.gif"
-thumbnail: "/assets/img/exposicoes/olimpiadas-dos-memes/thumb.gif"
+image: "/assets/img/exposicoes/olimpiadas-dos-memes/capa.gif"
 slideshare:
   - id: "bRHETWBls22IVf"
 galeria_colunas: 6

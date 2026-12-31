@@ -8,8 +8,7 @@ data_realizacao: "janeiro de 2014"
 local: "Episódio online"
 equipe_curatorial:
   - "Nicollas Fraga, Anthony Ravoni, Gabriel Dutra, e Luan Dutra, com apoio de Ariane Holzbach e Eduardo Beranger."
-portrait_image: "/assets/img/exposicoes/memeclube-em-video/capa.png"
-thumbnail: "/assets/img/exposicoes/memeclube-em-video/thumb.png"
+image: "/assets/img/exposicoes/memeclube-em-video/capa.png"
 youtube: "rqKujaSDvDE"
 spotify: "2k8J5OHSz4FvvI6UlbnCYL"
 galeria_colunas: 6

@@ -8,8 +8,7 @@ data_realizacao: "janeiro de 2016"
 local: "Universidade Federal Fluminense, Campus Gragoatá, Bloco A, sala 305"
 equipe_curatorial:
   - "Dandara Magalhães, Daniel Rios, Janderson Santa Clara, Luiz Filipe Paz, e Viktor Chagas, com apoio de Camille Grillo e Thays Pereira."
-portrait_image: "/assets/img/exposicoes/memes-e-territorialidades/capa.jpg"
-thumbnail: "/assets/img/exposicoes/memes-e-territorialidades/thumb.jpg"
+image: "/assets/img/exposicoes/memes-e-territorialidades/capa.jpg"
 slideshare:
   - id: "g9C1b9hPDUKRYu"
 galeria_colunas: 6

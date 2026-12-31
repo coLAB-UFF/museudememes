@@ -8,8 +8,7 @@ data_realizacao: "maio de 2015"
 local: "Universidade Federal Fluminense, Campus Gragoatá, Bloco A, sala 305"
 equipe_curatorial:
   - "Dandara Magalhães, Daniel Rios, Janderson Santa Clara, e Viktor Chagas, com apoio de Camille Grillo e Thays Pereira."
-portrait_image: "/assets/img/exposicoes/memecelebridades/capa.jpg"
-thumbnail: "/assets/img/exposicoes/memecelebridades/thumb.jpg"
+image: "/assets/img/exposicoes/memecelebridades/capa.jpg"
 slideshare:
   - id: "mzuVJCiULdlNCm"
 galeria_colunas: 6

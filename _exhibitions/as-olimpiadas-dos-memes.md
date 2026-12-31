@@ -8,8 +8,7 @@ data_realizacao: "dezembro de 2016 a janeiro de 2017"
 local: "Exposição temporária online, com apoio da Fundação Casa Rui Barbosa"
 equipe_curatorial:
   - "Dandara Magalhães, Daniel Rios, Fernanda Freire, Carolina Brandão, Luiz Filipe Paz, e Viktor Chagas."
-portrait_image: "/assets/img/exposicoes/as-olimpiadas-dos-memes/capa.png"
-thumbnail: "/assets/img/exposicoes/as-olimpiadas-dos-memes/thumb.png"
+image: "/assets/img/exposicoes/as-olimpiadas-dos-memes/capa.png"
 minisite: "https://colab.meme/memesrio2016/"
 ---
 

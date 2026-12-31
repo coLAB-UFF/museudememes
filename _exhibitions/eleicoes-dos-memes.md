@@ -8,8 +8,7 @@ data_realizacao: "outubro de 2014"
 local: "Universidade Federal Fluminense, Campus Gragoatá, Bloco A, sala 305"
 equipe_curatorial:
   - "Dandara Magalhães, Daniel Rios, Janderson Santa Clara, Luan Dutra, Nicollas Fraga, e Viktor Chagas."
-portrait_image: "/assets/img/exposicoes/eleicoes-dos-memes/capa.jpg"
-thumbnail: "/assets/img/exposicoes/eleicoes-dos-memes/thumb.jpg"
+image: "/assets/img/exposicoes/eleicoes-dos-memes/capa.jpg"
 slideshare:
   - id: "A6bjwH6PC7su7k"
 galeria_colunas: 6

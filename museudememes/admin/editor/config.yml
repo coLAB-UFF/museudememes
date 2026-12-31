@@ -187,8 +187,8 @@ collections:
       - label: "Equipe Curatorial"
         name: "equipe_curatorial"
         widget: "list"
-      - {label: "Imagem Portrait (single page)", name: "portrait_image", widget: "image", required: false}
-      - {label: "Thumbnail (listagem)", name: "thumbnail", widget: "image", required: false}
+      - {label: "Conteúdo", name: "body", widget: "markdown"}
+      - {label: "Capa", name: "image", widget: "image", required: false, hint: "Uma só imagem: aparece inteira na página da exposição e, reduzida, na listagem."}
       - label: "Catálogos — SlideShare"
         name: "slideshare"
         widget: "list"
@@ -209,7 +209,6 @@ collections:
         fields:
           - {label: "Imagem", name: "url", widget: "image"}
           - {label: "Legenda / Alt", name: "alt", widget: "string", required: false}
-      - {label: "Conteúdo", name: "body", widget: "markdown"}
       - {label: "Layout", name: "layout", widget: "hidden", default: "museudememes/exposicao"}
 
 

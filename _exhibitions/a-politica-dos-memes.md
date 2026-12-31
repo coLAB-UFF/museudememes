@@ -8,8 +8,7 @@ data_realizacao: "maio a setembro de 2019"
 local: "Museu da República, Palácio do Catete"
 equipe_curatorial:
   - "Viktor Chagas, Natalia Dias, Dandara Magalhães, Daniel Rios, Michelle Modesto, Carlos Bonifácio, e grande companhia."
-portrait_image: "/assets/img/exposicoes/a-politica-dos-memes/capa.jpg"
-thumbnail: "/assets/img/exposicoes/a-politica-dos-memes/thumb.jpg"
+image: "/assets/img/exposicoes/a-politica-dos-memes/capa.jpg"
 galeria_colunas: 6
 galeria_vernissage:
   - url: "/assets/img/exposicoes/a-politica-dos-memes/img-001.jpg"

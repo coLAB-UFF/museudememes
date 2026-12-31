@@ -8,8 +8,7 @@ data_realizacao: "junho de 2012"
 local: "Universidade Federal Fluminense, Campus Gragoatá, Bloco A, sala 405"
 equipe_curatorial:
   - "Anthony Ravoni, Isabella Lupatini, Mayara Caetano e Viktor Chagas."
-portrait_image: "/assets/img/exposicoes/lolcats/capa.jpg"
-thumbnail: "/assets/img/exposicoes/lolcats/thumb.jpg"
+image: "/assets/img/exposicoes/lolcats/capa.jpg"
 slideshare:
   - id: "zBlFmScFuYy86A"
 galeria_colunas: 6

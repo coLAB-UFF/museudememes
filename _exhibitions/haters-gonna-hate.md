@@ -8,8 +8,7 @@ data_realizacao: "novembro de 2017"
 local: "Universidade Federal Fluminense, Campus Gragoatá, Bloco A, sala 405"
 equipe_curatorial:
   - "Daniel Rios, Rodrigo Firmino, e Viktor Chagas, com apoio de Ana Beatriz Brêtas, Carlos Bonifácio, Dandara Magalhães, Lua Inocêncio, Tassiana Benamor, Andressa Teixeira, Ana Clara Teixeira, Isabela Santiago, Matheus Panaro, Matheus Quintan."
-portrait_image: "/assets/img/exposicoes/haters-gonna-hate/capa.jpg"
-thumbnail: "/assets/img/exposicoes/haters-gonna-hate/thumb.jpg"
+image: "/assets/img/exposicoes/haters-gonna-hate/capa.jpg"
 slideshare:
   - id: "NfIpOWgANjh5xZ"
     title: "Catálogo, parte 1"

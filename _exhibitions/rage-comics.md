@@ -8,8 +8,7 @@ data_realizacao: "janeiro de 2013"
 local: "Universidade Federal Fluminense, Campus Gragoatá, Bloco A, sala 305"
 equipe_curatorial:
   - "Anthony Ravoni, Isabella Lupatini, Mayara Caetano e Viktor Chagas."
-portrait_image: "/assets/img/exposicoes/rage-comics/capa.jpg"
-thumbnail: "/assets/img/exposicoes/rage-comics/thumb.jpg"
+image: "/assets/img/exposicoes/rage-comics/capa.jpg"
 slideshare:
   - id: "aFurf6uifdo6PH"
 galeria_colunas: 6

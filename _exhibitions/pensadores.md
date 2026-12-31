@@ -8,8 +8,7 @@ data_realizacao: "agosto de 2014"
 local: "Universidade Federal Fluminense, Campus Gragoatá, Bloco A, sala 305"
 equipe_curatorial:
   - "Dandara Magalhães, Daniel Rios, Janderson Santa Clara, Luan Dutra, Nicollas Fraga, e Viktor Chagas."
-portrait_image: "/assets/img/exposicoes/pensadores/capa.gif"
-thumbnail: "/assets/img/exposicoes/pensadores/thumb.gif"
+image: "/assets/img/exposicoes/pensadores/capa.gif"
 slideshare:
   - id: "39857132"
     title: "Catálogo, parte 1"

@@ -8,8 +8,7 @@ data_realizacao: "junho de 2013"
 local: "Universidade Federal Fluminense, Campus Gragoatá, Bloco A, sala 305"
 equipe_curatorial:
   - "Anthony Ravoni, Gabriel Dutra, Luan Dutra, e Nicollas Fraga."
-portrait_image: "/assets/img/exposicoes/reaction-gifs/capa.png"
-thumbnail: "/assets/img/exposicoes/reaction-gifs/thumb.png"
+image: "/assets/img/exposicoes/reaction-gifs/capa.png"
 slideshare:
   - id: "EyahBKkdzUILQz"
 ---

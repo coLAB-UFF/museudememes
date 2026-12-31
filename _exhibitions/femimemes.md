@@ -8,8 +8,7 @@ data_realizacao: "maio de 2017"
 local: "Universidade Federal Fluminense, Campus Gragoatá, Bloco A, sala 405"
 equipe_curatorial:
   - "Ana Beatriz Brêtas, Dandara Magalhães, Lua Inocêncio, com apoio de Daniel Rios, Luiz Filipe Paz, Rodrigo Firmino, Carolina Brandão, Fernanda Freire, e Tassiana Benamor."
-portrait_image: "/assets/img/exposicoes/femimemes/capa.gif"
-thumbnail: "/assets/img/exposicoes/femimemes/thumb.gif"
+image: "/assets/img/exposicoes/femimemes/capa.gif"
 slideshare:
   - id: "6TOcx1b1qwZTvv"
 spotify: "0PtJCuzObiyHbqkvJb8rAc"

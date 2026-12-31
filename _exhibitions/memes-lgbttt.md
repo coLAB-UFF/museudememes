@@ -8,8 +8,7 @@ data_realizacao: "março de 2016"
 local: "Universidade Federal Fluminense, Campus Gragoatá, Bloco A, sala 305"
 equipe_curatorial:
   - "Dandara Magalhães, Daniel Rios, Janderson Santa Clara, e Viktor Chagas, com apoio de Caio Mello, Camille Grillo, Débora Moraes, Matheus Bibiano, e Thays Pereira."
-portrait_image: "/assets/img/exposicoes/memes-lgbttt/capa.jpg"
-thumbnail: "/assets/img/exposicoes/memes-lgbttt/thumb.jpg"
+image: "/assets/img/exposicoes/memes-lgbttt/capa.jpg"
 slideshare:
   - id: "g9C1b9hPDUKRYu"
 galeria_colunas: 6

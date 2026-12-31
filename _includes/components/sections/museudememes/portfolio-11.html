@@ -36,13 +36,11 @@
                     </figure>
                   </div>
                   {% endif %}
-                {% elsif project.thumbnail %}
-                  <div class="col-10 mt-9 mx-auto">
-                    <figure class="rounded shadow-lg">
-                      <a href="{{ project.url | relative_url }}">
-                        <img src="{{ project.thumbnail }}" alt="{{ project.title }}" />
-                      </a>
-                    </figure>
+                {% elsif project.image %}
+                  <div class="col-12 py-9 text-center">
+                    <a href="{{ project.url | relative_url }}">
+                      <img class="rounded shadow-lg" src="{{ project.image | relative_url }}" alt="{{ project.title | escape }}" loading="lazy" style="max-width:100%; max-height:420px; width:auto; height:auto;" />
+                    </a>
                   </div>
                 {% endif %}
               </div>

@@ -8,8 +8,7 @@ data_realizacao: "setembro a outubro de 2016"
 local: "Cursos rápidos, realizados com apoio e parceria da Central Globo de Comunicação"
 equipe_curatorial:
   - "Daniel Rios, Dandara Magalhães, Luiz Filipe Paz, Fernanda Freire, Carolina Brandão, com apoio de Daniela Pereira e Saulo Frauches."
-portrait_image: "/assets/img/exposicoes/oficinas-de-linguagem-de-memes/capa.jpg"
-thumbnail: "/assets/img/exposicoes/oficinas-de-linguagem-de-memes/thumb.jpg"
+image: "/assets/img/exposicoes/oficinas-de-linguagem-de-memes/capa.jpg"
 slideshare:
   - id: "1gQsntsUmJc6Rb"
     title: "Catálogo, parte 1"
