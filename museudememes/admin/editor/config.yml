@@ -100,6 +100,32 @@ collections:
       - {label: "Layout", name: "layout", widget: "hidden", default: "meme/verbete"}
 
 
+  # ── ANÁLISE DE CONJUNTURA MEMÉTICA — Relatórios ─────────────────────────
+  - name: "conjuntura"
+    label: "Análise de Conjuntura"
+    label_singular: "Relatório"
+    folder: "_conjuntura"
+    create: true
+    media_folder: "/assets/img/conjuntura"
+    public_folder: "/assets/img/conjuntura"
+    slug: "{{fields.numero}}-{{slug}}"
+    summary: "Nº {{numero}} — {{title}}"
+    preview_path: "/museudememes/conjuntura/{{slug}}/"
+    fields:
+      - {label: "Título do relatório", name: "title", widget: "string"}
+      - {label: "Número", name: "numero", widget: "string", hint: "Com dois dígitos: 09, 10, 04B. Define a ordem no carrossel."}
+      - {label: "Data", name: "date", widget: "datetime", date_format: "YYYY-MM-DD", time_format: false}
+      - {label: "Resumo", name: "description", widget: "text", hint: "Usado na busca e no compartilhamento."}
+      - {label: "Capa", name: "image", widget: "image"}
+      - {label: "Conteúdo", name: "body", widget: "markdown"}
+      - {label: "Autoria", name: "authors", widget: "string", default: "Viktor Chagas"}
+      - {label: "ORCID (endereço)", name: "orcid", widget: "string", required: false}
+      - {label: "Realização", name: "realizacao", widget: "string", required: false, default: "DDoSLab / coLAB.uff.br"}
+      - {label: "DOI", name: "doi", widget: "string", required: false, hint: "Só o código. Ex: 10.56465/colab.2026.009"}
+      - {label: "Como citar", name: "citacao", widget: "text", required: false, hint: "Sem o DOI, que é acrescentado automaticamente."}
+      - {label: "Layout", name: "layout", widget: "hidden", default: "museudememes/conjuntura"}
+
+
   # ── CAFÉ COM MEME — Packs ────────────────────────────────────────────────
   - name: "packs"
     label: "Café com Meme"

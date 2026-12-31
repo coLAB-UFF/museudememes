@@ -84,6 +84,9 @@ collections:
   packs:
     output: true
     permalink: /museudememes/cafe-com-meme/:path/
+  conjuntura:
+    output: true
+    permalink: /museudememes/conjuntura/:path/
   exhibitions:
     output: true
     permalink: /museudememes/exposicoes/:path/
@@ -123,6 +126,13 @@ defaults:
       type: "packs"
     values:
       layout: "packs/pack"
+      custom_color: museudememes
+      custom_font: space
+  - scope:
+      path: ""
+      type: "conjuntura"
+    values:
+      layout: "museudememes/conjuntura"
       custom_color: museudememes
       custom_font: space
   - scope:
