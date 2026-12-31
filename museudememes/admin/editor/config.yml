@@ -369,6 +369,7 @@ collections:
             widget: "list"
             summary: "{{fields.title}}"
             collapsed: true
+            sort_by: {field: title}
             fields:
               - {label: "ID (slug)", name: "id", widget: "string", required: false, hint: "Identificador único sem espaços nem acentos. Ex: meme-politico. Em branco, usa o título."}
               - {label: "Título", name: "title", widget: "string"}
