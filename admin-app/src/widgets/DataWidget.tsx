@@ -75,7 +75,6 @@ export function DataWidget() {
       error: apiErr ?? m?.clipping.error, loading: dados.isLoading,
     },
     { label: 'Usuários no Mailing', icon: Mail, value: m?.mailing.value, error: apiErr ?? m?.mailing.error, loading: dados.isLoading },
-    { label: 'Datasets no CKAN', icon: Database, value: m?.datasets.value, error: apiErr ?? m?.datasets.error, loading: dados.isLoading },
   ]
 
   return (
