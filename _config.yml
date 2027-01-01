@@ -4,7 +4,7 @@ lang: "pt-BR"
 
 # Reserva Técnica — preencher após configurar reCAPTCHA e Apps Script
 recaptcha_site_key: "6LfYv8osAAAAAPNOcqHpn-EvMvT0Q8ub5yAzajCe"          # Chave pública do Google reCAPTCHA v2
-datasets_script_url: ""          # URL /exec do script de solicitações de datasets (docs/datasets-solicitacoes.md)
+datasets_script_url: "https://script.google.com/macros/s/AKfycbxuwuEacRG8-wihzkyPv_o6SPPWaIOtaYz-MEBWvhlKT19wHdThubGrVVM4YaTTFuE9Sg/exec"          # URL /exec do script de solicitações de datasets (docs/datasets-solicitacoes.md)
 newsletter_apps_script_url: "https://script.google.com/macros/s/AKfycbwEZwA58DImomaWvYHDHxLzzwpwyQUJGPheynxfQhrLQ7p3Tr0PC9Rbd5GMZt1MABzH/exec"          # URL do Apps Script da newsletter (conta museudememes@gmail.com)
 
 # Formspree — formulários de contato (https://formspree.io)
