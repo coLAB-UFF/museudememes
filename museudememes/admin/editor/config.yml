@@ -17,8 +17,11 @@ backend:
   base_url: https://sveltia-cms-auth.viktor-8cd.workers.dev
 
 # ── Mídia ──────────────────────────────────────────────────────────────────
-media_folder: "assets/img/uploads"
-public_folder: "/assets/img/uploads"
+# A pasta global abrange todas as imagens do site (e subpastas): o editor só mostra miniaturas e
+# prévias de arquivos que estejam numa pasta de mídia declarada. Os envios continuam indo para a
+# pasta própria de cada seção (abaixo).
+media_folder: "assets/img"
+public_folder: "/assets/img"
 
 # ── Interface ──────────────────────────────────────────────────────────────
 locale: pt
@@ -43,6 +46,8 @@ collections:
 
   # ── 1. VERBETES — Acervo de Memes ────────────────────────────────────────
   - name: "memes"
+    media_folder: "/assets/img/uploads"
+    public_folder: "/assets/img/uploads"
     label: "Verbetes — Acervo"
     label_singular: "Verbete"
     folder: "_memes"
@@ -188,6 +193,8 @@ collections:
 
   # ── 2. ENSAIOS E ARTIGOS — Blog ──────────────────────────────────────────
   - name: "posts"
+    media_folder: "/assets/img/uploads"
+    public_folder: "/assets/img/uploads"
     label: "Ensaios e Artigos"
     label_singular: "Artigo"
     folder: "_posts"
@@ -223,6 +230,8 @@ collections:
 
   # ── 3. EXPOSIÇÕES ────────────────────────────────────────────────────────
   - name: "exhibitions"
+    media_folder: "/assets/img/uploads"
+    public_folder: "/assets/img/uploads"
     label: "Exposições"
     label_singular: "Exposição"
     folder: "_exhibitions"
@@ -266,6 +275,8 @@ collections:
   # ── 4. EQUIPE & AUTORES (_data/team_board.yml + _data/team_members.yml) ────
   #  Edita diretamente os arquivos YAML que alimentam as páginas da equipe no site.
   - name: "equipe"
+    media_folder: "/assets/img/uploads"
+    public_folder: "/assets/img/uploads"
     label: "Equipe & Autores"
     files:
 
@@ -409,6 +420,8 @@ collections:
 
   # ── 5. THESAURUS (_data/thesaurus.yml) ──────────────────────────────────
   - name: "thesaurus"
+    media_folder: "/assets/img/uploads"
+    public_folder: "/assets/img/uploads"
     label: "Thesaurus"
     files:
       - name: "thesaurus"
@@ -478,7 +491,7 @@ collections:
     slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
     preview_path: "/museudememes/leituras/{{slug}}/"
     summary: "{{title}} — {{autor}} ({{status}})"
-    media_folder: "assets/img/livros"
+    media_folder: "/assets/img/livros"
     public_folder: "/assets/img/livros"
     fields:
       - {label: "Título do livro", name: "title", widget: "string"}
@@ -532,6 +545,8 @@ collections:
   # >>> PAGES-AUTOGEN (gerado por scripts/gen_pages_config.py — não editar à mão)
   - name: pages
     label: Páginas Estáticas
+    media_folder: "/images_static"
+    public_folder: "/images_static"
     files:
     - name: clipping
       label: 'O #MUSEU na Mídia'
