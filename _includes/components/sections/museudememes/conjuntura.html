@@ -15,12 +15,13 @@
         {% endif %}
       </div>
       <div class="col-lg-8">
-        <div class="swiper-container blog grid-view" data-margin="24" data-dots="true" data-items-md="2" data-items-xs="1">
+        <div class="swiper-container blog grid-view" data-margin="24" data-dots="true" data-items-md="2" data-items-xs="1"{% if include.paginas %} data-group="true"{% endif %}>
           <div class="swiper">
             <div class="swiper-wrapper">
               {% if include.linhas == 2 %}
+              {% assign maximo = include.limite | default: 12 %}
               {% comment %} Cada slide é uma coluna com dois relatórios: 4 por painel, 2 por linha. {% endcomment %}
-              {% for r in relatorios limit: 12 %}
+              {% for r in relatorios limit: maximo %}
               {% assign resto = forloop.index0 | modulo: 2 %}
               {% if resto == 0 %}<div class="swiper-slide">{% endif %}
                 <div class="mb-6">{% include components/conjuntura/card.html item=r alinhar=true rotulo=include.rotulo longo=include.longo %}</div>

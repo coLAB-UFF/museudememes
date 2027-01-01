@@ -470,6 +470,12 @@ var theme = {
           }
         }
       }
+      // data-group="true": o carrossel avança uma tela inteira por vez
+      if (breakpointsInit && slider1.getAttribute('data-group') === 'true') {
+        Object.keys(breakpointsInit).forEach(function(k) {
+          breakpointsInit[k].slidesPerGroup = breakpointsInit[k].slidesPerView;
+        });
+      }
       var sliderSpeed = slider1.getAttribute('data-speed') ? slider1.getAttribute('data-speed') : 500;
       var sliderAutoPlay = slider1.getAttribute('data-autoplay') !== 'false';
       var sliderAutoPlayTime = slider1.getAttribute('data-autoplaytime') ? slider1.getAttribute('data-autoplaytime') : 5000;
