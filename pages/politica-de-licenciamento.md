@@ -108,7 +108,7 @@ terms_sections:
     list_items:
       - text: "Itens do acervo com autoria conhecida — citar criador, contexto/plataforma de origem, data estimada e referência ao acervo do #MUSEUdeMEMES."
       - text: "Itens de autoria anônima — citar contexto cultural, plataforma de origem, data estimada e referência ao acervo."
-      - text: "Publicações do museu — citar autores, instituição (FAFICH/UFMG — #MUSEUdeMEMES), título, ano e URL."
+      - text: "Publicações do museu — citar autores, instituição (UFF — #MUSEUdeMEMES), título, ano e URL."
       - text: "Uso em trabalhos acadêmicos — seguir normas ABNT, APA ou Chicago conforme a exigência da publicação, incluindo referência ao acervo digital."
       - text: "Uso em produtos jornalísticos e editoriais — indicar o #MUSEUdeMEMES como fonte e solicitar confirmação institucional para usos de maior alcance."
       - text: "Modelos de citação — o site institucional disponibiliza exemplos de referências para os principais tipos de uso do acervo."

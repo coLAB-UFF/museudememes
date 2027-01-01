@@ -141,7 +141,7 @@ scroll_top_btn:
         </div>
         <h2 class="display-4 mb-3">Gestão e Sustentabilidade</h2>
         <p class="lead fs-lg">Financiamento misto e governança colegiada para garantir a continuidade e a independência institucional.</p>
-        <p class="mb-6">O #MUSEUdeMEMES é uma iniciativa de pesquisa vinculada à FAFICH/UFMG, operando com financiamento misto — recursos universitários, editais de fomento à pesquisa e parcerias institucionais. A sustentabilidade financeira é gerida de forma transparente, com prestação de contas periódica aos financiadores e à comunidade. O presente Plano Museológico é revisado a cada três anos.</p>
+        <p class="mb-6">O #MUSEUdeMEMES é uma iniciativa de pesquisa vinculada à UFF, operando com financiamento misto — recursos universitários, editais de fomento à pesquisa e parcerias institucionais. A sustentabilidade financeira é gerida de forma transparente, com prestação de contas periódica aos financiadores e à comunidade. O presente Plano Museológico é revisado a cada três anos.</p>
         <ul class="icon-list bullet-bg bullet-soft-primary">
           <li><i class="uil uil-check"></i>Financiamento por editais CNPq, FAPEMIG e parcerias institucionais.</li>
           <li><i class="uil uil-check"></i>Prestação de contas anual publicada no site institucional.</li>

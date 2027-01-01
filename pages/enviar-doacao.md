@@ -20,7 +20,7 @@ features18:
       icon_bg: bg-pale-red
       icon_color: icon-svg-red
       title: "Por que apoiar o #MUSEUdeMEMES?"
-      description: "O #MUSEUdeMEMES é uma iniciativa acadêmica sem fins lucrativos vinculada à UFMG. Sua doação contribui diretamente para a preservação da cultura digital, o financiamento de pesquisas e a produção de materiais educativos gratuitos."
+      description: "O #MUSEUdeMEMES é uma iniciativa acadêmica sem fins lucrativos vinculada à UFF. Sua doação contribui diretamente para a preservação da cultura digital, o financiamento de pesquisas e a produção de materiais educativos gratuitos."
       list_items:
         - "Manutenção e expansão do acervo digital de memes."
         - "Bolsas para estudantes de iniciação científica e pós-graduação."
