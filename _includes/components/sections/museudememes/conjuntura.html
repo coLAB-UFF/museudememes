@@ -9,7 +9,12 @@
         <h2 class="display-4 mb-3">{{ include.titulo | default: "Análise de Conjuntura Memética" }}</h2>
         <p class="lead fs-lg mb-6 pe-xxl-5">{{ include.texto | default: "Boletins sobre os memes que marcam a conjuntura política." }}</p>
         {% if include.botao_texto %}
-        <a href="{{ include.botao_url | relative_url }}" class="btn btn-primary rounded-pill">{{ include.botao_texto }}</a>
+        <div class="d-flex flex-column align-items-start gap-3">
+          <a href="{{ include.botao_url | relative_url }}" class="btn btn-primary rounded-pill">{{ include.botao_texto }}</a>
+          {% if include.botao2_texto %}
+          <a href="{{ include.botao2_url | relative_url }}" class="btn btn-outline-primary rounded-pill">{{ include.botao2_texto }}</a>
+          {% endif %}
+        </div>
         {% else %}
         <a href="{{ include.lista_url | default: '/museudememes/conjuntura/' | relative_url }}" class="btn btn-primary rounded-pill">{{ include.lista_texto | default: "Ver Todos os Relatórios" }}</a>
         {% endif %}
