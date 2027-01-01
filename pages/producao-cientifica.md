@@ -115,7 +115,7 @@ escritorio_final:
   </section>
 
   {% include components/sections/museudememes/conjuntura.html
-      colecao="producoes" ordem="date" linhas=2 limite=40 paginas=true longo=true fundo="bg-soft-primary"
+      colecao="producoes" ordem="date" linhas=2 limite=60 paginas=true longo=true fundo="bg-soft-primary"
       titulo="Produções do coLAB"
       texto="Livros, capítulos e artigos do coLAB/UFF sobre memes e humor digital."
       lista_url="/museudememes/producoes/colab/" lista_texto="Ver Todas as Produções"
