@@ -115,13 +115,13 @@ escritorio_final:
   </section>
 
   {% include components/sections/museudememes/conjuntura.html
-      colecao="producoes" ordem="date" linhas=2 longo=true fundo="bg-white"
+      colecao="producoes" ordem="date" linhas=2 longo=true fundo="bg-soft-primary"
       titulo="Produções do coLAB"
       texto="Livros, capítulos e artigos do coLAB/UFF sobre memes e humor digital."
       lista_url="/museudememes/producoes/colab/" lista_texto="Ver Todas as Produções"
       rotulo="Ver Produção" %}
 
-  {% include components/sections/museudememes/cta-4.html %}
+  {% include components/sections/museudememes/cta-4.html topo="pt-14 pt-md-17" %}
 
   {% include components/sections/museudememes/escritorio-final.html %}
 
