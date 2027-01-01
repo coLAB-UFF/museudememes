@@ -126,6 +126,31 @@ collections:
       - {label: "Layout", name: "layout", widget: "hidden", default: "museudememes/conjuntura"}
 
 
+  # ── PRODUÇÕES DO coLAB ──────────────────────────────────────────────────
+  - name: "producoes"
+    label: "Produções do coLAB"
+    label_singular: "Produção"
+    folder: "_producoes"
+    create: true
+    media_folder: "/assets/img/producoes"
+    public_folder: "/assets/img/producoes"
+    slug: "{{slug}}"
+    preview_path: "/museudememes/producoes/{{slug}}/"
+    fields:
+      - {label: "Título", name: "title", widget: "string"}
+      - {label: "Tipo", name: "tipo", widget: "string", hint: "Ex: Artigo Original, Capítulo de Livro, Coletânea"}
+      - {label: "Veículo ou editora", name: "veiculo", widget: "string", required: false}
+      - {label: "Data", name: "date", widget: "datetime", date_format: "YYYY-MM-DD", time_format: false}
+      - {label: "Resumo", name: "description", widget: "text"}
+      - {label: "Capa", name: "image", widget: "image", hint: "Quadrada."}
+      - {label: "Autoria", name: "authors", widget: "string"}
+      - {label: "Conteúdo", name: "body", widget: "markdown"}
+      - {label: "DOI", name: "doi", widget: "string", required: false, hint: "Só o código."}
+      - {label: "Link (se não houver DOI)", name: "link", widget: "string", required: false}
+      - {label: "Como citar", name: "citacao", widget: "text", required: false}
+      - {label: "Layout", name: "layout", widget: "hidden", default: "museudememes/producao"}
+
+
   # ── CAFÉ COM MEME — Packs ────────────────────────────────────────────────
   - name: "packs"
     label: "Café com Meme"
@@ -2446,6 +2471,100 @@ collections:
         hint: Campo técnico. Não altere sem necessidade.
         widget: string
         required: false
+      - label: Chamada (callout)
+        name: cta4
+        widget: object
+        collapsed: true
+        fields:
+        - label: Bg class
+          name: bg_class
+          widget: string
+          required: false
+        - label: Subtitle
+          name: subtitle
+          widget: string
+          required: false
+        - label: Título
+          name: title
+          widget: string
+          required: false
+        - label: Title highlight
+          name: title_highlight
+          widget: string
+          required: false
+        - label: Highlight style
+          name: highlight_style
+          widget: string
+          required: false
+        - label: Title end
+          name: title_end
+          widget: string
+          required: false
+        - label: Button
+          name: button
+          widget: object
+          collapsed: true
+          fields:
+          - label: Label
+            name: label
+            widget: string
+            required: false
+          - label: Url
+            name: url
+            widget: string
+            required: false
+          - label: Style
+            name: style
+            widget: string
+            required: false
+      - label: Bloco final
+        name: escritorio_final
+        widget: object
+        collapsed: true
+        fields:
+        - label: Subtitle
+          name: subtitle
+          widget: string
+          required: false
+        - label: Título
+          name: title
+          widget: string
+          required: false
+        - label: Description
+          name: description
+          widget: text
+          required: false
+        - label: Button
+          name: button
+          widget: object
+          collapsed: true
+          fields:
+          - label: Label
+            name: label
+            widget: string
+            required: false
+          - label: Url
+            name: url
+            widget: string
+            required: false
+          - label: Class
+            name: class
+            widget: string
+            required: false
+        - label: Features
+          name: features
+          widget: list
+          required: false
+          collapsed: true
+          fields:
+          - label: Icon
+            name: icon
+            widget: image
+            required: false
+          - label: Label
+            name: label
+            widget: string
+            required: false
       - label: Título
         name: title
         widget: string

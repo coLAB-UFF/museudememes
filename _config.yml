@@ -87,6 +87,9 @@ collections:
   conjuntura:
     output: true
     permalink: /museudememes/conjuntura/:path/
+  producoes:
+    output: true
+    permalink: /museudememes/producoes/:path/
   exhibitions:
     output: true
     permalink: /museudememes/exposicoes/:path/
@@ -133,6 +136,13 @@ defaults:
       type: "conjuntura"
     values:
       layout: "museudememes/conjuntura"
+      custom_color: museudememes
+      custom_font: space
+  - scope:
+      path: ""
+      type: "producoes"
+    values:
+      layout: "museudememes/producao"
       custom_color: museudememes
       custom_font: space
   - scope:

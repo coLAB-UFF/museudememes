@@ -1,0 +1,68 @@
+---
+layout: default
+custom_color: museudememes
+---
+<div class="content-wrapper">
+  <header class="wrapper bg-white">
+    {% include components/navbar/navbar.html
+        classList="center-nav navbar-light"
+        centerNav=true
+        otherClassList="w-100 d-flex ms-auto"
+        otherBtn=true
+        otherBtnClassList="btn btn-sm btn-primary rounded"
+        otherBtnText="Área Restrita"
+        otherBtnLink="/museudememes/admin"
+    %}
+  </header>
+
+  <section class="wrapper bg-soft-primary">
+    <div class="container pt-10 pb-12 pt-md-14 pb-md-14">
+      <div class="row gy-8 gx-lg-10 align-items-center">
+        <div class="col-lg-5">
+          {% if page.image %}
+          <img class="rounded shadow-lg w-100" src="{{ page.image | relative_url }}" alt="Capa: {{ page.title | escape }}">
+          {% endif %}
+        </div>
+        <div class="col-lg-7">
+          <div class="post-category text-line mb-3"><span>{{ page.tipo }}</span></div>
+          <h1 class="display-4 mb-4" style="color:#433f62;">{{ page.title }}</h1>
+          <p class="mb-1">{{ page.authors }}</p>
+          <p class="mb-5">{% if page.veiculo %}{{ page.veiculo }}, {% endif %}{{ page.date | date: "%Y" }}</p>
+          {% if page.doi %}
+          <a href="https://doi.org/{{ page.doi }}" class="btn btn-primary rounded-pill" target="_blank" rel="noopener">Acessar a publicação</a>
+          {% elsif page.link %}
+          <a href="{{ page.link }}" class="btn btn-primary rounded-pill" target="_blank" rel="noopener">Acessar a publicação</a>
+          {% endif %}
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrapper bg-white">
+    <div class="container py-14 py-md-16">
+      <div class="row">
+        <div class="col-lg-8 mx-auto">
+          {{ content }}
+
+          {% if page.citacao %}
+          <h3 class="mt-8">Como citar</h3>
+          <div class="p-5 rounded-3 fs-sm" style="background:#f9f7fe; border-left:4px solid #433f62;">
+            {{ page.citacao }}{% if page.doi %} DOI <a href="https://doi.org/{{ page.doi }}" target="_blank" rel="noopener">{{ page.doi }}</a>.{% endif %}
+          </div>
+          {% endif %}
+
+          <p class="mt-10"><a href="{{ '/museudememes/producoes/colab/' | relative_url }}">← Todas as produções</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  {% include components/footer/footer.html
+      style="default"
+      bg_color="bg-primary"
+      text_color="text-white"
+      widget_title_class="text-white"
+      container_padding="pt-14 pb-13 pt-md-16 pb-md-15"
+      cta=false
+  %}
+</div>

@@ -1,15 +1,17 @@
-{% assign relatorios = site.conjuntura | sort: "numero" | reverse %}
+{% assign colecao = include.colecao | default: "conjuntura" %}
+{% assign ordem = include.ordem | default: "numero" %}
+{% assign relatorios = site[colecao] | sort: ordem | reverse %}
 {% if relatorios.size > 0 %}
 <section class="wrapper {{ include.fundo | default: 'bg-soft-primary' }}">
   <div class="container py-14 py-md-17">
     <div class="row gx-lg-8 gx-xl-12 gy-10 gy-lg-0">
       <div class="col-lg-4 mt-lg-2">
-        <h2 class="display-4 mb-3">Análise de Conjuntura Memética</h2>
-        <p class="lead fs-lg mb-6 pe-xxl-5">Boletins sobre os memes que marcam a conjuntura política.</p>
+        <h2 class="display-4 mb-3">{{ include.titulo | default: "Análise de Conjuntura Memética" }}</h2>
+        <p class="lead fs-lg mb-6 pe-xxl-5">{{ include.texto | default: "Boletins sobre os memes que marcam a conjuntura política." }}</p>
         {% if include.botao_texto %}
         <a href="{{ include.botao_url | relative_url }}" class="btn btn-primary rounded-pill">{{ include.botao_texto }}</a>
         {% else %}
-        <a href="{{ '/museudememes/conjuntura/' | relative_url }}" class="btn btn-primary rounded-pill">Ver Todos os Relatórios</a>
+        <a href="{{ include.lista_url | default: '/museudememes/conjuntura/' | relative_url }}" class="btn btn-primary rounded-pill">{{ include.lista_texto | default: "Ver Todos os Relatórios" }}</a>
         {% endif %}
       </div>
       <div class="col-lg-8">
@@ -21,12 +23,12 @@
               {% for r in relatorios limit: 12 %}
               {% assign resto = forloop.index0 | modulo: 2 %}
               {% if resto == 0 %}<div class="swiper-slide">{% endif %}
-                <div class="mb-6">{% include components/conjuntura/card.html item=r alinhar=true %}</div>
+                <div class="mb-6">{% include components/conjuntura/card.html item=r alinhar=true rotulo=include.rotulo longo=include.longo %}</div>
               {% if resto == 1 or forloop.last %}</div>{% endif %}
               {% endfor %}
               {% else %}
               {% for r in relatorios limit: 10 %}
-              <div class="swiper-slide">{% include components/conjuntura/card.html item=r %}</div>
+              <div class="swiper-slide">{% include components/conjuntura/card.html item=r rotulo=include.rotulo longo=include.longo %}</div>
               {% endfor %}
               {% endif %}
             </div>
