@@ -55,17 +55,23 @@ features18:
         url: "/museudememes/sobre/"
         text: "Conhecer o programa"
         class: "yellow"
-jogos:
-  title_before: "Jogos e"
-  title_highlight: "Protótipos"
-  description: "Produtos lúdicos e educativos desenvolvidos pelo #MUSEUdeMEMES e por projetos parceiros."
-  image: /assets/img/jogos/jogos-e-prototipos.webp
-  alt: "Ilustração de três crianças jogando videogame na sala"
-  items:
-    - title: "MemeMoriza ODS"
-      description: "Jogo da memória divertido e educativo que usa memes para promover o conhecimento sobre a Agenda 2030 e os Objetivos de Desenvolvimento Sustentável."
-      logo: /assets/img/jogos/mememoriza-logo.webp
-      url: "/museudememes/mememoriza/"
+    - image: /assets/img/jogos/jogos-e-prototipos.webp
+      image_2x: /assets/img/jogos/jogos-e-prototipos.webp
+      image_right: true
+      alt: "Ilustração de três crianças jogando videogame na sala"
+      icon: /assets/img/icons/lineal/puzzle-2.svg
+      icon_bg: bg-pale-green
+      icon_color: icon-svg-green
+      title: "Jogos e Outros Produtos"
+      description: "Produtos lúdicos e educativos do #MUSEUdeMEMES e de projetos parceiros. O primeiro deles é o MemeMoriza ODS, um jogo da memória que usa memes para promover o conhecimento sobre a Agenda 2030 e os Objetivos de Desenvolvimento Sustentável."
+      list_items:
+        - "MemeMoriza ODS: jogo da memória educativo"
+        - "Livre utilização para fins didáticos e não lucrativos"
+        - "Cartas e facas gráficas para download"
+      button:
+        url: "/museudememes/mememoriza/"
+        text: "Conhecer o MemeMoriza ODS"
+        class: "green"
 ---
 <div class="content-wrapper">
 <header class="wrapper bg-white">
@@ -86,15 +92,13 @@ jogos:
     <div class="row">
       <div class="col-lg-9 col-xxl-8 mx-auto">
         <h1 class="display-1 mb-3">Outros <span class="underline-3 style-1 primary"><em>Projetos</em></span></h1>
-        <p class="lead fs-lg px-md-12">Iniciativas, programas e ações do #MUSEUdeMEMES além do acervo — pesquisa aplicada, exposições, educação midiática e jogos.</p>
+        <p class="lead fs-lg px-md-12">Iniciativas, programas e ações do #MUSEUdeMEMES além do acervo — pesquisa aplicada, exposições e educação midiática.</p>
       </div>
     </div>
   </div>
 </section>
 
 {% include components/sections/museudememes/features-18.html %}
-
-{% include components/sections/museudememes/jogos.html %}
 
 {% include components/footer/footer.html
     style="default"
