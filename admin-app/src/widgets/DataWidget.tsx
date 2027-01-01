@@ -1,6 +1,6 @@
 import { useQuery } from '@tanstack/react-query'
 import {
-  Activity, BookOpen, Coffee, BookMarked, Database, FileSpreadsheet, GraduationCap, Landmark, Library, Mail, Newspaper, Quote, Users,
+  Activity, BookOpen, Coffee, BookMarked, Database, FileSpreadsheet, GraduationCap, Inbox, Package, Landmark, Library, Mail, Newspaper, Quote, Users,
   type LucideIcon,
 } from 'lucide-react'
 import { Card, Skeleton } from '@/components/ui'
@@ -36,6 +36,16 @@ export function DataWidget() {
     retry: false,
   })
 
+  // Só consulta o script novo: o endereço fica vazio até ele ser publicado.
+  const api = site.data?.datasets_api
+  const pedidos = useQuery({
+    queryKey: ['pedidos-datasets', api],
+    queryFn: async () => (await (await fetch(api!)).json()) as { total: number; autorizadas: number },
+    enabled: !!api,
+    refetchInterval: 300_000,
+    retry: false,
+  })
+
   const s = site.data?.counts
   const m = dados.data?.metrics
   const siteErr = site.isError ? 'Indisponível' : undefined
@@ -51,6 +61,13 @@ export function DataWidget() {
     { label: 'Equipe e Autores', icon: Users, value: s?.equipe, error: siteErr, loading: site.isLoading },
     { label: 'Thesaurus', icon: Library, value: s?.thesaurus, error: siteErr, loading: site.isLoading },
     { label: 'Leituras', icon: BookMarked, value: s?.leituras, error: siteErr, loading: site.isLoading },
+    { label: 'Datasets da Reserva', icon: Package, value: s?.reserva, error: siteErr, loading: site.isLoading },
+    {
+      label: 'Solicitações de Datasets', icon: Inbox, value: pedidos.data?.total,
+      hint: pedidos.data ? `${num(pedidos.data.autorizadas)} autorizadas` : undefined,
+      error: siteErr ?? (site.data && !api ? 'Aguardando a publicação do script' : pedidos.isError ? 'Indisponível' : undefined),
+      loading: site.isLoading || pedidos.isLoading,
+    },
     { label: 'Referências Bibliográficas', icon: FileSpreadsheet, value: m?.referencias.value, error: apiErr ?? m?.referencias.error, loading: dados.isLoading },
     {
       label: 'Notícias no Clipping', icon: Quote, value: m?.clipping.value,
@@ -58,7 +75,7 @@ export function DataWidget() {
       error: apiErr ?? m?.clipping.error, loading: dados.isLoading,
     },
     { label: 'Usuários no Mailing', icon: Mail, value: m?.mailing.value, error: apiErr ?? m?.mailing.error, loading: dados.isLoading },
-    { label: 'Datasets Disponíveis', icon: Database, value: m?.datasets.value, error: apiErr ?? m?.datasets.error, loading: dados.isLoading },
+    { label: 'Datasets no CKAN', icon: Database, value: m?.datasets.value, error: apiErr ?? m?.datasets.error, loading: dados.isLoading },
   ]
 
   return (

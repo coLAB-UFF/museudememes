@@ -3,8 +3,11 @@ layout: null
 sitemap: false
 ---
 {
+  "datasets_api": "{{ site.datasets_script_url }}",
+  "datasets": [{% assign ds = site.datasets | sort: "title" %}{% for d in ds %}{{ d.title | jsonify }}{% unless forloop.last %}, {% endunless %}{% endfor %}],
   "generated_at": "{{ site.time | date_to_xmlschema }}",
   "counts": {
+    "reserva": {{ site.datasets | size }},
     "verbetes": {{ site.memes | size }},
     "conjuntura": {{ site.conjuntura | size }},
     "producoes": {{ site.producoes | size }},

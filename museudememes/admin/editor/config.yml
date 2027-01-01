@@ -156,6 +156,23 @@ collections:
       - {label: "Layout", name: "layout", widget: "hidden", default: "museudememes/producao"}
 
 
+  # ── DATASETS — Reserva Técnica ──────────────────────────────────────────
+  - name: "datasets"
+    label: "Datasets"
+    label_singular: "Dataset"
+    folder: "_datasets"
+    create: true
+    slug: "{{slug}}"
+    preview_path: "/museudememes/reserva/"
+    fields:
+      - {label: "Título", name: "title", widget: "string"}
+      - {label: "Descrição", name: "description", widget: "text", hint: "Uma ou duas frases."}
+      - {label: "Data da coleta", name: "date", widget: "datetime", date_format: "YYYY-MM-DD", time_format: false}
+      - {label: "Número de registros", name: "entries", widget: "number", value_type: "int"}
+      - {label: "Formato", name: "format", widget: "string", hint: "Ex: CSV, CSV + JSON"}
+      - {label: "Ícone", name: "icon", widget: "select", default: "uil uil-database", options: [{label: "Banco de dados", value: "uil uil-database"}, {label: "Gráfico de linha", value: "uil uil-chart-line"}, {label: "Gráfico de barras", value: "uil uil-chart-bar"}, {label: "Nuvem", value: "uil uil-cloud"}, {label: "Estrela", value: "uil uil-star"}, {label: "Arquivo", value: "uil uil-file-alt"}]}
+      - {label: "Cor do ícone", name: "icon_bg", widget: "select", default: "bg-primary", options: [{label: "Roxo", value: "bg-primary"}, {label: "Violeta", value: "bg-violet"}, {label: "Verde", value: "bg-green"}, {label: "Laranja", value: "bg-orange"}, {label: "Vermelho", value: "bg-red"}]}
+
   # ── CAFÉ COM MEME — Packs ────────────────────────────────────────────────
   - name: "packs"
     label: "Café com Meme"

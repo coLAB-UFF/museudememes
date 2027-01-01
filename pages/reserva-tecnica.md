@@ -97,106 +97,69 @@ features18:
 (function () {
   'use strict';
 
-  var APPS_SCRIPT_URL = '{{ site.google_apps_script_url }}';
+  var SCRIPT_URL = {{ site.datasets_script_url | jsonify }};
+  var CONTATO = 'museudememes@midia.uff.br';
 
   document.querySelectorAll('.dataset-request-form').forEach(function (form) {
     form.addEventListener('submit', function (e) {
       e.preventDefault();
-
-      // Validação Bootstrap nativa
       if (!form.checkValidity()) {
         form.classList.add('was-validated');
         return;
       }
 
-      var feedback     = form.querySelector('.form-feedback');
-      var btn          = form.querySelector('button[type=submit]');
-      var datasetId    = form.dataset.datasetId;
-      var datasetTitle = form.dataset.datasetTitle;
-      var downloadUrl  = form.dataset.downloadUrl;
+      var feedback = form.querySelector('.form-feedback');
+      var btn = form.querySelector('button[type=submit]');
+      var captcha = form.querySelector('.g-recaptcha');
+      var widgetId = captcha && captcha.dataset.widgetId !== undefined ? Number(captcha.dataset.widgetId) : null;
+      var token = '';
 
-      // Verificar reCAPTCHA usando o widget ID armazenado no elemento
-      var recaptchaToken = '';
-      var recaptchaWidget = form.querySelector('.g-recaptcha');
-      if (recaptchaWidget && typeof grecaptcha !== 'undefined') {
-        var widgetId = recaptchaWidget.dataset.widgetId;
-        recaptchaToken = grecaptcha.getResponse(
-          widgetId !== undefined ? parseInt(widgetId, 10) : undefined
-        );
-        if (!recaptchaToken) {
-          var rcFeedback = form.querySelector('.recaptcha-feedback');
-          if (rcFeedback) rcFeedback.style.display = 'block';
-          return;
-        }
+      function avisar(classe, mensagem) {
+        feedback.className = 'form-feedback alert mb-3 ' + classe;
+        feedback.textContent = mensagem;
+        feedback.style.display = 'block';
       }
 
-      // Desabilitar botão
+      if (!SCRIPT_URL) {
+        avisar('alert-warning', 'O envio pelo formulário está temporariamente indisponível. Escreva para ' + CONTATO + '.');
+        return;
+      }
+      if (widgetId !== null && window.grecaptcha) {
+        token = grecaptcha.getResponse(widgetId);
+        form.querySelector('.recaptcha-feedback').style.display = token ? 'none' : 'block';
+        if (!token) return;
+      }
+
+      var original = btn.innerHTML;
       btn.disabled = true;
-      var originalBtnText = btn.innerHTML;
-      btn.innerHTML = '<span class="spinner-border spinner-border-sm me-2" role="status"></span>Processando…';
-
-      // Esconder feedback anterior
+      btn.innerHTML = '<span class="spinner-border spinner-border-sm me-2" role="status"></span>Enviando…';
       feedback.style.display = 'none';
-      feedback.className = 'form-feedback alert mb-3';
 
-      // Coletar IP e enviar
+      var dados = new URLSearchParams(new FormData(form));
+      dados.set('etica', form.querySelector('[name=etica]').checked ? '1' : '0');
+      dados.set('dataset_title', form.dataset.datasetTitle);
+      dados.set('captcha', token);
+
       fetch('https://api.ipify.org?format=json')
+        .then(function (r) { return r.json(); })
         .catch(function () { return { ip: 'desconhecido' }; })
-        .then(function (r) { return r.json ? r.json() : r; })
-        .then(function (ipData) {
-
-          var payload = {
-            dataset_id:      datasetId,
-            dataset_title:   datasetTitle,
-            ip:              (ipData && ipData.ip) ? ipData.ip : 'desconhecido',
-            recaptcha_token: recaptchaToken,
-            nome:            form.querySelector('[name=nome]').value.trim(),
-            instituicao:     form.querySelector('[name=instituicao]').value.trim(),
-            cidade:          form.querySelector('[name=cidade]').value.trim(),
-            pais:            form.querySelector('[name=pais]').value.trim(),
-            telefone:        form.querySelector('[name=telefone]').value.trim(),
-            email:           form.querySelector('[name=email]').value.trim(),
-            etica:           form.querySelector('[name=etica]').checked
-          };
-
-          // GET + query params: sobrevive ao redirect 302 do Apps Script
-          // (POST body é perdido no redirect script.google.com → script.googleusercontent.com).
-          // mode: 'no-cors' evita o erro CORS; resposta é opaca mas a requisição chega.
-          var params = new URLSearchParams({
-            dataset_id:    payload.dataset_id,
-            dataset_title: payload.dataset_title,
-            ip:            payload.ip,
-            nome:          payload.nome,
-            instituicao:   payload.instituicao,
-            cidade:        payload.cidade,
-            pais:          payload.pais,
-            telefone:      payload.telefone,
-            email:         payload.email,
-            etica:         payload.etica ? '1' : '0'
-          });
-          return fetch(APPS_SCRIPT_URL + '?' + params.toString(), {
-            mode: 'no-cors'
-          });
+        .then(function (r) {
+          dados.set('ip', r.ip || 'desconhecido');
+          // Corpo url-encoded: dispensa preflight e permite ler a resposta do Apps Script.
+          return fetch(SCRIPT_URL, { method: 'POST', body: dados });
         })
-        .then(function () {
-          // Requisição enviada — disparar download e mostrar confirmação
-          if (downloadUrl) {
-            window.open(downloadUrl, '_blank');
-            feedback.textContent = '✓ Download iniciado! Obrigado por seguir nossos protocolos de pesquisa.';
-            btn.innerHTML = '<i class="uil uil-check me-1"></i>Download liberado';
-          } else {
-            feedback.textContent = '✓ Cadastro registrado! O arquivo deste dataset estará disponível em breve.';
-            btn.innerHTML = '<i class="uil uil-check me-1"></i>Cadastro registrado';
-          }
-          feedback.classList.add('alert-success');
-          feedback.style.display = 'block';
+        .then(function (r) { return r.json(); })
+        .then(function (r) {
+          if (!r.ok) throw new Error(r.mensagem || 'Não foi possível registrar a solicitação.');
+          avisar('alert-success', '✓ Sua solicitação foi enviada! Ela passará por conferência da nossa equipe, e responderemos pelo e-mail informado.');
+          btn.innerHTML = '<i class="uil uil-check me-1"></i>Solicitação enviada';
         })
         .catch(function (err) {
-          feedback.textContent = 'Erro ao processar a solicitação: ' + (err.message || err);
-          feedback.classList.add('alert-danger');
-          feedback.style.display = 'block';
+          var msg = err instanceof TypeError || err instanceof SyntaxError ? 'Não foi possível enviar agora.' : err.message;
+          avisar('alert-danger', msg + ' Se o problema persistir, escreva para ' + CONTATO + '.');
           btn.disabled = false;
-          btn.innerHTML = originalBtnText;
+          btn.innerHTML = original;
+          if (widgetId !== null && window.grecaptcha) grecaptcha.reset(widgetId);
         });
     });
   });

@@ -1,7 +1,7 @@
 import { useState, type ReactNode } from 'react'
 import clsx from 'clsx'
 import {
-  Activity, BookMarked, BookOpen, Coffee, ExternalLink, GraduationCap, FileText, Landmark, LayoutDashboard, Library, LogOut, Menu, Newspaper, ShieldCheck, Users, X,
+  Activity, BookMarked, BookOpen, Coffee, Database, MessageSquareReply, ExternalLink, GraduationCap, FileText, Landmark, LayoutDashboard, Library, LogOut, Menu, Newspaper, ShieldCheck, Users, X,
   type LucideIcon,
 } from 'lucide-react'
 import { NavLink, useLocation } from 'react-router-dom'
@@ -19,6 +19,7 @@ const CONTENT: { name: string; label: string; icon: LucideIcon }[] = [
   { name: 'equipe', label: 'Equipe e Autores', icon: Users },
   { name: 'thesaurus', label: 'Thesaurus', icon: Library },
   { name: 'leituras', label: 'Leituras', icon: BookMarked },
+  { name: 'datasets', label: 'Datasets', icon: Database },
 ]
 
 const ECOSYSTEM = [
@@ -35,6 +36,7 @@ const SHEETS = [
   { label: 'Referências Bibliográficas', sub: 'coLAB Biblio', href: sheet('1hBXejeFBPMGAhKx028zAgcgTje5ln35l75npiI7Mfjs') },
   { label: 'Clipping', sub: 'coLAB Clipping', href: sheet('1qzCZkxj9AeJ8LKt5xJp_snYqXixoq93jK2trl3Xnj6Q') },
   { label: 'Mailing', sub: 'coLAB Mailing', href: sheet('1YBVyShWdkpYJ_YCHlJXgkY-jjDtHydx3W5z_Am4k87Q') },
+  { label: 'Solicitações de Datasets', sub: 'Reserva Técnica', href: sheet('10ypGHrM6i-VV5MSihsportd94JRy4Ba0HyWJfPR9v4Q') },
 ]
 
 // Abre o editor em tela cheia com um fade, para dar a sensação de um único app.
@@ -72,6 +74,13 @@ function Nav({ onNavigate }: { onNavigate?: () => void }) {
             </li>
           ))}
         </ul>
+      </div>
+
+      <div>
+        <p className="mb-2 px-3 text-[11px] font-semibold uppercase tracking-[0.14em] text-brand-200/70">Ferramentas</p>
+        <NavLink to="/respostas" onClick={onNavigate} className={navItem}>
+          <MessageSquareReply className="size-4 opacity-80" /> Respostas Rápidas
+        </NavLink>
       </div>
 
       <div>
@@ -164,7 +173,7 @@ export function Shell({ children }: { children: ReactNode }) {
         <main className="mx-auto max-w-[1280px] px-4 py-8 sm:px-8 lg:py-10">
           <div className="mb-8">
             <p className="text-sm text-brand-400">Olá, {session?.name.split(' ')[0]}</p>
-            <h1 className="text-3xl font-bold tracking-tight text-brand-700">{pathname === '/acesso' ? 'Acesso ao dashboard' : 'Painel do #MUSEUdeMEMES'}</h1>
+            <h1 className="text-3xl font-bold tracking-tight text-brand-700">{pathname === '/acesso' ? 'Acesso ao dashboard' : pathname === '/respostas' ? 'Respostas Rápidas' : 'Painel do #MUSEUdeMEMES'}</h1>
           </div>
           {children}
         </main>
