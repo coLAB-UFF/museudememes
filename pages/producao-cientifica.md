@@ -109,7 +109,6 @@ escritorio_final:
           <h2 class="fs-16 text-uppercase text-muted mb-3">Produção Acadêmica</h2>
           <h3 class="display-4 mb-5">Artigos, capítulos e relatórios em acesso aberto</h3>
           <p>O #MUSEUdeMEMES publica regularmente os resultados de suas pesquisas em periódicos acadêmicos, coletâneas e relatórios institucionais, sempre em formato de acesso aberto para garantir ampla circulação do conhecimento produzido.</p>
-          <a href="/museudememes/referencias/" class="btn btn-primary rounded-pill mt-3">Acessar publicações</a>
         </div>
       </div>
     </div>
