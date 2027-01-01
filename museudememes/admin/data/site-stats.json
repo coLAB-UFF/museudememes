@@ -6,6 +6,8 @@ sitemap: false
   "generated_at": "{{ site.time | date_to_xmlschema }}",
   "counts": {
     "verbetes": {{ site.memes | size }},
+    "conjuntura": {{ site.conjuntura | size }},
+    "producoes": {{ site.producoes | size }},
     "packs": {{ site.packs | size }},
     "ensaios": {{ site.posts | size }},
     "exposicoes": {{ site.exhibitions | size }},

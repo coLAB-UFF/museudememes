@@ -1,7 +1,7 @@
 import { useState, type ReactNode } from 'react'
 import clsx from 'clsx'
 import {
-  BookMarked, BookOpen, Coffee, ExternalLink, FileText, Landmark, LayoutDashboard, Library, LogOut, Menu, Newspaper, ShieldCheck, Users, X,
+  Activity, BookMarked, BookOpen, Coffee, ExternalLink, GraduationCap, FileText, Landmark, LayoutDashboard, Library, LogOut, Menu, Newspaper, ShieldCheck, Users, X,
   type LucideIcon,
 } from 'lucide-react'
 import { NavLink, useLocation } from 'react-router-dom'
@@ -11,6 +11,8 @@ import { EDITOR_URL } from '@/lib/config'
 const CONTENT: { name: string; label: string; icon: LucideIcon }[] = [
   { name: 'pages', label: 'Páginas Estáticas', icon: FileText },
   { name: 'memes', label: 'Verbetes', icon: BookOpen },
+  { name: 'conjuntura', label: 'Análise de Conjuntura', icon: Activity },
+  { name: 'producoes', label: 'Produções do coLAB', icon: GraduationCap },
   { name: 'packs', label: 'Café com Meme', icon: Coffee },
   { name: 'posts', label: 'Ensaios e Artigos', icon: Newspaper },
   { name: 'exhibitions', label: 'Exposições', icon: Landmark },
@@ -162,7 +164,7 @@ export function Shell({ children }: { children: ReactNode }) {
         <main className="mx-auto max-w-[1280px] px-4 py-8 sm:px-8 lg:py-10">
           <div className="mb-8">
             <p className="text-sm text-brand-400">Olá, {session?.name.split(' ')[0]}</p>
-            <h1 className="text-3xl font-bold tracking-tight text-brand-700">{pathname === '/acesso' ? 'Acesso ao dashboard' : 'Painel do museu'}</h1>
+            <h1 className="text-3xl font-bold tracking-tight text-brand-700">{pathname === '/acesso' ? 'Acesso ao dashboard' : 'Painel do #MUSEUdeMEMES'}</h1>
           </div>
           {children}
         </main>

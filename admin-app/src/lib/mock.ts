@@ -29,7 +29,7 @@ const series = (n: number, base: number) =>
 
 const routes: [RegExp, () => unknown][] = [
   [/config\.json/, () => ({ apiBase: 'https://mock.api', repo: 'coLAB-UFF/museudememes', branch: 'master' })],
-  [/site-stats\.json/, () => ({ generated_at: new Date().toISOString(), counts: { verbetes: 348, packs: 3, ensaios: 53, exposicoes: 4, equipe: 10, thesaurus: 10, leituras: 4 } })],
+  [/site-stats\.json/, () => ({ generated_at: new Date().toISOString(), counts: { verbetes: 348, conjuntura: 9, producoes: 41, packs: 3, ensaios: 53, exposicoes: 4, equipe: 10, thesaurus: 10, leituras: 4 } })],
   [/admins\.json/, () => ({ emails_sha256: [] })],
   [/api\.github\.com\/repos\/.+\/commits/, () => [
     { sha: 'a1', html_url: '#', commit: { message: 'Clube de Leitura: nova seção completa', author: { name: 'Viktor Chagas', date: new Date(now - 3_600_000).toISOString() } }, author: null },
