@@ -65,7 +65,7 @@ escritorio_final:
   <section class="wrapper bg-light">
     <div class="container py-14 py-md-16">
       <div class="row gx-lg-8 gx-xl-12 gy-10 align-items-center">
-        <div class="col-lg-7 order-lg-2">
+        <div class="col-lg-7">
           <div class="row gx-md-5 gy-5">
             <div class="col-md-6">
               <div class="card bg-pale-primary">
