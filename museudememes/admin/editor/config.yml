@@ -2042,7 +2042,7 @@ collections:
         output_code_only: true
         required: false
     - name: outros-projetos
-      label: outros-projetos
+      label: O Que Mais Fazemos
       file: pages/outros-projetos.md
       format: frontmatter
       fields:

@@ -14,14 +14,21 @@ main:
             url: /museudememes/historia/
           - title: Nossas Exposições
             url: /museudememes/exposicoes/
-          - title: MemeLAB
-            url: /museudememes/memelab/
-          - title: Outros Projetos
-            url: /museudememes/outros-projetos/
           - title: "O #MUSEU na Mídia"
             url: /museudememes/clipping/
       - title: "Quem faz o #MUSEU"
         url: /museudememes/quem/
+      - title: "O Que Mais Fazemos"
+        url: /museudememes/o-que-mais-fazemos/
+        submenu:
+          - title: MemeLAB
+            url: /museudememes/memelab/
+          - title: Análise de Conjuntura Memética
+            url: /museudememes/conjuntura/
+          - title: MemeMoriza
+            url: /museudememes/mememoriza/
+          - title: Educativo
+            url: /museudememes/educativo/
       - title: Plano Museológico
         url: /museudememes/plano-museologico/
       - title: Políticas de Gestão de Acervo

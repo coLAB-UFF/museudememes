@@ -1,6 +1,7 @@
 ---
 layout: default
-permalink: /museudememes/outros-projetos/
+title: "O Que Mais Fazemos"
+permalink: /museudememes/o-que-mais-fazemos/
 custom_color: museudememes
 custom_font: space
 
@@ -52,7 +53,7 @@ features18:
         - "Materiais didáticos gratuitos para download"
         - "Seminários e eventos abertos à comunidade"
       button:
-        url: "/museudememes/sobre/"
+        url: "/museudememes/educativo/"
         text: "Conhecer o programa"
         class: "yellow"
     - image: /assets/img/jogos/jogos-e-produtos.webp
@@ -91,7 +92,7 @@ features18:
   <div class="container pt-10 pb-14 pt-md-14 pb-md-17 text-center">
     <div class="row">
       <div class="col-lg-9 col-xxl-8 mx-auto">
-        <h1 class="display-1 mb-3">Outros <span class="underline-3 style-1 primary"><em>Projetos</em></span></h1>
+        <h1 class="display-1 mb-3">O Que Mais <span class="underline-3 style-1 primary"><em>Fazemos</em></span></h1>
         <p class="lead fs-lg px-md-12">Iniciativas, programas e ações do #MUSEUdeMEMES além do acervo — pesquisa aplicada, exposições e educação midiática.</p>
       </div>
     </div>
