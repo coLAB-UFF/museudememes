@@ -30,7 +30,7 @@ features18:
       icon: /assets/img/icons/lineal/browser.svg
       icon_bg: bg-pale-violet
       icon_color: icon-svg-violet
-      title: "Exposições Digitais"
+      title: "Exposições e Curadorias Temáticas"
       description: "Experiências expositivas imersivas que levam o acervo e a pesquisa do museu a públicos amplos, por meio de plataformas digitais e instalações presenciais."
       list_items:
         - "Exposições temáticas com curadoria científica"
@@ -46,7 +46,7 @@ features18:
       icon: /assets/img/icons/lineal/award.svg
       icon_bg: bg-pale-yellow
       icon_color: icon-svg-yellow
-      title: "Programa Educativo"
+      title: "Programa Educativo e Oficinas"
       description: "Ações de alfabetização midiática voltadas a estudantes, professores e pesquisadores, com oficinas, materiais didáticos e eventos de divulgação científica."
       list_items:
         - "Oficinas para escolas públicas"
@@ -56,9 +56,26 @@ features18:
         url: "/museudememes/educativo/"
         text: "Conhecer o programa"
         class: "yellow"
+    - image: /images_static/outros_lives.png
+      image_2x: /images_static/outros_lives.png
+      image_right: true
+      alt: "Lives do #MUSEUdeMEMES"
+      icon: /assets/img/icons/lineal/video.svg
+      icon_bg: bg-pale-red
+      icon_color: icon-svg-red
+      title: "Lives do #MUSEU"
+      description: "A partir de 2020, durante o isolamento social provocado pela pandemia de covid-19, o #MUSEUdeMEMES passou a realizar uma série de lives e encontros online com criadores de memes e pesquisadores, brasileiros e estrangeiros."
+      list_items:
+        - "Cultura de fãs, memes em sala de aula e ativismo digital"
+        - "Apoio da Secretaria de Cultura e Economia Criativa do Estado do Rio de Janeiro, pelo edital Cultura Presente"
+        - "Disponíveis no canal do #MUSEUdeMEMES no YouTube"
+      button:
+        url: "https://youtube.com/c/museudememes"
+        text: "Assistir no YouTube"
+        class: "red"
     - image: /assets/img/jogos/jogos-e-produtos.webp
       image_2x: /assets/img/jogos/jogos-e-produtos.webp
-      image_right: true
+      image_right: false
       alt: "Ilustração de três crianças jogando videogame na sala"
       icon: /assets/img/icons/lineal/puzzle-2.svg
       icon_bg: bg-pale-green
