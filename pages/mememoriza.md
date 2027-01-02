@@ -3,13 +3,13 @@ layout: default
 title: "MemeMoriza ODS"
 description: "Jogo da memória educativo sobre a Agenda 2030 e os Objetivos de Desenvolvimento Sustentável."
 permalink: /museudememes/mememoriza/
-image: /assets/img/jogos/mememoriza-cartas.webp
+image: /assets/img/jogos/mememoriza-cartas.webp?v=2
 custom_color: museudememes
 custom_font: space
 
 features6:
   image:
-    src: "/assets/img/jogos/mememoriza-cartas.webp"
+    src: "/assets/img/jogos/mememoriza-cartas.webp?v=2"
     srcset: ""
     alt: "Baralhos de cartas ODS e Memes do MemeMoriza"
   title: "Sobre o jogo"
