@@ -108,7 +108,6 @@ fotos:
   <div class="container py-14 py-md-17">
     <div class="row gy-10 gx-lg-8">
       <div class="col-lg-6">
-        <img class="mb-5" src="/assets/img/jogos/mememoriza-logo.webp" alt="Logotipo do MemeMoriza ODS" width="140" height="140" loading="lazy" />
         <h3 class="display-4 mb-5">Créditos</h3>
         <p>Jogo desenvolvido no âmbito do Programa de Pós-Graduação em Cultura e Territorialidades da UFF, sob orientação da professora Aline Carvalho, junto aos alunos Bruno Costa, Clara Rosa Cruz, Ezequiel Nunes, Hanna Bulha, Isabela Starepravo, Manuel Alcausa, Maria Julia Erthal, Melissa Vilela, Tacyo Alves, Taina Gonçalves, Thiago Araújo e Wellington de Oliveira, com consultoria de Graciella Faico.</p>
         <p>O presente trabalho foi realizado com apoio do CNPq, Conselho Nacional de Desenvolvimento Científico e Tecnológico – Brasil (processo nº 152722/2024-6).</p>
