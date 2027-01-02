@@ -2145,6 +2145,110 @@ collections:
         default_language: markdown
         output_code_only: true
         required: false
+    - name: projetos-derivados
+      label: Projetos Derivados e Parceiros
+      file: pages/projetos-derivados-e-parceiros.md
+      format: frontmatter
+      fields:
+      - label: Layout (técnico)
+        name: layout
+        hint: Campo técnico. Não altere sem necessidade.
+        widget: string
+        required: false
+      - label: Endereço (permalink)
+        name: permalink
+        hint: Campo técnico. Não altere sem necessidade.
+        widget: string
+        required: false
+      - label: Cor do tema (técnico)
+        name: custom_color
+        hint: Campo técnico. Não altere sem necessidade.
+        widget: string
+        required: false
+      - label: Fonte do tema (técnico)
+        name: custom_font
+        hint: Campo técnico. Não altere sem necessidade.
+        widget: string
+        required: false
+      - label: Features18
+        name: features18
+        widget: object
+        collapsed: true
+        fields:
+        - label: Enable
+          name: enable
+          widget: boolean
+          default: true
+        - label: Services
+          name: services
+          widget: list
+          required: false
+          collapsed: true
+          fields:
+          - label: Image
+            name: image
+            widget: image
+            required: false
+          - label: Image 2x
+            name: image_2x
+            widget: image
+            required: false
+          - label: Image right
+            name: image_right
+            widget: boolean
+            default: false
+          - label: Icon
+            name: icon
+            widget: image
+            required: false
+          - label: Icon bg
+            name: icon_bg
+            widget: string
+            required: false
+          - label: Icon color
+            name: icon_color
+            widget: string
+            required: false
+          - label: Título
+            name: title
+            widget: string
+            required: false
+          - label: Description
+            name: description
+            widget: text
+            required: false
+          - label: List items
+            name: list_items
+            widget: list
+            required: false
+            collapsed: true
+            field:
+              label: Item
+              name: item
+              widget: string
+          - label: Button
+            name: button
+            widget: object
+            collapsed: true
+            fields:
+            - label: Url
+              name: url
+              widget: string
+              required: false
+            - label: Text
+              name: text
+              widget: string
+              required: false
+            - label: Class
+              name: class
+              widget: string
+              required: false
+      - label: Corpo da página (HTML/Liquid — edite com cuidado)
+        name: body
+        widget: code
+        default_language: markdown
+        output_code_only: true
+        required: false
     - name: plano-museologico
       label: Plano Museológico
       file: pages/plano-museologico.md

@@ -21,6 +21,8 @@ main:
       - title: "O Que Mais Fazemos"
         url: /museudememes/o-que-mais-fazemos/
         submenu:
+          - title: Projetos Derivados e Parceiros
+            url: /museudememes/projetos-derivados-e-parceiros/
           - title: MemeLAB
             url: /museudememes/memelab/
           - title: Análise de Conjuntura Memética
