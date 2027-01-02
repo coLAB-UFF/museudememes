@@ -37,7 +37,7 @@
           {% if subitem.url %}<a class="dropdown-item dropdown-toggle" href="{{ subitem.url | relative_url }}" data-bs-toggle="dropdown">{{ subitem.title }}</a>{% else %}<a class="dropdown-item dropdown-toggle" href="#" data-bs-toggle="dropdown">{{ subitem.title }}</a>{% endif %}
           <ul class="dropdown-menu">
             {% for subsubitem in subitem.submenu %}
-            <li class="nav-item"><a class="dropdown-item" href="{{ subsubitem.url | relative_url }}">{{ subsubitem.title }}</a></li>
+            <li class="nav-item"><a class="dropdown-item{% if subsubitem.indent %} ps-9{% endif %}" href="{{ subsubitem.url | relative_url }}">{{ subsubitem.title }}</a></li>
             {% endfor %}
           </ul>
         </li>
@@ -169,7 +169,7 @@
           {% if subitem.url %}<a class="dropdown-item dropdown-toggle" href="{{ subitem.url | relative_url }}" data-bs-toggle="dropdown">{{ subitem.title }}</a>{% else %}<a class="dropdown-item dropdown-toggle" href="#" data-bs-toggle="dropdown">{{ subitem.title }}</a>{% endif %}
           <ul class="dropdown-menu">
             {% for subsubitem in subitem.submenu %}
-            <li class="nav-item"><a class="dropdown-item" href="{{ subsubitem.url | relative_url }}">{{ subsubitem.title }}</a></li>
+            <li class="nav-item"><a class="dropdown-item{% if subsubitem.indent %} ps-9{% endif %}" href="{{ subsubitem.url | relative_url }}">{{ subsubitem.title }}</a></li>
             {% endfor %}
           </ul>
         </li>
@@ -300,7 +300,7 @@
         {% if subitem.url %}<a class="dropdown-item dropdown-toggle" href="{{ subitem.url | relative_url }}" data-bs-toggle="dropdown">{{ subitem.title }}</a>{% else %}<a class="dropdown-item dropdown-toggle" href="#" data-bs-toggle="dropdown">{{ subitem.title }}</a>{% endif %}
         <ul class="dropdown-menu">
           {% for subsubitem in subitem.submenu %}
-          <li class="nav-item"><a class="dropdown-item" href="{{ subsubitem.url | relative_url }}">{{ subsubitem.title }}</a></li>
+          <li class="nav-item"><a class="dropdown-item{% if subsubitem.indent %} ps-9{% endif %}" href="{{ subsubitem.url | relative_url }}">{{ subsubitem.title }}</a></li>
           {% endfor %}
         </ul>
       </li>

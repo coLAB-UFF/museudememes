@@ -25,12 +25,16 @@ main:
             url: /museudememes/projetos-derivados-e-parceiros/
           - title: MemeLAB
             url: /museudememes/memelab/
+            indent: true
           - title: Análise de Conjuntura Memética
             url: /museudememes/conjuntura/
+            indent: true
+          - title: Educativo e Oficinas
+            url: /museudememes/educativo/
+            indent: true
           - title: MemeMoriza
             url: /museudememes/mememoriza/
-          - title: Educativo
-            url: /museudememes/educativo/
+            indent: true
       - title: Plano Museológico
         url: /museudememes/plano-museologico/
       - title: Políticas de Gestão de Acervo
