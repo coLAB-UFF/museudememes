@@ -55,8 +55,8 @@ features18:
         url: "/museudememes/sobre/"
         text: "Conhecer o programa"
         class: "yellow"
-    - image: /assets/img/jogos/jogos-e-prototipos.webp
-      image_2x: /assets/img/jogos/jogos-e-prototipos.webp
+    - image: /assets/img/jogos/jogos-e-produtos.webp
+      image_2x: /assets/img/jogos/jogos-e-produtos.webp
       image_right: true
       alt: "Ilustração de três crianças jogando videogame na sala"
       icon: /assets/img/icons/lineal/puzzle-2.svg
