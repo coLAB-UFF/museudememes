@@ -32,6 +32,7 @@ const routes: [RegExp, () => unknown][] = [
   [/site-stats\.json/, () => ({ generated_at: new Date().toISOString(), datasets_api: 'https://mock.datasets/exec', datasets: ['Memes Eleitorais 2022', 'Memes Políticos Históricos'], counts: { reserva: 3, verbetes: 348, conjuntura: 9, producoes: 41, packs: 3, ensaios: 53, exposicoes: 4, equipe: 10, thesaurus: 10, leituras: 4 } })],
   [/mock\.datasets/, () => ({ ok: true, total: 7, autorizadas: 2 })],
   [/admins\.json/, () => ({ emails_sha256: [] })],
+  [/api\.github\.com\/repos\/.+\/actions\/workflows/, () => ({ workflow_runs: [{ html_url: '#', status: 'completed', conclusion: 'success', display_title: 'Verbete: Distracted Boyfriend revisado', run_started_at: new Date(Date.now() - 3_600_000).toISOString(), updated_at: new Date(Date.now() - 3_510_000).toISOString() }] })],
   [/api\.github\.com\/repos\/.+\/actions\/artifacts/, () => ({ artifacts: [{ size_in_bytes: 786_000_000 }] })],
   [/api\.github\.com\/repos\/[^/]+\/[^/]+$/, () => ({ size: 808_598, permissions: { push: true } })],
   [/api\.github\.com\/repos\/.+\/commits/, () => [

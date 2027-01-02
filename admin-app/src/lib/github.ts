@@ -84,3 +84,17 @@ export const getRepoBytes = async (token: string, cfg: AppConfig) =>
 export const getSiteBytes = async (token: string, cfg: AppConfig) =>
   (await ghPublic<{ artifacts: { size_in_bytes: number }[] }>(token, `/repos/${cfg.repo}/actions/artifacts?name=github-pages&per_page=1`))
     .artifacts[0]?.size_in_bytes ?? null
+
+export interface GhRun {
+  html_url: string
+  status: string
+  conclusion: string | null
+  display_title: string
+  run_started_at: string
+  updated_at: string
+}
+
+/** Última execução do fluxo de publicação do site (deploy.yml). */
+export const getLastDeploy = async (token: string, cfg: AppConfig) =>
+  (await ghPublic<{ workflow_runs: GhRun[] }>(token, `/repos/${cfg.repo}/actions/workflows/deploy.yml/runs?branch=${cfg.branch}&per_page=1`))
+    .workflow_runs[0] ?? null
