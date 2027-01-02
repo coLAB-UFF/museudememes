@@ -32,6 +32,8 @@ const routes: [RegExp, () => unknown][] = [
   [/site-stats\.json/, () => ({ generated_at: new Date().toISOString(), datasets_api: 'https://mock.datasets/exec', datasets: ['Memes Eleitorais 2022', 'Memes Políticos Históricos'], counts: { reserva: 3, verbetes: 348, conjuntura: 9, producoes: 41, packs: 3, ensaios: 53, exposicoes: 4, equipe: 10, thesaurus: 10, leituras: 4 } })],
   [/mock\.datasets/, () => ({ ok: true, total: 7, autorizadas: 2 })],
   [/admins\.json/, () => ({ emails_sha256: [] })],
+  [/api\.github\.com\/repos\/.+\/actions\/artifacts/, () => ({ artifacts: [{ size_in_bytes: 786_000_000 }] })],
+  [/api\.github\.com\/repos\/[^/]+\/[^/]+$/, () => ({ size: 808_598, permissions: { push: true } })],
   [/api\.github\.com\/repos\/.+\/commits/, () => [
     { sha: 'a1', html_url: '#', commit: { message: 'Clube de Leitura: nova seção completa', author: { name: 'Viktor Chagas', date: new Date(now - 3_600_000).toISOString() } }, author: null },
     { sha: 'a2', html_url: '#', commit: { message: 'Livros: capa pequena centralizada + título como texto', author: { name: 'Viktor Chagas', date: new Date(now - 86_400_000).toISOString() } }, author: null },

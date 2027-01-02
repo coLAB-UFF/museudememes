@@ -67,3 +67,20 @@ export async function putRepoFile(token: string, cfg: AppConfig, path: string, t
     throw new Error(msg ?? `GitHub HTTP ${res.status}`)
   }
 }
+
+// Dados públicos: se o token não tiver a permissão, tenta sem ele.
+const ghPublic = <T>(token: string, path: string) =>
+  gh<T>(token, path).catch(async () => {
+    const res = await fetch(`https://api.github.com${path}`)
+    if (!res.ok) throw new Error(`GitHub HTTP ${res.status}`)
+    return (await res.json()) as T
+  })
+
+/** Tamanho do repositório (histórico incluído), em bytes. O GitHub recalcula periodicamente. */
+export const getRepoBytes = async (token: string, cfg: AppConfig) =>
+  (await ghPublic<{ size: number }>(token, `/repos/${cfg.repo}`)).size * 1024
+
+/** Tamanho do último pacote enviado ao GitHub Pages, em bytes (null se já expirou). */
+export const getSiteBytes = async (token: string, cfg: AppConfig) =>
+  (await ghPublic<{ artifacts: { size_in_bytes: number }[] }>(token, `/repos/${cfg.repo}/actions/artifacts?name=github-pages&per_page=1`))
+    .artifacts[0]?.size_in_bytes ?? null
