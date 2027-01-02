@@ -8,8 +8,8 @@ custom_font: space
 features18:
   enable: true
   services:
-    - image: /images_static/outros_oficinas.png
-      image_2x: /images_static/outros_oficinas.png
+    - image: /assets/img/placeholder-em-breve.svg
+      image_2x: /assets/img/placeholder-em-breve.svg
       image_right: false
       icon: /assets/img/icons/lineal/rocket.svg
       icon_bg: bg-pale-primary
@@ -40,8 +40,8 @@ features18:
         url: "/museudememes/exposicoes/"
         text: "Ver exposições"
         class: "violet"
-    - image: /images_static/outros_lives.png
-      image_2x: /images_static/outros_lives.png
+    - image: /images_static/outros_oficinas.png
+      image_2x: /images_static/outros_oficinas.png
       image_right: false
       icon: /assets/img/icons/lineal/award.svg
       icon_bg: bg-pale-yellow
