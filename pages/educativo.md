@@ -53,18 +53,6 @@ features5:
         - "Gratuito para escolas públicas"
     - items:
         - "Disponível para empresas e instituições"
-
-cta4:
-  bg_class: "bg-primary"
-  subtitle: "Fale Conosco"
-  title: "Quer levar uma"
-  title_highlight: "oficina"
-  highlight_style: "underline-3 style-2 yellow"
-  title_end: "até você?"
-  button:
-    label: "Solicitar oficina"
-    url: "mailto:museudememes@midia.uff.br?subject=Solicita%C3%A7%C3%A3o%20de%20oficina"
-    style: "btn btn-white rounded-pill"
 ---
 <div class="content-wrapper">
 <header class="wrapper bg-white">
@@ -93,7 +81,51 @@ cta4:
 
 {% include components/sections/museudememes/features-6.html %}
 {% include components/sections/museudememes/features-5.html %}
-{% include components/sections/museudememes/cta-4.html topo="pt-6" %}
+<section id="contato-oficina" class="wrapper bg-light">
+    <div class="container py-14 py-md-16">
+      <div class="card bg-soft-primary">
+        <div class="card-body p-12">
+          <div class="row gx-md-8 gx-xl-12 gy-10">
+            <div class="col-lg-6">
+              <img src="/assets/img/icons/lineal/email.svg" class="svg-inject icon-svg icon-svg-sm mb-4" alt="" />
+              <h2 class="display-4 mb-3 pe-lg-10">Fale Conosco</h2>
+              <p class="lead pe-lg-12 mb-0">Quer levar uma oficina, palestra ou minicurso à sua escola, empresa ou instituição? Conte para nós o público, a cidade, o tema de interesse e as datas pretendidas.</p>
+            </div>
+            <div class="col-lg-6">
+              <form class="contact-form" method="POST" action="{{ site.formspree_doacao_url }}">
+                <input type="hidden" name="_subject" value="[Solicitação de oficina — #MUSEUdeMEMES]">
+                <input type="text" name="_gotcha" style="display:none">
+                <div class="messages"></div>
+                <div class="row gx-4">
+                  <div class="col-md-6">
+                    <div class="form-floating mb-4">
+                      <input id="frm_oficina_name" type="text" name="name" class="form-control border-0" placeholder="Nome" required>
+                      <label for="frm_oficina_name">Nome *</label>
+                    </div>
+                  </div>
+                  <div class="col-md-6">
+                    <div class="form-floating mb-4">
+                      <input id="frm_oficina_email" type="email" name="email" class="form-control border-0" placeholder="email@exemplo.com" required>
+                      <label for="frm_oficina_email">E-mail *</label>
+                    </div>
+                  </div>
+                  <div class="col-12">
+                    <div class="form-floating mb-4">
+                      <textarea id="frm_oficina_message" name="message" class="form-control border-0" placeholder="Sua mensagem" style="height: 150px" required></textarea>
+                      <label for="frm_oficina_message">Mensagem *</label>
+                    </div>
+                  </div>
+                  <div class="col-12">
+                    <input type="submit" class="btn btn-outline-primary rounded-pill btn-send mb-3" value="Enviar mensagem">
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
 
 {% include components/footer/footer.html
     style="default"
